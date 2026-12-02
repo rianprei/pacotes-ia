@@ -1,0 +1,264 @@
+{
+ "slug": "tue-barber-club",
+ "nome": "Tue Barber Club",
+ "categoria": "barbearia",
+ "endereco": "R. Dr. Tancredo Neves, 539 - Jardim Janaina, Biguaçu - SC, 88162-130",
+ "bairro": "Jardim Janaina",
+ "cidade": "Biguaçu",
+ "telefone": "048984646542",
+ "whatsapp": "5548984646542",
+ "nota": 5,
+ "num_avaliacoes": 32,
+ "maps_url": "https://www.google.com/maps/place/Tue+Barber+Club/data=!4m7!3m6!1s0x470542826b540909:0x16e9b58f98322f5e!8m2!3d-27.5249933!4d-48.6442975!16s%2Fg%2F11xlyxwfmn!19sChIJCQlUa4JCBUcRXi8ymI-16RY?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–12:00, 14:00–19:30",
+  "quarta-feira: 09:00–12:00, 14:00–19:30",
+  "quinta-feira: 09:00–12:00, 14:00–19:30",
+  "sexta-feira: 09:00–12:00, 14:00–19:30",
+  "sábado: 09:00–12:00, 13:30–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3nv0dzs2WRV4hyYGxB7EE0k9keeUwN5GMcKPmWOlltM8VB2NYZ1Sn28i72LUlPG5teS4A7zR25ek4v5U0FczCF0eVSjnrzAOkAU8aRljbaHLsYlOrK3ZPb_0wknnVdrda325OVd2dtrQ=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SqLWIXpELYjHoDccgWgH6fuRSLm_0WD4P6GCxd2Xc-I81-v-E71OH6jKz2b0gWeMRX1R2JYKojCkQgXucAnaLi_75aXPPv-GVq-EE9S6oyPCwC4bl6GOhTDMcnPfMO8Vq52pWODFaQMOi9=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RXb-iSVP1LbAeRzotT9r3N8hWdU5AguQpp_VsAfAbrdJlV1rKH_2gVklKlwtrXOCaC-Lm0ZdhDOsfSKznstBPxX3Sma6KWiTnO-S9D2cpJNVpzalSibuu2O3Lc0D99qdtXSKhtdtKVBgin=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "MARCELO VICENZO",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Cortamos nosso cabelo a 8 meses na Barbearia Tue,experiência maravilhosa.Eu e meu filho de 11 anos.Atendimento profissional  corte perfeito e ainda com direito ao café e toda atenção do Matheus.Grande Profissional. PREÇO JUSTO INCRÍVEL. Para nós melhor de BIGUAÇU!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Willian Duarte",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente profissional! O cara realmente manda muito bem no que faz,  atencioso e se preocupa com cada detalhe do corte. Dá pra ver que trabalha com dedicação e gosta do que faz. Recomendo de olhos fechados para quem procura qualidade e profissionalismo. Sucesso sempre",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas ciello",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento de primeira, sempre muito atencioso, pontual e dedicado. Trabalho impecável, com muita qualidade e cuidado em cada detalhe. Além de mandar muito bem no corte, proporciona um ambiente agradável e descontraído. Profissional de confiança, que realmente entende do que faz. Recomendo demais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juan Francisco Gerik Saume",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento excelente. O pessoal entende de cortar cabelo. Sempre saio com a autoestima alta parabéns. Recomendo bastante!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jadir Seganfredo",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Lugar maravilhoso, profissionais diferenciados, só aqui conseguem acertar o meu corte, não troco por nenhuma outra",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "TH DARLAN",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Melanie atendimento de biguaçu , é melhor barbeiro ! Vale a pena ter o plano mensal",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nicolas Silva Gomes",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Barbearia de ouro, faz diferença, especialista em detalhes do cabelo, muito top.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Flausino",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Serviço e atendimento de qualidade, diferenciado da região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caiã Inácio",
+   "nota": 5,
+   "data": "Editado um mês atrás",
+   "texto": "Excelente profissional ambiente muito aconchegante e agradável corte perfeito",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juan Henrique",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "profissionalismo sem igual, ambiente agradável, equipamentos e produtos de qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Germano Cardoso da Silva",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "TOP! barbearia clima muito bom!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Williams Novaes",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente luga Excelente  trabalho  os guri  manda bem  no trampo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Heron Ricardo cunha",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Melhor barbearia da região, super recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maicon Necla",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Orimo ambiente, excelente serviço recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Willian Fernandes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbeiro talentoso, paciente com crianças, ambiente muito agradável e preço justo. Indico para todos!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Welyton Camargo",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Muito boa , recomendo!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "local confortável,o barbeiro é muito gente boa e sabe o que faz, tem um ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Kuhnen",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Corte de qualidade!! 👏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wesley Gabriel Souza da silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "atendimento excelente, local aconchegante e o corte perfeito 🗣️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Moresco",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Lugar top com atendimento otimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Lopes",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Melhor experiência!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Smith",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento nota 10, simpático, tem o dom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Oliveira",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Excelente trabalho",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Zanotto",
+   "nota": 5,
+   "data": "Editado um mês atrás",
+   "texto": "Top one from brazil",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Moraes",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente 💪",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gab",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "melhor do momento 💯",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sam Nunes Freitas",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rogerio",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Ramos SFC",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Paganini",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "guilherme santos",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Teixeira",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

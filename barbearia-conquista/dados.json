@@ -1,0 +1,1539 @@
+{
+ "slug": "barbearia-conquista",
+ "nome": "Barbearia Conquista",
+ "categoria": "barbearia",
+ "endereco": "R. Walfrides W Martins, 300 - SALA 04 - Nossa Sra. do Rosario, São José - SC, 88110-615",
+ "bairro": "Nossa Sra. do Rosario",
+ "cidade": "São José",
+ "telefone": "048998292130",
+ "whatsapp": "5548998292130",
+ "nota": 4.9,
+ "num_avaliacoes": 208,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Conquista/data=!4m7!3m6!1s0x952749c05a2edbcb:0xfc07941e64735d3f!8m2!3d-27.5774372!4d-48.6187948!16s%2Fg%2F11hczxj5db!19sChIJy9suWsBJJ5URP11zZB6UB_w?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 08:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RflrAs9CxXZdVojGhSIvst9kT1TbFaZEhNYztU4R2J6sUMHrDTV7Kn9q1y_EY_bGZsLbnA2e-aHy7Z5ZbH6xw2BhwWdrEanP3h1kqQGczGGVMZ6pV4ZlK8dM0Ss0vvxTHNLZ95hclvVJc=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RdYvjxhTsS5TaVVjynlDgzjfHJFqcSwNcZO5bStopBIhxhX2UBy0mGee7RwGsnhbI9e2kLoGLRsoGpKphijHg3WzoH2zAcIdrnkiCMGmd1szLPPvwros5yydsb6bqn_awsTU4=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RPJuEIWSnudcAx7FLDKt5ZaxPIclEgHcx7afq97LeAcj9BxG8s2yIJ7e7Yho2AgJ23SGGQVDCJ2J7yLPDi1zChqOzXgvgiya_Li2Vve98Z8y-02du6TfYFLv_vxwaRy7Fwioo=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R0LMx2fcrh3uth1_4QQ1sK2qlwsADGLdk59xlEOjtVt2c3u0PcEfZwa334tB7smm8foG5sKbbi9lSKjLeGkF5VryLRSBpicVbv75bhOpIyqqHUe6p_5xqb_FKAas38o7RdI9ZA=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q23PTLpR4mci08wMrxAWjD775nwAoASAgIYanXzscnvbNi-QEy9jB81lYL_kLlnNzgP_xGE102d0Aq1lhMoIlbodko0B3EI_sy-kP7iSa3A2ZVdzuVg0fMGiIBxOfGEnX-4vTL9-LheUY=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TwKu_03kGF8phRqgcUdqHqe8E3_ZjyF1-u_brewFOZB3WK5juFJ5_bYujOMJXk-2jIqmGW-17imEE34aYe1_qvcJ2QJdmOgQNM5dpAIbKAuVb3_rkn-DffR7HBAE1g4py8ilQmXg=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TmLipwNjp7HiMhvvF9odp99bLafEdr_02yQpteDEvgziLj5N-y7YkzH27N_RRVa1OwoPuy1v4sb27NBsrpCBpQXPVdWq1f0IIrWlTJdWm4x1rzU9EXX7tcOSfa7eW5y6hbJNr9=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9STRcpMNXSqWukFlUrCdKn9CgHs2qP_otFYCmLNPhcW2--XtOeQf8bVPUikftbEs2QcPrEe2LS9jEvRjEDz8t0VQcdnZ7E05Ad0lK6CrueWMdYB945poj81pt3CAoHy7a2dvZO8=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RN2Ucfh6PJuHQWuTkLiAs7eFmbaYn-R8OnQBzwfbTPmMa7GAx-hXGRMWZAE64kTCWYp98s-6qF4vpy4PfSxp1zYnHOo0D5sMWtfwyaE1pmc08bqBc7JuGD_ZtTXlh4ZtlG1LJnUQ=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TV3V-rxHs-64Xo1-p_J-EFclK8LDg_4GQwaGejN1xwjF1gQp2iUNA8I-k0Ee2J4sNj1vxIQ03ZswhR0EQ07XaypCbEreo9MZ-8hDMTjrC67dV4Krnf6q9WJovBYPlXOmNBX49S=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QyKzVOEk7v65-xb36dpXig7huoU5H_q3Ws13h0oh92Hfr0384S_Y3gsIeUnDhMi3V4tK8R24-QLvrPzP2dljyDaavM8cAIO_-PdbKSCpYGtsfELpxmuqv8v4A1G9hWBagkC6jKkA=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QGB1r3wRzPYGB-HUz9z3f6wsoW80CW0Bo3klA3MxctglKXN6PPnZBvsEUR90i4pcIhsTgheN4XcT4XQXu6CmJ9DbqN4RCOKHeaq5X78Ls0NMhPq53ZE89rMvlUZEHlnAHomt2kQw=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Sérgio Ferreira Jr",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Recomendo sem dúvidas...local sofisticado, profissionais competentes e muito simpáticos, estacionamento amplo, boa localização e atendimento incrível. Eu e meu filho cortamos la a anos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Poubel",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Sempre fui muito bem atendido nesse estabelecimento. Pessoas cordiais, educadas e todos com enorme capacidade técnica. Já fiz com quase todos eles e sempre gostei demais. Mas quero fazer um elogio específico também pra funcionária Kelly, a qual se tornou minha profissional de predileção. Muito habilidosa e muito atenciosa. Parabéns a equipe e indico a todos esse local.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Batista Filho",
+   "nota": 3,
+   "data": "Editado 9 meses atrás",
+   "texto": "Fiz cabelo e barba. Corte na tesoura. Recomendo apenas cabelo. Cortei com o Juan e ele foi bem detalhista e cuidadoso. Do jeito que eu queria.\n\nEdit: vim dar um retorno sobre meu corte. O cabelo ficou como eu queria, apenas um pouco falhado próximo a orelha, mas a barba não foi tão bem feita. Percebi no outro dia de manhã que não tava bem acabado no pescoço e ficou uma grande falha. Fotos de 24h depois. Vídeo no dia do corte.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hámillys Cauani",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Adorei! Um ambiente agradável, funcionários super simpáticos, ambiente climatizado. Um ambiente preparado pra receber todas as idades, das crianças até pessoas de mais idade! Muito bom o trabalho! Ruan o melhor barbeiro, cortem com ele! Um trabalho excelente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Brenda Angelo",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Experiência maravilhosa com a barbeira Lapa!\nDesde quando cheguei na barbearia ela sobe exatamente o que eu queria e o que combinaria comigo. Tanto que mantenho o mesmo corte desde o início com ela.\nAtenciosa, detalhista e competente.\nSe forem fazer com ela, podem ir sem medo.\n\nNota 1000. 🖤✨",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fábio Salis Costa e Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "“Sou cliente há cerca de 9 anos e posso afirmar com total tranquilidade: não existem profissionais tão qualificados. A equipe é extremamente atenciosa, dedicada, experiente e muito organizada. Sempre saio satisfeito. Nota 1000! Recomendo demais.”",
+   "resposta_dono": "Olá Fabio,\n\nMuito obrigado pelo feedback positivo! Sua satisfação é nossa maior recompensa e nos motiva a continuar oferecendo um serviço de qualidade.\n\nEstamos sempre à disposição para atendê-lo com o melhor cuidado!\n\nAtenciosamente,\nBarbearia Conquista"
+  },
+  {
+   "autor": "Fabio Martins",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Melhor Barbearia da região.  Profissionais ultra qualificados !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Regiane Carvalho",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente extremamente aconchegante e completo, com um atendimento excepcional e realmente diferenciado. A equipe é composta por profissionais de altíssimo nível, com destaque especial para minha barbeira favorita, Kelly, sempre impecável no cuidado e na precisão, e para a barbeira Lapa, que realiza um trabalho extraordinário nas luzes.\nOs produtos utilizados são de primeira qualidade, o que reforça ainda mais a excelência do serviço prestado.\n\nA Barbearia Conquista supera expectativas em cada detalhe. Só ficou faltando aquela cervejinha para completar a experiência (risos). Recomendo de olhos fechados!",
+   "resposta_dono": "Olá Regiane,\n\nMuito obrigado pelo feedback positivo! Sua satisfação é nossa maior recompensa e nos motiva a continuar oferecendo um serviço de qualidade.\n\nEstamos sempre à disposição para atendê-la com o melhor cuidado!\n\nAtenciosamente,\nBarbearia Conquista"
+  },
+  {
+   "autor": "Camila Abreu",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Fui ao salão por indicação, após ter feito um corte errado que comprometeu totalmente a estética do meu cabelo. A profissional que me atendeu foi extremamente atenciosa, com uma escuta e um olhar sensível ao cliente. Com muito talento, fez um verdadeiro milagre! Cheguei em casa e, ao me olhar no espelho, tive o prazer de enxergar uma mulher moderna, autêntica e apaixonada pela sua atual versão.\nLapa, você é sem sombra de dúvida uma excelente profissional.",
+   "resposta_dono": "Olá Camila,\n\nMuito obrigado pelo feedback positivo! Sua satisfação é nossa maior recompensa e nos motiva a continuar oferecendo um serviço de qualidade.\n\nEstamos sempre à disposição para atendê-la com o melhor cuidado!\n\nAtenciosamente,\nBarbearia Conquista"
+  },
+  {
+   "autor": "Alequiz Liz",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Fui atendido pela Kelly. Já tinha tentado outros barbeiros e não tinha ficado satisfeito.\nKelly é uma excelente profissional! Arrazou muito! 🥰",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anael Luiz Salomone",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Cortei com o Bruno, excelente profissional, detalhista e metódico, foi o único em SJ que acertou o meu corte de primeira. O atendimento deles também é ótimo. Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Clodoaldo Antunes",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "A melhor barbearia, desde que me mudei para a região sou atendido pela barbearia, o atendimento e serviços são de extrema qualidade e atenção. Todos os colaboradores são educados e prestativos. Recomendo a todos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arthur Fernando",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Lugar muito agradável, acolhedor ! Muito boooom .\n\nA Kelly tem um trabalho incrível, uma profissional incrível, super recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maurino Juncks Junior",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Sempre muito bem atendido.\n\nAmbiente tranquilo, aconchegante, sem contar no excelente trabalho dos profissionais.\n\nSuper recomendo  🙌🏻🙏🏻",
+   "resposta_dono": "Olá Maurino,\n\nMuito obrigado pelo feedback positivo! Sua satisfação é nossa maior recompensa e nos motiva a continuar oferecendo um serviço de qualidade.\n\nEstamos sempre à disposição para atendê-lo com o melhor cuidado!\n\nAtenciosamente,\nBarbearia Conquista"
+  },
+  {
+   "autor": "Pedro Henrique",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Melhor barbearia que já fui. Ambiente claro, limpo, pessoas legais e animadas. Sou sempre atendido pelo Bruno e o cara é fera de mais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Pinheiro",
+   "nota": 1,
+   "data": "um ano atrás",
+   "texto": "Péssimo atendimento!\nChegamos para cortar o cabelo e a recepcionista disse para aguardar que seríamos o próximo. Estávamos aguardando e chegou dois clientes agendados que foram atendidos na nossa frente, sem nenhuma comunicação prévia.",
+   "resposta_dono": "Olá Marcos, tudo bem ? \n\nLamentamos profundamente o ocorrido em sua visita ao nosso espaço. Infelizmente, por um erro de comunicação da recepção, você não foi atendido como deveria, e isso está longe do padrão de atendimento que prezamos oferecer.\n\nReconhecemos a falha e compreendemos completamente a sua frustração. Por isso, gostaríamos de nos desculpar sinceramente e convidá-lo a retornar para realizar um corte de cabelo de cortesia, como forma de reparar esse transtorno.\n\nEstamos tomando medidas para garantir que situações como essa não se repitam. Ficaremos muito felizes em recebê-lo novamente e proporcionar a experiência que você merece.\n\nPor favor, entre em contato conosco para agendarmos o melhor dia e horário para você.\n\nAtenciosamente,\nTalita\nBarbearia Conquista\n(48) 998292130"
+  },
+  {
+   "autor": "Wilson Nunes",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Serviço maravilhoso, corto meu cabelo há anos e sempre saio muito satisfeito.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "José Juliano Kornelius",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Nada como um ambiente bem limpo, profissionais caprichosos e a velha e boa cordialidade dos gaúchos. Recomendo",
+   "resposta_dono": "Obrigada pela preferência e carinho 🙏🏻🥰 …"
+  },
+  {
+   "autor": "GUILHERME AUGUSTO PITOL",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Ótimo, muito bom! Pessoal muito gente boa e qualificados profissionais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alex Carvalho",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Atendimento sempre cordial, altamente dedicado e muitoprofissional,  fui atendido pela Kelly.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "murilo bernardo",
+   "nota": 5,
+   "data": "Editado 2 meses atrás",
+   "texto": "Sou cliente a um bom tempo deste lugar incrível,  sempre corto meu cabelo com a profissional KELLY, sempre com excelente atendimento e muito conhecimento. Todos os profissionais do estabelecimento são muito bem capacitados e queridos. Indico este lugar de olho fechado.",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻 …"
+  },
+  {
+   "autor": "Gustavo Leão",
+   "nota": 1,
+   "data": "um ano atrás",
+   "texto": "A xenofobia  reina nessa barbearia, principalmente quando começam a falar sobre política. N volto mais e dois amigos meus que indiquei tbn n.",
+   "resposta_dono": "Olá! Agradecemos por compartilhar seu feedback.\n\nGostaríamos de esclarecer que não compactuamos nem praticamos com qualquer forma de xenofobia, discriminação ou desrespeito dentro da nossa barbearia. Nosso espaço sempre foi e continua sendo aberto para todos, independentemente de origem, opinião ou crenças.\n\nEntendemos que conversas informais podem gerar interpretações diferentes, especialmente quando o assunto é política — algo que realmente pode gerar desconforto dependendo do contexto. No entanto, não identificamos nenhum episódio que corresponda ao que foi relatado, além disso, não encontramos nenhum cadastro em nosso sistema com seu nome, o que nos impede de entender melhor o que realmente ocorreu. Por isso, pedimos que se identifique ou entre em contato diretamente conosco para que possamos verificar o caso com total transparência.\n\nFicamos à disposição caso queira conversar diretamente conosco e relatar detalhes do ocorrido. É muito importante para nós ouvir cada cliente e garantir que qualquer mal-entendido seja esclarecido de forma respeitosa.\n\nDesejamos tudo de bom e agradecemos por ter compartilhado sua experiência!"
+  },
+  {
+   "autor": "Victor Worner Leite",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Barbearia top!\nEu sempre corto com a Lapa e meu filho com Kelly. Cabelo na régua! Barba feita! Marque seu horário!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno ribeiro de abreu",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Barbearia top.\nAmbiente muito bom, oferece conforto e um café maravilhoso. Todas as barreiras fera demais.\nPrincipalmente a Bruna.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme borella castanho",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Fui atendido pela Kelly, excelente profissional super indico",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alessandra Torquato",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelente local muito confortável, com profissionais maravilhosos, um serviço impecável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe de Oliveira Pelegrini",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A Barbearia Conquista é simplesmente excepcional! O atendimento impecável, os profissionais incríveis e o ambiente acolhedor tornam cada visita uma experiência única e memorável. Além disso, a atenção aos detalhes, a qualidade dos serviços prestados e o cuidado com cada cliente demonstram o comprometimento e a paixão que a equipe tem pelo que faz. Sem dúvida, a Barbearia Conquista é referência em excelência no ramo da beleza masculina. Um verdadeiro oásis para quem busca não apenas um corte de cabelo, mas uma experiência completa de cuidado e bem-estar. Parabéns pela dedicação e pelo trabalho impecável!",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho e todo carinho conosco ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Davi Ludvig",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento! Formato de agendamento muito bom e são muito atenciosos com horário. Profissionais muito qualificados, minha sugestão para qualquer interessado!",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Audrey Martins",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "O corte da Kelly perfeito. Meu filho vem cortando com ela, e super elogia.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Konescki Jr.",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Excelente  atendimento,  ambiente muito agradável profissionais altamente qualificados. Quero registrar  meu agradecimento  e apreço pela Kelly  que cuida muito bem de mim...\n\nObrigado  Kelly.",
+   "resposta_dono": "Obrigada pela confiança e carinho, fico feliz por sua satisfação com uma de nossas barber. Gratidão 🙏🏻 …"
+  },
+  {
+   "autor": "Alice Beira",
+   "nota": 5,
+   "data": "Editado 9 meses atrás",
+   "texto": "Ambiente muito agradável, atendimento de qualidade, preço justo, e nota 10 pra Kelly.",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes.\nEsperamos recebê-la novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Silvano Ramos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Cheguei a barbearia conquista por indicação, chegando la fui atendido pelo profissional kelley sempre atenciosa e pontual executando seu trabalho com maestria, eu super indico a barbearia e seus profissionais.",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Pedro Grando",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima atendimento e qualidade no corte, sou cliente a tempo da profissional Lapa e ela está sempre mantendo um alto nível.",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Augusto Nascimento",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento da profissional Lapa ! não é a toa que saio de onde estiver para cortar SOMENTE com ela. Dedicação, cuidado e profissionalismo definem.",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Anderson Borba",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Com certeza melhor barbearia disparado da região. Todos ótimos profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Johnny Rossato",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Se eu gosto desse lugar?\nPosso dizer que não troco.. e olha que do assunto eu entendo, até porque sou do ramo!\n\nSUPER INDICO!!",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "William Geovani",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Fui hoje pela primeira vez e tive uma experiência muito boa com a profissional Kelly. Com certeza eu vou voltar!",
+   "resposta_dono": "Agradecemos sua avaliação foi de muita importância para nós, gratos pela confiança e carinho 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Felipe Ticiani",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento, agendo tudo pelo aplicativo. Cortei o cabelo com o Bruno e com a Kelly e ambos são excelentes profissionais, caprichosos e detalhistas!",
+   "resposta_dono": "Agradecemos sua avaliação e preferência, é muito importante para  nós. Estamos a disposição e aguardamos sua próxima visita ! 💚🙏🏻 …"
+  },
+  {
+   "autor": "Willams Santos",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente atendimento!\n\nÓtima equipe. Parabéns!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "heitor soares",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A barbearia é excelente! O ambiente é descontraído e acolhedor, e os barbeiros são verdadeiros profissionais. O atendimento é sempre atencioso e personalizado, e os cortes de cabelo e o barba são feitos com muito cuidado e capricho. Recomendo a todos!",
+   "resposta_dono": "Olá, agradecemos imensamente pelo seu feedback Heitor ! Ficamos felizes em saber que você teve uma visita positiva em nossa barbearia. Nosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Pâmela Mesquita",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Já levo meu filho para cortar o cabelo na barbearia há um bom tempo, não troco por nada. Atendimento excelente e ambiente descontraído 👏🏽👏🏽👏🏽",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Flora Mattos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento, profissionais excepcionais, voltarem sempre 🩷🩷",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Roberto Jesus",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento super especial, ambiente e clima acolhedor e profissionais preparados, cuidadosos e atenciosos.",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Ruan Taillor",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ótimo local, barbeiros profissionais da estética, ambiente familiar e agradável!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Machado",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente,eu sempre corto com a LAPA, corto a 3 anos com ela e não mudo por nada, melhor barbeira de São José",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "matheus xavier",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Muito boa, sempre corto com o Bruno, ótimo profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Maier",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima localização e ambiente!\nRessalto o atendimento da barbeira lapa, que além de um ótimo atendimento, tem um excelente trabalho! Nota 10!!",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Gabriel Thiesen",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Bom demais, sou cliente recorrente, atendimento de qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Lopes",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "A melhor barbearia. Atendimento, ambiente e principalmente o que interessa: o SERVIÇO. parabéns barbearia conquista.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kely Simone Rosa de Souza",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar serviços de qualidade e atendimento diferenciado.\nEsperamos recebê-la novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Luh Borges",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Ambiente de conforto e agradável, profissionais de excelência!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Édipo Farias Da Cunha",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Sou cliente há mais de 4 anos sempre muito bem atendido.",
+   "resposta_dono": "Olá Édi,\n\nMuito obrigado pelo feedback positivo! Sua satisfação é nossa maior recompensa e nos motiva a continuar oferecendo um serviço de qualidade.\n\nEstamos sempre à disposição para atendê-lo com o melhor cuidado!\n\nAtenciosamente,\nBarbearia Conquista"
+  },
+  {
+   "autor": "Bruna Costa",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Atendimento impecável, uma equipe maravilhosa e atenciosa em tudo que necessitamos, não troco por outra barbearia !!",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "DJ Gabardo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Fui muito bem atendido pela Bruna, não troco mais ela por nada!",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho e em especial com a Bruna ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Enzo de Luca Altafini",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima barbearia, super recomendo! Sempre sou atendido pela Kelly que faz um trabalho impecável tanto no corte quanto barba🙌🏻",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho e em especial com a Kelly ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Valdinei Moggio (Nei Moggio)",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento. A equipe conta com excelentes profissionais e a Flavia com seu excelente atendimento, faz com que o seu corte de cabelo se transforme em uma grande conquista. Recomendo e muito a todos a Barbearia Conquista!",
+   "resposta_dono": "Obrigada por sua avaliação Nei muito honrosa para mim, saber que você tem confiança e um grande carinho para com todos nós da Barbearia Conquista.Gratidão🙏🏻 …"
+  },
+  {
+   "autor": "Henrique Canzi",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "A Kelly foi nota 1000. Atenção aos detalhes, e de um capricho fora do comum. Top demais!",
+   "resposta_dono": "Obrigada pela confiança e carinho, ficamos felizes por seu reconhecimento perante o trabalho da nossa baber Kelly. Estaremos sempre à disposição🙏🏻 …"
+  },
+  {
+   "autor": "Lucas Gonzaga",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Ótima barbearia, ambiente agradável, boas conversas e com ótimos profissionais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roney Dias",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Ué, não lembro de ter avaliado mal, sempre me atenderam super bem, nota 10.",
+   "resposta_dono": "Sua classificação nos incentiva a melhorar cada vez mais....obrigada 🙏 …"
+  },
+  {
+   "autor": "Arnaldo Batista",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Ótima, excelente ambiente e profissionais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulinho Da Silva",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Atendimento excelente. Super recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thays Carvalho",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimos profissionais, sempre sou muito bem atendida!",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Fábio Vinícius",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Fazia tempo que não ficava tão satisfeito com um corte.\nCris muito top. Recomendo!",
+   "resposta_dono": "Obrigada pela confiança e carinho💈🙌🙏🏼❤ …"
+  },
+  {
+   "autor": "Rafael Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Foi maravilhosa, gostei muito do meu corte, barba e cabelo ficou top.",
+   "resposta_dono": "Obrigado pela preferência Rafael, já estamos te esperando pela próxima!🙏🏻🥰 …"
+  },
+  {
+   "autor": "Bruno Linhares",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbearia de excelência, melhor atendimento e o corte sempre na régua!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Francisco Pereira Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Foi muito boa. A Bruna é uma excelente profissional.",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "João Pedro Lobato",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento e pontualidade com horários agendados, Kelly é excepcional com seu atendimento.",
+   "resposta_dono": "Obrigado pelo feedback e carinho 🥰✨ …"
+  },
+  {
+   "autor": "Claudio Forlan",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento,  ambiente e profissionais qualificados.  Kelly é ótima.",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Gabrielle garcez gomes",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Meu filho ama cortar o cabelo com Ruan 💙",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cláudio Goulart",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Sempre fui bem atendido !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Eduardo Mendes de Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima barbearia, sempre corto meu cabelo com a profissional Kelly, atendimento excelente. 👏👏👏",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "FRB LEOZIN",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "barbearia excelente, todos simpáticos e educados, corto com a lapa a quase 5 anos e não troco por nada !!",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Mario Junior",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente local,  atendentes muito educados e serviço de qualidade",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Alisson Ceolla",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Melhor barbearia da Grande Floripa!!!\nFlávia a melhor barbeira!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Antônio Hélio Baroni",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Excepcional! Foi feita a barba com uma mulher,foi perfeito,não recomendo vc vir só uma vez,atendimento personalizado",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós."
+  },
+  {
+   "autor": "Luis Henrique Gomes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Corto com a profissional Kelly, atendimento excelente, serviço de corte e barba perfeitos!",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "vinicius souza",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "recomendo! Kelly melhor barbeira",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nancy Fernandes Silva de Oliveira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento excelente, ótimos profissionais, ambiente descontraído.\nRecomendo.",
+   "resposta_dono": "Muito obrigada pelo carinho,confiança e carinho 🙏🏻🌷🥰 …"
+  },
+  {
+   "autor": "Fabiana Gomes de Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente atendimento. Super profissional.\nAmei o corte e o preço.\nRecomendo a todos.",
+   "resposta_dono": "Agradecemos por sua confiança e carinho, seja sempre bem vinda"
+  },
+  {
+   "autor": "Pablo Loes",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Corte e atendimento nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Hülse",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ambiente climatizado. Profissionais dedicados e atendimento sempre pontual.",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós."
+  },
+  {
+   "autor": "Gabriel Barbosa",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Bruno manda bem demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alini Cordova",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Amo esse lugar ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Sempre top.recomendo",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Victor Pelegrin",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Minha barbearia favorita de São José, todos são muito bons no corte",
+   "resposta_dono": "Olá, Victor,\n\nMuito obrigado pelo feedback positivo! Fico feliz que tenha gostado da experiência na nossa barbearia. Sua satisfação é nossa maior recompensa e nos motiva a continuar oferecendo um serviço de qualidade.\n\nEstamos sempre à disposição para atendê-lo com o melhor cuidado!\n\nAtenciosamente,\nBarbearia Conquista"
+  },
+  {
+   "autor": "Vitor Serafim",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Bruninho dessa barbearia é brabão demais, só corto com ele 👏🏾",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho e em especial com o Bruno ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Sirio Sá de Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Recomendo, pessoal super animado e profissionais no corte em geral.",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "Kayo Guedes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top, barbeiro Bruno amassa no corte, recomendo demais",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho e em especial com o Bruno ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Marcos Elias",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo atendimento e profissionais excelentes! Super recomendo!",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Cleonice Maria Steimbach",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento, ambiente agradável, trabalho perfeito.",
+   "resposta_dono": "Agradecemos a preferência, a confiança e o carinho para com nós todos da Barbearia Conquista 🙏🏼🥰 …"
+  },
+  {
+   "autor": "Arthur b",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "ótima barbearia, corto sempre com a lapa, corta muito bem e recomendo",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Fabiano Boemer",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo atendimento, melhor corte da região...\nBarbearia top!!",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "Alan Fernandes dos Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento espetacular!!! O Bruno é uma ótimo profissional!!!",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho e em especial com o Bruno ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Jayson Silva",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Excelente, cliente a muito tempo.",
+   "resposta_dono": "Obrigada pela confiança, preferência e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Nazide Pereira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento esxelente,simpatia e ótimos profissionais.",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "João Marcos Vieira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Experiência maravilhosa, muito mais que um corte de cabelo!",
+   "resposta_dono": "Obrigada pela confiança e carinho João, sua avaliação foi muito importante para nós todos da Barbearia Conquista. Gratidão 🙏🏻❣️ …"
+  },
+  {
+   "autor": "carlos rafael da Silva",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Melhor barbearia de toda região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ismael Luis Fritzen",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Profissionais excelentes e ótimo clima!",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "PauloRF Ferreira",
+   "nota": 4,
+   "data": "Editado 6 anos atrás",
+   "texto": "Bom atendimento.  Profissionais experientes e atenciosos.",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "Jack Douglas Sanders",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Excelente atendimento, tudo feito com capricho e cuidado.",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Caetano José",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top!\nO destaque vai pra barbeira Kelly",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "CRISTIANO BORGES FREDERICO",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sou cliente a 10 anos!",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Ronan Oliveira (ronan)",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Bom atendimento...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Laynan Thales",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "É divertido estar na barbearia e tem profissionais excelentes!💗",
+   "resposta_dono": "Obrigada pelo carinho🙏❤😘 …"
+  },
+  {
+   "autor": "Igor de Oliveira",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "Ótima barbearia, profissionais super educados e o serviço o MELHOR. Barbearia nota 1000",
+   "resposta_dono": "Obrigada por sua avaliação e carinho 🙏🏻🥰 …"
+  },
+  {
+   "autor": "marco reis",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "otimo atendendo.👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Girlelson Oliveira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo lugar eu amei muito",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Leonice Wirschum",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Não doeu",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Peterson Veneza",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Muito boa.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Cardoso",
+   "nota": 4,
+   "data": "4 anos atrás",
+   "texto": "Na conquista o profissional Bruno faz a diferença!",
+   "resposta_dono": "Obrigada pela preferência e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Rodrigo Rolim",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Profissionais demais ... lugar agradável",
+   "resposta_dono": "Obrigada por sua avaliação,carinho e preferência 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Auerback",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento de qualidade, muita técnica e habilidade.",
+   "resposta_dono": "Obrigada por sua avaliação,carinho e preferência 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Sandro Roberto",
+   "nota": 5,
+   "data": "Editado 9 meses atrás",
+   "texto": "Ótima profissional Flávia",
+   "resposta_dono": "Obrigada pela avaliação preferência e carinho🙏🏼🥰🫶 …"
+  },
+  {
+   "autor": "herick andrade",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Ótimo trabalho",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Robson",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Eu amo vcs",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Sérgio Murilo",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Profissionais excelentes...",
+   "resposta_dono": "Obrigada pela confiança e carinho🙏🏻🥰❣️😘 …"
+  },
+  {
+   "autor": "Guilherme Borges",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Serviço muito bom e acessível",
+   "resposta_dono": "Obrigada pela confiança e carinho, sua avaliação é muito importante pra nós! 🙏🏻 …"
+  },
+  {
+   "autor": "Alex Furstenberg",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Excelente atendimento. Corte impecável.",
+   "resposta_dono": "Obrigada pelo carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Carlos Gislon",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Top bom atendimento.",
+   "resposta_dono": "Obrigada por sua avaliação e carinho 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Odair Lemos Júnior",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Atendimento nota 10",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Márcio",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renato Barreto",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Serviço de excelência, recomendo.",
+   "resposta_dono": "Obrigada pela confiança e carinho senhor Renato, volte sempre 🙏🏻 …"
+  },
+  {
+   "autor": "Adalberto Sangaletti",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento muito bom...",
+   "resposta_dono": "Obrigada por sua avaliação e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Marcos Baptista",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótima Barbearia , recomendo a todos...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adelirio Schmidt",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Excelente o atendimento.",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "Wellington Prado",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A melhor Barbearia de São José e região",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Vinicius Martineli",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Melhor Barbearia!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandre Ararahy",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": "Obrigada por sua avaliação é preferência 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Valdemir de Avila",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "O melhor corte e atendimento .",
+   "resposta_dono": "Obrigada por sua avaliação e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Michael Lemke",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Kelly top!",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Peterson Silveira",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Muito bom.",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Marcelo Ribeiro da Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Muito boa",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "Alex Dios Barber",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimos profissionais",
+   "resposta_dono": "Obrigada por seu carinho 🙏🏻🥰😘 …"
+  },
+  {
+   "autor": "Gesika Hinckel",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito divertido",
+   "resposta_dono": "Obrigada pelo carinho🤭🤭 …"
+  },
+  {
+   "autor": "Rubinsun Oluveira",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Top muitooooo top",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Ronaldo Becker",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Contato direto com a natureza.",
+   "resposta_dono": "Obrigada por sua avaliação é carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Reginah Floripa",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Top demais",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Trinca ferro",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "A melhor",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "joao vitor vitor santos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Exelentes barbeiros menos um",
+   "resposta_dono": "Obrigada por sua avaliação é carinho 🙏🏻🥰 …"
+  },
+  {
+   "autor": "João Victor",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente barbearia",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Gabriel Santiago Galdino",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Melhor barbearia da região",
+   "resposta_dono": "Obrigada por sua avaliação é carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Diego Moraes",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Barbearia top!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andréa Espíndola",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "Excelente!",
+   "resposta_dono": "Obrigada por sua avaliação é carinho 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Elaine Cardoso",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": "Obrigada por sua avaliação e carinho 🙏🏻🥰 …"
+  },
+  {
+   "autor": "marcio ciolan",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótima",
+   "resposta_dono": "Obrigada por sua avaliação e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Junioremel Coelho",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top o Corte!!!",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "Fábio Gislon",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Olá Fabio,\n\nAgradecemos imensamente sua avaliação! Sua satisfação é nossa maior recompensa e nos motiva a continuar oferecendo um serviço de qualidade.\n\nEstamos sempre à disposição para atendê-lo com o melhor cuidado!\n\nAtenciosamente,\nBarbearia Conquista"
+  },
+  {
+   "autor": "spec flow",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Felipe Gonzaga",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "MARCOS CANDIDO",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Melhor barbearia",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Júlio C. Jr.",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor barbearia de São José",
+   "resposta_dono": "Muito obrigada pelo carinho e confiança 🙏🏻 …"
+  },
+  {
+   "autor": "Jorge Martinez",
+   "nota": 5,
+   "data": "Editado 9 meses atrás",
+   "texto": "Corte de cabelo excelente e serviço excelente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daiana Reis",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Adorooo!!",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Lucas Nuness",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "anderson junior",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marquinhos Vinicius",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ney adriano silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Cá Manfrói",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "GM - Carica",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Bruna Suriano",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Joao Pedro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Joao Vitor",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Artur Muller Soares",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Arthur Kretzer Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Thiago Luíz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos sua avaliação e preferência ! 💚 …"
+  },
+  {
+   "autor": "Kauan Borges Stumer",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicius Balczareki",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Emanuel Rocha",
+   "nota": 5,
+   "data": "Editado 10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Rodrigo Moizéis",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Rocha",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucian Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Olá Lucian,\n\nAgradecemos imensamente sua avaliação! Sua satisfação é nossa maior recompensa e nos motiva a continuar oferecendo um serviço de qualidade.\n\nEstamos sempre à disposição para atendê-lo com o melhor cuidado!\n\nAtenciosamente,\nBarbearia Conquista"
+  },
+  {
+   "autor": "Reginaldo Batista",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Olá Reginaldo,\n\nAgradecemos imensamente sua avaliação! Sua satisfação é nossa maior recompensa e nos motiva a continuar oferecendo um serviço de qualidade.\n\nEstamos sempre à disposição para atendê-lo com o melhor cuidado!\n\nAtenciosamente,\nBarbearia Conquista"
+  },
+  {
+   "autor": "Tuany Negri",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Camila Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Luiz Flavio Faria",
+   "nota": 4,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes.\n Esperamos recebê-lo novamente em breve. \n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "marcelo morivaldo dos santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente sua avaliação !\nNosso objetivo é sempre proporcionar a melhor experiência e serviços de qualidade.\nEsperamos recebê-lo novamente em breve.\n\nAtt Equipe Conquista"
+  },
+  {
+   "autor": "Bruno Rodrigues",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "Manuella Morche da Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos imensamente pelo seu feedback!\nNosso objetivo é sempre proporcionar serviços de qualidade e satisfazer nossos clientes. Obrigado pela confiança em nosso trabalho ! Esperamos recebê-lo novamente em breve. Att Equipe Conquista 😊 …"
+  },
+  {
+   "autor": "WFFX",
+   "nota": 1,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação, seria de suma importância para nossa equipe que nos conta-se o que lhe desagradou tanto para podermos estar melhorando, estamos a sua disposição!🙏🏻 …"
+  },
+  {
+   "autor": "André Faggion",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela avaliação,, oelo seu carinho para conosco 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Dorinaldo Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela confiança e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "marcos Longo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela avaliação 🥰✅ …"
+  },
+  {
+   "autor": "Ary Carlos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela confiança e carinho 🙏🏻 …"
+  },
+  {
+   "autor": "Aparecida do Rocio Oliveira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pelo carinho e confiança em nossos serviços 🙏🏻❤️ …"
+  },
+  {
+   "autor": "Elcio de souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada sua avaliação é muito importante para nós, obrigada pelo carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Adriano Alves",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela confiança e carinho 🙏🏻 …"
+  },
+  {
+   "autor": "Well Flex",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pelo carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Eng. Melquiades",
+   "nota": 4,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela preferência e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Tiago Lima",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "Jardel Perardt",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "EMERSON SOUZA",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "Guilherme soares",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "Vanessa Lisboa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela preferência e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Manolo Mario",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pelo carinho🙏 …"
+  },
+  {
+   "autor": "Renata Vargas",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela preferência e carinho 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Bruno Sardá",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Sua avaliação é muito importante para nós,  Obrigada!🙏🏻🥰 …"
+  },
+  {
+   "autor": "Luiz Monteiro",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Sua avaliação é muito importante pra nós. Obrigada!🙏🏻🥰 …"
+  },
+  {
+   "autor": "Rodrigo da Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Jose Terra",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Luana Abrahão",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Jaques saimon",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação preferência e carinho 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Kary any Turnes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Bruno Henrique",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Angelo Oliveira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Elizandro Magalhaes Silva",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação 🙏🏻🥰 …"
+  },
+  {
+   "autor": "Tatto de Castro",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação e carinho🙏🏻🥰 …"
+  },
+  {
+   "autor": "Danilo Escobar",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  },
+  {
+   "autor": "Diego Sousa",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos a confiança e carinho, sua avaliação é muito importante para nós.🙏🏻🥰 …"
+  }
+ ]
+}

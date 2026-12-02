@@ -1,0 +1,201 @@
+{
+ "slug": "tupet-corts-barbearia",
+ "nome": "Tupet Corts Barbearia",
+ "categoria": "barbearia",
+ "endereco": "R. Natalício Viêira, 67 - Rio Caveiras, Biguaçu - SC, 88161-594",
+ "bairro": "Rio Caveiras",
+ "cidade": "Biguaçu",
+ "telefone": "048998298857",
+ "whatsapp": "5548998298857",
+ "nota": 4.8,
+ "num_avaliacoes": 23,
+ "maps_url": "https://www.google.com/maps/place/Tupet+Corts+Barbearia/data=!4m7!3m6!1s0x95274d5d7f9c72a7:0x264537fd8f40108c!8m2!3d-27.5146873!4d-48.6461736!16s%2Fg%2F11whz3j7mg!19sChIJp3Kcf11NJ5URjBBAj_03RSY?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://www.instagram.com/tupetcorts048?igsh=OTZ0b2E2eGpsemw4",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 08:30–19:30",
+  "terça-feira: 08:30–20:00",
+  "quarta-feira: 08:30–20:00",
+  "quinta-feira: 08:30–20:00",
+  "sexta-feira: 08:30–20:00",
+  "sábado: 09:00–17:30",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SdGT1uanZZaPFO_k_4tu82AJKVfC2YfhPoHk4nL6Xn7OHemmkPd-qy95mIn4YjUeV7loI1eNNEP3-Lx1T4u495ZG1xilce97gAa1W4XRQyhuLkLoxNWApGiC3DmiqJIzbt0E4=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qw1lVxV2282Cz6Aq3BD19m08lY-PY535vl3A7gB-Ify02BRFJ_DZrbAbDqA3WSf-S-CroSupsuD3Ilyo6-ZuOOv3kf_Cy_fj1u3uUbYW82zC-GNRZP6VlTvJD-QyxCThCRMIqVSg=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SAcZ2HGMEmOhcxhNLE-ipO_LbpcKstYDqG_iTUDMUkmOBw-kifrA5vsK0thCPErXe6u3N70fHTTzeytGRapy9p9c4FRIrogqnXZPcUJWEQNlBqZrkRwWW8h0hwBs3IRPBCfYuDqQ=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "José Gabriel",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo\nTrabalho excelente,barbeiro atencioso\nTeus cabelos estaram  em boas mão.",
+   "resposta_dono": "Valeu amigo obgd pela preferência!"
+  },
+  {
+   "autor": "Willian Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Trabalho diferenciado, desde o atendimento até o corte, voltarei mais vezes! Parabéns super indico 🤝",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "luna mara",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Fiz o primeiro corte do meu bebê de 7 meses, atendimento excelente mta paciência e cuidado, o corte ficou lindo estão de parabéns 👏🏽👏🏽👏🏽👏🏽",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Michael Sousa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Baita qualidade, Espaço agradável, atendimento de primeira, tem tudo que o cliente necessita... Tirando a Resenha.. ótima. Parabéns irmão 👏",
+   "resposta_dono": "Sem palavras irmão pelo seu comentário Deus abençoe sempre! 🙏 …"
+  },
+  {
+   "autor": "HakaishinKeel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Super simpático,corte muito bom! Lugar agradável pra conversar também!! Top demais 🙌🏻🙌🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caroline Vitória",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Um local aconchegante super recomendo voltarei outras vezes com certeza um ótimo profissional super educado atencioso",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arthur Amorim",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito aconchegante, ambiente ótimo para cortar o cabelo além da qualidade do corte OTIMA!!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josué Júnior",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento muito top, o cara é um ótimo profissional. Barbearia aconchegante.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "luh cristina",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento, valor justo ambiente agradável. Super indico",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kamila Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento corte top!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Carlos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento, muito bons Corts!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor_bjj",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Bem dms",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mateus Machado",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento lugar aconchegante!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edson Roberto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mariah Ieckert",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento tp",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dirley Batista",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Perfeito atendimento exelenti profisional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Everson Carvalho",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top o corte !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Chris Neves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "kleiton Gustavo de Lana",
+   "nota": 1,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Keppa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno G",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kleberson Abrahao",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mariluce Rosa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

@@ -1,0 +1,1819 @@
+{
+ "slug": "detalhes-barbearia",
+ "nome": "Detalhes Barbearia",
+ "categoria": "barbearia",
+ "endereco": "R. Bento dos Santos, 420 - Praia João Rosa, Biguaçu - SC, 88160-292",
+ "bairro": "Praia João Rosa",
+ "cidade": "Biguaçu",
+ "telefone": "048998010181",
+ "whatsapp": "5548998010181",
+ "nota": 4.8,
+ "num_avaliacoes": 249,
+ "maps_url": "https://www.google.com/maps/place/Detalhes+Barbearia/data=!4m7!3m6!1s0x95274c2460b48187:0xac55e0b224084c84!8m2!3d-27.5035102!4d-48.6461514!16s%2Fg%2F11hbr7rnx7!19sChIJh4G0YCRMJ5URhEwIJLLgVaw?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 08:00–20:00",
+  "terça-feira: 08:00–20:00",
+  "quarta-feira: 08:00–20:00",
+  "quinta-feira: 08:00–20:00",
+  "sexta-feira: 08:00–20:00",
+  "sábado: 08:00–18:00",
+  "domingo: 10:00–16:00"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QeygLkW11VRi1NadGD3VetCm61_XYFlP2a0slK8QHBFIocWGCVCEmauqV6tgqasj6DFUHyypjAHMgaTgc_MkVVDFZNMtouI0R3sSPnluw5aYrbXIU9E6MmftQT1g6l9Mf8_62P=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TrjD8FHF2SJfIF4SfwIpQFenNnvF34nF1fTKBUgfWqE2_IwYU9SgOP9PS_HrzL3r287IUaWWi3zxqzOvvDCgqZsXdnLBsKhB1O1HRQ_apAC34lD1BI6aFuaUlciomEwXInAvNokQ=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SGSAdZ9FiAU2_F0Z1pr2vY8_smM7hBMpBQbucioiHWpuWqlUjct8YvpoRCp0QpSaNiuMBn4L-cPkBrutvuIpnDuyofut0xU7Wb5B3EmbidzpC-TgiukHrLT3leVVT7jStCXO-8=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RKnfK8PrpuWM5g45I3gGeb4bCwEWW2lCgchsJQ2bayNtLu9qFc0T4lmgNWd9K73yygm_DJbNpfkLw9SK5aj4AHFqiqsXgUm_DxWIG68IF2zIVTwG35RLmFnkv2ZTpK3tnlbNDk=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R0rVm4Bxy3RtxHCPQqj8bqCgtxnVq0XLCswcnrgQXXTvK-06qxjGp1UNBFKHqSy5WWp7q7pbQUQmJopcCFoKnTDdnOOIsDiiWCYzOiBg77kTjbjtNv9CSlC5L4ogn12iPP5jY7hA=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SpA2MRHiRFkmmCaDf44wxVNJzWizICX7R90001dMGpW-gOwcflsjggyQrQm74Dw_LbwWokolyyoKkCbY0SWKYYLZ7clz4rcYP2EXgeXqP_WO9FZu5-d-R69IWhXdBBFGoAYP3P=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TunNrQktPYv0qHqoGEIljLos9Wbo-IMooPbpjLumats-lj-Dc40n5kPiRF1JG9o673AvJI48mot1VLQZ6hncI2Za7CPZ-1gTestTijs1E5LA4Tx7Eu1JcTfb65Dgz6iX9rsQmq=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TaLMQuUeybvMqAiBNlK4Vjy06FA-SAsZCX59-wIW_i1Am_wNqUfOHF-OUtalFKQMOau3tpjQzW782kzqItZ9xRJctT-xJagqUDijUax-DzzGHldwcoAz3YX6r63MyU18Xm91pg=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QHqcjsWUrdSR5ik1DB45nBn49HC3Hghk2HxxG6rLVBciaZ2_k9C7wJXNV3bcyZk_ilgzAmy3TFSkUu7x4PVruBl7VluhBGjk1qwpMHN8fbW4JmeGD5Jd2fP_ABPrYJMf7sh-AJ4A=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RwWhBltV8ZDiNSs0sQaObljbWYt4I2bXtUrFfErmTE54sRGMB08JLmT_x1oYRRfSmqambQI5sUExHtviHwU2mfnWbp2S1g7WLIxjNMtZrifV13XqL8-uo00C-4OAqV7ZJMztl8=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qox2ER5VmgH7oRtbLDVJ-rHW4RjOCVbzETXp8JfvZUGLf6kjAlsYOPdQcI_H1j0iNqhmPNpeV7UOcZQ5U829PnJ5nGPfLtoFD15vcfa8fZdznb3X3B9u6dfeaYc5PugAoNTtnLoQ=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R_h1YPhoNLmbjfvxKwx6EtBKiVrMGE5GsP3Vzo-4CRzD4t1yZcA3Nxdyyd9T1B18lA91rqKV1jOMzbcRFj6NF0F1EVMegcXy7zbyIF1SaIgSXGe3KZKMCvSejSSvjy-4ugZiO9=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Amos Serra",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Corte excepcional,  José otimo barbeiro e atendimento muito bom, obrigado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Monteiro",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Corto só com o José, melhor barbeiro que tem, sempre atencioso e com um ótimo serviço!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Bernardo",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Gostei muito da experiência, barbeiro José atende muito bem, muito gente fina",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edeilson Santos",
+   "nota": 1,
+   "data": "4 meses atrás",
+   "texto": "Paguei 50 reais pra fazer um degradê, o rapaz não soube fazer o degradê e ainda deixou um monte de buraco",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "PRESBÍTERO GERSON",
+   "nota": 1,
+   "data": "2 meses atrás",
+   "texto": "É ruim quando a pessoa fica tentando arrumar desculpa para justificar o erro.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "José Neto",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Sempre faço a barba e corto cabelo com José …. Recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Klebinho Rodrigues",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Serviço de qualidade,barbeiro josé profissional e atencioso.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cainan Agostinho",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Trabalho top, atendimento 10, principalmente do José cara top demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Stoll Dos Santos",
+   "nota": 3,
+   "data": "um ano atrás",
+   "texto": "Gostava muito de ir nessa barbearia, mas ultimamente estou evitando por causa da insistência deles para o cliente fazer um plano de fidelidade. Se eu quiser fazer o plano eu mesmo chego no caixa e procuro informações sobre. Mas vc ficar de 20 a 30 minutos sentado cortando o cabelo e ter que ficar o tempo todo escutando sobre o que o plano oferece e ter que ficar o tempo todo negando é super chato.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Polidoro",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Atendimento excelente. Serviço rápido e eficaz.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelente atendimento,  qualidade nota 10.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Priscila Rodrigues",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Fui atendida hoje pelo Renato, muito atencioso e profissional. Gostaria de deixar os parabéns.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Barbosa",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "O melhor corte que já fiz foi sem dúvidas com o José venezuelano o cara é toop .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Henrique G.",
+   "nota": 1,
+   "data": "5 anos atrás",
+   "texto": "Cheguei 4 horas da tarde, a barbearia fecha as 5h, já percebi na hora que entrei que o dono ficou de cara fechada pois cheguei 1h antes de fechar.\nApós 1h e meia esperando pra cortar o cabelo chegou a minha vez, o dono que já estava reclamando de cansaço pra todos na barbearia, falou que o outro funcionário que ainda estava cortando o cabelo de mais uma pessoa iria me atender, nesse momento eu avisei que já estava 1h e meia esperando pra cortar, o dono então largou suas coisas que estava preparando pra ir embora e disse que \"se eu fazia questão\" ele cortava o meu cabelo.\nPrimeiro, eu sou um cliente, não faço questão de nada, eu apenos estou indo no local pra cortar o cabelo e não fazer questão, se o dono acha que ele possui horário pra entrar e sair ele nem deveria ser empresário, deveria ser funcionário.",
+   "resposta_dono": "Olá Henrique , tudo certo contigo ?\nQue pena que sua experiência na barbearia teve esse momento chato , somos uma barbearia conhecida por seus detalhes, e qualquer evento que causou isso, em nome da barbearia pedimos desculpas, e estamos a disposição para repararmos isso.\nInfelizmente Henrique, nós barbeiros também somos humanos , cansamos, sentimos fome,  temos família e erramos, e dentro da vontade de sempre melhorar e crescer tanto quanto profissionalmente como pessoa, estamos aí para fazer de uma crítica, algo para acrescentar.\nGrande abraço,  estamos aqui a disposição.\nAtt,  Equipe Detalhes Barbearia."
+  },
+  {
+   "autor": "Diogo André nau",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Local bacana, atendimento internacional, boa Hehehe, José  é do trabalho, 07h ou às 12h sempre que está disponível está atendendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nathan De Souza",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Excelentes profissionais e atendimento!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arthur Campagna",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ambiente moderno e agradável (tem até um play pra jogar enquanto espera, se quiser tomar uma gelada um whisky ou até msm um café… tem tbm), assim como os profissionais, que por sinal dão um banho no atendimento e no corte. Letícia, Felipe, Matheus é seu Paulo são feras demais!!!!!!",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Itauan Silva",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ótimo profissional, educado e atencioso.\nCorte nota 1000🚀",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jaydione Marcon",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ambiente agradável e o atendimento da Letícia é ótimo, excelente profissional. Para a meninada (e adultos apaixonados) tem até um PS5 pra curtir uns jogos. Super recomendo  !!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Roberto Stelzner",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ambiente agradável e profissional. Com planos para cabelo e barba.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulifilm João Paulo",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Show de bola\nPessoal atencioso e corte ficou 10!!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "mateus paulo silva",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Ótimo atendimento e de segunda a segunda",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Passos",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Muito top  os  cara  sao nota  10  atendimento ecelente  sem  falar  na  cerveja  gelada  lugar  de  facil  estacionamento e  vc  que  gosta  de jogar  uma  sinuca    tem  ate  uma  mesa  la  resumindo   lugar  top  de  mais",
+   "resposta_dono": "Obrigada amigo!!!! Volte sempre!!!"
+  },
+  {
+   "autor": "Tatiana Reissig",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Ótimo atendimento, Iuri e Letícia nos atenderam super bem. Todos os funcionários atenciosos e educados. Recomendo, excelente atendimento e preço justo.",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Ronaldo Colzani",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Sou completamente satisfeito com o serviço de qualidade! Fui a primeira vez para comprovar e já e terceira vez que volto. Sem conta no ambiente super aconchegante!",
+   "resposta_dono": "Obrigado amigão! Volte sempre!"
+  },
+  {
+   "autor": "Jukinha (P.S.)",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento top demais....lugar tranquilo....vídeo game enquanto espera sua vez ... cervejinha gelada .....lugar de paz kkkk",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Kleber Jochem",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento nota 10, educados e atenciosos, qualidade profissional inquestionável. Se busca por excelência é o lugar certo. Recomendo.",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Inez Marques",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Muito bem atendida pelos profissionais, atenciosos comunicativos, meu neto há tempo corta os cabelos lá,💞",
+   "resposta_dono": "Obrigado!! Volte sempre!!!"
+  },
+  {
+   "autor": "Luis Felipe Dias Rego",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento rápido, bem organizado ambiente climatizado e profissionais de alta qualidade. Recomendo lugar nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jairo Calza",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Sempre fui muito bem atendido pelo senhor Paulo,um grande profissional com uma experiência incrível.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cesar Steven",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo atendimento, ambiente agradável, jogos como sinuca e PS4 e aquela cerveja gelada, além do serviço ser de primeira, recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Barcelos - Dubs",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Estabelecimento aconchegante. Funcionários extremamente gente boa!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Richard Corletto",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente local para cortar o cabelo em Biguaçu. Bom atendimento, boa estrutura, profissionais qualificados. Eu indico",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Milton Dela Justina Jr.",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento, capricho nos cortes.\n\nRecomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Samuel Santoxsxs",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "SAO SUPER ATENCIOSOS, ESTRUTURA EXCELENTE, OS CORTES SUPERAM TODAS AS ESPECTATIVAS, SAO RICOS EM DETALHES E BASTANTE EDUCADOS, MUITO BOM , SUPER RECOMENDO",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Maurilio Stelzner",
+   "nota": 3,
+   "data": "4 anos atrás",
+   "texto": "Já foi mais no detalhe, hj não curti muito, Barbeiro ficou conversando não seguiu meu corte não curti",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcela Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito bomm, ótimo atendimento, local aconchegante,muita opção de bebidas e entretenimento, profissionais de ótima qualidade.🙏🚀",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno dias",
+   "nota": 1,
+   "data": "2 anos atrás",
+   "texto": "Me deixaram com duas entradas enormes e me cortaram em dois lugares com a navalha",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ERISON ARAUJO",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbeiros qualificados, atendimento de qualidade, preço Justo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Wecleck de Souza",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Atendimento de primeira, o ambiente bem iluminado, de fácil acesso e estacionamento, contém mesa de sinuca, bebidas e vídeo game.",
+   "resposta_dono": "Obrigada amigo! Volte sempre!!!!"
+  },
+  {
+   "autor": "Levi Ribeiro",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "Ótimo atendimento, corte, opções de entretenimento e bebidas. Falta apenas ter a opção de marcar horário.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Müller Júnior",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "Muito bom atendimento, ambiente sofisticado, com mesa de sinuca, vídeo game e cortes muito bem feitos",
+   "resposta_dono": "Obrigado amigão! Volte sempre!"
+  },
+  {
+   "autor": "Junior Ribeiro",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Corte perfeito do jeito que o cliente gosta, ótimo atendimento. Parabéns!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Oseias Silva",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Atendimento de primeira, ótimos profissionais. Ambiente climatizado, sinuca, play4... Indico!",
+   "resposta_dono": "Obrigado amigo, volte sempre!"
+  },
+  {
+   "autor": "Denis Amaral",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Já vou neles há anos, não tem do que reclamar.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Valdemar Fernandes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Local top, atendimento diferenciado...\n\nSuper indico...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Teresinha de Borba Porcher",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Levei o meu neto de 1 ano  para cortar o cabelo. Ficou lindo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Peixoto",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "A Letícia sempre corta o cabelo do meu afilhado, top recomendo!",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Sidney Martins",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Super atencioso e muito rápido gostei muito super indico 😃",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Pereira",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Celia Farias •Celia Farias",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento de primeira, ótimos profissionais! Top 10",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Zizinho Salazar",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Muito boa , ambiente muito bom os profissionais são de primeira, recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "DANIEL BOSSOLAN",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Corte muito top e um baita de um atendimento, recomendo\nNota 1000",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Oscar Gutierrez",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Local bem organizado e ótimos funcionários\nBoas risadas você encontra ali tbm 😉",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Fraga",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Melhor barbearia! Excelentes profissionais,  alto astral! Entretenimento!",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Maicco Pistoletti",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O corte e o atendimento são nota 1000.\nRecomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor da Luz",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Para mim melhor lugar para dar uma nova cara para seu cabelo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Denilson Bergmann Teixeira",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "Bons profissionais e boas pessoas!  Ambiente agradável !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandre goudinho vieira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo serviço prestado, preço dentro do padrão.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iuri Ivan Garcia Miiller",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "qualidade do corte impecável!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Samuel Weber",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Muito comunicativos kkk\n\nBom para entreter os clientes nem parece que o tempo passa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Passos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente atendimento, excelente corte.\nRecomendo 100%",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Seu Madruga",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor barbearia da região do centro de Biguaçu. Recomendo !!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "wiliam deboxado",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Cliente fiel\nAtendimento top\nLugar top\nNão troco por nada",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jadson Veloso",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "TOP D+, atendimento espetacular! Ambiente limpo e organizado.",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Davi Edson Silva",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Excelente barbearia, nota 10 em atendimento e climatização!",
+   "resposta_dono": "Obrigado amigão! Volte sempre!"
+  },
+  {
+   "autor": "Mirella Conceição",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento ótimo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rute Ferreira",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Muito agradável , ambiente climatizado,  com entretenimento , e excelentes profissionais! !!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yasu vคภ¡llค",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo corte e atendimento 5 estrelas",
+   "resposta_dono": "Obrigado! Volte sempre!"
+  },
+  {
+   "autor": "Charles Riscarolli",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Local agradável e ótimos profissionais!",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Anderson Oliveira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo ambiente para fazer a barba e cabelo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Zilesio De Almeida",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Dari",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Os cara são profissionais e gente Boa..",
+   "resposta_dono": "Obrigado amigo!! Volte sempre!!!"
+  },
+  {
+   "autor": "Alan Carlos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Sinuca, várias tvs, filmes, jogos no PS4, aconchegante e atrativo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Emanuelle Miranda",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor barbearia de Biguaçu, atendimento diferenciado!",
+   "resposta_dono": "Obrigado volte sempre!"
+  },
+  {
+   "autor": "Marquito medeiros",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Barbearia moderna e aconchegante com profissionais qualificados...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Raphael Zanoni",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Otimo atendimento os cara sao nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "maicon simiano",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Lugar muito top com ótimos profissionais e com muito conforto",
+   "resposta_dono": "Obrigado amigo volte sempre!"
+  },
+  {
+   "autor": "Daniel Borges Dutra",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo trabalho, uma recepção incrível.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marlon Roberto Andraski",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Top barbeiro José",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Dezordi",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "Preço justo profissionais bons",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sergio Daniel Coelho",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top muito bom o atendimento .. recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Grupo Kairos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente atendimento e excelentes profissionais.",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Eduardo Cherem",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Bom serviço, preço normal",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sebastião Matos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo recomendo atendimento excelente 😉",
+   "resposta_dono": "Obrigado amigo volte sempre!"
+  },
+  {
+   "autor": "Wander Vidros",
+   "nota": 5,
+   "data": "Editado 6 anos atrás",
+   "texto": "Barbearia mais top de Biguaçu...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Otavio Strack",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo atendimento , extremamente eficientes!",
+   "resposta_dono": "Obrigadaa amigo!!! Volte sempre!!!"
+  },
+  {
+   "autor": "gesse Bittencourt",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Bom atendimento sempre!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iuri Fernandes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar top. Ambiente descontraído!",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "JESSÉ FERREIRA",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "Muito boa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cicero Marçal Ferreira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento rápido e top!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Avila De Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento topp nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Julio D",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente. Rápido e eficiente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Whelington Moraes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Muito bom atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Kiechle",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito bom mesmo",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Myrelle Damin",
+   "nota": 4,
+   "data": "3 anos atrás",
+   "texto": "Atendimento nota 10",
+   "resposta_dono": "Obrigada amigo, volte sempre!!!"
+  },
+  {
+   "autor": "Luis Fernando Weber Teixeira",
+   "nota": 3,
+   "data": "8 anos atrás",
+   "texto": "É mais ou menos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Peter",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento,a melhor de Biguaçu!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Sampaio",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Excelente ambiente muito 10",
+   "resposta_dono": "Obrigado amigão! Volte sempre!"
+  },
+  {
+   "autor": "Geovane Franco",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Barbearia top de linha ✳️✳️✳️✳️✳️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natalia Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vine S",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "Atendimento bom.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Geniana Piccolli",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito atenciosos e educados.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Monique Rafaella Guerreiro dos Santos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Profissionais excelentes!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caline Paulsen",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Day ARJOYT",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thomaz fontanete",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Antonio Lustoza Freitas - Pastor Freitas",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Sou cliente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo Nemesio Luz",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Atendimento top...",
+   "resposta_dono": "Obrigadoo amigo!! Volte sempre!!!"
+  },
+  {
+   "autor": "FLÁVIO JOSÉ FERREIRA MARTINS",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Exemplo  ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mulher Feliz Homem Feliz",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Profissional de muito talento",
+   "resposta_dono": "Obrigada amigão!!!! Volte sempre!!!!"
+  },
+  {
+   "autor": "Semário Soares",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Melhor impossível",
+   "resposta_dono": "Obrigada amigo! Volte sempre!"
+  },
+  {
+   "autor": "Anderson Adriano",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Atendimento diferenciado 👍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Duarte",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimos profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cilene nau",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Lugar top.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Jesus",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "Galera show  !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Léo Santos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento 10/10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "vladimir melo",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Bom proficionas",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel padilha",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Meu favorito",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aline Borba Porcher",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento Top,",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caline Paulsen",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento de excelência",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ronelio Hilleshein",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Lugar excelente 👍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Airisson Alê",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Robson Daisa",
+   "nota": 5,
+   "data": "Editado 6 anos atrás",
+   "texto": "Excelente Profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Odnei Santos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Aconchegante",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "TAPETES PERSONALIZADOS FLORIPA CAPACHOS (PAULO)",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Valdemir Beraldo",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Aurino Gonçalves",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Bom atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Helvio Rangel",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cidenei Proencio",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Excelentes profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elisandra Pauli",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "Atendimento diferenciado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Denise",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Emily Souza",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "marcos cardoso",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Sou cliente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wesley Murilo Ribeiro",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "Bom atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Siqueira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Flavio Alves",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ademir Gonçalves",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "joao alvez",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Top d maaais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edinaldo Bruquetas",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "SALIN Letuiski Gomes Pimenta",
+   "nota": 3,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Justino",
+   "nota": 4,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Ferrari",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vandré Nilton Alves",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "cesar santos",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Larice Almeida",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabiola Fernandez",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Gorges",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renato Ferreira",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "sharly Katschor",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Martins",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Souza",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Igor Donizete",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ashuremo Jean carlo Machado",
+   "nota": 4,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Bitencourt",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabiana Gonçalves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Lima",
+   "nota": 4,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diana Gomes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Nunes maria",
+   "nota": 4,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago frança",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diogenes Ricardo da silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Corrêa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Afonso",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nicolas Hoffmann",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edson Fernandes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carol Anne Cúrcio",
+   "nota": 1,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jhonatan Bitencourt",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Curcio",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jaime Ademir Gaspar",
+   "nota": 4,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo Mereth",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cheo95 Yusuke",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Garzo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Jochem",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Pichinatti",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rainer Braga",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ls Transporte",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iuri Sagás",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcela Pereira",
+   "nota": 4,
+   "data": "Editado 4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ezequiel Zigen",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "jeferson flores",
+   "nota": 1,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pietroski Flavio",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo Scheidt",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natália",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Hildebrandt",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Henrique Viapiana",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudinei Pauli",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sophia Farias",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Djhony Manes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Manoel Júnior",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sergio Alvaro Francisco",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Everton Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jonathan F H Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago ribeiro tunes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Érico Vicente",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabiola Effquem",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Espíndola",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Kretzer",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Willyan Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Machado",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ezequias G Adriano",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Ludvig",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Silvinho Gaspar",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciana Martins",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André Luis Cardoso da Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriano Medeiros Ferreira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo ludwig",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Pacheco",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bartolomeu De Oliveira Sousa Sousa",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mauro Martins",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luan Ataide da Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "JOÃO DIAS",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "dudao",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Faganello Planejados",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Júlia Fritsch",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josimar Vicente",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo Mauri Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ismael Caetano",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marlon Henrique Scherer",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Simone Machado",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Albaniere",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Eduardo",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "JOAREZ",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Partindo do pressuposto",
+   "nota": 3,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Filipi Aguiar",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "fernanda bueno",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Marcelino",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Feliphe Melo",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hudson Pontes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Francisco José Teodosio",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Amaral",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Carlos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mariana Neves",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Everton Monteiro",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gerson Junior",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Willian M",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo A. Andrade",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Robson Alvaro",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexsander",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado amigo! Volte sempre!"
+  },
+  {
+   "autor": "Marcos Fischer",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Linkon Willian Hanck",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Top 7 Music",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "junior 083",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Adolfo",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada amigo!! Volte sempre!!!"
+  },
+  {
+   "autor": "Patrícia Pereira",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Filipe Sampaio",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Paula Wanderlind Gorges",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Oseias Silva",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Vasconcelos",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caio Augusto",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

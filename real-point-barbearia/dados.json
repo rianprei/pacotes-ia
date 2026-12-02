@@ -1,0 +1,223 @@
+{
+ "slug": "real-point-barbearia",
+ "nome": "Real Point Barbearia",
+ "categoria": "barbearia",
+ "endereco": "R. Idelfonso Manoel Jacques, 467 - Rio Caveiras, Biguaçu - SC, 88160-000",
+ "bairro": "Rio Caveiras",
+ "cidade": "Biguaçu",
+ "telefone": "048999941351",
+ "whatsapp": "5548999941351",
+ "nota": 4.8,
+ "num_avaliacoes": 21,
+ "maps_url": "https://www.google.com/maps/place/Real+Point+Barbearia/data=!4m7!3m6!1s0x95274db8584819f3:0x6d386e7b2e04d8ac!8m2!3d-27.5137703!4d-48.6483161!16s%2Fg%2F11vxk8b6w7!19sChIJ8xlIWLhNJ5URrNgELntuOG0?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 13:30–20:00",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 09:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sw5PKDiOpur9JQLz4F17OmLsOetBHghaQaHn4gZsr81GrBJBW-_20Up-IF7Cm1bIi__8gS9eJzeN3ERdEYpi9l_sN4XojrnVofxsOrAQSw1ML_lECtJZjvQL1wxTxJE1Iickkc=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TdW85R5AjcnLDs5vDrJRwWpqwAG0A1p_PHuh8zPephF0Q320_eVnYN0Yygr39ILG0Ve_KuVfVMbi9MKwLLVdwOh1SQ4TYJYqmxjr2b3dMlx8NJyD4N_ngXWOqS0mUoayog2ct3=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWU4DZfQpuP2U0Aj85IzOpCzJACQHAUT4nX57J2HuQm_4TsZ89Ey_mBxfjmgd55DJP0JKEklgCK0oMzCJqs_otP8FwQXG7snc31-s6dxcTQDhkwZ8QxDuk0ormVaeC_if3ZwuQnQ=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T5f5emG48NSBzhmqVkIfcICn41U_CXSY2Q7KHfqWyuQ7zFqeQrUoCil0eWPdigpFLVRVfeYmIJTUPeQiOJ3fg9Nvr5R-hobAYeN2dv1swpn39DqbcMTgRmKwVHUKdfso-_DMR3aw=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q2BDBhoXREHl5OcypBS7v6nUcrfKy50CUSkCu5oZOLISdxhAn5Fgfd7RnDnmTPU2piZbkQgFDS_0P_bW6CJjXIbrUi2RdOA4RulO7MopGbaLKpaHy7syOmx8DtqKTywn6rfbLjmg=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SJVqbZzBexUfboJ2VraBg2uvZoLnHZ4047-Hjq2wKwKUmOief86ckfOGYhtkGiFsH014IB5_A0Vngfj6ZrEJUEp2RAa0iFT1O-47tfrMQVxgJ_WGulL1_LfswSKgFuOVKWR4Kf=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SVlycQQs_YSI0F2n1QMLe_2yx4dIg4ToUiNeysNIHTcb4_JEL37EmgQOZMx3L_4qcIrBPPOtu9fgu2PWHeUjbYVpFN3v7qaBA7Z9tmWFJ788MC1aBVFRw04GK3QGTifFgNlBp5=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ta5KSaqU8kYFFnRRtPqsSs3UPElodnmVVu6SsvS_Bjwa4fBHNYQ2QnNjrnJvGKBDd3-1P_KRRlWWy18D_hpVEXQb6VGRohrY1_ArPJBOjoBWBpwyyZts4KXkyIzHTThBPIbzL2iw=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SCQ8kjZIysEdkJG3_5Vn_nYR1ZExAJsiiPWkDsRCuQBDZmLLi4gM0Z7Wy31L42kGGnx27eMwqvHSRbl1GHnKcXGDlD0SrLJx3buc8OiDZ5NMzpEFdzXuHNq03ziMRoDmtLVbmR=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ReGmiVvit4GKgG0RVVKAy1ngm5KsZuC4gtTdCzqP8E_n2jT_mUpYgZ52J5MqO9JLM05HaCMEVORKmTuJYPFVYo1HFkIYhzaWVn2oLY6xBvpurZV9SoVFlbUsmX64fYGcs7KW0=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qc2k2WvGOz71QmjuzmgxwwJRw6Rl-xhHzD2QOJwjeGvi2lciDqHUme71SzGy8EP1vNrD5kCDoox42g7eB3EsxfDF5FOxfhpCAotu412V9cGRjZrlf8WOxY-Ly7h3BshdBruPwx=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SbgG2TYLMt-JOhKmEeHHDPeXbd58uy0EHzs9W9qWh7Yq2yp1NE1TFfYV58ZW7QItqLZnOpilSEsNOnA6drq9soFZobROJDF20bsGYPpAbC1F5_oWLoAZWKJcyckBSOF9N_ncOLvA=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Adriano Costa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A conveniência é show ótimo lugar e a barbearia do Roger é top ta de parabéns mano super índico ótimo trabalho.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "evandro cardoso",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia ê conveniência, atendimento top, ambiente agradável, régua máxima, cerveja bem gelada.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Faganello",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sou cliente Fiel e muito bem satisfeito.\nPreço bom e justo, além de não cobrar o banho, navalha e creme.\n\nÉ a RealPoint vidaaa!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jeferson Voos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente muito top , gelada trincando ,ambiente climatizado e o barbeiro não é fofoqueiro corta o cabelo no talento e com agilidade super recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Filachovski",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Corto com o Roger há anos, é de longe quem mais acertou meu cabelo até hoje. Excelente serviço!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo ambiente e qualidade em geral, melhor barbeiro da região. Recomendo muito!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Klyver K2",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "É a real point vida chama mão de tesoura ✂️ que ele da jeito na peruca cansada ..kkkkkk TMJ mano 😂👊",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jaynara Silveira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Só corto o cabelo do meu irmão com o Roger, trabalho excelente sempre.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo espaço onde fui muito bem atendido por um ótimo profissional!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "peter pires",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo profissional... Parabéns pelo trabalho!\nVirei cliente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isadora Cesca",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor distribuidora! Barbeiro também está de parabéns 👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "the Games",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Otimo ambiente e exelente atendimento com profissionais de alto nível",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Manoel Airton Pereira Junior",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Cerveja trincando, bebidas de qualidade e barbeiro que tem a senha no degradê",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rk",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento de qualidade e preço justo eu recomendo!!\nTop!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas miguel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "ótimo atendimento e preço justo!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Eduarda",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbearia da região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joel Lisbona",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento nota 10!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jefferson Lins",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor atendimento muito top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Otávio Faganello",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "kleiton Gustavo de Lana",
+   "nota": 1,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "SLICE pizza cone",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

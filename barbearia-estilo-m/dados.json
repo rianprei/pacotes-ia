@@ -1,0 +1,538 @@
+{
+ "slug": "barbearia-estilo-m",
+ "nome": "Barbearia Estilo M",
+ "categoria": "barbearia",
+ "endereco": "R. Júlio Teodoro Martins, 3828 - Fundos, Biguaçu - SC, 88160-000",
+ "bairro": "Fundos",
+ "cidade": "Biguaçu",
+ "telefone": "048992230647",
+ "whatsapp": "5548992230647",
+ "nota": 4.8,
+ "num_avaliacoes": 73,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Estilo+M/data=!4m7!3m6!1s0x95274c11300baaab:0xe5006fd3392b6e31!8m2!3d-27.5170179!4d-48.644016!16s%2Fg%2F11gbl0__sf!19sChIJq6oLMBFMJ5URMW4rOdNvAOU?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–12:00, 13:30–19:00",
+  "quarta-feira: 09:00–12:00, 13:30–19:00",
+  "quinta-feira: 09:00–12:00, 13:30–19:00",
+  "sexta-feira: 09:00–12:00, 13:30–19:00",
+  "sábado: 09:00–15:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "Elias Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Simplesmente me sinto em casa quando vou cortar o cabelo, Michel excelente profissional e gente boa, além da agilidade. Muito top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Erick Lagos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento diferenciado, corte profissional de quem já fez muitos cursos e sabe como deixar o cliente estiloso e moderno!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "luiz botaro",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Local e atendimento agradável, preço justo e agilidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Ramos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Top! Profissional qualificado! Atendimento nota 1000!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "matheus cabral",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento top, trabalho de qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Nau",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimos cortes preço justo e ótimo atendimento!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vanderlei andrade",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Excelente local e atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fellipe Siqueira Rabelo",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Muito bom, o cara é profissional .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo José Heinz",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Grande amigo. Merece sucesso.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gilberto Lourenço Junior",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Um baita profissional e atencioso com a crianças",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luis Fernando Weber Teixeira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Local bom e ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "alexandre sousa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Melhor corte e atendimento,  parabéns...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edson Camargo",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Ótimo atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alan Silva X",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Eduardo Carvalho",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Bom atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Raphael Dario Braga",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "vladimir melo",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Muito agradável recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Mendes",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento de qualidade.......",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Armindo",
+   "nota": 5,
+   "data": "Editado 6 anos atrás",
+   "texto": "Barbeiro é um excelente profissional.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edvaldo Gomes",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top atendimento top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosana Luiza",
+   "nota": 4,
+   "data": "4 anos atrás",
+   "texto": "Otima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andreia Martins Santanna Correa",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexsandro Martins",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Amorim",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Rapaziada show",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Irineu Dias",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "edeilson santos",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Emanuel fermiano",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Principal",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Julielton Rocha",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Principal",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Robson Costa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Zimmermann",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amanda De souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Michael Ferreira",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thaynna Oliveira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "_Ryan _D_ Souza_19",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Michele Da Luz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo da Silva do Espirito Santo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jhonatan Bitencourt",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andrea De Azevedo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliana Zeferino",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andre Constante",
+   "nota": 1,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natiely karina Rodrigues",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Antônio Humberto Lima",
+   "nota": 1,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "MariaCida Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "DANIEL BARBI",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rudneisilva@Gmail. Com SilvaSilva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Herick Peres",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Viese games",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maicon Douglas Campos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "sim de faria",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Jorge",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas de Lima",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinícius Hoffmann Vieira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "William Bomfim",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isaias SSiqueira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amilton José Nau Júnior (Júnior Nau)",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Martins",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Saullo Botelho",
+   "nota": 2,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renata Flores",
+   "nota": 3,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Grasiele Cabral",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "fernanda Lima",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Harrison Cruz",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Stefanie Mendes de Sena",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Danrley Goulart",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Antonio Gonçalves",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Piscinas e caça vazamentos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "lucas sagas",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Antonio Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patricia Moura",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "fdp yoyo",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maicon Rubens Amador",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Hillesheim Alves",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Valmir Garcia",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "V R",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

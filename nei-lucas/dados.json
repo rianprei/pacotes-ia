@@ -1,0 +1,237 @@
+{
+ "slug": "nei-lucas",
+ "nome": "Nei&Lucas",
+ "categoria": "barbearia",
+ "endereco": "R. Treze de Maio, 47 - Prado, Biguaçu - SC, 88165-044",
+ "bairro": "Prado",
+ "cidade": "Biguaçu",
+ "telefone": "048999475852",
+ "whatsapp": "5548999475852",
+ "nota": 4.8,
+ "num_avaliacoes": 30,
+ "maps_url": "https://www.google.com/maps/place/Nei%26Lucas/data=!4m7!3m6!1s0x95274d83b803eedf:0x1ae65e572f2696ab!8m2!3d-27.4868607!4d-48.6523969!16s%2Fg%2F11j601pydq!19sChIJ3-4DuINNJ5URq5YmL1de5ho?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 08:00–18:30",
+  "terça-feira: 08:00–18:30",
+  "quarta-feira: 08:00–18:30",
+  "quinta-feira: 08:00–18:30",
+  "sexta-feira: 08:00–18:30",
+  "sábado: 08:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "Nylson Moreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Barbearia muito bem localizada, limpa e confortável. Possui excelentes profissionais e cortam exatamente do jeito que o cliente desejar. Além dos rapazes serem simpáticos e sempre com alto astral. Fiquei cliente fiel, vou toda semana. Super recomendo!\n\nAh, tem até estúdio de Tatoo anexado à barbearia. Muito top!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Helena Rotthues Vieira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O Lucas é um rapaz sério e corta super bem,do jeito que pedi o corte ele fez,corta o cabelo do meu marido,ele tbm gosta muito,é simpático, atende super bem,aprovado 👍🏻👍🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandro Severo Fernandes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótima. Preço bom e o Barbeiro é gente boa.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alguilespe Alves",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Gosto muito de ir lá cortar o cabelo  Lucas me atende muito bem fico sempre satisfeito",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo L. Petry",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lucas corta muito bem o cabelo e o atendimento é top, sempre alegre.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliano Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente.  Sem palavras para esse gente boa.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcio Fernandes Silva",
+   "nota": 4,
+   "data": "2 anos atrás",
+   "texto": "Profissional simpático, bom atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lúcio Flávio Langendorf Vieira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Profissional e bom de papo 😁",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ida Galvão",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bem frequentado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "RD068 records",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eliane Ribeiro",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bbom !!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Atelier.meriartescroche Bernardes",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Boa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "marcio ferrera",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Milene De Souza",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mauricio Duarte",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriano Alves Lopes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elson Dorneles",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Everton Fernandes de campos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Glauco Alves",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anthony Monteiro",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Nascimento dos Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "vanessa cardoso",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "marcio de souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "William Mafra",
+   "nota": 3,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josias Jose Rodrigues",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Chrystian De Oliveira Vieira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elaine Arnold",
+   "nota": 3,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Filipe Leite",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Deivson Barbosa",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

@@ -1,0 +1,986 @@
+{
+ "slug": "beauty-artisan",
+ "nome": "Beauty Artisan",
+ "categoria": "salao",
+ "endereco": "Av. Presidente Kennedy, 568 - Campinas, São José - SC, 88101-000",
+ "bairro": "Campinas",
+ "cidade": "São José",
+ "telefone": "048984336640",
+ "whatsapp": "5548984336640",
+ "nota": 4.9,
+ "num_avaliacoes": 130,
+ "maps_url": "https://www.google.com/maps/place/Beauty+Artisan/data=!4m7!3m6!1s0x952739795905cdfb:0x2c76eb9e4c97c5f4!8m2!3d-27.6006893!4d-48.6110942!16s%2Fg%2F11fm6q478l!19sChIJ-80FWXk5J5UR9MWXTJ7rdiw?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 09:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TlsfMo3Gp2XIe-A51uJiTHARq70wyvA75Gx0vRakuqrd6C5zhfC4dPqz3VjvEurLjd0tMn2Q3Vs4L4GtNUgJKeQ03rQJX9KHdi6fNKcdB09EN28PW9m3PoBxG6fmXm74SpXon5DjJi9KZQ=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TLgO7FXiQ6KnVGf_cO-bBCmXVRP68ndoFZr3f7Va4JUxvEKrDyeaZstO9wcjFXWn4Z1hMHYjetzV1mwZn-FRpG70V29XbVjkB0xi67JLpomWJIi_Eqt2mNSS9zn8_R8vDfo-4=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SKNlYERo_2_w4gkZjkWMrR2Gj1Q61JXbrAAVd30AwYe55W_-gmsJMhBJ_uIj-EqhLg10tZ8qnqa7KnRvS8lBJRO62afRs_LXmFay-pmAdH-98a292BfKeZ1OQHkaLa-3_-Tnj7dQ=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QF9DS7gPvv2y6TJ2WPXbi5QERJ2wswtD-AeH1yxEO-cpXG5fhZ9S-_4vMCRG_EYZC2l5aI7W8PMn4V2WZULYPKBZKpBEmD7ThbxgWx37vHUAd17CMWKmePWcABdNdiD45k4cL_=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T5oyBShk0vjcqneHTFIzO-AaHA1cKbfS2bXGuGpHsgiu_XaREkYYB1Mxq__lfHYuIKOQ17s_o5t0gZslcMJ1JdnHtEPHE2zCt6fj2bSUrSxE87sOZvBki1P1fdErnct8VOMTQC=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RRqIVf6L1YR-pi4_ch-ath0iNzSUvQQBeamcBsQlsx1LGelMOv2RslseXi3ZQpTTC_egcZKm-ghyWZRaoTEyhx4chY6ofd5Lq4XhN8C1ZooEuETTWs2BoQY-QMf0DkxSJqCLKc=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QE7q3R-VsG1Q4drM-nVsFE5Qo7S4gwA4SFNeZV5Kq6Yi4DLcjZIB_ntTHn3zVtK9VnNtaO5VPX5BcFagRxRi0vDjzllOB0wJsB0NrZPm0viX_Q9BiGqjTEjmOstsgMxwCJSwU=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TX6kqpNNwH8Nd-W3ww-e06UplISLWQLlDzse_hUvT0tHTNEavHVXeObFrNQp1Jj99A7rrt7KpCsngYDn0jwnPJ8aG94PUS6MUG4HeddXeJcxcAbm0vs3v11iEU9xleR3V3xpz8gA=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S0yDNEzNQ-kO9C7XD_te7-vKsZV1G389RZACmTftcUqj9kqjTcatq_oUq1bjQ4VsxbwxPXG90tfnBdR8T0WRjeWM75JH51tsGnxZQ6S1Y2hZf3VEsw-8RHKpVXE8QQXTXrcmBTWg=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPlBg7TGs70ft-yF62pw28Sktf3lIix6x8VxAzjklEDE2s6paLQGe-ETqkS2lXmAI_VkfTQwR1wVg6mRdmab3uwU2IyAEOKhCKuhtUlPAVH7NiUMc2viNUJl0p_ctm8Etwkj5Z=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SQ8vlKN-ADyt7oqrhD1utl6mAORatG_3rNKV1ZVzgmS2lehOFFSQDP3jYCfw5Kv7Xkk8Lzsx5TY_L1h4cbxoIPv_qv_-42LHA-ZbK6KIECua9tMP0-dPsxOvdmLClUiKB6xWf-Wg=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QJAEF6lbRZQwsVeyr09vcMYSZvnZFjtKbaGw_Xl1I9FT1jRPW1A8fIFQ1mXE88URxN3b7f44YCK938X_cWU-RmlqLfcNPLf7Z5lbymDub1Y5qsi69m7ZT6dZd_jT-6J_0D4VN18A=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Kris Ribeiro",
+   "nota": 1,
+   "data": "um mês atrás",
+   "texto": "Bom dia, hoje 1 semana que fiz uma progressiva nesse lugar, ficou péssima, eu cheguei preferindo um homem me jogaram uma mulher que só falava mais trabalhar que é bom não sabia, na hora de finalizar a progressiva ela fez com cara de preguiça pegando mechas grossas, e não ficou boa a progressiva, avisei elas começaram me encher de áudio colocando desculpas, eu me senti mal afinal eram uma progressiva de 500 reais\nAté uma de salão simples do bairro humilde seria 150 e muito melhor, mais aqui em Florianópolis é normal atendimento ruim e mão de obra ruim, os rapazes que estavam ao lado fazendo cabelo estavam fazendo lindos cabelos bem feito e olha que era coisa barata e simples o meu que era mais simples ainda saiu uma bosta, eu nunca tinha ido nesse salão, era dia de chuva estava precisando chegar e fazer pois tinha coisas pra fazer mais me decepcionei e só cena certos salões\nPor isso não vou, eu geralmente vou em Studio onde é só o profissional\nNão vá nesse salão",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ohana L.",
+   "nota": 4,
+   "data": "4 meses atrás",
+   "texto": "Salão incrível! Todos os profissionais excelentes , principalmente Adriana e O Júlio oq deixa a desejar é a recepcionista arrogante e mimada , no todo o salão é impecável",
+   "resposta_dono": "Que bom receber seu feedback Ohana!\nEstamos sempre em busca de melhorias para agradar todos nossos clientes 🥰 …"
+  },
+  {
+   "autor": "thays karoline da silva",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Eu amei, fui muito bem atendida, a limpeza de pele foi sensacional. Voltarei outras vzs com toda certeza e a Pandora ganhou o meu coração. ❤️",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Patricia Zielke",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Uma ótima experiência! O Júlio é um excelente profissional, conheci o local por conta do atendimento com ele, um profissional de excelência que consegue transferir para o visual do cabelo (cor e corte) com harmonia para cada cliente.\nJá faço meu cabelo com ele há um tempo e amooo! Indico para minha amigas sempre!",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Janaina de Aquino",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "✨ Experiência simplesmente impecável! ✨\nO salão é lindo, acolhedor e transmite uma sensação imediata de bem-estar.\nFui atendida pelo Júlio, um profissional excepcional, que demonstra técnica, sensibilidade e profundo conhecimento. Ele fez uma análise cuidadosa do meu perfil, utilizou produtos de alta qualidade e entregou um resultado que superou — e muito — todas as minhas expectativas com um corte e um iluminado muito elegante e sofisticado. Um trabalho feito com excelência e propósito.\nA Nati, assistente, merece um destaque especial pela simpatia, atenção aos detalhes e cuidado durante todo o atendimento, tornando a experiência ainda mais agradável.\nE a Jéssica, manicure, sempre impecável: delicada, caprichosa e extremamente profissional. Um trabalho perfeito, feito com muito cuidado e carinho.\nO ambiente é tranquilo, claro, aconchegante e climatizado na medida certa. O lavatório é um verdadeiro diferencial, com cadeira reclinável que proporciona um conforto incrível, aliado a uma deliciosa massagem capilar.\nParabéns a toda a equipe! Um lugar que entrega muito mais do que beleza: entrega cuidado, conforto e excelência. 🌟💇‍♀️💅",
+   "resposta_dono": "Gratidão Ju por ter você como nossa cliente fiel.\nNós do Beauty Artisan amamos ter sua presença aqui! ❤️"
+  },
+  {
+   "autor": "Carolina Borges da Cunha",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Atendimento excepcional!\nProfissionais experientes e simpáticos, totalmente dedicados a te fornecer a melhor experiência!\nSaí me sentindo muito além de contente, me radiante.\nDestaque ao profissional Júlio e a Naty.\nMaquiagem impecável da Joice.",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Susam Dayane Kiatkoski",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Se você procura os melhores profissionais, atendimento e valor justo, encontrou o lugar certo 😍\nCom certeza o melhor salão da grande Florianópolis!\nSuper indico o trabalho da Adriana, Paola, Julio, Jessica e  suas equipes.",
+   "resposta_dono": "Que alegria Susam😍 \nFicamos muito contentes em ter você como nossa cliente!\nSua opnião é muito importante para nós, seja sempre muito bem vinda e acolhida no nosso salão 🫶☀️ …"
+  },
+  {
+   "autor": "Cissa Schwanck",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Sempre que vou ao salão, sou atendida pelo Júlio um profissional excelente, com muita experiência em loiro. O atendimento é impecável: ele explica cada etapa com muito cuidado e sempre encontra o tom perfeito, super harmônico e que combina comigo. Saio sempre muito satisfeita e adorando o resultado do meu cabelo!",
+   "resposta_dono": "Muito obrigado pelo carinho! \nFicamos felizes demais em saber que você confia no trabalho do Júlio e sai sempre satisfeita. Ele realmente é referência em loiros e cuida de cada detalhe para chegar no tom perfeito. Esperamos você novamente em breve para mais uma experiência incrível!"
+  },
+  {
+   "autor": "Nicole Brinkhus",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Experiência incrível!! O salão é lindo e o atendimento é impecável! Fui atendida pelo Júlio Proença, que proporcionou um atendimento maravilhoso, com ótimos produtos.  Ele conseguiu fazer uma análise do meu perfil e entregar um resultado muito além das minhas expectativas. O ambiente é muito tranquilo, aconchegante, claro e refrigerado. O lavatório nos surpreende com uma cadeira que deita, elevando o nível do conforto juntamente com a massagem capilar. Ah o local também possui estacionamento de fácil acesso. A Recepcionista Ohana também foi muito atenciosa e simpática, mostrando várias opções de cremes para uso posterior.",
+   "resposta_dono": "Que alegria receber uma avaliação tão completa e cheia de carinho! \nFicamos imensamente felizes em saber que sua experiência foi incrível e que conseguimos superar suas expectativas. O Júlio Proença realmente é um profissional excepcional, e é gratificante ver esse reconhecimento. A Ohana também ficará muito feliz com o elogio \nPensamos em cada detalhe do ambiente ao conforto do lavatório, passando pela análise personalizada e pelos produtos para que cada visita seja especial. Saber que você percebeu tudo isso nos motiva ainda mais!\nMuito obrigado pela confiança e por compartilhar sua experiência. Será um prazer enorme receber você novamente em breve!"
+  },
+  {
+   "autor": "Gabriela J.",
+   "nota": 1,
+   "data": "9 meses atrás",
+   "texto": "Fui ao salão exclusivamente para abrir o fundo do meu cabelo. Entrei com um loiro dourado e raiz marrom e saí com o loiro acinzentado e a raiz extremamente alaranjada.\nNa semana seguinte, entrei em contato perguntando se poderíamos corrigir a cor, e fui informada de que havia sido avisada pela profissional que a raiz poderia ficar dourada (o que é bem diferente de laranja) e que, caso quisesse corrigir, seria necessário pagar por um novo procedimento para escurecer.\nDiante disso, optei por não retornar. Infelizmente, foi uma experiência muito ruim.",
+   "resposta_dono": "Lamentamos muito que o resultado não tenha sido o esperado e, principalmente, pela forma como conduzimos o seu atendimento no pós-procedimento. Entendemos a sua insatisfação, pois o tom alaranjado realmente difere do combinado. Respeitamos a sua decisão de não retornar, mas gostaríamos de pedir desculpas pelo transtorno e pelo ruído na nossa comunicação. Seu feedback já foi repassado à equipe para que situações assim não se repitam."
+  },
+  {
+   "autor": "Meyreane Borges",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Excelente atendimento! Os procedimentos são feitos com muito carinho e cuidado, uma mão super leve que torna tudo mais agradável, além de ser uma pessoa super querida e atenciosa! Recomendo!",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Franciele Palharini",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Salão de alto nível, profissionais incríveis, produtos e resultados impecáveis. Desde a primeira vez sempre muito bem atendida e entendida saio sempre feliz e com os cabelos dos sonhos. Recomendo o profissional Júlio Proença.",
+   "resposta_dono": "Muito obrigado pela sua avaliação! \nFicamos extremamente felizes em saber que sua experiência conosco é sempre positiva e que você sai realizada, com os cabelos dos sonhos. O Júlio Proença é realmente um profissional incrível, e seu reconhecimento é muito especial para toda a nossa equipe. Agradecemos a recomendação e esperamos você novamente em breve!"
+  },
+  {
+   "autor": "Viviane Cremonese",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Buscam entender o que o cliente deseja e além de entenderem, observam e analisam o que é possível realizar. Transmitem confiança e segurança em cada procedimento realizado. Excelência desde o primeiro atendimento, quando você solicita o agendamento, até o momento da finalização dos serviços, que são realizados com carinho e cuidado.",
+   "resposta_dono": "Muito obrigado por compartilhar sua experiência! ✨\nFicamos extremamente felizes em saber que você se sentiu confiante e bem cuidada em todas as etapas, do agendamento à finalização dos serviços. Nosso maior objetivo é justamente entender cada cliente, analisar com responsabilidade e entregar resultados com excelência, carinho e segurança. Esperamos você novamente em breve!"
+  },
+  {
+   "autor": "Emanuelly Alves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Minha experiência no salão foi ótima!! Fiz a transformação para loiro, e o resultado superou minhas expectativas. A equipe é extremamente profissional, e meu cabelo chegou em um tom incrível graças ao trabalho do Sam Flores, que foi super atencioso e cuidadoso em cada etapa. Recomendo demais o salão para quem valoriza qualidade e atenção aos detalhes!",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Nadja Alvarenga",
+   "nota": 2,
+   "data": "2 anos atrás",
+   "texto": "O salão é bem localizado. Mas não dá pra viver de localização.\nA começar, quando cobram valor para agendar, já deveria ter sentido que era cilada. O valor do corte com \"hidratacao\" na promoção paguei R$279,00. Um absurdo se comparado com serviços de salões de verdade por aí.\nCheguei no salão, como já tinha ouvido boatos de conhecidos que agendaram com um preço, mas dependendo do corte era mais caro (Oi?). Eu fiz questão de pagar antes, mas a recepcionista disse que não era possível, justamente por ter essa diferença de valor. Aí foi falar com o cabeleireiro, beleza.\nA hidratação é um leave-in que colocam ali na mão e passam no cabelo, não te mostram nem qual produto é, nada. Uma piada!\nO corte, não tenho o que reclamar se tivesse pago 50 reais no salão da esquina. Já fui em outros salões conceituados e muito bons (como Italo Rosa, inclusive, recomendo) que paguei 100 reais a menos, não tive que pagar pra agendar e sai de lá com um corte super diferenciado, maravilhosa e com babyliss.\nEstou deixando meu depoimento, como estou falando para todas minhas amigas e conhecidos. Se tivesse sido alertada, teria evitado gastar esse dinheiro a toa.",
+   "resposta_dono": "Olá, Nadja. Lamentamos profundamente que sua experiência no Beauty Artisan não tenha sido como esperado. Esse não é o tipo de atendimento que buscamos oferecer, e o profissional em questão já não faz mais parte do nosso time.\n\nInfelizmente, não recebemos seu feedback pelo WhatsApp, o que teria nos permitido averiguar a situação de imediato e encontrar uma solução mais rápida. Prezamos pela qualidade e pelo valor de nossos produtos, e contamos com um estoquista dedicado a garantir que os melhores itens sejam utilizados; jamais usaríamos um leave-in como substituto de um tratamento.\n\nEntramos em contato diretamente com você para entender e resolver todos os pontos levantados. Em relação aos valores, trabalhamos com um protocolo que pode variar conforme o atendimento com o Roma ou a equipe, com ou sem tratamento, sendo sempre informado previamente. Quanto ao pagamento antecipado, como foi para um corte, houve um erro da recepcionista naquele dia, pelo qual pedimos desculpas.\n\nEstamos à disposição para ajudá-la da melhor forma possível e para que possa ter uma experiência mais positiva no futuro."
+  },
+  {
+   "autor": "Millena Borssatto",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Fui atendida pra profissional Andriele, atenciosa e super experiente.\nA experiência é incrível desde a chegada no salão, ambiente incrível, aconchegante.",
+   "resposta_dono": "Que bom Milena 😍\nVocê é muito importante para nos, e saber que  você adorou o atendimento isso nos enche de alegria 🥰\nSeja sempre bem vinda ao nosso espaço ❤️"
+  },
+  {
+   "autor": "Rayani Link Servat",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Apaixonada por esse salão! Experiência única, ótimo atendimento, cafezinho maravilhoso! Ambiente limpo e organizado. Saio de Tijucas e vou ali só para ser atendida pelo Sam Flores, o melhor do mundooooo! Não confio em ninguém além dele para fazer meu cabelo! Além disso, os profissionais são alegres, simpáticos e que é nítido ver o prazer em atender e fazer o que amam… Já fui atendida em outros lugares que parecem que estamos implorando para sermos atendidas. E é por isso que eu não troco o Beauty Artisan, por nada… Eu amo e recomendo! ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tainara Luiz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Jéssica Beato maravilhosa, minha filha tem cachos e ela sempre tem o melhor tratamento, corte maravilhoso, super atenciosa e atendimento excelente! Parabéns pelo trabalho!",
+   "resposta_dono": "Muito obrigado por essa avaliação tão especial! 💛\nFicamos muito felizes em saber que sua filha recebe sempre um atendimento tão cuidadoso e que você confia no trabalho da Jéssica Beato. Ela é realmente maravilhosa com cachos e faz tudo com muito carinho e atenção. Agradecemos o reconhecimento e esperamos vocês novamente em breve!"
+  },
+  {
+   "autor": "Raissa Hickmann",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Adorei o salão! Meu atendimento foi muito bom, o salão é muito bonito e me fez me sentir muito bem no local. O Diogo realizou o corte no meu cabelo e com certeza voltarei para ser atendida com ele. Ele tem muito conhecimento e me deixou muito segura, sem falar no resultado que ficou incrível.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "gizeliana Belegante",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Já na chegada,  fui rapidamente recebida por profissionais atenciosos e simpático! Os colaboradores do salão são altamente qualificados e experientes, o que me deixou muito confiante e tranquila. E o resultado foi incrível! Os profissionais estavam sempre dispostos a esclarecer minhas dúvidas e a me dar dicas valiosas para cuidar dos meus fios em casa. Os produtos usados, são de alta qualidade e de marcas renomadas.\nSuper indico o Beauty Artisan 🥰",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "P. B.",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sou fã do trabalho do Sam Flores! Sou cliente já há algum tempo e ele entende exatamente o que peço e ainda aentrega um resultado muito melhor do que imaginava. Já me deu boas dicas de cuidado e sempre sugere o melhor tratamento. Muito profissional, atencioso e alto astral! O ambiente do salao além de lindo é super bem climatizado, bem localizado e seguro. Recomendo de olhos fechados!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Viviane Rosa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Amo  as mechas feitas pelo Roma. Meu cabelo cresceu muito desde que iniciei com ele e as mechas ficaram incríveis. Além disso, fiquei impressionado com como meu cabelo está mais saudável agora. O cuidado e a habilidade do Roma foram excepcionais. Recomendo totalmente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Beatriz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Fui atendida pelo Sam, trabalho IMPECÁVEL. Realmente um excelente profissional. E todos que me atenderam foram super atenciosos e prestativos.\nRecomendo o salão e com certeza voltarei mais vezes.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pamela Sell",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento excelente, não troco de salão por nada na vida. Roma deixou meu cabelo impecável, a cor ficou ótima, me ajudou a mudar a tonalidade do loiro. E me orientou em todo cuidado pós química. Atendimento de primeira qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Monik Camargo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento super acolhedor e atencioso do Recepcionista Matheus.\nO local é lindo, amplo e moderno.\nSamuel cuida do meu cabelo e gosto bastante!\nA cadeira do lavatório é muito confortável!\n\nParabéns equipe Beauty Artisan!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "isadora toffoli",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "fiz meu cabelo com o sam flores, ele arrasa, superou minha expectativas, ficou do jeito q eu imaginava, alem de ser super simpático e bem humorado.",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Clarissa Córdova Pagani",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Gostaria de ratificar a minha satisfação em relação ao trabalho da Elaine, uma manicure que presta um serviço diferenciado, de uma qualidade acima do que normalmente se vê em outros locais, além de ser alguém agradável e uma boa pessoa. Parabéns por vocês terem uma profissional diferenciada no salão! Gosto muito do atendimento dela 🫶",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Luisa Carioni",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Tive uma incrível experiência no salão! Todos foram super atenciosos e fui muito bem atendida! O Roma simplesmente arrasa em tudo que faz! Só ele para deixar o meu cabelo saudável e impecável, do jeito que sempre quis! Recomendo de olhos fechados! Parabéns!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Agatha Thiesen",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Sempre faço tratamento no salão e AMO!!\nAgora por último fiz mechas com o Roma e meu cabelo está impecável, tá um loiro super hidratado, não ressecou nada. Atendimento excelente como de costume, voltarei sempre!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Luiza Araujo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Foi tudo incrível, desde o atendimento no WhatsApp que foi super ágil ao atendimento na recepção, a estrutura do Beauty Artisan é demais, me encantou em cada detalhe. O Nik foi super atencioso, me ajudou muito na escolha do corte e superou todas as minhas expectativas, com certeza retornarei ao Beauty Artisan.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiza Ludvig",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Salão maravilhoso, desde o atendimento, espaço, profissionais, a todos os serviços. Faço mechas com Roma que arrasa no trabalho que faz, impecável. Profissional super atencioso, sincero, que conversa com a cliente e consegue entender e entregar aquilo que ela deseja!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caiane Petry",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Esse lugar é incrível! Sofisticado e super divertido. Amo os profissionais, transformaram minha relação com salão pelo seu atendimento humanizado. As técnicas são incríveis, para corte, mechas, unhas, tratamentos capilares e sobrancelha! Super recomendo",
+   "resposta_dono": "Oi Caiane, tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso! Você é muito amada com nossa equipe e amamos tê-la sempre aqui conosco! <3"
+  },
+  {
+   "autor": "Nicole Rocha",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Busquei o salão pelo Google para fazer luzes pois sou nova na cidade. Encontrei o Sam Flores e fui muito bem atendida por ele, que entendeu bem o meu desejo.\nSuper indico o salão e o Sam e a Paloma.",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "teresagod",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Indico de olhos fechados! Todos os profissionais são muito capacitados e corretos. Indicam o que você realmente precisa e contra-indicam procedimentos se eles tem potencial de causar algum prejuízo. São atenciosos, sempre escutam o cliente! E a gente sai maravilhosa do salão! Hahaha",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marielly Alves",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ambiente impecável, excelente atendimento. Profissionais super dedicados, o Sam além de simpático traz um trabalho incrível, meu cabelo ficou surreal, ganhou meu coração!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliana Dantas",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Além do espaço que ficou simplesmente maravilhoso, o Beauty Artisan concentrou em um mesmo lugar todos os profissionais que confio de olhos fechados! Ah! E ser pet friendly fez o salão ganhar ainda mais o meu coração. Super recomendo!",
+   "resposta_dono": "Oi Juliana , tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Ana Luiza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "O ambiente é lindo todos muito simpáticos mais o Sam tem um energia surreal, eu confio no profissional Sam de olhos fechados!! Se eu faria meu cabelo novamente com ele ?? Com toda certeza possível!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mariana Sardá",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Adorei tudo, ótimo atendimento, excelente profissional. Serviço de qualidade mesmo.",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Lusielle Oliveira",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Super recomendo, ambiente acolhedor com excelentes profissionais.",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Michelle Baldoni",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Experiência maravilhosa do início ao fim. Um verdadeiro presente ser tratada assim num ambiente acolhedor e aconchegante, produtos maravilhosos, tudo cheiroso, gostoso e lindíssimo. e a cereja do bolo: profissionais incríveis!",
+   "resposta_dono": "Oi Michelle , tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Juliana Uberti",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "O Roma é maravilhoso, faço o meu cabelo com ele a muitos anos! O salão ficou lindo, é bem localizado, ótimo estacionamento e tem o ambiente super agradável! Recomendo!",
+   "resposta_dono": "<3"
+  },
+  {
+   "autor": "Julia Caumo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento por todos da equipe que passei. Quanto ao cabelo, em especial o Roma, único que confio meu loiro, de olhos fechados!! 😍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "kati alves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Os profissionais são incríveis, principalmente do Sam flores responsável pelos melhores resultados e tratamentos. Amei!!!",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Silvia Salvador",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento, desde a recepção até  o final! Adorei o corte de cabelo do Nik Cabral\nSuper indico",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nicole Cereghin",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor salão que eu já fui, atendimento de excelentíssima qualidade.\nCortei com o profissional Nik, trabalho impecável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roseni Lima",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Experiência maravilhosa. Só tem ótimos profissionais.\nManicure Elaine é excelente e todos os outros impecáveis.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andria Machado",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Salão muito lindo,Os profissionais bem atenciosos,O Sam que fez o meu cabelo ele é maravilho🥰",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "giovanna colman",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Fiz meu cabelo com Samflores, amei o resultado! muito natural! super indico",
+   "resposta_dono": "Muito obrigado pela avaliação! ✨\nFicamos muito felizes em saber que você amou o resultado e que ficou natural, exatamente como buscamos em cada trabalho. Agradecemos a indicação e esperamos você novamente em breve!"
+  },
+  {
+   "autor": "Nadini Dutra",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Super profissionais em um ambiente muito agradável e elegante. Atendimento maravilhoso! Indico e voltarei.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Clari Corbelini",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Amei o atendimento! Adorei meu corte e finalmente consegui me entender com meus cabelos cacheados! 🥰",
+   "resposta_dono": "Oi Clari, tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "KARINI NASCIMENTO",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O salao é maravilhoso! Sou muito exigente e a make e o cabelo ficaram impecáveis!! Indico demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caroline Lazzari",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento impecável, ambiente lindo e corte perfeito feito pelo Nik. Super recomendo! ♡",
+   "resposta_dono": "Oi Caroline , tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Larissa Lopes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento fantástico, único! Me senti muito bem no ambiente e o Edy entendeu melhor que eu o que eu gostaria de fazer, amei!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliana C. S. Machado",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ambiente agradável, ótimos profissionais, fui muito bem atendida. Voltarei sempre!!",
+   "resposta_dono": "Oi Juliana, tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Beatriz Vieira da Costa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento, trabalho impecável da Beato, amei o resultado!",
+   "resposta_dono": "Muito obrigado pela sua avaliação! \nFicamos felizes demais em saber que você gostou do atendimento e do trabalho impecável da Beato. Ela vai amar receber esse carinho! Esperamos você novamente em breve"
+  },
+  {
+   "autor": "nubia nunes santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento, excelente profissional.\nMelhor experiência de cliente que já tive em Florianópolis!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "luciana basile",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente seguro e agradável. Fiz manicure e pedicure e adorei! Super recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiza helena Savedra de Sousa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Fez o cabelo da minha filha, excelente profissional, mechas ficaram lindas!",
+   "resposta_dono": "Oi Luiza, tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos entregar isso a sua filha !"
+  },
+  {
+   "autor": "A. S.",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Corte de cabelo masculino feito pelo Nick ficou muito bom. Com certeza voltarei.",
+   "resposta_dono": "Oi tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Micheline Silveira",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Profissionais excelentes!!",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Mariana Medeiros",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento ótimo e profissional excelente. Cortei com Nik, ele é espetacular.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cinara Schaich",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento super especializado e atencioso com o cliente.  Desde o agendamento até o pós.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Miriam Aimee P. Fuks",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente atendimento !muito profissionais . Adorei e super indico !",
+   "resposta_dono": "Oi Miriam , tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Edineri Costa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito boa... ambiente gostoso e profissionais super preparados e atenciosos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amanda Oliveira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Lugar muito aconchegante, com profissionais excelentes… super recomendo 👏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gilsan Oliveira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A recepção é maravilhosa e o Alex faz uma escova perfeita 🙏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nicolle Couto",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento impecável, profissional Nik além de ótimo é um querido e atencioso",
+   "resposta_dono": "Oi Nicolle , tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Priscila Dadald Pereira Pedrozo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Local incrível, profissionais muito qualificados e dedicados! Super recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elainee de Freitaas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O melhor salão da Grande Floripa.\nTudo impecável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Julianne Maria",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "O atendimento desde a recepção,   de todos os profissionais são extraordinários!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jessica Carolino",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento personalizado, ambiente agradável e ótimos profissionais!",
+   "resposta_dono": "Oi Jessica, tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Bibiana Bittencourt",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Qualidade do serviço impecável! Um dos melhores com certeza, recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dalva Melo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Recomendo.\nFiz a mão!\nProfissional excelente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tania Leite",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Tintura ficou ótima",
+   "resposta_dono": "Oi Tania , tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Leonora Souto Nunes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Realmente um espaço maravilhoso com profissionais incríveis!",
+   "resposta_dono": "Oi Leo , tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Thalliz Chryscia Armstrong Lopes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelentes profissionais, excelente clima, resultados maravilhosos",
+   "resposta_dono": "Oi Thalliz , tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Tânia Zahtariam de Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Adorei o profissional, tem mãos de fada.",
+   "resposta_dono": "Oi Tânia , tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Vanessa Trentini",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Nik e equipe da Beauty são maravilhosos!\n🧡",
+   "resposta_dono": "Oi Vanessa , tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Sílvia Lucena",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Excelente atendimento ❤️",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Renata Lopes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimos profissionais e bom atendimento",
+   "resposta_dono": "Oi Renata , tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Ana Paula Campos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Equipe incrível! ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patricia Bucco",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento rápido e eficiente!!",
+   "resposta_dono": "Oi Patricia, tudo bem? Amamos seu feedback, nossa missão é sempre entregar uma experencia única e ficamos felizes em saber que conseguimos isso!"
+  },
+  {
+   "autor": "Bernardo Helou De Lima",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Raquel Constantino",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Impecável e atenciosa!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joziani Dias",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "O melhor do mundo 🌍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Miranda",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimos profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marlon Jacques",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top recomendo",
+   "resposta_dono": "<3"
+  },
+  {
+   "autor": "Juliana Da Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento excelente!! 💝",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thays Trentini",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento excelente 🥰🥰",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caroline Castro",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "RENATA MAGALHÃES",
+   "nota": 4,
+   "data": "Editado 8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Renata, sentimos muito por toda a frustração e pelo sentimento de desrespeito que você teve com a sua experiência. De verdade.\nSabemos que cabelo não é apenas estética  envolve autoestima, confiança e expectativas, principalmente em um momento especial do ano, e falhamos em não corresponder a isso com você.\n\nPedimos desculpas pela falta de clareza em relação aos serviços e valores, isso não reflete o padrão de atendimento que buscamos oferecer. Também lamentamos profundamente a forma como sua insatisfação foi tratada posteriormente; nenhuma cliente deve se sentir desacolhida ou tratada com indiferença.\n\nEstamos revisando nossos processos internos justamente para evitar situações como essa, tanto na comunicação quanto no atendimento pós-serviço. Sua avaliação é dura, mas necessária, e será levada muito a sério.\n\nCaso se sinta confortável, ficamos à disposição para conversar diretamente e tentar reparar, dentro do possível, a experiência negativa que você teve.\nDesejamos sinceramente que você nos dê a oportunidade de sanar esse desconforto de alguma maneira , estamos a disposição e nosso gestor irá entrar em contato com você diretamente"
+  },
+  {
+   "autor": "Maira Furtado",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Andreia Dos santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonel Machado",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wanderleia de F. Rossi",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Giulia Andrade dos Santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mari Veiga",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maristela Castro",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Humberto Magalhaes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Clara Andrezzo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alan Reinaldo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "vendedor 1 elitemx",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jessica Beato",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela avaliação"
+  },
+  {
+   "autor": "Ana Maccagnan",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "PAULO SALUM",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada pela sua avaliação e pelas estrelas! É um prazer saber que teve uma boa experiência no Beauty Artisan. Estamos sempre à disposição para quando precisar renovar o visual!"
+  },
+  {
+   "autor": "Arthur Guimel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana clara Freitas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kátia Fernandes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriely Da Silva borges",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Roseli Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Fernanda",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amabily Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edison Junior",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Djenyfer Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tuize Helena Soares Queiroz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "NATACHA ABREU",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thainá Koerich",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "vanessa faccioni",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Luiza Schmitz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Barbara Matias",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Martins",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliana Barreto dos Santos Silva Ferreira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natália Nunes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriela Trojan",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paola A",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kelly Eustáquio. Kprof",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andres Ramos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adrielli França",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amanda Fernandes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Taís Belon",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "<3"
+  }
+ ]
+}

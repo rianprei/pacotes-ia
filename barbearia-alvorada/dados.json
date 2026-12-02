@@ -1,0 +1,309 @@
+{
+ "slug": "barbearia-alvorada",
+ "nome": "Barbearia Alvorada",
+ "categoria": "barbearia",
+ "endereco": "R. Firmino V.Bernardino, 66 - Centro, Biguaçu - SC, 88160-000",
+ "bairro": "Centro",
+ "cidade": "Biguaçu",
+ "telefone": "(48) 98459-6507",
+ "whatsapp": "5548984596507",
+ "nota": 5.0,
+ "num_avaliacoes": 0,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Alvorada/data=!4m7!3m6!1s0x95274c230b87c82d:0xeec0d7d61ad49717!8m2!3d-27.5062783!4d-48.6467184!16s%2Fg%2F11j133wwsx!19sChIJLciHCyNMJ5URF5fUGtbXwO4?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 08:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SHPLKBMc-sQpAuyQz1n1sX5kAzjcFkHOtWUXnI5Nc2w3m61j5Ht4-TLN-yVWHa8wxIggkBvJ4zs8YfYnGRc7Q_es9yjl60xzGkIjT9bZhvZ-k8ZDBmQLcRLFr9JaHqRPWkkO4h=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TeIyZ8F_5fXrH2p6JWQswMaM7TDX43O2oycNGDiYRZak_QcOuPGiGIXJspSduMUJ21PbyWkBWpEGrNi8Yd1IJ2j6tebk3Z7TU7ym9qSW2zUsxWTrfYfhmXrMeExnPHfIlMho0=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Luiz Jesus",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Muito Recomendado, local simples , trabalho de alta qualidade ! DETALHISTA !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Luiz Da Costa Luiz",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Gostei muito de cortar meu cabelo na Barbearia Alvorada. Parabéns Robson pelo excelente profissionalismo,que Deus te abençoe grandemente meu irmão.\nDeus abençoe.",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "Cristiane Aparecida de Mello",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Profissional super atencioso, local higienizado e atendendo todas as normas de segurança para o combate e enfrentamento a COVID 19.\nIndico e com certeza voltarei.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Monique Lopesal4 0lt",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Trabalho excelente, barbeiro muito competente e detalhista, corto desde o início lá em 2016 e não troco, o melhor barbeiro de Biguaçu.",
+   "resposta_dono": "Muito obrigado pela preferência meu amigo 🙏🏽🙌🏽 …"
+  },
+  {
+   "autor": "gesse Bittencourt",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Barbearia Top, super recomendo nota 1000!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wicente",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Melhor barbearia de Biguaçu, Robson manja demais.",
+   "resposta_dono": "Que Deus abençoe 🙏🏽🙌🏽 …"
+  },
+  {
+   "autor": "Diogo Roberto",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Topp, o cara manda bemm !!\nSatisfeito",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Michelly Mello",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo local, bom atendimento 👏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "antony gomes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Qualidade de outro patamar!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cleber Marques",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ambiente agradável e ótimo serviço",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "Arthur Pedroso",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Otima recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hedinei Mello",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Baita profissional!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alisson Mariano",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "5 estrelas",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "SALIN Letuiski Gomes Pimenta",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Top!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliano Da Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top👏🏻👏🏻",
+   "resposta_dono": "Estamos juntos meu amigo"
+  },
+  {
+   "autor": "Geovany Alves",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lua Teixeira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Barbearia Top",
+   "resposta_dono": "Obrigado nego que Deus abençoe"
+  },
+  {
+   "autor": "Ezequiel Grassmann",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Anselmo",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "chaiana santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Euclides Leonardo Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado e que Deus abençoe"
+  },
+  {
+   "autor": "Adna Melo",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dudu Mello",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diogo Nunes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jefferson Goulart",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mateus Amorim",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adrian Bueno da Rosa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alessandro guedes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jhonata Theisges",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ednei Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alfredo Vilson",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "RAFAEL FERNANDES DA SILVA",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Bucco (Bucco)",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado meu parceiro"
+  },
+  {
+   "autor": "william da gama",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "🤜🏾🤛🏾 …"
+  },
+  {
+   "autor": "Braian Pereira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏽🙌🏽 …"
+  },
+  {
+   "autor": "Lucashenriquedrm",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mathews Daniel",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

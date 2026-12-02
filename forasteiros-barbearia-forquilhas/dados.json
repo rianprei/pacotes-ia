@@ -1,0 +1,449 @@
+{
+ "slug": "forasteiros-barbearia-forquilhas",
+ "nome": "Forasteiros Barbearia Forquilhas",
+ "categoria": "barbearia",
+ "endereco": "R. Antônio Jovita Duarte, S/N - Forquilhas, São José - SC, 88107-100",
+ "bairro": "Forquilhas",
+ "cidade": "São José",
+ "telefone": "048988039330",
+ "whatsapp": "5548988039330",
+ "nota": 4.8,
+ "num_avaliacoes": 53,
+ "maps_url": "https://www.google.com/maps/place/Forasteiros+Barbearia+Forquilhas/data=!4m7!3m6!1s0x95274b70cc2dfedd:0x9409a8a8702b0894!8m2!3d-27.5896488!4d-48.6538489!16s%2Fg%2F11y0wmsv_l!19sChIJ3f4tzHBLJ5URlAgrcKioCZQ?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [
+  "wa.me"
+ ],
+ "horarios": [
+  "segunda-feira: 09:00–21:00",
+  "terça-feira: 09:00–21:00",
+  "quarta-feira: 09:00–21:00",
+  "quinta-feira: 09:00–21:00",
+  "sexta-feira: 09:00–21:00",
+  "sábado: 09:00–21:00",
+  "domingo: 09:00–20:00"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QGNZw5-nG7ko-Chf51JwV2dqTztxJ0Wo6Bl-CPToJCDCEq7OXbIvO2FYx1_f8JWQdwzZ1HsRSe9Ty0XgcTZ8V4NdU1vHc539s_VCXe3C0beziQjqU0VsYUPYVs_RTSfzUWmYm6b_glRpQC=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sp2s8DTw_74v7LqZ3zZ6BJgO9Cw3ivdxpSGXzOjNcPMduWTnHC-GISkN5Shp2YN3grzekQKwiMpwHBZwMk1NlPjESXnunWAQiqXbbROQfpr6XG4t-mkhqp39beqSpTiVeNw1UgFuBNNlDm=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SVCAKRuuTGmLBvCF5bPEYbN9_eJnokxM7CfcoBz6L_ZNfB8mZkywIUsX7fnGI6ndSKlhe5MmcIUnVShFKRxxrutDIec4kgGTLcDWbdFd8stqidkDKMJ0L7atzj0W1uHR_D0R2FGX0elc1R=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qi2H0ByfFwRzQ_ywuyY0TsxJExCc3sB_hH92_uOf2T-LK6DS0F5MKrAAm5LMOovvLxHwXiLKDmYtV2QqczJE86KwqUNnGB9vGIJsIqW2O9trjjQOohXPMZ2dOAAdsT4LnzNm66YJTeWg6X=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q7_v85rVT8C1DfWq7bl5Gd8iXonriYWg-ReMJ2rLF7MX5tj6YlbcZOeTdeDOaXEC9d3D3iUXRYI6iTInWB-Lr6ksI0MfcrcQP-DU8FPV3Cdrkjq_mAp9upgHwVziXC43MZbS9BtnJj8vO8=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R2qqy5JPjMJOs0ktvkJq6gSxWOeKNINfWHBRw4WdlFJr7JBIl69BanpDHbfDRBR5jdW_SAnT_dLHOjnaptf19h0nJkvsOWqzUUasYHRy2r6aGFhq0yA5-97jpxwHSixINRlxN3YSrjSq0L=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RhtEx5qmthQfS95nls_iT2HsaOUj0YarE_1B8RDUKkymRln5Mugs-nABejlYUKD_OFihaFDTTIH5H_rhMwF4QUQaBLW2nkoymHJN_I-l7tdk2X9-23z2_HNGUsHxPzMaefNOs-jjRTEDI=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Te9oOMSy0jSB-SXR3r2Q54IvyaT3wNrB6Q2NVwJ4ydlnWToA730QTBvHemYJhWNgui0hvjEBovNm33Tulj-fIZmPCCJdbTKc13NHTR5siVoii0jm_jmrsxx-uggOZgfosUXqZU3hpOGQGG=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q1uEaScBE3XPM1cXiOkHJuQ_-iN4XliKkhjq5SRNX920Tar0DMlZDcp2N3LcZ8jmqbdEX1bObp71_V9yyMAwZDvWElUDvZfMCZb6vEj4cAbLDf37d50C5HQv1Manc6lKC_Oi1US9LcXOKV=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZi-ECwEA1WX4S7DrIm6GVnt6yQ0L1Z15uQDx75anbEabQAKqS0VK5WKEFvRLMzsRyOy1YpHWYiZkCOFgMLnKF-BtUoXDek7QcceLFVB1VODxiK4U_o8gN22zf9E6_pt-SqddmNlTxMGe7=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SYElxacbdWMo1if3N3myRRexEx_ThvMCaLT3rqZ0ViL7EQgzJMHRswGmys3zaxk6QYHHVEJdnhIE1ldx8Q5wfOeULMP20UeBFJUY-H056euBqKaX8nA1TbZTpeeyYazBiL_rvGtKzM37uZ=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TUIDiRrexOojwoQ_Gs1r0FTHdJoyej2vuRZ-eorEyVEERDby2WASl0gwpE1sWYhSHJcmCXw2B3eysYWpuU5stnkodKH7SZ8wmEakTM9OFJAY-jPe0GS6cZiPfV7MXdrlGCOxTn3sWlj2X-=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Jonathan Tavares",
+   "nota": 1,
+   "data": "um mês atrás",
+   "texto": "Fui várias vezes sempre foi um bom atendimento, porem hoje marquei um horario como sempre cheguei no horario porem fiquei esperando quase meia hora, ai desisti e fui embora",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cintia Barros",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelente atendimento, ambiente agradável e profissionais extremamente competentes. Dá para perceber o cuidado e o carinho em cada detalhe. Serviço de qualidade, pontualidade e muito profissionalismo. Recomendo de olhos fechados para quem busca uma experiência diferenciada.",
+   "resposta_dono": "Muito obrigado pelas palavras, Cintia! Saber que você percebeu o cuidado da nossa equipe e gostou do ambiente é muito gratificante. A Forasteiros Barbearia Pedra Branca Palhoça trabalha diariamente para oferecer um atendimento diferenciado, profissionais qualificados e a melhor experiência em barbearia na Pedra Branca. Volte sempre!"
+  },
+  {
+   "autor": "Eduarda Dagostin",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Muito bom o atendimento, caprichosos, lugar limpo! Recomendo",
+   "resposta_dono": "Eduarda, muito obrigado pela recomendação e por compartilhar sua experiência com a gente. Saber que você percebeu o cuidado no atendimento, o capricho do serviço e o ambiente limpo da nossa barbearia em Forquilhas é muito importante para toda a equipe.\n\nFoi um prazer te receber na Forasteiros Barbearia Forquilhas, em São José. Quando quiser voltar, estaremos por aqui para te atender com a mesma atenção."
+  },
+  {
+   "autor": "Maycon Mario De Souza",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelente profissional..o Barbeiro Willian..\nRecomendo..",
+   "resposta_dono": "Maycon, muito obrigado pela recomendação e por destacar o trabalho do barbeiro Willian. É muito bom saber que o atendimento e o resultado passaram essa confiança pra você. Quando quiser dar aquele trato no visual, a Forasteiros Barbearia Forquilhas, em São José, vai estar de portas abertas pra te receber novamente."
+  },
+  {
+   "autor": "Cleonir Rampanelli",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Parabéns pelo atendimento e pelo corte top virei cliente!",
+   "resposta_dono": "Cleonir, muito obrigado pela avaliação e pelas palavras. Saber que o atendimento e o corte te agradaram desse jeito é muito importante para a nossa equipe.\n\nSeja sempre bem-vindo à Forasteiros Barbearia Forquilhas, em São José. Vai ser um prazer te receber novamente nas próximas visitas."
+  },
+  {
+   "autor": "Alexandra Gnecco",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Meu filho foi muito bem atendido",
+   "resposta_dono": "Alexandra, muito obrigado pela sua avaliação. Que bom saber que seu filho foi tão bem atendido na Forasteiros Barbearia Forquilhas, esse cuidado no atendimento faz parte do que buscamos todos os dias aqui em São José. Será um prazer receber vocês novamente."
+  },
+  {
+   "autor": "Eduardo Corrêa",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Atendimento de excelência, profissionais muito capacidados.",
+   "resposta_dono": "Eduardo, muito obrigado pela avaliação e pelas palavras. Saber que você percebeu a qualidade do atendimento e a capacidade da nossa equipe é muito importante pra nós, porque esse é justamente o cuidado que buscamos entregar todos os dias aqui na Forasteiros Barbearia Forquilhas. Quando quiser, pode contar com a gente em São José para manter o visual sempre em dia."
+  },
+  {
+   "autor": "Bianco Melo",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótima barbearia, se preocupam com a experiência do cliente. Recomendo!",
+   "resposta_dono": "Bianco, muito obrigado pela recomendação e por destacar esse cuidado com a experiência. Aqui na Forasteiros Barbearia Forquilhas, em São José, a gente acredita que um bom atendimento faz tanta diferença quanto um bom corte. Foi um prazer te receber, e esperamos te ver novamente em breve."
+  },
+  {
+   "autor": "Gustavo Nunes",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Barbearia Willian muito bom! O cara manja dos cortes!",
+   "resposta_dono": "Gustavo, muito obrigado pelo comentário e por destacar o trabalho do Willian. É muito bom saber que você curtiu o corte e reconheceu a qualidade do atendimento aqui na Forasteiros Barbearia Forquilhas, em São José. Quando quiser dar aquele trato no visual de novo, vai ser um prazer te receber por aqui."
+  },
+  {
+   "autor": "Arthur Rodrigues",
+   "nota": 1,
+   "data": "Editado 5 meses atrás",
+   "texto": "RESPOSTA AO PROPRIETÁRIO\n\nOlá. Achei curioso que, em vez de responder aos pontos específicos da minha avaliação, a empresa tenha preferido analisar o meu perfil no Google.\n\nMinha avaliação não foi feita por hábito de avaliar negativamente empresas, mas sim porque a experiência realmente não correspondeu ao que se espera de um serviço profissional. Tanto que voltei uma segunda vez justamente para dar uma nova oportunidade ao estabelecimento.\n\nOs problemas relatados continuam sendo os mesmos: corte mal executado, falta de acabamento, ausência de conexão com a barba e um atendimento que transmitiu desinteresse. Nada disso foi esclarecido ou contestado na resposta da empresa.\n\nAvaliações existem para relatar experiências reais, sejam elas positivas ou negativas. Quando um cliente aponta falhas, o mais adequado é buscar entender o ocorrido, e não tentar desqualificar a opinião de quem pagou pelo serviço.\n\nDesejo sucesso à barbearia, mas mantenho integralmente minha avaliação.\n\nAVALIAÇÃO SOBRE A BARBEARIA.\nMesmo dando uma segunda chance, a experiência foi ruim.\nO corte ficou mal executado, com degradê marcado, sem conexão com a barba e sem acabamento.\n\nNão sei se foi pressa, mas o barbeiro nem finalizou o cabelo ou fez algo básico como pentear o topo. Sim, o cliente pode fazer isso em casa mas de um profissional se espera o mínimo.\n\nAlém disso, vi outro cliente sendo atendido de forma totalmente desinteressada, com respostas secas e sem atenção. A impressão geral é de má vontade.\n\nNão recomendo.",
+   "resposta_dono": "Olá Arthur, pelo que analisei das suas avaliações no google você é ótimo em avaliar negativamente as empresas. Bom , lamento o ocorrido, nem sempre agradamos a todos."
+  },
+  {
+   "autor": "Alexandre Eyroff",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Local com ambiente top, profissional experiente bom demais. Pode ir sem medo que vai sair satisfeito com o resultado.",
+   "resposta_dono": "Muito obrigado, Alexandre! Ficamos muito felizes em saber que você gostou do ambiente e do atendimento. A Forasteiros Barbearia Pedra Branca Palhoça busca entregar um serviço de excelência para que cada cliente saia satisfeito com seu corte e barba. Volte sempre!"
+  },
+  {
+   "autor": "Amílcar Lemes",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelentes profissionais indico muito",
+   "resposta_dono": "Amílcar, muito obrigado pela indicação e pelas palavras. É muito bom saber que o atendimento e o trabalho da nossa equipe passaram essa confiança pra você.\n\nAqui na Forasteiros Barbearia Forquilhas, em São José, a gente procura manter esse padrão em cada corte e em cada atendimento. Será um prazer te receber novamente."
+  },
+  {
+   "autor": "Eddie",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ótimo lugar, super recomendo pra vocês",
+   "resposta_dono": "Muito obrigado pela recomendação, Eddie! Saber que você indica a Forasteiros Barbearia Pedra Branca Palhoça nos motiva a continuar oferecendo cortes masculinos, barba e atendimento de excelência. Esperamos você novamente em breve!"
+  },
+  {
+   "autor": "Thaize Lima",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelente atendimento ♥️",
+   "resposta_dono": "Thaize, muito obrigado pela sua avaliação e pelo carinho no comentário. É muito bom saber que o nosso atendimento te passou essa impressão, porque aqui na Forasteiros Barbearia Forquilhas esse cuidado com cada cliente faz parte do dia a dia. Quando quiser voltar em Forquilhas, será um prazer te receber novamente."
+  },
+  {
+   "autor": "Liamar Camargo Dias",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento ótimo! Fui muito bem recebida, os cortes são magníficos, ficou ótimo em meu filho, 10/10 no entendimento e no profissionalismo com o cliente.",
+   "resposta_dono": "Muito obrigado, Liamar! Ficamos muito felizes em saber que seu filho gostou do resultado e que nosso atendimento superou suas expectativas. Na Forasteiros Barbearia Pedra Branca Palhoça, buscamos oferecer um atendimento atencioso, cortes de qualidade e uma experiência especial para crianças e adultos. Voltem sempre!"
+  },
+  {
+   "autor": "Marco Aurélio",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Os melhores profissionais, ambiente climatizado, e boa localização. O atendimento é excelente e o serviço impecável.",
+   "resposta_dono": "Muito obrigado, Marco! Ficamos felizes em saber que você gostou dos nossos profissionais, do ambiente climatizado e da localização. A Forasteiros Barbearia Pedra Branca Palhoça segue comprometida em oferecer um atendimento de excelência, cortes masculinos de alto padrão e uma experiência completa para cada cliente."
+  },
+  {
+   "autor": "Vitor Hidalgo",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ótimo atendimento, preço justo é um otimo bate papo",
+   "resposta_dono": "Muito obrigado, Vitor! Ficamos felizes que tenha gostado do atendimento, do preço justo e da resenha durante o atendimento. Aqui na Forasteiros Barbearia Pedra Branca Palhoça acreditamos que uma boa experiência vai muito além do corte de cabelo. Até a próxima!"
+  },
+  {
+   "autor": "Matheus Garcia",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor lugar para cortar o cabelo! barbeiro Rodrigues é fera!! muito agil, entendeu o que pedi e muito gente fina.. ambiente da barbearia é ótimo também... estão de parabéns",
+   "resposta_dono": "Muito obrigado pelo feedback, Mavi! Ficamos felizes em saber que o barbeiro Rodrigues entregou exatamente o que você queria. Nossa missão na Forasteiros Barbearia Pedra Branca Palhoça é oferecer cortes masculinos de qualidade, atendimento personalizado e um ambiente onde cada cliente se sinta em casa. Até a próxima!"
+  },
+  {
+   "autor": "Jeferson Moura",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Muito bom atendimento excelente corte top",
+   "resposta_dono": "Muito obrigado, Jeferson! Saber que você gostou do atendimento e do corte nos deixa muito felizes. Conte sempre com a Forasteiros Barbearia Pedra Branca Palhoça para manter o visual em dia."
+  },
+  {
+   "autor": "André Kloss Flor",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente e atendimento muito bom ,",
+   "resposta_dono": "Muito obrigado, André! Ficamos felizes em saber que você aprovou nosso ambiente e atendimento. Na Forasteiros Barbearia Pedra Branca Palhoça, queremos que cada cliente tenha uma experiência completa, desde a recepção até o resultado final."
+  },
+  {
+   "autor": "Carnauba Advogados",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Muito bom profissionais , recomendo",
+   "resposta_dono": "Muito obrigado pela confiança! Ficamos felizes em saber que nossa equipe atendeu às expectativas. A Forasteiros Barbearia Pedra Branca Palhoça busca oferecer um atendimento personalizado e serviços de alta qualidade para cada cliente. Voltem sempre!"
+  },
+  {
+   "autor": "Marcelo Augusto",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Corte perfeito! Atendimento ótimo.",
+   "resposta_dono": "Muito obrigado, Marcelo! Ficamos felizes em saber que gostou do corte e do atendimento. Nossa missão na Forasteiros Barbearia Pedra Branca Palhoça é entregar qualidade, atenção aos detalhes e um atendimento que faça você querer voltar sempre."
+  },
+  {
+   "autor": "Allan Ferreira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Bom atendimento. Recomendo",
+   "resposta_dono": "Muito obrigado pela recomendação, Allan! Ficamos felizes que tenha gostado do atendimento. A Forasteiros Barbearia Pedra Branca Palhoça trabalha para oferecer sempre um ambiente agradável e serviços de alta qualidade. Até a próxima!"
+  },
+  {
+   "autor": "Anderson Machado",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Muito bom\nServiço de qualidade",
+   "resposta_dono": "Muito obrigado, Anderson! Ficamos felizes em saber que você gostou da qualidade dos nossos serviços. A Forasteiros Barbearia Pedra Branca Palhoça estará sempre de portas abertas para cuidar do seu visual."
+  },
+  {
+   "autor": "Evandro Amaral",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelente, corte bom e rápido!!",
+   "resposta_dono": "Muito obrigado, Evandro! Ficamos felizes em saber que você gostou da agilidade e da qualidade do corte. Aqui na Forasteiros Barbearia Pedra Branca Palhoça buscamos oferecer um atendimento rápido, sem abrir mão da excelência. Volte sempre!"
+  },
+  {
+   "autor": "Diego Lima",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Melhor barbearia que já frequentei na vida.",
+   "resposta_dono": "Diego, receber um comentário como esse nos deixa muito felizes! Saber que a Forasteiros Barbearia Pedra Branca Palhoça foi a melhor barbearia que você já frequentou é motivo de muito orgulho para toda a equipe. Esperamos continuar sendo sua referência em corte masculino, barba e visagismo. Até a próxima!"
+  },
+  {
+   "autor": "MUTRICK",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "MELHOR DE TODOS, vale cada centavo.",
+   "resposta_dono": "Muito obrigado pelo carinho! Saber que você considera a Forasteiros Barbearia Pedra Branca Palhoça a melhor de todas e que nosso trabalho vale cada centavo é uma grande satisfação. Esperamos você novamente em breve!"
+  },
+  {
+   "autor": "valmir machado",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Muito bom!",
+   "resposta_dono": "Muito obrigado, Valmir! Agradecemos sua avaliação e esperamos recebê-lo novamente na Forasteiros Barbearia Pedra Branca Palhoça para mais uma ótima experiência."
+  },
+  {
+   "autor": "romulo luiz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excelente!",
+   "resposta_dono": "Muito obrigado, Rômulo! Ficamos felizes que tenha gostado do nosso atendimento. A equipe da Forasteiros Barbearia Pedra Branca Palhoça trabalha diariamente para oferecer uma experiência diferenciada a cada cliente."
+  },
+  {
+   "autor": "Janaina Azevedo",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Muito bom !!!",
+   "resposta_dono": "Muito obrigado, Janaina! Ficamos felizes por saber que você gostou da experiência. Esperamos receber você novamente na Forasteiros Barbearia Pedra Branca Palhoça."
+  },
+  {
+   "autor": "Tiago De Paula Varriento",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Barbaridade top",
+   "resposta_dono": "Muito obrigado, Tiago! Ficamos felizes que tenha curtido a experiência. A equipe da Forasteiros Barbearia Pedra Branca Palhoça agradece pela confiança e espera você novamente para o próximo corte."
+  },
+  {
+   "autor": "Geancarlo Fritz Barbosa dos Santos",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": "Muito obrigado, Geancarlo! Ficamos muito felizes com seu reconhecimento. Aqui na Forasteiros Barbearia Pedra Branca Palhoça buscamos oferecer um atendimento de excelência e um ambiente agradável para todos os clientes."
+  },
+  {
+   "autor": "Alessander Abreu",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelente",
+   "resposta_dono": "Alessander, muito obrigado pela avaliação e pela palavra de reconhecimento. Saber que sua experiência na Forasteiros Barbearia Forquilhas foi excelente é o que motiva nosso time a manter esse padrão de atendimento e cuidado em cada corte. Será um prazer receber você novamente aqui em Forquilhas, São José."
+  },
+  {
+   "autor": "MATHEUS HENRQIUE",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Show",
+   "resposta_dono": "Valeu, Matheus! Muito obrigado pela avaliação. Ficamos felizes em saber que aprovou a experiência na Forasteiros Barbearia Pedra Branca Palhoça. Esperamos você em breve para mais um corte de cabelo ou barba."
+  },
+  {
+   "autor": "Bruno Prim",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Top",
+   "resposta_dono": "Valeu, Bruno! Muito obrigado pela confiança e pelas 5 estrelas. Esperamos você novamente na Forasteiros Barbearia Pedra Branca Palhoça."
+  },
+  {
+   "autor": "Lucas Ribeiro",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Lucas, muito obrigado pela sua avaliação! Ficamos felizes pela confiança na Forasteiros Barbearia Pedra Branca Palhoça. Esperamos revê-lo em breve para mais uma excelente experiência."
+  },
+  {
+   "autor": "Patrick Rodrigues",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela sua avaliação, Patrick! Agradecemos pela confiança na Forasteiros Barbearia Pedra Branca Palhoça. Esperamos receber você novamente em breve!"
+  },
+  {
+   "autor": "Helder Assunção",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Helder, muito obrigado pela sua avaliação de 5 estrelas. É uma satisfação contar com a sua confiança na Forasteiros Barbearia Forquilhas.\n\nQuando quiser, pode passar novamente na nossa unidade em Forquilhas, São José. Vai ser um prazer te receber para manter o corte em dia com o mesmo atendimento de sempre."
+  },
+  {
+   "autor": "Maria Roseane",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Maria, muito obrigado pela sua avaliação e pelas 5 estrelas. É muito bom saber que sua experiência na Forasteiros Barbearia Forquilhas foi positiva. Quando quiser voltar, estaremos por aqui em São José prontos para receber você com o mesmo cuidado e atenção."
+  },
+  {
+   "autor": "Luciana Souza",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "Luciana, muito obrigado pela sua avaliação e pela confiança no nosso trabalho. É sempre uma satisfação receber esse retorno de quem passa pela Forasteiros Barbearia Forquilhas, aqui em São José. Esperamos te ver novamente em breve."
+  },
+  {
+   "autor": "valmir Truppel",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela sua avaliação, Valmir! É uma satisfação ter clientes como você. Conte sempre com a Forasteiros Barbearia Pedra Branca Palhoça para cuidar do seu visual com qualidade e atendimento diferenciado."
+  },
+  {
+   "autor": "Karla David",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "Karla, muito obrigado pelas 5 estrelas! Ficamos muito felizes com sua avaliação e esperamos recebê-la novamente na Forasteiros Barbearia Pedra Branca Palhoça. Será um prazer atender você mais uma vez."
+  },
+  {
+   "autor": "Edson Ramos",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Edson, muito obrigado pelas 5 estrelas! Ficamos felizes pela confiança na Forasteiros Barbearia Pedra Branca Palhoça e esperamos recebê-lo novamente em breve para mais um atendimento de qualidade."
+  },
+  {
+   "autor": "David Aguiar",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela avaliação, David! É um prazer atender você na Forasteiros Barbearia Pedra Branca Palhoça. Esperamos revê-lo em breve!"
+  },
+  {
+   "autor": "Jose Talvane dos Santos Delfino",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pelas 5 estrelas! A equipe da Forasteiros Barbearia Pedra Branca Palhoça agradece pela confiança e trabalha todos os dias para oferecer a melhor experiência em barbearia na Pedra Branca."
+  },
+  {
+   "autor": "Andre Gama",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "André, muito obrigado pelas 5 estrelas! Ficamos felizes pela confiança na Forasteiros Barbearia Pedra Branca Palhoça. Nossa equipe trabalha todos os dias para oferecer cortes masculinos, barba e atendimento de alto padrão. Esperamos você novamente em breve!"
+  },
+  {
+   "autor": "Yoscar Solis",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela sua avaliação, Yoscar! É uma satisfação receber seu reconhecimento. Conte sempre com a Forasteiros Barbearia Pedra Branca Palhoça para cuidar do seu visual com qualidade e um atendimento diferenciado."
+  },
+  {
+   "autor": "Kauan Volpi",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pelas 5 estrelas, Kauan! Ficamos felizes pela confiança na Forasteiros Barbearia Pedra Branca Palhoça. Será um prazer receber você novamente para mais um atendimento."
+  },
+  {
+   "autor": "Quemuel Verdum",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela avaliação, Quemuel! A equipe da Forasteiros Barbearia Pedra Branca Palhoça agradece pela confiança e espera receber você novamente em breve para mais uma ótima experiência."
+  },
+  {
+   "autor": "William miguel Reyes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "William, muito obrigado pelas 5 estrelas! Ficamos felizes pela sua avaliação e esperamos recebê-lo novamente na Forasteiros Barbearia Pedra Branca Palhoça para mais um corte de qualidade."
+  },
+  {
+   "autor": "Eron Felipe",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pelas 5 estrelas, Eron! Ficamos felizes pela sua avaliação e esperamos recebê-lo novamente na Forasteiros Barbearia Pedra Branca Palhoça."
+  },
+  {
+   "autor": "Diego Garcia",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela sua avaliação, Diego! Ficamos felizes pela confiança na Forasteiros Barbearia Pedra Branca Palhoça. Esperamos você novamente para mais um corte de cabelo ou barba."
+  },
+  {
+   "autor": "Maria Fernanda Queiroz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Maria Fernanda, muito obrigado pelas 5 estrelas! Ficamos felizes pela sua confiança na Forasteiros Barbearia Pedra Branca Palhoça. Esperamos receber você novamente em breve!"
+  }
+ ]
+}

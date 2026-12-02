@@ -1,0 +1,460 @@
+{
+ "slug": "coroa-barber-chopp",
+ "nome": "Coroa Barber & Chopp",
+ "categoria": "barbearia",
+ "endereco": "R. Francisco Jacinto de Melo, 1620 - Sl 01 - Areias, São José - SC, 88113-300",
+ "bairro": "Sl 01",
+ "cidade": "São José",
+ "telefone": "048991645473",
+ "whatsapp": "5548991645473",
+ "nota": 4.9,
+ "num_avaliacoes": 60,
+ "maps_url": "https://www.google.com/maps/place/Coroa+Barber+%26+Chopp/data=!4m7!3m6!1s0x952749b9573b6c91:0x7c88b6acef343c92!8m2!3d-27.5588124!4d-48.6308791!16s%2Fg%2F11z4r_8k87!19sChIJkWw7V7lJJ5URkjw076y2iHw?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–21:00",
+  "terça-feira: 09:00–21:00",
+  "quarta-feira: 09:00–21:00",
+  "quinta-feira: 09:00–21:00",
+  "sexta-feira: 09:00–21:00",
+  "sábado: 09:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RPmyFOPbWI_Se2j9TnNxtqvJBrUCkHvP89HxXrSr6hdC8LicCXlKJFwQUxTgehwXByJQ_OI7TaMeb6pYShoAX8n4JoHJX9bahdgkFKlE6WMUM43ZQZnXNo-QyXkZpCfo43yR3UGepwPrw=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9STe0cFgKEeN0fugJHjpU17nIj0KV_VAz2CYV8pEkoz0gAKepyazW7rvpWCtp3FsQs60PGHO0YRBe2szA2OpIyVMgdzONtEHy-ZtEy_WZtgyHNTB6OFfhBuzY1ZVb_dytP4qTKAehhmZ3Q=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SLWiVYAW80cxry0h4sm6BDzCi9jyIyfUUjrNNbECoJsze_lgf2jJ7d71tw0WZiG9gyplPO4Pk8D9S7dk6JvTHko_nt4aUA5v8VrsoXAWSl81Wtth4DefQ7MQ2exKB7SX8hsBtJDJ6Ipjo=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Eliano Jorge Daniel",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Melhor lugar, fez minha barba certinha com qualidade discutimos produtos me orientou  no que usar sem contar o carinho e o ambiente maravilhoso",
+   "resposta_dono": "OBRIGADO ELIANO! Ficamos felizes com sua avaliação!! aguardamos vc para o próximo atendimento.."
+  },
+  {
+   "autor": "Anny e George L.B",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Ambiente maravilhoso, atendimento excelente, e o serviço tipo, barbeiro George 👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael De Angelis",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Atendimento excelente, ambiente bem limpo e organizado, equipamento novinho e café de primeira. Ganharam um freguês com certeza. Cortei e fiz a barba com o Lucas, cara super gente fina",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wyll Dias",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Serviço excelente, ambiente espetacular, uma experiência fora do comum para quem quer deseja um corte de cabelo ou um barbear rente e preciso.\nAmbiente familiar e aconchegante.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andrey Góes",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Atendimento diferenciado!\nSuper recomendo! 🙌🏻",
+   "resposta_dono": "OBRIGADO ANDREY GOMES! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Augusto Wolf Colossi Schambeck",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Excelente! Serviço impecável! ótimos profissionais, atendimento, chopp, local, tudo de alto nível, recomendo muito!",
+   "resposta_dono": "Dr. Augusto Wolf.\n\nAgradecemos pela sua avaliação e pela confiança em nosso trabalho!\n\nSua opinião é muito importante para nós e nos motiva a buscar continuamente a excelência em nossos serviços e atendimento.\n\nSerá sempre um prazer recebê-lo novamente em nossa barbearia! Muito obrigado pela preferência."
+  },
+  {
+   "autor": "Carlos Antonio",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelente atendimento! Excelente profissional! Sabe ouvir o cliente. Ambiente limpo e aconchegante. Deu boas dicas. Eu o recomendo!",
+   "resposta_dono": "OBRIGADO CARLOS ANTONIO! Ficamos felizes com seu feedback e pela sua indicação!! aguardamos vc para o próximo atendeinhento."
+  },
+  {
+   "autor": "Davy C.P.",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Atendimento excelente, fui atendido pelo George o corte ficou top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mario Facilturismo",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Melhor profissional da região sem dúvida alguma.\nIndico de olhos fechados.\nAtendimento da barbearia é TOP!",
+   "resposta_dono": "OBRIGADO MARIO! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Rodrigo Goulart",
+   "nota": 5,
+   "data": "Editado 5 meses atrás",
+   "texto": "Excelente Serviço. Barbearia top. Galera manda muito bem. Super recomendo, baita localização 👏🏻👏🏻👏🏻",
+   "resposta_dono": "Obrigado Rodrigo!! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Jose Martins",
+   "nota": 5,
+   "data": "Editado 5 meses atrás",
+   "texto": "Otimo lugar ambiente muito aconchegante sem falar no profissional exemplar.",
+   "resposta_dono": "OBRIGADO JOSE MARTINS! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Koringavip Paquistao",
+   "nota": 5,
+   "data": "4 semanas atrás",
+   "texto": "Lugar confortável sempre saio satisfeito sempre nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Oldemar Gorgel",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Experiência excelente.\nBem localizado, ambiente agradável e profissionalismo nota 10.",
+   "resposta_dono": "OLDEMAR GORGEL! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "cleiton Camargo lisboa",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Muito top o atendimento, parabéns pelo novo espaço da barbearia.",
+   "resposta_dono": "OBRIGADO CLEIITON CAMARGO! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Maicon Mach",
+   "nota": 1,
+   "data": "4 meses atrás",
+   "texto": "Pessimo atendimento, marquei  a primeira vez com o Coroa, chegando lá nem me cumprimentou e pediu para a recepcionista me dissesse que faleceu o tio e que não podia me atender, mas para minha surpresa atendeu outro logo seguida, me passando para outro barbeiro o Douglas.\nGostei do corte com o Douglas , porém pra minha surpresa quando marquei de novo o mesmo não estava e o Coroa deu mais uma desculpa.\n\nNÃO RECOMENDO!!péssimo atendimento, sem simpatia e de diferencial apenas a falta de profissionalismo!\n\nSua experiência não será boa!",
+   "resposta_dono": "Olá, Maicon.\nLamentamos pela experiência que você teve conosco e entendemos sua insatisfação.\nInfelizmente, houve uma falha interna na gestão dos atendimentos e da agenda, o que acabou impactando seu atendimento. \nSabemos que isso não corresponde ao padrão de serviço que buscamos oferecer.\nAgradecemos seu feedback, pois ele nos ajuda a corrigir processos e evoluir como equipe.\nAtenciosamente, Equipe Coroa Barber & Chopp 👑💈"
+  },
+  {
+   "autor": "IVONIR MACHADO",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Muito profissional, barbeiro educado , ambiente confortável e bem limpo , recepcionista muito receptiva",
+   "resposta_dono": "OBRIGADO IVONIR MACHADO! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Claudio Ventura",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Foi muito perfeito gostei muito parabéns consertesa vou retornar ai com você",
+   "resposta_dono": "OBRIGADO CLAUDIO VENTURA! Ficamos felizes com seu feedback!! aguardamos vc para sua próxima experiencia."
+  },
+  {
+   "autor": "Henrique_d gomes",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ótimo atendimento e profissional muito bem qualificado!! Tooop",
+   "resposta_dono": "OBRIGADO HENRIQUE! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Vinicius Vieira Torres | Koerich",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "A melhor barbearia que tem na região, onde você tem uma resenha com um chopp gelado.\nExcelente atendimento, preço justo, entrega de qualidade.",
+   "resposta_dono": "OBRIGADO VINICIOS VIEIRA! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "marcos aurelio da silva",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Espaço fantástico,profissional incrível,ambiente sofisticado,chopp gelado\nSuper recomendado",
+   "resposta_dono": "OBRIGADO MARCOS AURELIO! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Aline Costa",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Ótimo profissional meu marido ficou um gato com o corte de cabelo...",
+   "resposta_dono": "Obrigado pelo seu feedback Aline, e que bom que conseguimos deixar seu marido mais gato pra você! :)"
+  },
+  {
+   "autor": "Felippe Zacchi",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ótimo atendimento. Equipamentos modernos. Gostei muito do resultado. Recomendo.",
+   "resposta_dono": "OBRIGADO FELIPPE! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Alexandre Vieira",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Profissional de primeira. O corte de cabelo com ele fica perfeito. Já cortava com ele em outra barbearia e agora neste local. A barbearia está muito linda. Tudo novo e muito organizado. Além de poder degustar um chopp se quiser. 😁",
+   "resposta_dono": "OBRIGADO ALEXANDRE! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "priscila margarida coelho",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente atendimento!\nBarbeiros altamente qualificados!\nAtendimento com criança nota 1000!",
+   "resposta_dono": "OBRIGADO PRISCILA! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Elton Pereira constante",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Barbearia de alto padrão, com profissionais excelentes e um lugar ótimo até para quem aguarda ser atendido!",
+   "resposta_dono": "OBRIGADO ELTON! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Loja Personal Design",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "ótima barbearia, atendimento incrivel, bem localizada, parabens",
+   "resposta_dono": "OBRIGADO PERSONAL DESING! Ficamos felizes com sua avaliação!! aguardamos vc para o próximo atendimento."
+  },
+  {
+   "autor": "Marina Pereira",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Minha experiência com o coroa é sempre maravilhosa, o corte e o atendimento sempre perfeito. Tem a mão leve conversa agradável e o ambiente nem se fala lindo.",
+   "resposta_dono": "OBRIGADO MARINA PEREIRA! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Maurilio Rosa",
+   "nota": 5,
+   "data": "Editado 5 meses atrás",
+   "texto": "Atendimento nota mil...\nExperiência,  higiene,  pontualidade, educação ...",
+   "resposta_dono": "OBRIGADO MAURILIO ROSA! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Luiz Fernando de Melo",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Sempre um ótimo atendimento e um ótimo serviço prestado.",
+   "resposta_dono": "OBRIGADO  LUIZ FERNANDO! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "michael velasco",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ótimo atendimento, profissional excelente!!",
+   "resposta_dono": "OBRIGADO MICHAEL VELASCO! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Rodrigo Batista Rodrigo",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Ambiente muito bom, atendimento excelente.",
+   "resposta_dono": "OBRIGADO RODRIGO! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Diego Rocha Gomes",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente atendimento e ambiente, com certeza é uma das melhores barbearias de areias!",
+   "resposta_dono": "OBRIGADO DIEGO! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "alex trindade",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Baita experiência fazer a barba lá, mais que uma simples barbearia",
+   "resposta_dono": "OBRIGADO ALEX! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Christiany guesser",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Experiência e resultado incrível. Profissional fora da curva.",
+   "resposta_dono": "OBRIGADO CHRISTIANY GUESSER! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "leonardo",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Top, atendimento rápido e pontual",
+   "resposta_dono": "OBRIGADO LEONARDO! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Thiago Quintino",
+   "nota": 5,
+   "data": "Editado 5 meses atrás",
+   "texto": "Atendimento e trabalho top",
+   "resposta_dono": "OBRIGADO THIAGO! Ficamos felizes com seu feedback!! aguardamos vc para o próximo atendimento."
+  },
+  {
+   "autor": "Bruno Roschildt",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Ótimo profissional! Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andre Vitor da Silva",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Local e atendimento impecável",
+   "resposta_dono": "OBRIGADO ANDRE VITOR! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Kaio Alves",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "O melhor barbeiro 👏👏",
+   "resposta_dono": "OBRIGADO KAIO! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Angel Santos",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente como sempre!!",
+   "resposta_dono": "OBRIGADO ANGEL! Ficamos felizes com seu feedback!!"
+  },
+  {
+   "autor": "Sandro Marino Cunha",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Show de bola",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Duarte",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria eduarda GORGES goulart",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Antoniny",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alcemir Da Silva",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Cesar",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Souza",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cláudia Sandri",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Cláudia!!"
+  },
+  {
+   "autor": "Daniel Luiz Filho",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "OBRIGADO DANIEL LUIZ ! agradecemos sua avaliação aguardamos vc para o próximo atendimento."
+  },
+  {
+   "autor": "VICTOR FERREIRA",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "OBRIGADO VICTOR FERREIRA! agradecemos sua avaliação aguardamos vc para o próximo atendimento."
+  },
+  {
+   "autor": "Douglas Gabriel da rosa",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Henrique Batman",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Silva",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Cerqueira",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Erick",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Henry Halberth",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dnz Clean",
+   "nota": 1,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Olá, se puder nos explicar melhor a sua insatisfação ficamos agradecidos e sempre buscando melhorar!!"
+  },
+  {
+   "autor": "Marileide T. P. de Santana",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "thiago correa",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Setor de Contratos GETIC",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

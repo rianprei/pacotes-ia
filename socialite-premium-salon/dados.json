@@ -1,0 +1,736 @@
+{
+ "slug": "socialite-premium-salon",
+ "nome": "SOCIALITE Premium Salon",
+ "categoria": "salao",
+ "endereco": "Vancouver Residencial - R. Antônio Scherer, 737 - Lj 5 - Kobrasol, São José - SC, 88102-090",
+ "bairro": "R. Antônio Scherer",
+ "cidade": "São José",
+ "telefone": "048996805669",
+ "whatsapp": "5548996805669",
+ "nota": 5.0,
+ "num_avaliacoes": 0,
+ "maps_url": "https://www.google.com/maps/place/SOCIALITE+Premium+Salon/data=!4m7!3m6!1s0x9527362f56f0fb9b:0xbfefb7118afedf1d!8m2!3d-27.5958951!4d-48.6148399!16s%2Fg%2F11c48f3yc4!19sChIJm_vwVi82J5URHd_-ihG3778?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [
+  "Outros horários"
+ ],
+ "horarios": [
+  "segunda-feira: sem informação no Google",
+  "terça-feira: sem informação no Google",
+  "quarta-feira: sem informação no Google",
+  "quinta-feira: sem informação no Google",
+  "sexta-feira: sem informação no Google",
+  "sábado: sem informação no Google",
+  "domingo: sem informação no Google"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9REKZ7QkjGUmDgTk_y8hAd6hBFF2yGA0RTM7qIwHPScuaKcqZT-NHbNnXRTD2yvtkDCu-vCO6WFU3pxgfxRuhOjveaz6kviJFFcS4nT4Sgx5n5DKp4fHOBxMK1vh9EsLc2W-VDqsfE0iTTO=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2y_WB10GTFa6pJ8gQI2ANc9LQXL8aIPCnrWVtjWFElYFnMMy4sIipccEc11YY9X5PdblcmBcgvusRij6tPu0FWeg05vVzjEnEHunaCSQENP8-hW8FGXnsTM7XhPIIC_CDH2p1v-rkfQE=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S9InCvZnOJDBxALSvywNtE6lGVJqS0vrbQOI3Ff3FdVw8Lp_ChFcQJgZZk18QpPdsG1fyJnKbtMhkFJcgU-37HAZYLkLhecGWoSxfJwTN_fqs3fdWJhyL5Nc28r0sJ4iICWlooEirUGFmZ=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QXVkDRFvWuWY5nh3xs5fpeq_XUic6nh1CVr6jcOhsCqp5Lkie5OPd6ZiO6smABG-vatx15Gcy07e3i1b3CgPnuc_FaBZ5WOrMTywuIULTmdVa9UbjCQurRLTskpeSj1SxcLy_LssptwNY=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qcz3iyvY6cljPU7cK4b5SuT4_eQK2VVdbKayUN1i3ROIse4g3Sdh2t5Ix099GjXAeSAW69DDFt4FCgkWzlH2g_n3R7-Q5wpQmRoAAVXTfvgmtOTHuojhC-IYgot62JKSgy_ZEEIHjCBHF2=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RXpRBlHUgN4i6o51uGF-HHifo7PkGg239dk4c4vtQh-II--HOmZJgfb1VnfWVaKY69lpIQ0AKvIdlM1_vUueeFBJAp_T9kp4jYs1Fb33gSyPg61V6qkEY3gj3RZfTNS00Dw5-mohYAX3e4=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tf1B6FqRtjH1TXJbwL6L-ZMEXmLRR_wD_5VoDVG-AvhpNoalXkEijAC2LKTM2qCERHWJvZUJT5emcVXZI6C9E63t8vJLOnC1Um1qMw3wRyYEJRlgM2LsgYI9IXlgWzWgdn988qbaiyY07b=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SSiEQuGgFAQ0zSqTiuJaJjjoJuLTec8bOtZUk2xV4YUWUKKVmpLWW8p2dEZvJ5iKiizi5lTUH9UxYbR0XbJYk3yvNpD1NMjidGPxJF8wzqI8-LCAj1vjiutxNMQ2veok4CXG-EDhqC0yCF=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SokU5SnCGBth7hYv5QVrXeSn5BPossJ9_2HRE-txw7U3TQX_3c-LWsZZbZ87DhwBByAiareoPFNbPqJ3ukdyIDDxPv4wmXL_G9Gk1SGQbyscjxpl5mXYaAArCTPBrnbBT-isKRNQEzTBjR=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QppZrvIWJigwyo0RUf3RCkFYSu9vuL98qyr-sygpYPzEPPK1w95-s5ES4vY6JJMRkdgy3CNj4BTxVA8uIHba4EH0MPjSykpp-KBQZ2H7m4t2FqVgxBMB9mZVvBU27LDjhe04_e9LEpAaL8=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qfaa8o3Mht49Wvj25bH8yJeVPDtBQSvLMXsOL3o0HfySFCqSAFlWGMLvgYfyF5nEP4CMWh81lotLtOx02Iu-4hsUrpHimbPOTQDFdtbk7uyr85HHSQIdDubis_7sp9NZwC3Gx2W7I2kJHL=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q8cfBzDnlY2x86Pc68U87TMZyjkImoWU7eWCm-FefBDeUy_qpcnIuWXaTC9T-jk2dv-T-m_LqF0IbRbMEzu92PqKhzdaK6KF8G4odbOlcq-KfxG3jX7SNobNjKRNJ6TZUVS0wDTgDvFacT=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Isabel Cristina",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Atendimento maravilhoso, Raíssa você é especial teu carinho tua atenção teu profissionalismo são muito importantes, desejo tudo de bom pra você e para o salão, meu cabelo ficou lindo eu adorei , você entendeu exatamente o que eu queria.\nJá me sinto tua cliente ☺️\nMuito obrigada!\nVocê fez meu dia ficar melhor!🙏❤️❤️",
+   "resposta_dono": "Ah Isabel, que alegria partilhar sua e experiência. Feliz estamos nós em te ter como cliente ✨🫶🏻 …"
+  },
+  {
+   "autor": "LeiDe Murphy",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Vim de recomendação e recomendo. Fiz alisamento a lazer e tonalizamos. Confio na profissional. Local limpo e arrumado. Não achei o preço caro. Os produtos usados são de qualidade.",
+   "resposta_dono": "Como não amar esse seu retorno?! 🥰 é muito satisfatório ver a evolução na qualidade e nos resultados que podemos entregar para nossas novas cliente. Obrigada pela a confiança 🫶🏻 …"
+  },
+  {
+   "autor": "Ellen Rodrigues",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelente, atendimento impecável, profissionais maravilhosas. Sem contar que possui o alisamento a laser, a técnica para alisamento mais incrível e com resultado inacreditável. Parabéns Raissa pelo belíssimo espaço e incomparáveis serviços.",
+   "resposta_dono": "Querida Ellen, suas palavras só reforça ainda mais o nosso compromisso em querer aprimorar nossas técnicas e entregar os melhores resultados. Obrigada sempre ✨🥰 …"
+  },
+  {
+   "autor": "Greizy Ferreira",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Amooo!!! A recepção, atendimento... excelente profissional.",
+   "resposta_dono": "Obrigada maravilhosa✨🥰\nSeu feedback é muito importante para a nossa equipe🤗 …"
+  },
+  {
+   "autor": "Yasmin Gesser",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "ótimo atendimento, corte de cabelo muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "simone araujo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Frequento este salão há alguns anos e sempre tenho uma experiência maravilhosa! A Raissa é uma profissional  excelente, extremamente atenciosa e competente. Só confio nela para pintar, cortar meu cabelo — sempre entende exatamente o que eu quero e o resultado fica impecável. O ambiente também é super acolhedor e bem cuidado. Recomendo de olhos fechados!",
+   "resposta_dono": "🌟 Muito obrigada pela sua avaliação!\nFicamos imensamente felizes em saber que sua experiência no SOCIALITE Premium Salon foi positiva. Nosso objetivo é oferecer sempre um atendimento impecável, com técnicas de ponta, ambiente aconchegante e resultados à altura das nossas clientes mais exigentes. 💎✨\n\nSua opinião é muito importante para continuarmos evoluindo e proporcionando momentos únicos. Esperamos te ver novamente em breve para mais uma transformação!\n\nCom carinho,\nEquipe SOCIALITE Premium Salon 💖\n#BeSocialite #ExperiênciaPremium"
+  },
+  {
+   "autor": "Dayane de Paula",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Raissa é maravilhosa, sempre que saio do salão, me sinto uma princesa com meus cabelos renovados. Todo carinho e cuidado com as clientes são únicos e especiais. A manicure Dila, que agora faz parte da equipe, também é caprichosa demais e uma baita profissional.\n❤️",
+   "resposta_dono": "Obrigada maravilhosa, suas palavras nos dá ainda mais incentivo para sempre buscar o que há de melhor para você Cliente maravilhosa🤗✨ …"
+  },
+  {
+   "autor": "jaqueline santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Já fazem uns dez anos que a Raissa cuida do meu cabelo. Tinha feito um procedimento em outro salão que havia danificado o meu cabelo e somente a Raissa que conseguiu dar um jeito nele. Depois disso, somente ela que cuida dos meus cabelos. Confio de olhos fechados no trabalho dela.",
+   "resposta_dono": "Sua opinião vale ouro e nos motiva a seguir entregando sempre o melhor! 💛\nConte com a gente, sempre!\n …"
+  },
+  {
+   "autor": "Kelen Borella",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Acabei de sair do salão e não poderia estar mais satisfeita com o atendimento e o resultado! Desde o momento em que entrei, fui recebida com muita simpatia e profissionalismo pela Raissa. Durante o processo, ela foi super cuidadosa, sempre explicando cada etapa, o que me deixou muito confiante e à vontade. O corte ficou maravilhoso, exatamente como eu imaginava — leve, moderno e muito bem executado.",
+   "resposta_dono": "Grata pela a confiança! Sempre será bem vinda."
+  },
+  {
+   "autor": "rosimery santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "A Raissa é uma profissional maravilhosa! Super competente e atenciosa , entrega um trabalho de alta qualidade. Super  Recomendo o alisamento a laser  é maravilhoso!",
+   "resposta_dono": "Estamos aqui sempre para te receber com o que temos de melhor! Nossa cliente diva✨✨✨"
+  },
+  {
+   "autor": "Kátia Hayashi",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Salão maravilhoso com excelentes produtos. A Raíssa é uma excelente profissional, super simpática e dedicada, que se importa com o bem-estar do cliente e qualidade dos produtos para o melhor resultado possível. Adorei as mechas e coloração feitas em meu cabelo, ficou impecável! Ganhou mais uma cliente 🥰",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "Jessica Fretta Machado",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "A Raissa é uma profissional maravilhosa! Super competente, cuidadosa e caprichosa, entrega um trabalho de alta qualidade. Recomendo de olhos fechados!",
+   "resposta_dono": "🌟 Muito obrigada pela sua avaliação!\nFicamos imensamente felizes em saber que sua experiência no SOCIALITE Premium Salon foi positiva. Nosso objetivo é oferecer sempre um atendimento impecável, com técnicas de ponta, ambiente aconchegante e resultados à altura das nossas clientes mais exigentes. 💎✨\n\nSua opinião é muito importante para continuarmos evoluindo e proporcionando momentos únicos. Esperamos te ver novamente em breve para mais uma transformação!\n\nCom carinho,\nEquipe SOCIALITE Premium Salon 💖\n#BeSocialite #ExperiênciaPremium"
+  },
+  {
+   "autor": "Adriana Pelosi",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "A Raissa é uma querida e muito caprichosa. Marquei para cortar meu cabelo e além do corte ter ficado lindo, ela também fez uma hidratação maravilhosa nele. Gostei tanto que marquei as luzes para o proximo final de semana. Recomendo.",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "Larissa Steimbach",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor salão do Kobrasol! Já faço minha progressiva há 5 anos com A Raissa e não troco!\nEspecialista em alisamento ⭐️⭐️⭐️⭐️⭐️",
+   "resposta_dono": "Que alegria ler seu feedback! Clientes como você nos motivam a sermos melhores todos os dias. Volte quando quiser, o Socialite Premium é sua segunda casa. 🌸 …"
+  },
+  {
+   "autor": "Izabelita Rubik",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Não tem uma vez que eu não saia realizada e feliz com o resultado do meu cabelo! Ótimo atendimento! Ambiente super agradável",
+   "resposta_dono": "Obrigada pelo carinho! Cada visita sua é um presente pra nós. Nos vemos em breve para mais um momento de autocuidado e glamour! 💖💇‍♀️ …"
+  },
+  {
+   "autor": "Vinicius Viana",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente profissional. Depois de algumas decepções atrás de um resultado bom com o platinado do cabelo, fui recomendado a ir na Donna Vivace e estou muito satisfeito. Além do preço super justo ao contrário de alguns outros lugares que elevaram demais o valor... Enfim, nota 10! Recomendo. 😉",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ILZA BRAGA",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Faço cabelo com a Raissa há anos! Recomendo muito! Atendimento excelente e produtos de qualidade!",
+   "resposta_dono": "Ilza, querida cliente. Sempre é importante receber esse retorno. Somos gratos pela sua presença no nosso salão 🤗✨ …"
+  },
+  {
+   "autor": "Maria Lucia Walter",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "O salão está de parabéns! Um ótimo atendimento, ambiente impecável e profissionais qualificados!! Super indico!",
+   "resposta_dono": "Você fez o nosso dia mais feliz com sua avaliação! 💖 Muito obrigada por confiar em nosso trabalho. Estamos sempre aqui para te mimar como você merece! 💅✨ …"
+  },
+  {
+   "autor": "karoline aguiar",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento e super profissional. Explicou as etapas do meu corte do início ao fim, ficou como eu queria!!!! dps de muitas falhas finalmente encontrei uma profissional boa. Voltarei sempre.",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "Mariana Pereira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excelente!\nA Raissa é simplesmente espetacular!\nO ambiente é limpo, organizado e super aconchegante.\nSuper recomendo!",
+   "resposta_dono": "Obrigada pela a consideração. Somos privilegiados em ter você como cliente a tantos anos👑✨🤗 …"
+  },
+  {
+   "autor": "Renata Rodrigues Ferreira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Super recomendo, excelente profissional, cuida dos meus cabelos já uns 4 anos, impecável, bem detalhista.\nA manicure excelente, super cuidadosa, capricha nas unhas.",
+   "resposta_dono": "🌟 Muito obrigada pela sua avaliação!\nFicamos imensamente felizes em saber que sua experiência no SOCIALITE Premium Salon foi positiva. Nosso objetivo é oferecer sempre um atendimento impecável, com técnicas de ponta, ambiente aconchegante e resultados à altura das nossas clientes mais exigentes. 💎✨\n\nSua opinião é muito importante para continuarmos evoluindo e proporcionando momentos únicos. Esperamos te ver novamente em breve para mais uma transformação!\n\nCom carinho,\nEquipe SOCIALITE Premium Salon 💖\n#BeSocialite #ExperiênciaPremium"
+  },
+  {
+   "autor": "DEILE RIBEIRO DE Brito",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Simplesmente maravilhosa!!!  É assim que me sinto todas as  vezes que vou  no Socialite, minha autoestima se eleva em 500%...",
+   "resposta_dono": "🌟 Muito obrigada pela sua avaliação!\nFicamos imensamente felizes em saber que sua experiência no SOCIALITE Premium Salon foi positiva. Nosso objetivo é oferecer sempre um atendimento impecável, com técnicas de ponta, ambiente aconchegante e resultados à altura das nossas clientes mais exigentes. 💎✨\n\nSua opinião é muito importante para continuarmos evoluindo e proporcionando momentos únicos. Esperamos te ver novamente em breve para mais uma transformação!\n\nCom carinho,\nEquipe SOCIALITE Premium Salon 💖\n#BeSocialite #ExperiênciaPremium"
+  },
+  {
+   "autor": "JULIANA PIRES",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Ambiente aconchegante, atendimento personalizado, a profissional e proprietária Raissa Cardoso atende com excelência, e um domínio inigualável! Eu não troco por nada! Recomendo milhões de vezes!",
+   "resposta_dono": "🌟 Muito obrigada pela sua avaliação!\nFicamos imensamente felizes em saber que sua experiência no SOCIALITE Premium Salon foi positiva. Nosso objetivo é oferecer sempre um atendimento impecável, com técnicas de ponta, ambiente aconchegante e resultados à altura das nossas clientes mais exigentes. 💎✨\n\nSua opinião é muito importante para continuarmos evoluindo e proporcionando momentos únicos. Esperamos te ver novamente em breve para mais uma transformação!\n\nCom carinho,\nEquipe SOCIALITE Premium Salon 💖\n#BeSocialite #ExperiênciaPremium"
+  },
+  {
+   "autor": "Larissa Nass",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Adorei! Raissa é uma cabelereira excelente. Me atendeu muito bem, meu cabelo ficou lindo.",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "Lis M",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Sou cliente há anos e confio demais no trabalho da proprietária, que é a profissional que atende de forma personalizada e exclusiva. Ambiente super confortável e elegante.",
+   "resposta_dono": "Agradecemos sinceramente pela confiança depositada em nosso trabalho.\nSua avaliação é muito importante para nós e reforça nosso compromisso em oferecer sempre um atendimento de excelência.\nConte conosco sempre que precisar. Será um prazer recebê-lo(a) novamente!"
+  },
+  {
+   "autor": "Line Saidel",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento excelente! Raíssa foi super caprichosa em todo o procedimento... adorei! ❤️ Com certeza voltarei outras vezes! 😍",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Gabriela Amorim",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Amei o corte de cabelo com a Raissa, sou muito exigente e fiquei bem satisfeita. Recomendo, ela é muito atenciosa!",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Bruna Santosa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Uma profissional de uma sinceridade exemplar , que trabalha com todo amor !\nAdoro o salão Donna Vivace❤️\nNão troco por nada !",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Sandra Teixeira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Maravilhosa! Trabalho profissional ímpar. Cabelo macio, brilho, perfeito. Cabeleireira Raíssa competente. Ambiente espetacular. Adoro. Super indico.",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "Su Batista Borges",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Amei minhas mechas ,corte maravilhoso ,hidratação divina ,colocação de cílios impecável, uma  verdadeira promocional super recomendo 👏🏻🥰👄",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carla Signorini",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento maravilhoso, meu corte ficou perfeito! Minhas filhas também cortaram e amaram! Super recomendo",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Ligia Marinho",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento maravilhoso! E meu cabelo ficou exatamente como eu queria.. recomendo!",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "Julia de Mello Guimarães",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Sou cliente a mais de 10 anos e amo. O espaço novo está maravilhoso 🥰",
+   "resposta_dono": "Seu elogio é combustível pro nosso coração! Amamos cuidar de você e já estamos contando os dias pra te ver de novo. 💫💁‍♀️ …"
+  },
+  {
+   "autor": "Dayane Domanski",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento maravilhoso! É a simpatia em pessoa, muito querida e atenciosa.\nResultado final incrivelmente lindo ❤",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Ana Karla Morgan",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Amei a cor do meu cabelo, amei a praticidade que a progressiva trouxe ao meu dia a dia. Não troco por outro salão ♥️",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "Si.deoliveira@gmail.com Oliveira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Maravilhosa, sem palavras pra essa profissional, eu estou sempre por ali e super indico!!!",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Natani Marchezzoni",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Sempre top!! Uma excelente profissional com produtos de qualidade. Adoro seu trabalho❤",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Vera Lucia Aparício",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Progressiva maravilhosa! A Raissa é uma excelente profissional. Recomendo muito.",
+   "resposta_dono": "Agradecemos sinceramente pela confiança depositada em nosso trabalho.\nSua avaliação é muito importante para nós e reforça nosso compromisso em oferecer sempre um atendimento de excelência.\nConte conosco sempre que precisar. Será um prazer recebê-lo(a) novamente!"
+  },
+  {
+   "autor": "Renata Domingues",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "A Raissa é muito atenciosa, faz uma otima aplicação e escova maravilhosa! Recomendo",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "andressa gessinger",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Trabalho impecável e sem danificar os cabelos!!! Ameeei minhas mechas!!!",
+   "resposta_dono": "🌟 Muito obrigada pela sua avaliação!\nFicamos imensamente felizes em saber que sua experiência no SOCIALITE Premium Salon foi positiva. Nosso objetivo é oferecer sempre um atendimento impecável, com técnicas de ponta, ambiente aconchegante e resultados à altura das nossas clientes mais exigentes. 💎✨\n\nSua opinião é muito importante para continuarmos evoluindo e proporcionando momentos únicos. Esperamos te ver novamente em breve para mais uma transformação!\n\nCom carinho,\nEquipe SOCIALITE Premium Salon 💖\n#BeSocialite #ExperiênciaPremium"
+  },
+  {
+   "autor": "Neidi Morellato",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Faço meu cabelo com o Daniel excelente profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Quélen Braga",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Raissa é uma profissional excelente e impecável! Utiliza produtos de qualidade.\nRecomendo muito!",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "Caio Santos de Lima",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente proficional, presta um trabalho de  muita qualidade. Resultado de quem realmente conhece e sabe o que está fazendo...",
+   "resposta_dono": "Obrigada pelo carinho!"
+  },
+  {
+   "autor": "Weberton monteiro",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Fui muito bem atendido!!e fiquei super feliz pelo serviço prestado.. recomendo 😉",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Heloisa Rodrigues Ferreira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excelente e profissionais excepcionais!",
+   "resposta_dono": "Agradecemos sinceramente pela confiança depositada em nosso trabalho.\nSua avaliação é muito importante para nós e reforça nosso compromisso em oferecer sempre um atendimento de excelência.\nConte conosco sempre que precisar. Será um prazer recebê-lo(a) novamente!"
+  },
+  {
+   "autor": "Marina Arruda",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Super recomendo o salão. Cabelo e unha,  trabalhos ótimos.",
+   "resposta_dono": "Agradecemos muito pelas 5 estrelas! Sua confiança é nosso maior reconhecimento. Até breve no Socialite Premium!"
+  },
+  {
+   "autor": "Diague Périco",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento!! Excelente profissional. Super recomendo",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "Debora Hoffmann",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Sempre maravilhosaaaa!!!!",
+   "resposta_dono": "Ah, que linda🤗 Grata pela a sua avaliação ❣️ …"
+  },
+  {
+   "autor": "Aline dos Santos Schürhaus",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Semi definitiva muito bem feita. Atendimento nota 10!",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Paula sb",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento ótimo e adorei o corte, dentro do que queria.",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "André André",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Profissional excelente. O melhor salão de Campinas. PARABÉNS!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Manuela Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente profissional e atendimento de qualidade. Super recomendo.",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Karina Morgan",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente atendimento, produtos utilizados de qualidade e ótima flexibilidade de\nHorários!",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Mari Fernandes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento excelente! Trabalho impecável! Virei cliente!",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "Kenzi Glover",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Aconchegante, bom corte, muito boa experiência!",
+   "resposta_dono": "🌟 Muito obrigada pela sua avaliação!\nFicamos imensamente felizes em saber que sua experiência no SOCIALITE Premium Salon foi positiva. Nosso objetivo é oferecer sempre um atendimento impecável, com técnicas de ponta, ambiente aconchegante e resultados à altura das nossas clientes mais exigentes. 💎✨\n\nSua opinião é muito importante para continuarmos evoluindo e proporcionando momentos únicos. Esperamos te ver novamente em breve para mais uma transformação!\n\nCom carinho,\nEquipe SOCIALITE Premium Salon 💖\n#BeSocialite #ExperiênciaPremium"
+  },
+  {
+   "autor": "Diandra Larratea",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "A melhor!! Não troco por nada!!",
+   "resposta_dono": "🌟 Muito obrigada pela sua avaliação!\nFicamos imensamente felizes em saber que sua experiência no SOCIALITE Premium Salon foi positiva. Nosso objetivo é oferecer sempre um atendimento impecável, com técnicas de ponta, ambiente aconchegante e resultados à altura das nossas clientes mais exigentes. 💎✨\n\nSua opinião é muito importante para continuarmos evoluindo e proporcionando momentos únicos. Esperamos te ver novamente em breve para mais uma transformação!\n\nCom carinho,\nEquipe SOCIALITE Premium Salon 💖\n#BeSocialite #ExperiênciaPremium"
+  },
+  {
+   "autor": "Amanda Weingartner",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Sempre ótima, melhor alisamento do mundo 😍",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "Aidê Deconte",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente profissional e usa ótimos produtos.",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Luísa Kretzer Hinckel",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "O melhor salão de São José é o da Raíssa! 💕",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "carolina silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito agradável,adorei o atendimento!!",
+   "resposta_dono": "Ficamos imensamente gratas pela sua confiança!\nÉ uma alegria enorme saber que conseguimos atender suas expectativas. Aqui, cada cliente é tratada com o cuidado de quem ama o que faz.\nConte com a gente sempre que quiser se sentir ainda mais linda!"
+  },
+  {
+   "autor": "Joice Maria",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Super atenciosa, prestativa e esclarecedora!!!  Super recomendo!!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Giana Picoli",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Gostei. Atendimento ótimo!",
+   "resposta_dono": "Agradecemos de coração a sua confiança e carinho!\nSua avaliação é muito especial para nós e nos motiva a continuar cuidando de cada detalhe com todo amor que você merece.\nSerá sempre um prazer ter você conosco! 💛"
+  },
+  {
+   "autor": "STELA MARIS",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "AMEI.",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "ivone leites",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo trabalho",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Neusa Bernades",
+   "nota": 1,
+   "data": "8 anos atrás",
+   "texto": "Exelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sirlei Iung",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito aconchegante .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tarcila de Dorn de Oliveira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente!",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Sandra Maria Lima Teixeira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "MARAVILHOSA AAAAA!",
+   "resposta_dono": "Agradecemos imensamente pela sua confiança em nosso trabalho! 💕\n …"
+  },
+  {
+   "autor": "Fernanda Moraes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Cinco estrelas que enchem nosso coração de gratidão! Conte sempre com nosso cuidado e dedicação. 💇‍♀️💅 …"
+  },
+  {
+   "autor": "PATRICIA SOUZA",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Grace Vasconcelos Strobel",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Karoline Silveira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Joseani Rezende",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada Jose, essas cinco estrelas fazem toda diferença para nós 🥰✨ amamos sua presença aqui …"
+  },
+  {
+   "autor": "Liduina Rodrigues",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "Essas cinco estrelas nos motiva ainda mais. Obrigada 🙏🏻  …"
+  },
+  {
+   "autor": "Arno Seidler",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Sua avaliação é muito importante 👏🏼🤗 …"
+  },
+  {
+   "autor": "Dra. Beatriz Reis",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Que privilégio receber ⭐️⭐️⭐️⭐️⭐️ dessa maravilhosa🥰 …"
+  },
+  {
+   "autor": "Daiane Seemann",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada Daí pelas as ⭐️⭐️⭐️⭐️⭐️ que fazem toda a diferença para nossa equipe! Sempre estamos aqui prontinhas para te proporcionar o que temos de melhor🤗 …"
+  },
+  {
+   "autor": "Fabiane Rodrigues",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Uau, 5 estrelas! ✨ Muito obrigada por essa energia maravilhosa. Esperamos você sempre que quiser brilhar ainda mais! 💆‍♀️💅 …"
+  },
+  {
+   "autor": "Ellen Breis",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Cinco estrelas que enchem nosso coração de gratidão! Conte sempre com nosso cuidado e dedicação. 💇‍♀️💅 …"
+  },
+  {
+   "autor": "Paula Flores",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Cinco estrelas que enchem nosso coração de gratidão! Conte sempre com nosso cuidado e dedicação. 💇‍♀️💅 …"
+  },
+  {
+   "autor": "Dani Hernandez",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Cinco estrelas que enchem nosso coração de gratidão! Conte sempre com nosso cuidado e dedicação. 💇‍♀️💅 …"
+  },
+  {
+   "autor": "Viviane Guimarães",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos muito pelas 5 estrelas! Sua confiança é nosso maior reconhecimento. Até breve no Socialite Premium!"
+  },
+  {
+   "autor": "Marcelo H Oliveira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sabrina Beatriz May",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Deborah Soares",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Vanessa Schwinden Salomão",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Janaina Isa",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Heck Pscheidt",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Seu apoio é muito importante pra nós. Obrigada pelas estrelas! Estamos sempre à disposição para te atender com excelência. 🌟 …"
+  },
+  {
+   "autor": "Alexandre Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ada Valente",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Silvia Regina",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Henrique Petri",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mauricio Mück",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maurício Besen",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "slug": "serafa-barber",
+ "nome": "SERAFA BARBER",
+ "categoria": "barbearia",
+ "endereco": "R. Docilicio Luz, 934 - Potecas, São José - SC, 88119-090",
+ "bairro": "Potecas",
+ "cidade": "São José",
+ "telefone": "048999640432",
+ "whatsapp": "5548999640432",
+ "nota": 5.0,
+ "num_avaliacoes": 39,
+ "maps_url": "https://www.google.com/maps/place/SERAFA+BARBER/data=!4m7!3m6!1s0x952749f24eae43b9:0xd07eb231d3edbc2f!8m2!3d-27.584182!4d-48.638782!16s%2Fg%2F11gy7_5yx0!19sChIJuUOuTvJJJ5URL7zt0zGyftA?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:30–12:00, 14:00–19:00",
+  "quarta-feira: 09:30–12:00, 14:00–19:00",
+  "quinta-feira: 09:30–12:00, 14:00–20:00",
+  "sexta-feira: 09:30–12:00, 14:00–20:00",
+  "sábado: 07:30–12:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tc9bswNPdzEGivz9gpcFM76yEw4k-lKwmWwNbJz5NHuEkg1bCnr31J21Dw5IKYgJY0pC2SNvct6ZNUqCC1oTaLve0tBEylGfKr7Rqq9TcL2eV5ufk2ZkkBoSN7aVq2uohF0dfUcg=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RVTwPkfX-1CuW7K_fMQKeKZ5Y-dFeBIo6yfgs-axOwTmNrA1d5P_SoCuZiiXrmY80Btr8T4i7satswKnKCeYO0-vT4OfTZhZ5twS-tDqy_-9eXBZNoBOLS27NG8pkL0GiWsjM=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QUfPpgZkLOobFJFh7KOW5R37H2PT-Nb8KOZhwGXJz6ekyu65n7e7UPOB3A4S0jjyQZL8TCxzgq-Y06isQ1kEP1r_UOPUIvbwlQDF8htGrqlLok3M9E3KCycGFUG8gjU-7eXU0Q=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9REJ4rX4eBJnjwgQICY9DxhJQH5nbRoogC0zo8W-CR4bg3gvhsg_Zu3160J-pkKlxC9-V5xZeH6jeQwW9r2STFnoyhJJX_hTz1Dca5iyfdRIpzjfW_TnDvKsE9MUYitCwB9SbHv=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QJzijAQUuIuF57MhsUBACiacvQ2E5rT40nv4n56iSt2dS6SFqxWhF6H1is3JvosR3AeE_qRfCmVcjO5H0-7YM6_4kBUprb0uvnhfK3ljo7iYhF6NH9iIPOHFyrtVZaRNdSAno=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SVz6hSesPSheXpFlhVpQzVptNFi_UJc2mgW4SUKOQ-lR0X9b8Akfthxd58WsZS0GrxHd9BypyD_Rw_iuTW7v-IcOb7VUvqLhzeXrPbcOsAupfGUlVLwEEdhQnebBJgKKPCRXjP=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RPBgNEVK8PnlZQxzAXThlFRlVFbGsDrQ0yeQApyC5x0ASU9HH-xE5Z-ey5DFOaMLUEmk2lHyUY9h8EHMCGJxuPk8n4FB2RNqhoxvV5aC5CJ6uOtT20_e87SnasOeG1ox4T2eM=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDectuUC7VaazR78bQopp_s-CNNCiEQXoIhp3NlwDetIrIebApjS967uWLaJ0y33NL5jZjQoJq1UmVbGE9NcvZ6dcV-s6XOV1KW6KXxEYiqgvLiltQrnbuJaK6uvr0cDIjxwUvRw=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TGrGjfJM8hkQ0VvBHk8DgkNVGcWqsRueA8e3603Yw9aSnAj4vkP8uZmaG4F2mVNuAxYl7Epac8oSAzLxbK5yAp4Kf_eKcKoF9n7fUg8kMScCcINgv2mm37y9bRSgP0Utb1NFQQBA=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QxIX76szY7WypZnJKzVRH59qlphdlEXXG--VSD8ht4zxCLiOj03ntB7QRNqX6SIQF-fwa3rVLm8a6ZexZNEjkZtnySQOjGuyoPwTOJH1f0rjBCnTg8z8DqfPi6MPJytfDKk1J2=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q-eYewGdYnLw8Vz4rUVIRLUsmBQN1hIuisBzguzgMoiKsF9NKoAmAzQJ72J8xbcnt6p3a0zoyb-9XQ66_iZNbNmiHzXIDq_sazRC_jD45kiOP-G2EK_giQAWHFj47oxC1CxHFy=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S8PUlTwme-WuBi8-6HV0Hv1l6lS721lrzGBSxGV-xPOnDW0WV0IKUC3d7emErhdcCLA4yTL9KUUbWvNu_0EDQlCf4i0jr5cTXCtaSKJTc8k8O4jphJPkFmhHF-U-pfq6K-MBPf=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Rafael Faustino",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "bom demais, altos profissional, Serafa é referencia na grande floripa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Davi Phelipe Serafim",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ambiente diferenciado com vídeo game, wi-fi, bebidas, ar-condicionado e etc. Sem falar do corte que é de qualidade e o precinho especial! A melhor de SJ.",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Igor",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ambiente agradável, profissional de mão cheia!! Top",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Arthur Lucio",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Melhor de todos, humilde, ótimo barbeiro, ambiente top, com ar-condicionado, comida, bebida, wi-fi, vídeo game.",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Cléo Luz",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Super descontraído e atencioso, além de ótimo profissional!\nSuper recomendo!",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "luciano moreira pereira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento espaço climatizado. Muito bom recomendo!",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Sandra Alves",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo profissional ambiente top 🤩👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "luiz felipe salvador",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo atendimento profissional muito capacitado e ótimo preço!!!",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Luiz Felipe Salvador",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Corte muito top e bom atendimento!!!",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "marlon machado skatista",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Super recomendo ótimo profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcio Moraes",
+   "nota": 5,
+   "data": "Editado 6 anos atrás",
+   "texto": "Preço justo e um bom corte de cabelo",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "denis stefane",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Recomendo, melhor Barbeiro da região!!",
+   "resposta_dono": "Muito obrigado!!! 🙏👊 …"
+  },
+  {
+   "autor": "Cleuzi Maria da Luz",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Melhor barbearia da região!",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Romeu Luis",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Excelente profissional.",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Gustavo de Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "top dms",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Leandro Almeida",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Altas barbearia! 👌🏼👏🏻👏🏻🙌🏼🙏🏼",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Coelho",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "O melhor da região.",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Camila Gonsalves Pereira",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Ótimo",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Douglas Oliveira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento de qualidade",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Rian Marchi kuster",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "Boa",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Debora Trajano",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Topppp",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Kerolin De Oliveira Andrade",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dey Nascimento",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Rafael Serafim",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Andressa Costa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Debora Nascimento",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Fernando olenicz",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Luana Medeiros",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Franciny Batista",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Luana Rosilene da Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Rafael Porto bike em Florianópolis",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sr Schauffert",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "VALDEMIR DUARTE DA SILVA",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "PLAYGAMES# PESFANATICOS",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "lucas mf",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marques718",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo de Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "layzacs",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "obrigado"
+  },
+  {
+   "autor": "Rafael Serafim",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "obrigado"
+  }
+ ]
+}

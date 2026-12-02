@@ -1,0 +1,312 @@
+{
+ "slug": "barba-grossa-barbearia",
+ "nome": "Barba Grossa Barbearia",
+ "categoria": "barbearia",
+ "endereco": "Av: Osvaldo José Do Amaral - Bela Vista, São José - SC, 88110-798",
+ "bairro": "Bela Vista",
+ "cidade": "São José",
+ "telefone": "048984515048",
+ "whatsapp": "5548984515048",
+ "nota": 5.0,
+ "num_avaliacoes": 36,
+ "maps_url": "https://www.google.com/maps/place/Barba+Grossa+Barbearia/data=!4m7!3m6!1s0x9527497ed42d59b9:0x7dd579e8311629d!8m2!3d-27.5756383!4d-48.6241654!16s%2Fg%2F11z21_l4cz!19sChIJuVkt1H5JJ5URnWIRg55X3Qc?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–21:00",
+  "terça-feira: 09:00–21:00",
+  "quarta-feira: 09:00–21:00",
+  "quinta-feira: 09:00–21:00",
+  "sexta-feira: 09:00–21:00",
+  "sábado: 09:00–21:00",
+  "domingo: 09:00–15:00"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QqwhQ9_GtAawbv4csD4DZqsyAWsK_lBqr2bFHk1zj7WQh1u-srQg5hOv-2eZ98OpWxK9QaHq_bcOboCZXNPm5XwR4XDAqI78iI4Id2p8Sx6BdysfIG3NREE_s4HUV2GUA4BF-5UY2qgkQ=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDkITnhiK_EdsXDFFcytBZ-fd7caNydvif7349g6w2wL1g0dENcME4nwIFUj_RkFskply_UC2hff7GoyJ9mr3LVtkmfBTst7L7oV7SlQ_lHXIcPYN7g1GIfElKFGNRLaen8oppd3evF_Z4=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDau7sVx2mcNSKct9-06zcLLNkzv6ZrCkTLceLkEjmXrsQF1YllIRYRkglP0Z41bmIbAtVGzQNM-5pHZ_96lMfSTtivbiMzw3x1Ay2u9tc8StyE6KHAbECd9pYMBl7q88XyZgvSMoDHJKG=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QtTt3ACn2K7ngdkW3jC4142arYWYou0NyT7F0n0FZIC_D6Kg4rYJRbsjCndlzRB4a74DbEUjurHTQ3ovaUiAAWZIkfka6sqdDRwYRtM7flcFD1TqAX1jCDgocMckgX7EbCLwoglCoKpTBy=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qji8v0fixNrUAVpzWCcH7ylgUU53FjG3DAhbPyRpPMTEy1EXsOJOUGs2JhyE39ULVoPq8mOYiTuV7JC6yUWAevJwa44P1QPVTIirtcIvr_SfLDeWkZ408AhbQe53amfRZ3b7rL1TnF3CQY=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TgryNWT3QpChk3owjUJ_trKk76zKza5ot6Jub7LAh0nIbGgclR_02w2wemXXyfIexg0J4Rzq7trLhioza0SDlm1Upy8KO2tfd9CFEDu6MaADTL2OC7fhDtc6UOLYl3-6L9P09z4010SQXj=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RdJ03o_Dh0pQPGqWbt6u8drH-9B2JkrVokrqdb4btRickutOZNNqhqtdltbzp7_wI5DKBvSD1VJbvhG3fiz7KGC2PgM7sYsbfHFD0e_DrG0ENF3UduCpsCNOPQr0uvivjOT8TAiLr8e2cj=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SEc5sz3TYdgSnaWsCXICg4OC__5pswRtYvz-2cjn6ZHxvqNJkp0hYbGBdXPU34ABL5mvpA4_TET9iZlkkG1Rb3bpD1jKzLRzdOuuEeFrJMMBGQLEiRdRwvZGkNsAukf6EtYOwwq352Ync=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Marco Vinicius Borges Vieira",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ótimos barbeiros e ambiente limpo e aconchegante.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marlon Fabian Boeck Vieira",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Um atendimento excelente e com preço justo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandro Sampaio",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Super indico, os barbeiros são atenciosos e profissionais, com uma vantagem de ser atendido por hora marcada, fora o plano de mensalidade que deixa o corte mais barato, Sou atendido pelo Jeff que é top! Vai sem erro!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Franque Junior",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Melhor de Bela Vista e região.💯",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "César de Nassau",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Atendimento personalizado e serviço impecável! A Barbearia Barba Grossa manda muito bem: corte na régua, barba desenhada e um ambiente super agradável. Os profissionais são atenciosos e sabem exatamente o que estão fazendo. Experiência diferenciada do começo ao fim. Recomendo demais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wand Garcia de Moura",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Lugar Top.\nAtendimento muito diferenciado.\nIndico com certeza.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Henrique Fernandes",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Barbearia e equipe top!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcio Cordeiro Petry",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Muito show o atendimento, profissionais altamente qualificados, preço justo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jean Soares",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Excelente profissionais, abiente muito agradavel e muito bem localizado, estacionamento no mercado é coberto e gratuito.\n\nrecomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alex Caetano",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Local top profissionais muito capacitados...\nRecomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wellington Nasario",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "melhor barbearia de são jose, profissionais simpáticos e sempre atenciosos com todos, estava fazendo compras no mercado Bistek e resolvi cortar sem nenhum arrependimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tanael Felix",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Serviço top demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luís Henrique",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "O Pará manda bem demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Petrick Santos",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ótimo ambiente profissionais de alto nível barbearia limpa ambiente agradável recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivan Azevedo",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "A Barbearia possui ótimos profissionais, ambiente agradável e cortes que atendem ao gosto.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Evandro Silva",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente atendimento!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rarizes cruz",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Atendimento de alto nível e a qualidade no servidor é top 1.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Janiel Yunior Vazquez tamarit",
+   "nota": 5,
+   "data": "Editado 6 meses atrás",
+   "texto": "Barbearia com muita elegancia e clima agradável com barbeiros bem preparados",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "rodrigo guerra alves",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Atendimento sem igual, com certeza a melhor da grande Florianópolis !!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Beniton jordane Moraes",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Barbearia muito boa e ótimo profissionas",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André Pacheco",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Parazinho corta bem demais, recomendo!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Emanuel Santanna",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Corte muito bom e com agilidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Vitor Brasil",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Cliente a anos!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Sofia",
+   "nota": 5,
+   "data": "Editado 7 meses atrás",
+   "texto": "Atendimento top recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "JOSE LUIS DEMETRIO",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Top demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claiton",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Preciso",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Erisbel Vencosme",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Karlus Morais",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alison de Souza",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabiano Machado",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mauricio Freitas",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pablo sampaio",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabio Ivan Corrêa",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "luiz felipe",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leodir Alves",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Junior Silva",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

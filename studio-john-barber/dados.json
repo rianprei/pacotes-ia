@@ -1,0 +1,279 @@
+{
+ "slug": "studio-john-barber",
+ "nome": "Studio John barber",
+ "categoria": "barbearia",
+ "endereco": "Av. Ceniro Luiz Ribeiro Martins, 55 - Forquilhas, São José - SC, 88107-479",
+ "bairro": "Forquilhas",
+ "cidade": "São José",
+ "telefone": "048991836572",
+ "whatsapp": "5548991836572",
+ "nota": 5.0,
+ "num_avaliacoes": 35,
+ "maps_url": "https://www.google.com/maps/place/Studio+John+barber/data=!4m7!3m6!1s0x95274a313b542717:0x5eb32361171e6d54!8m2!3d-27.5766143!4d-48.6529998!16s%2Fg%2F11pz13bq2b!19sChIJFydUOzFKJ5URVG0eF2Ejs14?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://instagram.com/studio_john_barber?utm_medium=copy_link",
+ "servicos": [
+  "app.frizzar.com.br"
+ ],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 09:00–20:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RX_TfwF1VysYDNFY2Kg0EukeCkM_0g0K3Mh27X14CP0T1O5TbLBPfKJIDZ-jJkJZT6hBkmUoeOmF8DNq49GWZGhT-92gzavzLeguked-BUoOnWK9HQVnUuAiKDxmcdS0fFYm4=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "douglas gomes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Além de um ótimo profissional, está sempre divertindo os clientes com seus talentos \"Cantor, pescador, humorista e agora papai Noel\" kkk , Não é por nada que sou cliente fiel a 6 anos, Recomendo 👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Makson Gonçalo Mendes",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Saudade do meu barbeiro!\nO cara é excelente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Japa Point Delivery",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Os cara são fera! Barbeiro Jhon e o barbeiro Nicolas! Deixando geral 25 centavos mais bonito sempre 🤣 quase fazem milagres 💯🤌🏻 atendimento top e ambiente aconchegante 🙌🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Shirley Ferreira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo profissional! Meu marido e filho só corta com John!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Henrique",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente!\nCorte régua máxima!\nBarbeiros comprometidos com a satisfação do cliente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ranieri Junior",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Cliente a muito tempo do local! barbearia top, os profissionais são muito bons, com excelentes cortes.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "erick de souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbeiro, carro vive batido 😂\nAtendimento excelente, a gente ganha até beijinho",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pierre Romeiro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima barbearia, corte excelente e com muito cuidado em todos os aspectos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hemyllyn Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor atendimento para os homens que gostam de cuidar bem da aparência.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cassiano Nascimento da Rosa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente top, corte top. Recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor barbearia fui recebido com carinho e música ao vivo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ronaldo Silva",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Recomendo! Ótimo atendimento, excelente qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriano Silva",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Muito top... Parabéns ao profissional..",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz chagas Vasconcelos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Foi ótimo se não tivesse que pagar",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "gilson rahn",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Barbeiro muito bom atento aos detalhes",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nathan Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor corte da cidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicius Pedroso",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "A melhor 🙏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jhonatan Ivan",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótima  barbearia",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael De Castilhos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Makson Wendel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O melhor!!!",
+   "resposta_dono": "Muito obrigado pelo carinho , tmj sempre !"
+  },
+  {
+   "autor": "Gislaine Dubiella",
+   "nota": 5,
+   "data": "4 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "lucas emanuel",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucia Derci da Silva",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ayrton Anselmo Pereira",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriel Ribeiro",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paloma Vasconcelos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Noel Colombo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cleonir Rampanelli",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Welliton Pavonati",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Rodrigues",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andrei Dos Santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carol Debem",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonildo Feliz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor Brião",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "AN Auto Center & Engates de Reboque (Acessórios Automotivos)",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

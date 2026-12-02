@@ -1,0 +1,748 @@
+{
+ "slug": "barbearia-pires",
+ "nome": "Barbearia Pires",
+ "categoria": "barbearia",
+ "endereco": "R. Pedro Bunn, 593 - Sala 03 - Jardim Cidade de Florianopolis, São José - SC, 88111-120",
+ "bairro": "Sala 03",
+ "cidade": "São José",
+ "telefone": "048999250253",
+ "whatsapp": "5548999250253",
+ "nota": 5.0,
+ "num_avaliacoes": 96,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Pires/data=!4m7!3m6!1s0x95274919088f7fcf:0xffa31c4ccd632d06!8m2!3d-27.5666799!4d-48.6169801!16s%2Fg%2F11lyj50ldk!19sChIJz3-PCBlJJ5URBi1jzUwco_8?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:30–20:00",
+  "terça-feira: 09:30–20:00",
+  "quarta-feira: 09:30–20:00",
+  "quinta-feira: 09:30–20:00",
+  "sexta-feira: 09:30–20:00",
+  "sábado: 09:00–15:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RGT45ibMULw0cgHmP-pjuNtepKk2wUh380HkcjsAbWzlqdvJYuNcIBkrKunYQ2zfRhtwftOXxuwt216fB6Iu-Ro_yxsNte1Z3jBQ39qiJ_WS4hIDEJkgAtwYlb6ifJ-HbQMdvNxYtrbDQv=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SyCkmneIH8pHuSMm4CmEWLHKICktqLZmn_isQMPnXcJr1Z41uFhqbxet8VtE7ddfga8aMxgxVks3nBUcR63CSaEr1lwh3Y7CZJ7yN21WM-f_i_u88zBo5wRQ48xT1pHuTvhxa8yS_9oc_N=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SuFbgRVGHVnmq2GcJkxZURiw2XaqiaCPwQ80PH8kDcVCB9OEUyltU1VNrfq-Rd73-enrC588e2oYUzdPKBAWtberKd2zeah_3-sB1fJalm9LnDWue5UOwsrcpOvFVDetxbsLfaSSgN0G9x=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q_ycZ7bzCt7HEE0CoFhopOaOllXQnwpXDhfZEKQx_FdWcDBvjyJoSZHTc3hz05kXk7_eGDopucmaVVTz39IxXh7yLTwlLbxxdV0YQzhzp_CxanA6cffOoSLSQysVtPgbNbIlI=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SrAehkK7hhPcA4xk6osBos-XX_CxPdPxnY0g9FHOhmVaHOxdiZ6w-n-LMP9kMXvepshxZ7GSHhrmaPBXWBiM4IEFfvBAXaceVpBPactNIm22yNo8efLvnQtwsV34SyOydssrst=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QQV0cEdOtjKUIGegSkuc_Wy5WoEZso4dsBgQudkNGBsEIzImSTzbDXTyI7DGK2ulbpx46kdyrC90ee1SwDIwR-ALt1PCD-45Oymhq8rFCUbybWt7TR93Tvf3Y8K18kQGBdd3EIQ_DcFQ4=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S88Yw_hcKM2b_koOE7gOuX6GRRGw5qJ7OdUPA0Sq2Foavz0mgQV6fRoX0k7ENLO48jaEc8s8dz8PvKFgiIk9rZ-7rEX-3d2c1XLdnu4HqVDDIngB04g4mgD2wSsbRGulKF45mT=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TCx7GJs7omu5_lVRaUJTrMpo_MzOBSs_U5OK20Z09aTxVK5WN0sTWI2EZ8CAiBSEyL2NwBiT9m_MnXOZyDEWjIYxKrILVeQ11afKvAe7g61ngUIwrHNjcSC1fdfL7Ls5nJWkg9QtLZsBP7=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SJW00ehoYDW5N_qVST9OKY2N80X4vlr78IaSLkKPIshl_h1-M3dqvCAmBiXG0imf7SDa32043hsok-ApckX1NKPRm7uf2hcPmOJNY3nnRuawoqR8_ixcaO5wIalBDij2Zg71PJkDtFP7Ar=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QR3it_LI8wHRWaAWh3N4M6N8WISxuYKPfNHUfcvfGfkQf_xDh_8Ej2XgEHyLYhF6SWaOX1tMxreeAUVkCiG7LvQ5uzdApQDAbkM3lhzDMfQvKw5fMfpuWCxko9z2uXWjPzkA1o=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rf0n48is--r2Xe5qiaz5x4LuYCR60YaHEFFWoXUo4HFrUwggQwlt6NvG1dm1C4tTkuj8aLK3C1btVJt1pxaiDmNcECKnJM5LWIq1wq04JqccQIDfEjyC1rtwRAC03zMUl_8ujI=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QxpFkcRD_yQpYRXrpvyCioouQpy2BEAlwBHWoB49E7haY9bmkGO0yUNashzaz7WaPzMlImKAbwW5YeRjYPQWpUcZQoQ35ml27UvsXHozLS52OLof_vwzvFDZuRbEbHCDpCDnTb=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Thiago Bortoluzzi",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Excelentes execução no corte, ambiente limpo e cuidado.\nAcima de tudo ótima explicação sobre o corte e o cuidado que deve ter no dia a dia após o corte.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cesar Augusto",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Corto cabelo no Pires a 8 anos, é o melhor ambiente para cortar o cabelo, realmente o melhor barbeiro você conhece entrando aqui\n\nQualidade no corte, ambiente familiar e um psicólogo amigo hehe",
+   "resposta_dono": "Obrigado pela confiança de sempre, Cesar! Clientes como você fazem nossa história valer a pena."
+  },
+  {
+   "autor": "Alexsandro De Souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Minha experiência sempre foi ótima, o Mauricio \"Pires\" sempre está pronto para te escutar, ter uma boa conversa, além ser ser um excelente amigo.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Angelo Villar",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Sempre bem atendido,ambiente agradável e serviço muito qualificado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "alex alves padilha",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Tenho barba a 5 anos. Estava pra desistir. Pois todos os anteriores, não atendiam um pedido, que eu achava ser SIMPLES. \" Tem como fazer minha barba, na TESOURA? Nenhum deles atendeu meu pedido. Até que, me foi indicado por um passageiro, pois sou motorista de aplicativo. E tive a feliz experiência de realmente, SABER, que eu estava certo. Fica outra barba. E fica aqui meu agradecimento ao ótimo serviço e atendimento...",
+   "resposta_dono": "Alex, satisfação em poder atender a sua expectativa e que tenha ficado do seu agrado. Agradecemos muito pela confiança e pela avaliação."
+  },
+  {
+   "autor": "Breno Ganguilhet",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "recomendo demais, pessoal super gente boa, e ótimos barbeiros!\ncorto o cabelo ali a 4 anos e não vou mudar tão cedo!",
+   "resposta_dono": "Breno, muito obrigado pela confiança em nosso trabalho. Ficamos felizes em tê-lo como cliente durante esses 4 anos e que perdure por muito tempo!"
+  },
+  {
+   "autor": "Jean Carlos Coelho",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Sou cliente antigo, ótimo atendimento, bom lugar pra esquecer os problemas em um bom papo..",
+   "resposta_dono": "Muito obrigado pela avaliação Jean. É muito bom tê-lo como nosso cliente a tantos anos!"
+  },
+  {
+   "autor": "Rafael Sagaz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Quero agradecer imensamente ao Pires , pelo excelente trabalho! Desde a recepção até o corte final, a experiência foi incrível. Ambiente acolhedor, profissionalismo de sobra e, claro, um corte impecável! Sem dúvida, o melhor lugar para cuidar do visual. Super recomendo e certamente voltarei sempre. Parabéns pelo ótimo atendimento e dedicação!",
+   "resposta_dono": "Obrigado pela confiança tmj"
+  },
+  {
+   "autor": "Jaderson Schmitt",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Meu barbeiro a muito tempo,  sempre alegre, boas conversas, atendimento rápido e com qualidade.  Não troco por nenhum outro.",
+   "resposta_dono": "Agradecemos de coração pela avaliação, Jaderson! É sempre um prazer receber clientes como você."
+  },
+  {
+   "autor": "patrick luan",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "É com muito orgulho que venho afirmar que o atendimento e os serviços oferecidos pela barbearia são excelentes! Um ambiente completo e pensado para levar o maior conforto aos seus clientes, com orgulho posso dizer que faço parte dessa história e sou um dos primeiros clientes dessa que torna-se mais que uma barbearia... é um lugar aonde encontramos amigos e dividimos histórias e experiências de vida.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Christian Coelho",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Recomendo, além de cortar muito bem e um ótimo atendimento,  com o tempo acabamos virando amigos. Meus filhos contam com ele e por um longo tempo iremos cortar vlw Pires vc é o melhor de são José 🫡",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Gabriela Farias Torres",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente barbearia!\nAmbiente e trabalho perfeito, meu filho e marido só cortam cabelo aqui.\nRecomendo!!",
+   "resposta_dono": "Muito obrigado pela confiança, Gabriela!"
+  },
+  {
+   "autor": "Ricardo Alexandre",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento ,profissionais super preparados sempre sou muito bem atendido! Ambiente aconchegante\nSuper recomendo  sou cliente a quatro anos\nNão vou em outro aqui eu confio",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Vitor Sebastiany da Silva",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Muito boa e acolhedora. Recomendo!!\nBarbeiros competentes, cerveja gelada e resenha.",
+   "resposta_dono": "É um privilégio ter clientes como você! Obrigado pela nota máxima e pela preferência."
+  },
+  {
+   "autor": "Ewerton Flavio Carneiro",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excepcional, serviço de qualidade e ambiente aconchegante. Já sou cliente há muitos anos e indico fortemente a Barbearia Pires!!",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Luciane Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Sou cliente assíduo a 04 anos da barbearia e posso garantir que sempre sai muito satisfeita com o trabalho e atendimento . Sempre recomendo",
+   "resposta_dono": "Obrigado seu feedback e sempre importante"
+  },
+  {
+   "autor": "João Victor Teixeira",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Pires é simplesmente o melhor da região.\nÓtimo atendimento.\nProfissional dedicado.\nSeu carisma e seu profissionalismo conquistou todos da família e hoje somos cliente assíduos do Pires.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Ariel Roberto",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Muito bom, excelente barbeiro, já corto no local a mais de 5 anos",
+   "resposta_dono": "Obrigado pela confiança de sempre, Ariel! Clientes como você fazem nossa história valer a pena! Até a próxima!"
+  },
+  {
+   "autor": "Patrick Matiola",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente barbearia!!\nAtendimento rápido, barbeiros ótimos. Ambiente muito agradável.",
+   "resposta_dono": "Obrigado por compartilhar sua experiência, Patrick! É um prazer cuidar do seu visual e até a próxima!"
+  },
+  {
+   "autor": "Christian Galvão",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbearia da região, ambiente aconchegante, barbeiros de qualidade … me senti em casa",
+   "resposta_dono": "Christian, obrigado pela preferência e confiança. A casa é sua, volte sempre!"
+  },
+  {
+   "autor": "Eduardo Domingues Silveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbearia da cidade, ótimos profissionais, além de um bom preço. Recomendo",
+   "resposta_dono": "Eduardo, é sempre um prazer receber um retorno positivo como o seu. Obrigado por escolher a Barbearia Pires!"
+  },
+  {
+   "autor": "Luciana Maria dos Santos Pires",
+   "nota": 5,
+   "data": "Editado 7 meses atrás",
+   "texto": "levei meu filho desde bebê, ele não troca de barbeiro✔️ a 19 anos . Parabéns pela dedicação sempre Pires.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Hélio Jr.",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente estabelecimento, super agradável.\nAtendimento do Mauricio com excelência.\nMuito competente!\nRecomendo sempre,grande profissional!",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Nereu Souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Mais de 7 anos cortando, com o melhor Barbeiro da grande Florianópolis,  além de um excelente profissional ainda é amigo de todos os clientes!!",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Marli Nascimento",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito top , meu filho só quer ir no pires desde pequeno. Lugar aconchegante\nSabe cutivar os clientes antigos.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Juniordeabreu Abreu",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Sou Cliente muitos anos, grato pelo atendimento de qualidade...",
+   "resposta_dono": "Junior, sua satisfação é nossa maior recompensa. Obrigado pela confiança de sempre!"
+  },
+  {
+   "autor": "Diogo Antunes Da Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito top,\nAlém de ser bom com a tesoura e bom de papo..\n6 anos cortando cabelo com ele.",
+   "resposta_dono": "Obrigado tmj"
+  },
+  {
+   "autor": "Gabriel Kretzer",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbearia que já fui, mesa com jogos de fliperama, pebolim, café, TV, geladeira cheia, super recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas wolinger de souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Um ótimo barbeiro, corta muito bem, deixou meu cabelo do jeito q eu queria",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor Pires",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "A melhor barbearia possível. Local aconchegante e atendimento de qualidade. Sem falar do corte, impecável!",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "gui sousa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente climatizado,  confortável, com banheiro limpo e cafezinho, o melhor da região de SJ ...",
+   "resposta_dono": "Obrigado por compartilhar sua experiência, Gui! É um prazer cuidar do seu visual!"
+  },
+  {
+   "autor": "Leonardo de Almeida Pereira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "10 anos sendo o melhor, tratamento vip sempre.",
+   "resposta_dono": "Obrigado pela confiança de sempre, Leonardo! Clientes como você fazem nossa história valer a pena."
+  },
+  {
+   "autor": "Wagner Garrido",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Recomendo. Local, limpo, climatizado, agradável. Tem água e cerveja gelada. Fora o trabalho de execução... rápido e perfeito.",
+   "resposta_dono": "Tmj obrigado"
+  },
+  {
+   "autor": "Vladimir Gauer",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótima barbearia corte o meu cabelo a 5 anos lá.",
+   "resposta_dono": "Vladimir, obrigado pela confiança e preferência nesses 5 anos e esperamos atendê-lo por muitos anos ainda!"
+  },
+  {
+   "autor": "Philipe Souto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbeiro da região.\nSabe tudo de futebol e cabelo",
+   "resposta_dono": "Obrigado pela confiança de sempre, Philipe! Cortar cabelo e falar de futebol é a nossa arte, até a próxima visita! 👊 …"
+  },
+  {
+   "autor": "Ivan Mendes aimon",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento,\nambiente climatizado preço justo e Tbm cerveja bem gelada",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Bruno Nascimento",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótima barbearia, barbeiros são todos, educados pacientes e amigasos",
+   "resposta_dono": "Muito obrigado pela confiança e preferencia, Bruno!"
+  },
+  {
+   "autor": "Fernando Voguel",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelente profissional e o ambiente muito agradável.",
+   "resposta_dono": "Ficamos muito felizes com seu feedback positivo, Fernando! Obrigado por escolher a Barbearia Pires."
+  },
+  {
+   "autor": "Alex Bressiani",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente experiência, corte profissional, moderno, entende de barba e visagismo. Tem o don de cortar cabelo de criança.",
+   "resposta_dono": "Obrigado tmj"
+  },
+  {
+   "autor": "capascar contato",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente ambiente, climatizador, confortável, ótimo profissional.\nParabéns Maurício\n.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Alexsandra Wolinger",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbearia meu filho e sobrinho não trocam, super paciente com crianças.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Grazieli Maria Dos Santos",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ótimo atendimento, climatizado tem estacionamento na frente .",
+   "resposta_dono": "Ficamos muito felizes com seu feedback positivo, Grazieli! Obrigado por escolher a Barbearia Pires."
+  },
+  {
+   "autor": "Dan lucas pacher",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "melhor barbeiro da região, atendimento de qualidade e preço justo!",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Ian",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "A melhor do mundo! Dedicação ao cliente, profissionais qualificados e muita resenha.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Acessorios Perfial",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento, sempre simpático e ágil.",
+   "resposta_dono": "Ficamos felizes que tenha gostado do atendimento e do resultado. Volte sempre!"
+  },
+  {
+   "autor": "Leonardo Mariano",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Local diferenciado!! Atendimento de primeira, bom papo e serviço impecável!",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Bruno Lippi",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente barbeiro e ótima pessoa, recomendo sempre!",
+   "resposta_dono": "Obrigado tmj"
+  },
+  {
+   "autor": "Ednaldo Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito bom! Atendimento excelente. Obrigado Andrey.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Fabio de Jesus",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimos profissionais, ambiente descontraído, com horário amplo!!",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Natalia Torquato",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excelente ambiente top super indico",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Natalia Torquato",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Super indico baratearia top atendimento excelente.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Rafael Antunes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Cortei o cabelo hoje super recomendo excelente barbearia",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Vitor Pires",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbearia da região. Atendimento e qualidade!",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Rian Souza Alcântara",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Top!!! Qualidade demais, melhor Barbearia. 👏🏻👏🏻👏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Rodrigues",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbearia excelente. Atendimento de primeira e ótimos profissionais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigues Rodrigues",
+   "nota": 5,
+   "data": "Editado 11 meses atrás",
+   "texto": "Ótimo atendimento, ambiente top, recomendo..",
+   "resposta_dono": "Obrigado tmj"
+  },
+  {
+   "autor": "Naiara Corina",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "A Barbearia mais querida , qualificada e atenciosa de São José ❤️ Grande Pires",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "flavio tybusch",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelente atendimento, ambiente climatizado",
+   "resposta_dono": "Muito obrigado, Flavio! Sua avaliação positiva é muito importante para nós!"
+  },
+  {
+   "autor": "Katiane Machado",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "É o melhor barbeiro 💈 é a melhor barbearia da região, recomendo.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "MC luan da vl",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Não tem lugar melhor, baita profissional 👏🏻👏🏻",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Katiane Machado",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Maravilhosa simplesmente o melhor profissional da área",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Adailson Severina",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento sem igual\nPuro proficionalismo",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Denilson Moratelli",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissionais de primeira, super indico",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "William Neckler",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbearia da região.",
+   "resposta_dono": "William, agradecemos muito pela avaliação e pela confiança em nosso trabalho!"
+  },
+  {
+   "autor": "Neto Espindola",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "melhor barbeiro que tem!!",
+   "resposta_dono": "Neto, muito obrigado pela preferência e confiança!"
+  },
+  {
+   "autor": "Vini Tidre",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbearia top, atendimento excelente.",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Lucas Vieira",
+   "nota": 5,
+   "data": "Editado um mês atrás",
+   "texto": "Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "marco Schlischting",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente Barbearia... local top...",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "tiago osni",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbeiro da região 💀",
+   "resposta_dono": "Obrigado pela oportunidade"
+  },
+  {
+   "autor": "Marcos Da Maia Santos",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Melhor Barbeiro da região São José",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Lucas Augusto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Davi Assunção Joaquim Coelho",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito boa barbeiro gente boa",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "marcelo martins",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": "Tmj amigo"
+  },
+  {
+   "autor": "Armando Della giustina",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "O melhor de todos!!",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Gabriel Santos",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Melhor barbearia da região.",
+   "resposta_dono": "Tmj muito obrigado"
+  },
+  {
+   "autor": "severinopc",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Confiança e profissionalismo",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Odinho Silva",
+   "nota": 5,
+   "data": "Editado um dia atrás",
+   "texto": "Melhor barbearia e melhor barbeiro!\nSuper indico o pires...",
+   "resposta_dono": "Odinho, é sempre um prazer receber um retorno positivo como o seu. Obrigado por escolher e indicar a Barbearia Pires!"
+  },
+  {
+   "autor": "Athaides Forest",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adelino Rosa Junior",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Aviz motta",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Jonatas Baltazar",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Joao francisco Cardoso",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Carolina Guimaraes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Pedro Henrique Hermes (Pedro P11)",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Raffael Hotz",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mary",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos demais a sua avaliação, Mary! Obrigado pela confiança!"
+  },
+  {
+   "autor": "Yuri Araújo Vergara",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos de coração pelas 5 estrelas, Yuri! É sempre um prazer receber clientes como você"
+  },
+  {
+   "autor": "Antonio Muniz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "É muito importante para nós termos a sua avaliação, Antônio! Muito obrigado e até a próxima!"
+  },
+  {
+   "autor": "Gustavo Negri",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Selene - Vendas",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thatyana Bittencourt",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Vitor Gral Da Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elias Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Raphael Angel",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Matheus Antunes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Mariana Westphal meurer",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança"
+  }
+ ]
+}

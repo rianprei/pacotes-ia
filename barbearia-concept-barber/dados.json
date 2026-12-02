@@ -1,0 +1,293 @@
+{
+ "slug": "barbearia-concept-barber",
+ "nome": "Barbearia Concept Barber",
+ "categoria": "barbearia",
+ "endereco": "Av. Ceniro Luiz Ribeiro Martins, 89 - Ceniro Martins, São José - SC, 88107-479",
+ "bairro": "Ceniro Martins",
+ "cidade": "São José",
+ "telefone": "048999798722",
+ "whatsapp": "5548999798722",
+ "nota": 4.9,
+ "num_avaliacoes": 38,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Concept+Barber/data=!4m7!3m6!1s0x95274b0074600921:0x8c12880422cc82e7!8m2!3d-27.576475!4d-48.6532637!16s%2Fg%2F11y3s649nh!19sChIJIQlgdABLJ5UR54LMIgSIEow?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://www.instagram.com/conceptbarbearia_?igsh=MXNxNW1pa2pxemhoZQ==",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 08:00–20:00",
+  "terça-feira: 08:00–20:00",
+  "quarta-feira: 08:00–20:00",
+  "quinta-feira: 08:00–20:00",
+  "sexta-feira: 08:00–20:00",
+  "sábado: 08:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "Juliano Dalla Vecchia",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Lugar top demais! Super recomendo, rapaziada profissional e deixa tudo no jeito que o cliente quer! Voltarei sempre! Parabéns pelo trabalho!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kaique Rca",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Serviço top de linha!\n\nProfissionais muito qualificados, ambiente pontual e agradável. O corte ficou perfeito. Recomendo demais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Abreu",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Barbearia top, ambiente familiar, os cara sao profissional.. atendimento de alto padrão, recomendo muito vocês irem cortar la !!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andriel Alves",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Excelente atendimento do Isaque! Muito profissional, atencioso e caprichoso. O corte ficou exatamente como eu queria, com ótimo acabamento e atenção aos detalhes. O ambiente é agradável e o atendimento faz toda a diferença. Recomendo de olhos fechados e com certeza voltarei!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Da silva",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Melhor barbearia da região, já fui em um monte e só consegui cortar fixo aqui , procura pelo Iraque ou Cristian",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Júnior Larentis",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Ótima experiência, galera tem o conhecimento. Recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiza Barcelos",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "ÓTIMO ATENDIMENTO\nESPAÇO KIDS MEU FILHO ADOROU",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor Moreira",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Barbearia top , qualidade no corte e atendimento excelente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristian Morais",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Ótimo atendimento, limpo e organizado!  Parabéns!!! 👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Arthur Berto",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Muito bom.otimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Moraes",
+   "nota": 1,
+   "data": "2 anos atrás",
+   "texto": "quem cortou o meu cabelo e fez a minha barba nao tem habilidade nenhuma com o uso de navalha, desconheço o nível de familiaridade em fazer barba também, mas acredito que seja pouca por que ficou bem torta. já se passaram dias que cortei o cabelo e sigo com a marca da navalha na testa, pescoço e nuca. bem aparente por sinal. uma irresponsabilidade e uma falta de respeito com o cliente. de longe foi a pior experiência que eu tive na vida em uma barbearia. prestam um serviço que poderia ter sido feito no fundo de um quintal, mas nem se fosse de graça valeria a pena.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Santos",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "barbeiro muito bom, ambiente agradavel",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rudney Schweitzer",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Vou toda sexta fazer minha barba. Atendimento top, Isaque sempre muito atencioso e prestativo. Ambiente amplo e sempre tem cerveja gelada. Nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Helen cristina Inacio",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top de linha, atendimento especializado, supera todas as espectativas, desde o adulto ao infantil, super satisfeita, local excelente com estacionamento próprio. Super indico você a conhecer!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabiano Jesus Silveira Machado",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Gurizada gente boa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Simões",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento e ambiente diferenciado,  barbeiro Isaque nota 1000! Super recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "jefferson souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Resenha boa, agilidade no atendimento e o café sempre quentinho .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Rodrigues",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Vou toda semana 🙌só profissional nessa barbearia, atendimento top demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Silva",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Atendimento top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Sangaletti",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "A melhor barbearia",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Pereira",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ylram Moraes De Lima",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia mais top de são José, Isaque nota 1000000, super indico",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kaique Anacleto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente, ambiente padrão. Super recomendo 👏👏🔝",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "braian Padilha",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "excelente barbearia",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diogo Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento de excelente qualidade 👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Darley Custodio",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sara Carvalho",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nathan Fedrigo de quadros",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Giorgian Arrascaeta",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "fora haolle",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo mello Mello",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André H. Machado",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Islane Santos de oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pierre Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "lucas mf",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Concept Imports",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Everton de Almeida",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isaque Farias",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

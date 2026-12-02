@@ -1,0 +1,295 @@
+{
+ "slug": "joninha-barber-shop",
+ "nome": "Joninha Barber Shop",
+ "categoria": "barbearia",
+ "endereco": "R. José Amaro da Cunha - Potecas, São José - SC, 88119-122",
+ "bairro": "Potecas",
+ "cidade": "São José",
+ "telefone": "048991353938",
+ "whatsapp": "5548991353938",
+ "nota": 5.0,
+ "num_avaliacoes": 37,
+ "maps_url": "https://www.google.com/maps/place/Joninha+Barber+Shop/data=!4m7!3m6!1s0x95274b7b26d779cd:0xd17aa9544cffcc0a!8m2!3d-27.582267!4d-48.6401977!16s%2Fg%2F11vzg4w0_0!19sChIJzXnXJntLJ5URCsz_TFSpetE?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–20:00",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 09:00–15:30",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QkVM7zX3u4tEkR32nY6IVh84qEesaxsnOF43bx83AFvenDy4hN-_3nvUSzHcXjugU5nF3VN9mvTdlUw-eUI1fZ8qdHiad3ZFQFxDsaA4hqQToHXkjY3X9d2ANhSG4iNFghASOa=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TbZ4UPNa6Ei5ZexoGM_QOKP7jddgmQ0AMBJAYyB3mlEvY3XdiaZQid-4JDP5B1LHpVnL6S7jggabmBYsMteNVQtXKsgT72Jm7Cc9jKJUsqI4XaTqdC8CjQyEqQK-fGzyWRD2A=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Maicon Spindola",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Já sou cliente a dois anos\nO corte de cabelo é perfeito sempre efetuando da forma como pedimos\nMas tenho que ressaltar é o excelente atendimento\nNunca faltou 1 horário comigo e tem o melhor preço da região.\n\nÓtimo profissional e um grande amigo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Coelho",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbeiro extremamente Profissional ! Ambiente muito top , sem Dúvidas um dos melhores que já cortei, pode entregar teu cabelo na mão deste profissional que não tem erro ! Recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "kvc10",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento de alta qualidade, deixando o cliente a vontade sempre, corte sempre de alto nível, não troco nunca mais de barbearia.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Deparis",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbearia de São José.\nEu saio toda semana do Kobrasol, para cortar o cabelo e fazer a barba em Potecas.\nO Jony é fera.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Zé Maia",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente. Conseguiu me ajudar a identificar o estilo de corte que melhor se encaixava no meu perfil. Recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Donizete",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Joninha baita profissional, atendimento sem palavras, fora as resenhas na barbearia, além de você cortar o cabelo ganha um baita amigo !!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isaque Costa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A melhor Barbearia de São José. Moro muito distante da Barbearia mas vou pq sei que o cara é bom. Esse merece 10 estrela 🌟.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Gomes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbeiro da região, cortes muito top e ainda tem umas geladas pra pegar depois do corte!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Christian Bertoldo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento, preço acessível, barbeiro muito atencioso e profissional.\nRecomendo muito!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luã Morais",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Qualidade no atendimento, excelente profissional, espaço muito aconchegante e se tiver passando futebol coloca pro cliente assistir , melhor que em casa 😂😂🙏🏻❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Antonioluisvieira Vieira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento top 🔝, super recomendo....\nProfissional para todo tipo de cabelo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O mano corta muito! Virei cliente sem duvidas! Atendimento top e sempre satisfeito, tmj irmão!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Landskron Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento, barbeiro muito capacitado!!! Super indicado!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Karina",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Levei meu filho e gostei muito do preço, atendimento e da qualidade do serviço. Está de parabéns 👏🏽🥰",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicius Almeida Cardozo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A melhor barbearia da região, não vou em outro lugar",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "joao krlos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top, e barbeiro muito dedicado e profissional demais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Davi Duarte",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento ótimo e bom corte!👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Linceu Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Profissional de alta qualidade, com valores e mão de obra ótimos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edson morais",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento um preço acessível É um excelente trabalho",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Duarte",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento!! Sempre com qualidade e eficiência no serviço.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Cesar",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Serviço de qualidade e preço justo. Pode confiar",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Semann",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima barbearia a melhor da região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João pedro Batista de Oliveira borges",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top, melhor da região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "JøAø Tv07",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito bom o atendimento e ótimo profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kleber Moraes De Jesus",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento, ótimo profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kennedy Sani",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Qualidade de mais no trabalho,recomendo 💪",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucival Filho",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor atendimento de São José",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sulivan Sani",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yuri Jerônimo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jonas Duarte",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sued",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Antonio",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "gabriel Vieira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicius Matos Gomes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Duarte",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Dias",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

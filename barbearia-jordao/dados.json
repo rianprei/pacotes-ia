@@ -1,0 +1,1063 @@
+{
+ "slug": "barbearia-jordao",
+ "nome": "Barbearia Jordão",
+ "categoria": "barbearia",
+ "endereco": "Av. Lisboa - Forquilhas, São José - SC, 88107-350",
+ "bairro": "Forquilhas",
+ "cidade": "São José",
+ "telefone": "048985034866",
+ "whatsapp": "5548985034866",
+ "nota": 4.9,
+ "num_avaliacoes": 147,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Jord%C3%A3o/data=!4m7!3m6!1s0x95274a502c847e8d:0xa483eacaefaee279!8m2!3d-27.5832562!4d-48.669306!16s%2Fg%2F11f_1mg5ms!19sChIJjX6ELFBKJ5UReeKu78rqg6Q?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 08:30–20:00",
+  "terça-feira: 08:30–20:00",
+  "quarta-feira: 08:30–20:00",
+  "quinta-feira: 08:30–20:00",
+  "sexta-feira: 08:30–20:00",
+  "sábado: 08:30–20:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "Marcelo Silveira Silva",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Excelente barbearia principalmente o atendimento que é top, preço justo se tem a opção de ir com horário marcado ou não local que índico sem medo de errar.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Glauco H",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo barbeiro, ambiente bem refrigerado, com wi-fi, cerveja, café, tv por assinatura para aguardar. Devido ao bom atendimento e ótimo profissional, sempre está cheio. Seria legal ter um app para poder marcar horário, mas nada que desabone.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andryu Moresco",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Atendimento excelente. Ambiente agradável. Um profissional sem dúvidas ótimo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Vinicius",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "Local ÓTIMO porém BARBEIRO machuca muito pois a tesoura não corta o cabelo de primeira então ele puxa, e fica mexendo no whatszap dele no meio do corte de cabelo, mas além disso atendimento ótimo e estabelecimeno bem localizado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Valdeci Lorenci",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Nota 1.000 bem atendido trabalho de 1⁰ o meu cabelo e difícil de cortar mais ele sempre dá um jeito parabéns!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "kaleb souza",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Melhor barbeiro. otimo atendimento, preço comum e muito caprichoso... se vc é mulher a esposa dele também atende quando agendado e é uma otima cabeleireira",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "luiz carlos",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo atendimento pelo proprietário com um bom preço e muita agilidade. Super indico !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo, Ronsani",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Corto com ele faz anos... muito profissional,  trabalho espetacular",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fábio Ventura",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo profissional. Local muito limpo e aconchegante. Trabalha com hora marcada.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristiano Gomes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Excelente lugar e preço justo, tem a opção mensal que disponibiliza 1 corte por semana!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jhonatas Vicente de Jesus",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom! Ótimo atendimento e com local para crianças brincarem!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wesron Soares",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento sensacional profissional incrível super recomendado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Alexandre",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "A melhor barbearia do lisboa ja sou cliente a 5 anos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Quevedo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top...o melhor profissional de corte de  Cabelo da Região...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "fabio santiago",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Atendimento e qualidade num só lugar. Recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristiano Generoso",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ambiente climatizado, atendimento diferenciado, preço super especial, corte de qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aurelio Souza",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Lugar muito bom, serviço de qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciano Guedes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor barbeiro da região! Sou cliente a anos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anjo na Fé",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo atendimento... E localização privilegiada pra região ...👍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "sergio narbal de cassio",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Otimo profissional.  Ótimo ambiente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sidnei Jr",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo atendimento, excelente profissional.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juvenal Cunha",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo, Bom atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isaque Lemos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo profissional! Sabe o que faz.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gil Neto",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "Pensa num lugar show de bola! Agradável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wagner Marafigo",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelênte  lugar ,tratamento diferenciado e um otimo ambiente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nelson Passaura",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Bom atendimento lugar agradável bom papo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos X",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Corte de cabelo excelente, espaço aconchegante.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adonias andrade de souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top , excelente profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marco Camargo",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Muito atencioso, excelente profissional!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Baptista",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Corta bem, atendimento top.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivonir Paim",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Sou cliente já",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Itacir do Nascimento",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótima localização! Ótimo atendimento! Ótimo trabalho!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandre Benkendorf",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Show de bola!!! Atendimento VIP !!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Christopher Fortunato",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Um ótimo barbeiro e o lugar excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Everton Xautz",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom; recomendo!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "cesar luis",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "Ótimo barbeiro,salão muito caprichado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alison Ivandossantos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento  e profissionalismo tudo top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cicatriz Capoeira Bjj",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Ótimo atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Da Luz",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Lugar incrível simples e agradável amei",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ramon Wiethorn",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo profissional. Recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Nasimento",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Sabe muito a respeito da sua profissão",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Moacir Campos Junior",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Atendimento exemplar . qualidade no corte.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Silvio Santos Silvio",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito boa\nUma ótima pessoa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristiano Coitinho",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ambiente bom, ótimo corte",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Morais",
+   "nota": 5,
+   "data": "9 anos atrás",
+   "texto": "Excelente atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Maria",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Fui muito bem atendido,",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carpegiane Carlos Costa",
+   "nota": 1,
+   "data": "7 anos atrás",
+   "texto": "Muito caro absurdo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Estefano",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo profissional!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Schmechel",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Victor Santos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo atendimento e corte.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rubens Carlito Jacinto",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito boa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cleryston Martins",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top de mãos , Jordão é fera",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Evangelismo de Graça",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabio Teves",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Bem recepcionado...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edwin Hames hames",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Profissional excelente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tarcisio Dabul",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Corte do meu filhão 👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Abdalla",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente ambiente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "JOAO CARLOS COSTA",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dimas Jung",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ambiente agradável",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Frankli Alan",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lindomar Maciel",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Top...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Licio Dos Santos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Exelente profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Osvaldo Alves",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "Bem atendido",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "nereu assis Sombrio",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Show de bola",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Otavioeneca",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "Atendimento excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Schulle",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo barbeiro",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ademilson REZENDE",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Otimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mariano Lima",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "O carinha é top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joao Carlos Ribeiro Cordova",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Otima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roberto Trintin",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Profissional de alto nível.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Celso Duarte",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ambiente top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Geancarlo Fritz",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Show!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ramon Joselito Farias dos Santos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Derli Alves",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "Muito Bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Junckes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Everton Horstmann",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Top...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliano juttel",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rudinei Rodrigues",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "jvc Jas",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Muito bom.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Lopes",
+   "nota": 5,
+   "data": "Editado 8 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ezequias eduardo gonçalves",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Osvaldo Coradim",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tatiane Batista",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "José Eduardo Da Silva",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Junckes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Almeida",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Everton Carlos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandre Pacheco",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudinie1178 Machado",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Deivid Cabral Rodrigues",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Day Moraes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Casal Bagunça",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Meryf Brasil",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Martins",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Vieira",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arlesson Mangrich",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Henrique Grando",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wellyton moreira",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Antunes Miranda",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Greice Da Cunha",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Petter Natural",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Costa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciana Ivoni Da Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "igor soares",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicius gamer 3000",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Monica Araujo Piropo",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alessandro Maibuk",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jonathan Fernandes Oliveira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sandro Rosa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jonathan",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lukaz sc-floripa",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas 125",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jair Trindade",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "THAINÁ DA SILVA DE ASSUNÇÃO",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Ribeiro",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "jeansiqueira536",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Só sei que nada sei",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anísio Borba Junior Borba",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudio55 Da silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roberto Raimundo",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Buska transportes",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Roberto Hasckel Baglione",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jamile Cardoso alano",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Correa",
+   "nota": 3,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nivaldo Back",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "paulinho f",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Cardoso",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "UcranianoBrTv UBT",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jef",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roseli Kuster",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andre santos costa",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Platen",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Ismael",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "laiza wwlele",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luis Carlos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isabel Cordeiro",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jonatha regis",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kleiton Carmo",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Steffany Lorentz",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maikeli Fagundes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Murilo Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Beatriz Tonelli",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nicolas Ferreira Lorenci",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Henrique Buch",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Santos",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "enio alves",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ariel Marinho",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

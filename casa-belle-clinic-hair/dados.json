@@ -1,0 +1,286 @@
+{
+ "slug": "casa-belle-clinic-hair",
+ "nome": "Casa Belle Clinic&Hair",
+ "categoria": "salao",
+ "endereco": "R. Fagundes Varela, 1315 - Areias, São José - SC, 88113-800",
+ "bairro": "Areias",
+ "cidade": "São José",
+ "telefone": "048996908640",
+ "whatsapp": "5548996908640",
+ "nota": 5.0,
+ "num_avaliacoes": 30,
+ "maps_url": "https://www.google.com/maps/place/Casa+Belle+Clinic%26Hair/data=!4m7!3m6!1s0x952749c78f8d2811:0x9904f9d44af5d427!8m2!3d-27.560253!4d-48.6297249!16s%2Fg%2F11x_5h2k74!19sChIJESiNj8dJJ5URJ9T1StT5BJk?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–19:00",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 09:00–16:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R6OZukhVQmok6GN05yaJMuYdoAWyG5mkPBG51S8ruCLsOsx1ckRvCU7xuggTmXbHLqxueldGAA2MiIUKoz6PxAvgMIh5sCS17tirmet7OZpdqIROeWzfhUr70hNhAVcH-0H_1JKS0JOXJR=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R7-FEva8wuwx2gG2S882tuPnBOASq6M4N-1YaPYC9yCQl2DW4XuLAczAdH9aANC8M-vjDoG1NM_Kp4RiRQDBzIJ4e-peFBzTJ70m0yd-XpgzRrkCqb1m52KjGQm4AD28G8ByMnJ9HuEhk=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TOUyFdaN2rqbksfL5kpJuilaKQu8FgEZAqu_CXyxomGGcoQAQGp7bbeUjUzQtU6XN13HBdGMhflW8QQ0ThJExU0L_7IYcwe8gBWYFVyBqaXxWO-QdtnF9uaYUsKdbr_aXsEsgHNsjSZEqZ=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SW5Y9MOArgVAtNvP5OTK0bpuNg6pQBgL3wRw24y0NyHsOPhL2MZM-34cw4yKW9C5GiHAUkgD_EBfhQa9pSUHmAZOJL8YpO3AfuQByk42FV5SxeSxddinRAZOPbUnkCh9Jgb2wcBCCbWnNU=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RwH-hKJji5Gk8uup5uJtpoqwmC6_Aj3GiAY-Fp5_HN0J1FYHT1G5vx2aPGObefb7vRusPaiYj0-0kF-ZQ6sZalfGTRxKnkg1Okbvt36I1DAM0_NyKjinJjrviMAHwJRrLj0G9cjEUSBhb6=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QuiLjDMyezSA2q9g_hxDOrIXoP-H1jP2FakyFTS2kKY96ozZNNFK3Ej-dU7WMfp315kZbt0i0kWzrZHcHu2nTCG8yffM2aitBYxJNJDRFxDvm32nyJTyKzCQQNnPn_7HEVbJYyMDWqXVBl=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SM5AOc0m_ESSP9XcUgD3zWbNbdRh7jjStnTtG08Sy3PwX2UtcfZnn5YfbwRT2B70wSSPYTzzdyBU4Y8idAQnrRQy40UNiYpdP3cb3Tw_Mw7Die7Hf7Tk-kzQUaFBH3A1DKh8U-5R6ymPw6=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S1S15QG0VrvbINvfr21e7NGbNKdq6qMngIo4h-iSR2P069Nb27prSIZ-o4vcuecGsLS1JYdKxHpwK1CNi8ApAC9YMQsLYLV-B3E3TFTLnk6E9ZTB-oi4LlyOq0FaKvlzr_cTbG2FBdy-V8=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RcajSBWUDq0j9C1-cBsWXTdLVLncBx23cBFEdE4R8h6-WNd6Zcc_zpPj9SHuR-Rx92IBMZCr2N8fen2VeK6pIvvDp3EYMMZ7e6S5RTlyfSKQl6cHVDGgibdY9Hn7VP6_Ydn1i7qHotjHY=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SaThMEkd2FAJdAPYG_3drso27n5Ieo9TVy9GauOXs7KFrGdPHZmbHet4gvQwqpkM28qsAIrol1SF7mL-1XWtZydH_MnghoNCA5chZ3bI0dQqfh9ix4ltlTehajL-cSvuxMela1wA5kxwZT=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qq2IGrB2PVllxP9Gb5PhdOZHZgvqQYY4kgoRD4kMrkoaaRAKWD659QWGVjAkemreYVbCJ7u-RHtE18TA1ZVEFmbQBmLR6j3Zd49BZYmYVxXifSSB0_Mnt4fJ-PObZS5X6hqtnZl0Boo2w=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Th3wpFkh8hgh2vErVbCINVYCs8wWdrypC5RLWHT0JD283qcPGzJ5zgpstqJFTXKD8hWivDX3RxMf_uh9irP9A9Kr3ONnOh5awGqBBIPBLIG1rfguvG4rfPONOJD6-gGcR_YxS_IwstR0I=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Sâmia Raquel",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Que diaaa!\nUma experiência magnífica. Atendimento excelente, profissionais maravilhosaaaasssss.\nComo eu amei meu penteado, feito pela Rô, maravilhosaaaa, ela fez a leitura exata de como eu queria, de como seria o perfeito para mim. Jana, arrasou muitooooo na make, exatamente como eu queria.\nNo meu casamento, com certeza e literalmente, teve as mãos de vocês como parte essencial deste momento.\nSou muito grata a toda equipe pela receptividade, acolhimento, cuidado comigo e minhas acompanhantes.\nVocês são incríveis! 🩷",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alzira Maria",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Nota mil,amei o corte  a unha ,a recepção, nao tem como nao voltar .Bianca fez minha unha uma perfeição, a Rosangela muito especial passou muita segurança e profissionalismo  parabéns  muito top ..\n\nAgradecida aumentou minha auto estima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Camily Bertuol",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Eu fiquei por muito tempo sem ir em salão para fazer algum corte no cabelo, estava na procura…\nQuando entrei em contato, a Rô já me convidou pra uma avaliação, oque gostei muito, pois gosto de conversar antes de fazer alguma mudança em mim, chegando lá fui muito bem recepcionada por todas as meninas, conversei muito com a Rô e senti confiança pra entregar meus cabelos nas mãos dela hehe, adorei! Todas muito atenciosas e simpáticas!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Milena Almuna",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Atendimento espetacular. Fiz mão e pé tradicional e ficaram simplesmente lindas🤩",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jordanna Pereeira",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Minha manicure Bia a anos amooo melhor cutícula do fundo não troco por nada!😍😍😍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luanda Kizy",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelente atendimento, equipe competente e atenciosas 😍 fui uma vez e amei..super indico",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Deise Lourdes",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Cuidado especial com cabelo cacheado. Amei!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marlene Feriato",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "\"Adoro demais o atendimento, a equipe é super simpática e talentosa. Meu cabelo, unhas e sombrancelha ficam lindos e a experiência é  muito relaxante. Com certeza voltarei e indicarei para todas as minhas amigas! 💇‍♀️💁‍♀️👏\"",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sal",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Minha experiência na Casa Belle foi maravilhosa! Fiz unha em gel nas mãos e pés, cílios, sobrancelha e botox no cabelo, e saí extremamente satisfeita com tudo.\n\nO atendimento foi impecável, a equipe muito atenciosa e cuidadosa em cada procedimento. As unhas ficaram perfeitas e delicadas, os cílios e sobrancelhas realçaram muito meu olhar, e o botox deixou meu cabelo super alinhado, macio e brilhante.\n\nAlém do excelente trabalho, o ambiente é agradável, organizado e acolhedor. Dá pra perceber o carinho e o capricho em cada detalhe. Com certeza voltarei mais vezes e recomendo de olhos fechados! ✨",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maíra Pavan",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Fiz a maquiagem com a Jana e adorei, ficou ótima. Meu marido comentou: até que enfim encontrou uma profissional que valorizou seu rosto! Com esse feedback, Jana está de parabéns!\nMuito obrigada",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Alves",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Muito bom atendimento.  Profissionais maravilhosos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "elisangela eli",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Lugar maravilhoso, com atendimento excelente, todas as meninas são super queridas. Super indico 😉",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Denise Kupka",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Gostei muito do atendimento e do espaço. Especialmente a Janaína que faz a minha sobrancelha que é maravilhosa!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elisabeth Mafra - Podóloga",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Adoro o ambiente, o atendimento, sempre muito cordiais e atenciosas.E o café??? Nunca falta 😋🥰",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jane Iracema Amaral",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Espaço maravilhoso, amplo e aconchegante.\nÓtimos profissionais.\nAtendimento maravilhoso.\nAdorei o corte e as mechas que fiz com a Rosângela.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Luiza Xavier Chaves",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ambiente extremamente agradável, e as funcionárias são incríveis e atenciosas🥰 super recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isabel Pereira",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento excelente, ambiente tranquilo, meninas maravilhosas, sem contar a recepcionista",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rita Elaine Vargas da silveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Lugar maravilhoso ,super recomendo atendimento ótimo como sempre 👏👏\nEstão de parabéns meninas sucesso e mais sucesso .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Magda Boeri",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Um excelente atendimento, pontual. Salão muito bem organizado. Otima experiência!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fr•liza. Jogadora jogadora",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Boa tarde !!\nCasa belle é um lugar onde você se sente confortável, um ambiente maravilhoso , recepção atendimento top ..\nsem contar que tudo lá é lindo aconchegante, e as Profissionais, são excelentes, é incrível..\nnão deixe de visita A Casa Belle você lá vai senti algo que nunca sentiu , onde você chega com os cabelos e unhas feios kkkkkkk e sai de lá lindaaaaaaa perfeita ♥️🙏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amanda Ozorio",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "O novo espaço está maravilhoso! Aconchegante e com atendimento excelente, impecável! As meninas arrasam, como sempre!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciana Sperotto",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente,a Janaína arrasou.Gostei muito do trabalho dela.\nÉ uma querida 🤗",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tuany Ferreira",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Foi maravilhoso, amei meu cabelo❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Mello",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Lugar perfeito!! profissionais incríveis e muito dedicadas!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Danielle Fonseca",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Gostei bastante da unha,super recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Debora Elias",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Adoro as profissionais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristiane Povoas",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "selmaadelina selmaadelinasantos",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bernardo Campos",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bianca Backup",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

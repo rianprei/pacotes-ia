@@ -1,0 +1,545 @@
+{
+ "slug": "mozelle-beleza-e-estetica",
+ "nome": "Mozelle Beleza e Estética",
+ "categoria": "salao",
+ "endereco": "R. Adhemar da Silva, 917 - Kobrasol, São José - SC, 88101-091",
+ "bairro": "Kobrasol",
+ "cidade": "São José",
+ "telefone": "048996129710",
+ "whatsapp": "5548996129710",
+ "nota": 4.9,
+ "num_avaliacoes": 67,
+ "maps_url": "https://www.google.com/maps/place/Mozelle+Beleza+e+Est%C3%A9tica/data=!4m7!3m6!1s0x952749904b4ba2df:0x8bfa864e7122c490!8m2!3d-27.593357!4d-48.6127606!16s%2Fg%2F11g4kpn9zt!19sChIJ36JLS5BJJ5URkMQicU6G-os?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://www.instagram.com/mozelle.belezaeestetica",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 08:00–16:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R--abNkmM2kfuazcdYuzYM_0D16yNhzLKn7P84Olz8WwJytsICe5ExqqDXtKDDp2dMVgD1QPJkTJV51ci6tNaBwxF7sIjKHw2x-dh1lOkydfdNArD8YaJsr-KuMPmeWIQK7kaU=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RBP3ccX2njywIYy7S2rIWUk0ZLr3eJYQIGrR2kxNTOVA_ILarzOua9XVJdT2oO0LHdC9sJIwGfJ3Kd2qs9diqmn7uGFO5ZLWn0BJGHFe4YMWoLZys7XDZ0aLGyoIF57WYx2RwY7Q=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QU6WCYM0Qvhnzo9ytwLV2qGWjJWLwIl4TofS92XSBXB2OvGZ8n-djOtbbfxEDjkM0rbNKQgOnX__mYdDLflc_U1k02LGP0Hi3pl0eFxyY31wxfmpoCbPunXEJ3A5WxsGe-d0flCg=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RW_x3dKKIwk0kRwp7Sp3RLjLrxyYFnkW8_syxInB4pT6lEAnQYS54e_V6whoOaJ8xjVt5sXI5wFF7JxMan9cz3BZGS2D11kdmJCTcVED1VkLehf9RXTqH4d27ld-u7dABCwwtm=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QbhbCHBV_Eb5zCiZAzmnKgqrjHj53HCZxYAi3kqq3K9Y_ZMNtm0TMOPXQiPW2GiqkpBr3eYBU-yj4lAHadzhoWKzlsDmqeIUqx26YrAKMqLgACfYdYRdrPdMGkCrI0wtsqHgcjPjDRbaxa=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDuiYiBybKm9g7VIokmrt1jgE9jTvQ6VZZtCFMWiq2It_k849aY2uXlwjSvxa2KTtXSch5j3mfnMXzp02kqX81pmd1mrv7QBdSKu3LdWLAPFxuHUf9kk3bLgdgIF5cul-hRBY7=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TQrzpieFBInaUF6IsbPV9IxdAN0HpyVuH6kwY5_gf5HWLvGbn67Xu4gqz3JKs9RDhUmBxIguBAc5ZOBa5DSKwQIPlVCRRimhkKF7gIqsYkgZVRjTqvsWZ2wZeGPmtmCpt2se96vw=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RcyB-_iuOIiTW77wcLI7_fLpnMLvDnrOtcG_YO0ev2k17C8g_zMALfurJQPywmuECQhyb-ETnAGfAbHe66xO-BwhdC_c6ZaEiyU3Ckyl17SXJvatR1-NoUL1N6_65BDUZrAavh=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TvLctIBxnobVbDpfW-FQcIQIaJsIlMr9XPe3te1NSdLnCGNiMMg8ryDTPJb99CTQi4zWF6kHOh0i9VcsIU2TLPn8BKQbANdRFVqmVSB7ZOuoXxYd_nBE34aC5JkkzVdObfy6E=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TyO6RB8cgdrXt39Y3FFd0U0NMH0SaCv1p7eAj3ORQvZHTp3jFtGjpq0PAeZfiTc5w-JvXJl-0dPb61tZOxHjJ2XqnGr-3bioy4W63mGVpMbhEJpLSdMvsdx4RB3cNJE-Ustv4=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RYHYyhhSvvQuw5bEw8lpgmppXBNtgyaNBRrvhL5MBqBNjqJ2JRdHE7Vo2-FoAdLJbAg7vL-9g9Nm97X1yWX6VUFdPuyX667HYiDSPaJt6lajLeUaUEKC0KBJlZZ0DQxwIV93Aw7MIcSWDN=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SFFX1csqRlyJ026Gk9D0PAJb2ex6PYXM5mXBI3Hlr5LxIbp8ryxo5LPFSH-IR47tlQlSoZNQI8z-943vgSRXXKhYMJW6AXaJrnWwk4glsAWROazjr4NvvEMrlTxgrPTx5lU7a2NA=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Ariana Silva",
+   "nota": 1,
+   "data": "2 meses atrás",
+   "texto": "Sinceramente, não sei nem por onde começar a descrever o tamanho da minha decepção com esse salão.\n\nCheguei ao salão e conversei diretamente com a profissional, que também é a dona do salão, sobre o que eu gostaria de fazer. Ela me mostrou algumas referências de cor e corte e, juntas, entramos em um conceito do que seria feito no meu cabelo. Desde o início, também deixei MUITO claro o que eu NÃO queria. Falei que não queria meu cabelo escuro novamente e que não queria um cabelo amarelado.\n\nE qual foi o resultado?\n\nJUSTAMENTE O QUE EU DISSE QUE NÃO QUERIA. Meu cabelo ficou amarelo.\n\nO que deveria ser um momento para eu me sentir bonita e sair feliz do salão se transformou em aproximadamente 5 HORAS no lavatório, tentando corrigir uma cor que já havia ficado completamente diferente do conceito que havíamos definido.\n\nE depois de todo esse processo, meu cabelo ficou completamente manchado, com vários tons diferentes, indo do alaranjado ao marrom, além de extremamente ressecado.\n\nE não foi só a cor.\n\nEu tinha o cabelo comprido e, dentro do conceito de corte que havíamos conversado, esperava um corte que realmente valorizasse meu rosto. No entanto, meu cabelo foi muito reduzido e, no final, fiquei com o cabelo mais curto, ressecado, manchado e sem sentir que o corte trouxe a mudança e a valorização que eu esperava.\n\nÉ revoltante você entregar seu cabelo nas mãos da própria dona do salão, conversar sobre o resultado, confiar no processo, pagar um valor alto e sair do salão se sentindo pior do que quando entrou.\n\nE estamos falando de R$ 780,00.\n\nPor esse valor, obviamente, eu criei uma expectativa enorme. Não esperava apenas uma mudança no cabelo. Esperava cuidado, técnica, atenção ao conceito que havíamos definido e, principalmente, que meu cabelo fosse preservado.\n\nMeu marido ficou tão indignado com o resultado que foi até o salão pedir o reembolso.\n\nE o pior é que o problema não termina quando eu saio pela porta do salão. Agora sou eu quem preciso lidar com as consequências. Para tentar corrigir o cabelo, existe o risco de ele sofrer ainda mais e até acontecer um corte químico, porque ele já está extremamente ressecado e fragilizado.\n\nIsso é o que mais me revolta.\n\nNas redes sociais, vemos apenas os cabelos que deram certo, as transformações lindas e os resultados perfeitos. Mas acredito que o consumidor também precisa conhecer o outro lado: o que acontece quando o resultado não dá certo.\n\nEssa foi a minha experiência. Não estou falando de uma pequena diferença de tonalidade ou simplesmente de “não ter gostado do resultado”. Estou falando de um cabelo que saiu amarelo, depois ficou com diversos tons, manchado, alaranjado, marrom, ressecado e muito mais curto do que eu gostaria, depois de horas tentando corrigir o resultado.\n\nEu entrei no salão cheia de expectativa e saí extremamente frustrada, decepcionada e preocupada com a saúde do meu cabelo.\n\nPaguei R$ 780,00 e, sinceramente, hoje olho para o meu cabelo e me pergunto como vou conseguir recuperar tudo isso.\n\nMinha experiência foi PÉSSIMA.\n\nInfelizmente, depois de tudo o que aconteceu, não recomendo esse salão e não indicaria nem para a minha inimiga.\n\nPÉSSIMA EXPERIÊNCIA.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mikaella Sato",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Sempre uma experiência incrível ser atendida no Mozelle. A Adri arrasa nos cortes de cabelo e sou sempre recebida com muito carinho, café e bolinho. Sou cliente fiel e recomendo a todos!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leticia Bauer",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sem dúvida, é um local de confiança que eleva sua autoestima. A Paola me atendeu com toda a atenção e superou minhas expectativas, entregando exatamente o que eu desejava, e até melhor! Com certeza, ganhou uma cliente fiel. Recomendo muito!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sissa Ferigo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissionais competentes, ambiente super acolhedor e organizado. Eu adoro este lugar!! Indico \"de olhos fechados\"!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "palloma baron",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Venho com todo amor do mundo compartilhar minha experiência no salão hoje, recebi a indicação através de uma amiga, para alisar meu cabelo com a profissional Paola, eu sempre busco lugares pequenos, que geralmente atende uma pessoa, no máximo duas por vez, devido as experiências ruins que tive em outros salões, mas de verdade esse lugar ganhou meu coração, a recepção é incrível, todos te tratam super bem, você não se sente deslocada ou algo assim, a Paola que foi a profissional que me atendeu, ela é incrível, tem uma experiência que só, meu cabelo é super volumoso, e geralmente leva em torno de 5 horas pra ficar pronto, e ela fez em duas horas um trabalho realmente impecável, eu amei o resultado, ela sabe oque está fazendo! Eu fui no dia das mulheres, então tinha um coquetel onde uma moça super simpática e prestativa passava em todas as cadeiras perguntando oque queríamos, foi uma experiência incrível pra mim, eu super indico e sem dúvidas alguma sempre voltarei lá! Obrigada meninas, e principalmente a Paola, vocês proporcionaram uma ótima experiência desde a recepção até o serviço prestado, eu amei tudo! ❤️❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriela Pereira Martins",
+   "nota": 1,
+   "data": "6 anos atrás",
+   "texto": "Fui fazer mechas nesse salão.. ai expliquei para profissional o tom que eu queria, então ela marcou teste de mechas para ver se meu cabelo iria chegar no tom. Eu já sabia que iria chegar, pois anteriormente fiz duas vezes e cheguei nesse tom.. Porém, eu gostaria de saber dela se ela ia conseguir chegar, ela me garantiu que sim, logo após o teste. Então marcamos o dia para fazer as mechas.. fiquei mais de 6 horas lá para sair com o cabelo cor de água de salsicha :( .. sai do salão as 22:30 hs.. na hora nem vi, sabem como é luz de salão né, aí todo aquele agrado, aí que linda que ficou e tals. Quando cheguei em casa e me olhei no espelho, comecei a chorar muitooo.. fui pra dentro do chuveiro colocar matizador, apliquei três vezes enlouquecidamente mesmo sabendo que ele iria ficar mais seco que já estava, mas oque eu queria era tirar aquela cor de água de salsicha que estava..pois eu precisava ir trabalhar no outro dia..então, ele deu uma minimizada , mas tava muito seco e com 50 cores.. No outro dia mandei mensagem para profissional relatando oq tinha acontecido, ela disse pra eu ir lá que ia refazer.. mas como eu iria fazer o procedimento todo de novo? aí que eu ia ficar sem cabelo.. então eu disse pra ela que eu não iria fazer, aí ela ofereceu uma reconstrução. Voltei lá pra fazer.. nos primeiros dias ficou toop, mas agora? Meu cabelo tá horrível, agora vou ter que esperar crescer, é o que resta :(  se desse pra por a foto aqui colocaria só pra vocês verem o desastre.. e outra, pra ter uma noção eles nem postaram minha foto no Instagram deles, coisa que eles geralmente fazem, pra vê como ficou ruim.. Fiz o procedimento no cartão, era um pacote e ainda pago por ele, pior é você pagar uma coisa que era pra você se sentir bem, e você sai do lugar triste.. demorei pra postar isso, não gosto de queimar os lugares, porém, eu me olho no espelho todos os dias e lembro, não tem como não ver seu cabelo detonado.",
+   "resposta_dono": "Lamentamos muito pelo ocorrido com seu cabelo, como todo o agendamento foi realizado com a profissional que lhe atendeu no dia das mechas, só ficamos cientes do seu caso no momento da sua avaliação via Google. Informamos que o profissional que realizou o seu atendimento não faz mais parte do nosso quadro de prestadores de serviço. Caso possamos fazer algo por você, que possa suprir o ocorrido, estamos inteiramente a sua disposição."
+  },
+  {
+   "autor": "Raquel Pires",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Já realizei diversos serviços e não tenho o que reclamar de nenhum.\nManicure, maquiagem, penteados, tinturas...\nAdri ajudou bastante no tratamento dos meus cabelos que estavam bem danificados. Uma excelente profissional.\nAmo o ambiente, clean, moderno e com uma decoração que sou apaixonada.\nTem estacionamento na frente, cafezinho e lanchinho, faz uma grande diferença no atendimento.\nIndico sem dúvidas.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudete Ott",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Não é só um salão, é uma terapia! Profissionais que cuidam com carinho e deixam a gente linda. Recomendo muito ❤️👌",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josie Lopes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sempre é maravilhoso, ambiente agradabilíssimo, as meninas são ótimas profissionais, me sinto muito bem!\n\nSuper indico!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wanessa Antunes Da Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento impecável com profissionais incríveis!\nAlém de um trabalho perfeito o ambiente é lindo e as pessoas são incríveis!\nRecomendo de olhos fechados!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nathália Kohler",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Salão impecável! Atendimento de qualidade do início ao fim. Não faço minhas mechas com mais ninguém a não ser com a Adri! Maravilhosa!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sanni M. D. Coelho",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ambiente lindo, moderno... Ótimo atendimento... Não tem apenas estética corporal, mas também facial, colocação de cílios fio a fio, botox, foto depilação, Cabeleireiro, Manicure, maquiadora, Spar... Equipamentos novos e modernos, excelentes profissionais e ótimos valores!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Priscila Figueiredo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ambiente maravilhoso e completo, com vários serviços em um mesmo lugar e todas as profissionais competentíssimas e atenciosas.\nSuper recomendo.",
+   "resposta_dono": "Obrigada! Priscila ficamos muito felizes com seu feedback, estamos sempre a disposição para o que precisar!"
+  },
+  {
+   "autor": "Viviana Bittencourte",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Sem duvida o melhor. Atendimento cheio de carinho e amor, e as meninas são um arraso, tratando todos os clientes sempre com muita dedicação e respeito.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rose Reis",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento muito bom, serviços de manicure top. Recomendo!\nHá outros serviços no salão como maquiagem, penteados, cuidados com a pele etc.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amabia Barbosa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento excelente. Cabelos, unhas e cílios. Sempre faço e recomendo sempre o atendimento dessas maravilhosas. 😍😍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruna Rebelo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Espaço maravilhoso e com as melhores profissionais. Super indicio os serviços da Luani, resultados incríveis. Atendimento personalizado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "geovana ferreira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente maravilhoso, todas as profissionais muito queridas e atenciosas!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rebecca Eredia Santos",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "Amo esse espaço, me sinto bem e super recomendo o trabalho de todas as profissionais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maguiana Ferrari",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Lugar maravilhoso! Ambiente limpo e lindo. Adorei o atendimento e as profissionais que me atenderam. Super recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Camila Adada",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Sempre sou muito bem atendida pelas meninas!! Super recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mirian Días",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Inaya é uma profissional sensacional! É cuidadosa, tem muito conhecimento do que faz! Tenho total confiança no trabalho dela!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Flávia Sens",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Muito bom! Ótimo atendimento e serviço! As meninas são mto simpáticas e competentes",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Débora de Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "atendimento incrível!! lugarr lindo! sem contar que arrasam demaiss.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Camila Sanick",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Profissionais excelentes, produtos de qualidade e muito cuidado com as clientes! 10/10!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Taíne Maçaneiro",
+   "nota": 5,
+   "data": "Editado 2 semanas atrás",
+   "texto": "Excelente! Sempre um ótimo atendimento com excelentes profissionais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "jeruza de souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Experiência sempre maravilhosa, amo esse lugar ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Gabriella Pereira de Oliveira Felipp",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Sou apaixonada em cada cantinho do salão e admiro o trabalho das profissionais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mayane Cunha",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento maravilhoso 😻\nAmo o trabalho e simpatia da Inaya❣️",
+   "resposta_dono": "Muito Obrigada May! Seu feedback é muito importante pra nós."
+  },
+  {
+   "autor": "Luzia izabel Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Maravilhoso amo trabalho profissional Silvia",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriela Adriano Silveira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Equipe maravilhosa… todas… desde a recepção até as profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Katia Correa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento maravilhoso da proprietária e das meninas que trabalham no salão",
+   "resposta_dono": "Katia ficamos muito felizes com o seu elogio, pode contar com a gente sempre que precisar!!!"
+  },
+  {
+   "autor": "Lucia Moura",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Inaya é uma excelente profissional, muito talentosa e atenciosa!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Andréia Nascimento",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente ambiente e equipe. Recomendo muito!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Oldacira Bicca",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Foi mto boa mesmo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jessica Rubia",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor lugar para elevar sua autoestima 🫶🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carla Alfonso",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimoooo!!\nAmbiente agradável e muito aconchegante ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cheylla Virgílio",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento e ótimas profissionais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paula Arndt",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Karol, manicure, MARAVILHOSA!!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cláudia Sens",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Lugar agradável, bonito e com ótimos profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cy Gomes Corrêa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Lugar e  atendimento perfeito ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kelly Machado",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Amo este lugar",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Italia Mosquetta Canello",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Giseli Martins",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruna Somavilla",
+   "nota": 4,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Inaya Eleuterio",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Ribeiro",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "RC BAIANO Lataria e Pintura-ROSINALDO",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciane Probst",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Veronica Zani",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jacqueline Villarreal Barrientos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ROSINALDO NASCIMENTO",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ana caroline matos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Larice Ribeiro",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thays Mendes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "GRIFE COSMETICOS",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristiane Freitas",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ágatha Ludwig",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natália Melo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "agatha- daiana",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sebo Kobrasol",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Glaci Contieri Pereira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristina Lima Pinto",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Karla Martins Dias",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sandra dos Santos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Izabel Cristina Claudino",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "michelle dombroski",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

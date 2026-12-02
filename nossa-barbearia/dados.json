@@ -1,0 +1,876 @@
+{
+ "slug": "nossa-barbearia",
+ "nome": "NOSSA!BARBEARIA",
+ "categoria": "barbearia",
+ "endereco": "R. Otto Júlio Malina - Ipiranga, São José - SC, 88111-500",
+ "bairro": "Ipiranga",
+ "cidade": "São José",
+ "telefone": "048991452613",
+ "whatsapp": "5548991452613",
+ "nota": 5.0,
+ "num_avaliacoes": 114,
+ "maps_url": "https://www.google.com/maps/place/NOSSA!BARBEARIA/data=!4m7!3m6!1s0x952749bfcd2372db:0xb7940993b0910375!8m2!3d-27.5640099!4d-48.624063!16s%2Fg%2F11nxg69r2g!19sChIJ23Ijzb9JJ5URdQORsJMJlLc?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [
+  "linkr.bio"
+ ],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 09:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Suut9K9_N9oCHFlFycp6Zga1ZpHJBpq7Uh9y0nIK38MoAQCzmDJhG0ZfB9laejFGI6R0tj54G4tpNRP9lZbBvC7dcVqin4J820IqBUQSW1QElaQytPVrOTSgxeYXksABaQ5qI54A=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ThGjy7D44qWrCBwX-WXVxcyBy2aLz0fopD8Wv-ZHeq6EQ11f5xWkrm__A0Rv5JEwBzAwSMjan9cYy0-joOddi8hwBT7vMKnkUE5wApsCGx5kOJGc0CgDDWVVQ_z35aC0MWfqA=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RLTyeNC5K5X4mFdAtmnoaX-lXtynPHfs6B6OOL44SoJvKqax-6ciT2FWZRVmkAXt4xlabHiXhnNA9YHvGvmYeF3GRxUiApsu92OVSOO_jhUIEt5sM7lbPe7m2chzxIjwVFwPUO=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T0CbY3ET_UbAvWmr_4KyOT_CLv0wXV61dd-jp6gBZTZMf0cTaJ7cU07D3d6ngqkTval3MNjUpNvXrij3kYQ8LPG78iPF11nY6yhWZa6DHY1uW_9J-84PpQsGGBJm6q23HXM9mV=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QtVGUH3KuUhuqNOiSGX92Wiivyc2-QSonVmiQMXJ2-OW5fXjgbgUHSoMDAIGCaWYJLCYFFc0HC6oJW4Aw6UrQUe90HLPzrziCalrDlU4CAnxJTzCR5U6YJ9XzcZdlScyQzslwJ=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TFe_IF6pKP8I4otj4-ND6WP7zB5bzGWl5a60Atiyu2MspMRjEndGDwveejUyeNTS42Exuudaj-W8oJVGr2Y8ehtG42lWi7-kLCyxQY0GaMp9LMCcFWAUthwY16TGP17_giUh7Rzw=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TzcAuoEntzt1-hw0Ov7buhJ9__0cgTN5zirn32rwMozM2j87irNsw4nFOM6a5u0QC_IGD7K8S6ricAFIBB-hstvyTquAsaTBrIXT-I2uAWMtDZbp0uO7IWEUo49UuSJhXZMpgd=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TKqJj7YRG4Tpxb9HPdeLQcd_2psqd9waz36U9VMr6H_w4NME_UnkMWQqJkX_5nXZ0eLB_KOZabTKULNB_RLAEUDbsQ22P6McrtR1c4lXQnMAjqmHrmASjPLQVe6I-KEwhu0QD4=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TF86N4M7zKGHhD61U-ADLA9yfknd3ZIKL-T6gJgrlQeDBWjSZsoP8D4sxpCxyH7k0m_-gWpsNoeWMe6ITjVLW3SsE06fZTJ6-GKmUT3PJlfRuo5dWilvmAXcVzdaa-JqsZ4K4Frw=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QrbYobs_RMzCVenUyjj9FPvDXmTtCdQRRxyyBtmPArcSfOIQUZ3p6d4aXcKiRNBpZBZEzWTY12pmLXpw6LsHPU_P1BWXYaHTuMALXxrwJjzis0Rrq6jlpW6SiAcYZ2nXpyshZ_=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QehXAFsHwezvIB-V5H0-sxxDSA05C-jD3MfCBmFxDaVE8UiDoPnwPu201Gv92JneGQYnhjN6MQdAkdqpINbRzZJJO5iWXElIrpc9JoiOOLpxo4Cjn-EjRgnu_tY4eclJgT-MVh=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SYSEFbnI0d8EW1umuj2ABb01Y4RaeF9FtGpnGGDRuinmLy3T8-OEXZb_PRTXT8ElbvBQGk2FnYDF_d0UVdSjfUjHdAInsgLBdwNpL0lPVDJIre8DCHbB2BhH1VgnrbgFXpacqv91qE_RY=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Amarildo Massaneiro",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Sou cliente frequente da barbearia, e só tenho elogios! Atendimento de qualidade, profissional caprichoso e sempre buscando deixar o cliente satisfeito. É muito bom encontrar um lugar onde você confia no trabalho e sabe que vai sair satisfeito toda vez. Recomendo demais! 👏💈",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Gabriel Boaventura",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Atendimento de qualidade, local extremamente confortante e organizado. Com os agendamentos, o atendimento fica super agilizado",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Andrade",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento excelente, profissional e atencioso. Recomendo.",
+   "resposta_dono": "Muito obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Trovas9iX",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente trabalho,corte muito bom e belo atendimento!",
+   "resposta_dono": "Obrigado amigo! Deus abençoe"
+  },
+  {
+   "autor": "Guilherme Coutinho",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Ótimo atendimento! Muito profissional e organizado.",
+   "resposta_dono": "Obrigado querido! Deus abençoe sua vida e família"
+  },
+  {
+   "autor": "Lucas Wendt",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Muito bom já corto cabelo lá a 5 anos alex muito profissional.",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Eduardo Henrique",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Cliente fiel, corto a anos, otimo atendimento e serviço de excelencia",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "ismael marcos",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente atendimento, trabalho de qualidade, recomendo",
+   "resposta_dono": "Obrigado amigo! Deus abençoe"
+  },
+  {
+   "autor": "Marcos Aurelio Peixoto",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Ótimo atendimento, excelente profissional.",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "marco antonio Mendonça correia",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Melhor barbearia de são josé! recomendo pra qualquer um da região!",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Anderson Geovane",
+   "nota": 5,
+   "data": "Editado um mês atrás",
+   "texto": "Muito satisfeito!! Lugar, atendimento e qualidade do serviço.\nMinha indicação total.",
+   "resposta_dono": "Obrigado meu amigo. Deus abençoe"
+  },
+  {
+   "autor": "Bruno Rossini",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Muito top, excelente profissional",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "João Rafael Bach",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento diferenciado, melhor barbeiro da região.",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Luiz Cesar Da Silva Junior",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento de excelência, profissional toop, recomendo!!!",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Coxinha Martins",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente profissional , recomendo muito",
+   "resposta_dono": "Abrigado amigo! Deus abençoe"
+  },
+  {
+   "autor": "Vinicius Comassetto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Depois que eu conheci a Nossa Barbearia nunca mais fui em outra. O atendimento e profissionalismo fizeram e fazem a diferença recomendo muito.",
+   "resposta_dono": "Obrigado querido pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Bruno Mendes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Alessandro é um excelente profissional! Tem capricho e cuidado em atender bem! Recomendo 100%!!",
+   "resposta_dono": "Obrigado meu amigo pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Carlos Vinícius da Luz",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Trabalho impecável e atendimento diferenciado! Merece 5 estrelas 🫡👏\nSucesso!",
+   "resposta_dono": "Obrigado querido, Deus abençoe"
+  },
+  {
+   "autor": "Humberto Taylor",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Um dos melhores da grande Florianópolis,sem dúvidas!!!!!!",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Junior dos Passos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente super agradável, o profissional Alex muito talentoso super indico",
+   "resposta_dono": "Obrigado meu amigo pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Agnaldo Augusto Beloto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Alexsandro é um ótimo profissional, excelente atendimento top 5 estrelas",
+   "resposta_dono": "Obrigado pela preferência. Deus abençoe"
+  },
+  {
+   "autor": "André Gil de Melo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento,  ambiente limpo,  organizado e climatizado.\nPossui opções de  bebidas geladas para venda.",
+   "resposta_dono": "Obrigado meu amigo pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "AURELIO EGER",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Melhor barbearia de São José.",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Hossana Dias",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissional muito atencioso com crianças, meu filho só corta com ele . alem de uma barbearia muito bonita",
+   "resposta_dono": "Obrigado Hosana pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Victor Gabriel",
+   "nota": 5,
+   "data": "Editado 9 meses atrás",
+   "texto": "O cara corta bem, não deixa falhas no cabelo e consegue cortar qualquer tipo de cabelo.",
+   "resposta_dono": "Obrigado querido, Deus abençoe"
+  },
+  {
+   "autor": "Adriano Campos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissional dedicado a atender bem seus clientes! Parabéns!",
+   "resposta_dono": "Obrigado meu amigo pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Bruno Carvalho",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Serviço excelente!",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Rodrigo Siqueira",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Alex gente boa de mais além de um excelente Profissional de primeira qualidade, atende nao so a mim quantos meus filhos tambem!",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Lucas Molino",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Serviço muito bom, profissional atencioso e bem prestativo, atento ao que o cliente quer, recomendo!",
+   "resposta_dono": "Obrigado Lucas pela sua avaliação.  Quando precisar de um corte tradicional ou degrade, estamos a disposição."
+  },
+  {
+   "autor": "Deyvid Camargo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Sempre muito bem atendido, percebe-se em cada detalhe o capricho e cuidado!\n\nExcelente profissional!",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Felipe Marques",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Melhor barbearia da região",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Jolsimar Ceu Silva",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Lugar limpo, organizado e o profissional é muito bom, um tratamento muito satisfatório",
+   "resposta_dono": "Obrigado querido. Deus abençoe"
+  },
+  {
+   "autor": "Klaison Lopes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo profissional, educado gente finíssima!",
+   "resposta_dono": "Obrigado querido pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Ricardo Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento e trabalho!\nAmbiente bacana e limpo, serviço especializado!Meus parabéns!!",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Fabio costa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Adorei o serviço e o ambiente!\nParabéns e continue assim, nota 10 .\nRecomendo e voltarei sempre",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "thiago gomes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo serviço, trabalho com excelência\n30 anos cortava com um barbeiro em outro cidade... Agora encontrei um substituto a altura, ficou top",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Ademir Camargo",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Muito top 👍🤛",
+   "resposta_dono": "Obrigado querido, Deus abençoe"
+  },
+  {
+   "autor": "Maycon Machado",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Excelente atendimento, local climatizado e com estacionamento,  recomendo para todos! Que querem estar com cabelo e barba alinhado. Show!!",
+   "resposta_dono": "Obrigado querido pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Ricardo Bonin",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo ambiente e atendimento. Melhor barbearia da região",
+   "resposta_dono": "Obrigado querido pela confiança. Deus abençoe!"
+  },
+  {
+   "autor": "João Batista Vargas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Recepção de primeira,  qualidade e excelência no serviço e ambiente climatizado. Sou cliente fiel !!!!!",
+   "resposta_dono": "Obrigado João por sua preferência. Também realizamos depilação com cera quente naris e orelhas."
+  },
+  {
+   "autor": "André Machado Pereira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Corte e barba impecável! Sempre sou muito bem atendido. Local aconchegante, fácil de chegar e com estacionamento grátis na frente. Recomendo!",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Felipe Scandura",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Parabéns pelo profissionalismo e dedicação.  Instalações, estacionamento e serviço ótimos. 😊",
+   "resposta_dono": "Muito obrigado Sr: Felipe pela sua avaliação.  Quando precisar estamos a disposição.  Realizamos cortes cabelo e barba modernos e também corte de cabelos Kids."
+  },
+  {
+   "autor": "Ricardo Bonin",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento de primeira. Ambiente agradável com bebidas disponíveis para compra. Possuí ainda produtos a venda para cabelo e barba. Tudo de qualidade.",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Maycon Szumanski Bernardino",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor antendimento e serviço da região.\nRecomendo 101%",
+   "resposta_dono": "Obrigado Maycon por sua preferência. também realizamos outros procedimentos, com depilação com cera quente naris e orelhas"
+  },
+  {
+   "autor": "Aron Rodrigues",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Boa noite Galera .... Atendimento sensacional... Alexsandro bem atencioso ... corte de cabelo e barba perfeitos ... super recomendo .",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Anderson Boaventura",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito excelente o serviço prestado.",
+   "resposta_dono": "Obrigado querido pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Cleber Arledo Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Local, atendimento, parceria, e o ambiente nota 10, super recomendo eh top.",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "MAURICIO OLIMPIO",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Top das galáxias. O barbeiro Alex é puro proficionalismo",
+   "resposta_dono": "Obrigado querido pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Rodrigo Reis",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente ambiente e atendimento. O preço também é ótimo. Recomendo!",
+   "resposta_dono": "Obrigado Querido! Deus abençoe"
+  },
+  {
+   "autor": "Marcelo Lopes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ambiente limpo, aconchegante e familiar, além de profissionalismo. Ótimo lugar!",
+   "resposta_dono": "Valeu mano"
+  },
+  {
+   "autor": "Leonardo Gadret",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Topíssimo!",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Michael Gomes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento profissional de primeiro nível.",
+   "resposta_dono": "Obrigado meu amigo pela confiança."
+  },
+  {
+   "autor": "arnold mertens",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito boa, bom atendimento, atencioso, local limpo e organizado",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Leonardo Sales Duarte",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Serviço de excelência! Recomendo.",
+   "resposta_dono": "Obrigado amigo pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Adriano Vieira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bom o Ambiente… Muito profissional",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Sérgio Macedo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar abençoado e nós ainda falamos do verdadeiro Evangelho de Cristo.",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Angela Maria Ferreira lopes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento, profissional qualificado, barbearia top de são José",
+   "resposta_dono": "Obrigado querida"
+  },
+  {
+   "autor": "Elias",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ambiente sensacional e corte profissional.\nBom demais!",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Jesu",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Top muito show.\nNota 10",
+   "resposta_dono": "Obrigado querido. \nPrecisando de corte e barba, estamos a disposição.  Também realizamos outros procedimentos estéticos."
+  },
+  {
+   "autor": "raquel e rafael Petersen",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo ambiente, profissional qualificado",
+   "resposta_dono": "Obrigado queridos"
+  },
+  {
+   "autor": "DENISON S.R.",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente corte, e um ótimo profissional, parabéns . Sucesso.",
+   "resposta_dono": "Obrigado querido,  Deus abençoe"
+  },
+  {
+   "autor": "Samuel Verrone",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente trabalho, profissional de alta qualidade!!!",
+   "resposta_dono": "Obrigado querido.  Deus abençoe"
+  },
+  {
+   "autor": "Abel Muzi",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento excelente e diferenciado.",
+   "resposta_dono": "Valeu querido!"
+  },
+  {
+   "autor": "Luan Martins",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Super recomendado toppp👏👏👏",
+   "resposta_dono": "Obrigado luan pela sua avaliação. Quando precisar de corte  de cabelo ou barba estamos a disposição."
+  },
+  {
+   "autor": "Édio Junior Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top! Atendimento excelente!",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Willer Quintana",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento e um excelente trabalho !!!!",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Matheus Cardoso",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Trabalho do barbeiro excepcional.",
+   "resposta_dono": "Obrigado querido. Deus abençoe"
+  },
+  {
+   "autor": "Marcelo Mendes Cardoso",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "É o kra",
+   "resposta_dono": "Obrigado querido pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Leonardo Damasco",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento e serviço de qualidade.",
+   "resposta_dono": "Valeu cunha"
+  },
+  {
+   "autor": "May Lubas",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo ambiente atendimento perfeito!!",
+   "resposta_dono": "Obrigado querida \nDeus abençoe"
+  },
+  {
+   "autor": "Leo Mänschein",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Willian Rachadel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente trabalho",
+   "resposta_dono": "Obrigado querido.\nPrecisando de corte é barba, estamos a disposição."
+  },
+  {
+   "autor": "Tili (Tili)",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bom atendimento!",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Bryan Carvalho",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente profissional",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Sandro Souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Otima barbearia 💈",
+   "resposta_dono": "Obrigado amigo pela confiança."
+  },
+  {
+   "autor": "Serginho Lanches",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbearia",
+   "resposta_dono": "Obrigado meu amigo pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "André Koerich",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Top...",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Ricardo Araujo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito Bom!!!",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Dyego phillype",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top",
+   "resposta_dono": "Obrigado mano. Deus abençoe"
+  },
+  {
+   "autor": "Luciano rigotti signori",
+   "nota": 5,
+   "data": "5 dias atrás",
+   "texto": "Melhor barbearia da região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wagner Alves Larraza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Topo de +",
+   "resposta_dono": "Obrigado querido. Deus abençoe"
+  },
+  {
+   "autor": "Maria Filha",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela sua avaliação.  Sejam sempre muito bem vindos. Realizamos todos os tipos de corte de cabelos, aduto e Kids."
+  },
+  {
+   "autor": "Alexandre dos santos gonçalves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Alexandre pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Jader Farias",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "marcelo cunha",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu querido"
+  },
+  {
+   "autor": "Fernando Goudel",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu querido"
+  },
+  {
+   "autor": "Mario Trilha",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu querido"
+  },
+  {
+   "autor": "Felipe Lourenço",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Caroline Pereira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querida"
+  },
+  {
+   "autor": "carlos deutsch",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Marlon Machado",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado mano"
+  },
+  {
+   "autor": "Eduardo Neves",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado mano"
+  },
+  {
+   "autor": "Jose Nazareno Espindola",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Alyson Olevam Souza Oliveira",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "Gabriel Lacerda",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido \nDeus abençoe"
+  },
+  {
+   "autor": "Diêgo Deyvison",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido, Deus abençoe"
+  },
+  {
+   "autor": "Vicente Maciel De Abreu Lopes Strato",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Vicente pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "João Marcos Fernandes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Gabriel Ribeiro de Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido pela confiança. Deus abençoe"
+  },
+  {
+   "autor": "Jean de Oliveira",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "",
+   "resposta_dono": "Valeu mano. Deus abençoe"
+  },
+  {
+   "autor": "Matheus Mello",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Sidney Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Sidney por sua preferência. Possuímos planos mensais e quinzenais corte e barba."
+  },
+  {
+   "autor": "Vinicius Souuza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Vinicius pela sua avaliação.  Quando precisar de corte e barba,  estamos a disposição."
+  },
+  {
+   "autor": "carlos rachadel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Carlos por sua avaliação.  Também realizamos outros procedimentos como: camuflagem dd cabelo e barba, designer de sobrancelhas."
+  },
+  {
+   "autor": "Fabrício",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido. \nPrecisando de corte é barba, estamos a disposição."
+  },
+  {
+   "autor": "Gab",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido.  Precisando de corte é barba, estamos a disposição.  Também realizamos outros procedimentos estéticos."
+  },
+  {
+   "autor": "Erivan Brito",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Eduardo Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido!\nDdus abençoe"
+  },
+  {
+   "autor": "Nehad Sabsabi",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado amigo!"
+  },
+  {
+   "autor": "Michel Batista",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido! Deus abençoe"
+  },
+  {
+   "autor": "John Justen",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu querido"
+  },
+  {
+   "autor": "paulo ricardo marques ferrão",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido"
+  },
+  {
+   "autor": "Cleber Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado querido. Deus abençoe"
+  },
+  {
+   "autor": "José Mackowiecky da Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado mano"
+  }
+ ]
+}

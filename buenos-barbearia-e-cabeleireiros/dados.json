@@ -1,0 +1,531 @@
+{
+ "slug": "buenos-barbearia-e-cabeleireiros",
+ "nome": "Buenos Barbearia e cabeleireiros",
+ "categoria": "barbearia",
+ "endereco": "Rua Docilicio Luz 146 Potecas santos - saraiva, São José - SC, 88106-800",
+ "bairro": "saraiva",
+ "cidade": "São José",
+ "telefone": "048991939027",
+ "whatsapp": "5548991939027",
+ "nota": 5.0,
+ "num_avaliacoes": 65,
+ "maps_url": "https://www.google.com/maps/place/Buenos+Barbearia+e+cabeleireiros/data=!4m7!3m6!1s0x95274914631ada9d:0xe45cacba36867238!8m2!3d-27.59025!4d-48.6367593!16s%2Fg%2F11mn0x2mls!19sChIJndoaYxRJJ5UROHKGNrqsXOQ?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 13:30–19:00",
+  "terça-feira: 08:30–19:00",
+  "quarta-feira: 08:30–18:00",
+  "quinta-feira: 08:30–19:00",
+  "sexta-feira: 08:30–19:00",
+  "sábado: 07:00–12:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SI299UQrPRoaXOdWCHW_aZDUty7LNJYB8X5iHLCO-3PUpjtKVp4Xo4kP_k9o6oyWukoZZhquc7pwUMkp-B4-5l0-GEc4b5UfnzRmWcUs-V_WEPH6QJKa_c7SXE9dKXNfT4z6bt=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SOmD1oqIh1rPkNUBbcAUN2Qzin5cT7X1vsIBtW5rgUYTye7UQMEsAuSZvck72edwy0HdzJZZr87V9zfcDrWKIc0lN1YgMUgt-Zu-zIh_PZ52M38NY4rzf-2h_Bb3Iu_44ic_P4=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RRo1gMLZKKslxK6wN97zEfPCeLDe8nIgGHKehBx0Rypy3E0bjmGwm_gch88TXiH0hS55f1wL-r8movA2BuvfVpcOFFGyrIXD-jBftpgG3kxAeFLDtj3huvqSaA1JZ58U9E9ngPljp8Xus=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ssnzvz3Y93OreTQDMbC9uAGstrIVMbw33HAdjXl_Uv5Nhd5qyUmlpEFomyjklLdFBfpNfHLF1-FPU3k2O6BNWNMbLdzRtxTTKIo1f2qQ10gL1tdHBtclq2aHPoTnZuNsYeqM6hw35v6Tor=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SNckGPVW7QL0uoSmbHWLH04msmJqM1vlt6XT6ayw17pxnLxsehM8LtAchQJtt2meaKJ89VWE1huiQTCFiNy95838f6RdoXXg33xGXXNhElgC5qMRD9xM1MRkT7vFWv6d-3AdVeew=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TLPPkWnOsdnwUKWDTx5Stc32FVT7P2x-tAfWQ-YiJyBBi-VBO_bRww_6M6KJOa0sfeF6EHRRv1Jepm38pGqYAHjDFVF_CcrGTqobXXq647I0W6CEtnKX5YLBdeXHRsnQaUi9BlpwInCu4=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S8z6aoPskm0RjRynNZ1eRKDQMU69-rRHb6VZ5bjvNRY_1lU0yL13gk5hCdZUJPVZQeGX415PqRWLQ4ITS04OgYXjSfjtljckJHKic27SE-ePVQ4ThHPA8G9qpc_3Ql-kkovLzBOA=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SagAogZlQaZ0VVnjtQTKpOEi00Mg5ls9NVAYFY-E4lcRqoC1TZzUS7ICchlleRmBapMxLG1sIQ9c4ZSzp7yHlXLmkFuCSdOcp-jIBdxha5_thA57f_hnTAVmW0syqgby1qCwxPHw=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SkTKRwEga7h13Seg_PCXjkze8QfhQ77l5uz_DD5l96y11j-sT61FniYw0fXE15zHsmfw3sscP7RHVw1kJgcZj_lxLBl1Uc7fzwNbSxBW1QKToGW-i7ReESogE_hndGGzcqmeZTxA=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TkY-E74wFoQWgmwbwon6M03OVKvuEc1SZ7VkMSpVlh8u0Nv_ySh2GtCMQQpkOfb0Mu0qTFTYbMN-yShosz-ccGJA4vcrs12LdwUyBBEvvBrRHRi71Ux_L3s9u_rEf1lTtqpcUs=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDrodckGfcnrl62A2a56t3LuEfGWhKrqe28utRw31JHSBauREwMMRsWg2bCQYGhd2LpKdnZPpwEBwdmczvi4Stox-UO_QNMn1SZ9kHF64B-TImiqGwX0GIS5vkbEX-Hf5YDdee=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TwiaCVRIGif6vwIq_lzQohMBk8cMvgHmzRNCubutn5okxIlFLK46N8yD7sga6cdP-PHVD_z7aWzfL5oS0Mo2sV89D-f6H6-hAJKh_S_YpVRb5LdDo0Qb4yd-Cg-jjOpT7jHMEK=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Arley guitar",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Exelente trabalho, muito bem organizado limpo ...\nTratamento vip...\nSuper indico, pois sou cliente a anos e levo meu filho de 9 anos também que é muito bem atendido ..\n\nNota 10....",
+   "resposta_dono": "Obrigado pela preferência 🤠 …"
+  },
+  {
+   "autor": "Valtoir Reis",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bom, além de ser um baita profissional, é ágil, gente boa, um dos melhores senão o melhor da região, ambiente aconchegante, como disse, um baita profissional, estão de parabéns....\nSuper recomendo!!!",
+   "resposta_dono": "Obrigado pelo feedback meu amigo"
+  },
+  {
+   "autor": "Eriton Fonseca",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento excelente, super atencioso e muito profissional no que faz ,barbearia de respeito !",
+   "resposta_dono": "Obrigado pelo apoio amigo ,estamos ansiosos pelo retorno do amigo."
+  },
+  {
+   "autor": "Cleyton Balsamo Copinski",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente atendimento, muito profissional. Vale a pena conferir.",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "Gustavo de Souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo profissional e ambiente muito bom! Parabéns",
+   "resposta_dono": "Valeu Gustavo ,obrigado amigo"
+  },
+  {
+   "autor": "Noeli Da costa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Meu filho d 11 anos só corta cabelo alí profissional e atencioso ambiente confortável me sinto segura deichando meu filho lá",
+   "resposta_dono": "Valeu Noeli sua família é especial"
+  },
+  {
+   "autor": "canal do Ney SD",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Como cliente , achei o atendimento maravilhoso\nFui bem recebido, e a qualidade  do serviço nota 1000 , virei cliente , PARABÉNS 👏🏽👏🏽👏🏽",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Borba Bage",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Otimo atendimento e ambiente. Me senti a vontade, mesmo sendo a primeira vez.",
+   "resposta_dono": "Obrigado amigo volte sempre"
+  },
+  {
+   "autor": "Leonardo Jardel",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento, corte de qualidade, espaço amplo e aconchegante, excelentes profissionais e ótimos preços.",
+   "resposta_dono": "Obrigado amigo pelos 10 anos de parceria ,nossos primeiros clientes"
+  },
+  {
+   "autor": "Patricio Silveira",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Muito Bom! Além de cortar muito bem o atendimento é nota 10. Recomendo.",
+   "resposta_dono": "Obrigado amigo vcs são especiais"
+  },
+  {
+   "autor": "Gilson Evaldt",
+   "nota": 5,
+   "data": "Editado 6 anos atrás",
+   "texto": "Ótimo profissional e o ambiente muito show e bem familiar, recomendo !!!!!!",
+   "resposta_dono": "Valeu amigo ✂️"
+  },
+  {
+   "autor": "isack de jesus",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom profissional e um ambiente aconchegante.",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "Diogo Humberto Dal Bosco",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo! Faço o cabelo e a barba há alguns anos. Parceria incrível 🙏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicius Ribeiro Pereira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento de qualidade! Barbeiro super simpático, bom preço! Recomendo",
+   "resposta_dono": "Obrigado amigo ✂️"
+  },
+  {
+   "autor": "Luiz Alonso",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Vale a pena conferir, espaço fera e o Barbeiro é Brabo! Super recomendo 👏🏽🙏🏽🤘🏽👊🏽",
+   "resposta_dono": "Valeu amigão 👍👍🙏 …"
+  },
+  {
+   "autor": "Alessandro Leguir",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento sempre foi impecável, ótimo profissional.",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "Clara Mercês",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Meu pai sempre corta o cabelo na bueno e diz que o atendimento e excelente !",
+   "resposta_dono": "Obrigado pelo carinho"
+  },
+  {
+   "autor": "Luciano Santos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo local um excelente profissional!",
+   "resposta_dono": "Obrigado amigos"
+  },
+  {
+   "autor": "Matheus",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento ótimo, ambiente agradável além de ter um ótimo preço.",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "Renato Steffens",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Sempre bom cortar o cabelo, ótimo atendimento.",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "FABRICA DO ADESIVO COMUNICAÇÃO VISUAL",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "LOCAL ATUALIZADO.\nAMBIENTE CLIMATIZADO.\nÓTIMO PROFISSIONAL.\nCOM VALOR ACESSÍVEL.",
+   "resposta_dono": "Obrigado amigos"
+  },
+  {
+   "autor": "Cristofer Gabriel Batista Moreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Um excelente tratamento, com um excelente profissional.",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "ADEMAR BRUCH",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Corte ficou perfeito, com certeza voltarei",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Pereira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo serviço e atendimento! Super indico!!",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "mac donald Almeida",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo serviço, atendimento e preço!",
+   "resposta_dono": "Valeu amigo estamos a disposição"
+  },
+  {
+   "autor": "Marcelo Mendes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente profissional,recomendo!",
+   "resposta_dono": "Valeu meu patrão"
+  },
+  {
+   "autor": "Henrique Bueno da silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom, um lugar bem receptivo, ótimo um lugar bem legal",
+   "resposta_dono": "Obrigado Henrique ✂️"
+  },
+  {
+   "autor": "Marcelo Luiz",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Melhor barbeiro da região, atendimento top,",
+   "resposta_dono": "Obrigado amigo tamos juntos 👍✂️ …"
+  },
+  {
+   "autor": "G Martins",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Qualidade excelente! Melhor barbearia da região!",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "Salete Moraes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Trabalho de responsabilidade eh qualidade!",
+   "resposta_dono": "Obrigado pela atenção de está avaliando nosso trabalho"
+  },
+  {
+   "autor": "Luiz Lessa",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente profissional, recomendo 👍.",
+   "resposta_dono": "Obrigado amigo Deus abençoe"
+  },
+  {
+   "autor": "João Marcos Vieira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Expetacular, ótimo profissional",
+   "resposta_dono": "Obrigado amigo tamos juntos 🙏 …"
+  },
+  {
+   "autor": "Renato Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O único que acerta meu cabelo.",
+   "resposta_dono": "Valeu meu amigo obrigado pela preferência"
+  },
+  {
+   "autor": "João José Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Esse sabe o que faz",
+   "resposta_dono": "Obrigado amigo Deus abençoe abraços"
+  },
+  {
+   "autor": "Cristiane Fagundes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento nota 10 👏👏👏",
+   "resposta_dono": "Obrigado Cristiane✂️"
+  },
+  {
+   "autor": "Pablo Ricardo Machado Vaz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Recomendo ótimo atendimento.",
+   "resposta_dono": "Obrigaduuuuu"
+  },
+  {
+   "autor": "Pr. Hailton dos Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito boa.",
+   "resposta_dono": "Obrigado amigo voltr sempre"
+  },
+  {
+   "autor": "marcelo durigon",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente profissional. Recomendo",
+   "resposta_dono": "Obrigado amigo Deus abençoe 🙏 …"
+  },
+  {
+   "autor": "AlexdaCostaUSA",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top",
+   "resposta_dono": "Obrigado meu patrão por ter avaliado"
+  },
+  {
+   "autor": "welitom Monteiro",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Extraordinária",
+   "resposta_dono": "Obrigado amigo ✂️"
+  },
+  {
+   "autor": "nanybedel prudencio",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Ândreo Cardoso",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Machado",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Falso"
+  },
+  {
+   "autor": "canal do Ruan YT",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "ramster 31",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Roberto Dahmer",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "legal jessica Bueno",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "fabio gonçalves",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Damiani",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dinoeide Ferreira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Veri Hahn ;",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "anderson mafra",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Luz",
+   "nota": 4,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tamy",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigaduuuuu"
+  },
+  {
+   "autor": "Edson Azevedo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeuuuuuu obrigado"
+  },
+  {
+   "autor": "rogerio lima",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por nos visitar"
+  },
+  {
+   "autor": "Daniel Azevedo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Uau!"
+  },
+  {
+   "autor": "Lasaro Fernandes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Temos juntos amigo"
+  },
+  {
+   "autor": "Junior Mendes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "Joseane Canarinos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🤠 …"
+  },
+  {
+   "autor": "Eliane Valadão",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "Mariza Marschalk",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Jean Pierre",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela preferência"
+  },
+  {
+   "autor": "Gilson Rocha",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Gilson abraço"
+  },
+  {
+   "autor": "Jhessica Bueno",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela preferência"
+  }
+ ]
+}

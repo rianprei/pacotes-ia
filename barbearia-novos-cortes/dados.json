@@ -1,0 +1,510 @@
+{
+ "slug": "barbearia-novos-cortes",
+ "nome": "Barbearia Novos Cortes",
+ "categoria": "barbearia",
+ "endereco": "R. Pedro André Hermes, 468 - Nossa Sra. do Rosario, São José - SC, 88110-660",
+ "bairro": "Nossa Sra. do Rosario",
+ "cidade": "São José",
+ "telefone": "048988277896",
+ "whatsapp": "5548988277896",
+ "nota": 5.0,
+ "num_avaliacoes": 69,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Novos+Cortes/data=!4m7!3m6!1s0x95274903d4b62a17:0xdfa2ed5ab93205bb!8m2!3d-27.5820588!4d-48.6219926!16s%2Fg%2F11h_v1t3m1!19sChIJFyq21ANJJ5URuwUyuVrtot8?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:30–20:00",
+  "quarta-feira: 09:30–19:00",
+  "quinta-feira: 09:30–20:00",
+  "sexta-feira: 09:30–20:00",
+  "sábado: 09:00–19:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "Tiago Leal",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "O melhor corte é Na barbearia Do mano Guell!\nAtendimento top!\nAmbiente bem aconchegante!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Luz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Depois que a barbearia na qual eu ia fechou, procurei por uma nova e quis dar uma chance a essa. Não me arrependo! Atendimento ótimo e preços muito honestos. O barbeiro que me atendeu não só fez um ótimo trabalho, como foi muito atencioso para cortar do jeito que eu preferia. Recomendo sem medo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "WellissonAmurimOficial",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Vale muito a pena o corte, os caras são os melhores da região!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Bento",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Trabalho de profissionais, recomendo se tem dúvida vai lá conferir. Parabénsabéns pelo trabalho e local bem organizado",
+   "resposta_dono": "obrigado!"
+  },
+  {
+   "autor": "Gabriel Saldanha",
+   "nota": 5,
+   "data": "Editado 6 anos atrás",
+   "texto": "Barbearia de primeira, excelentes profissionais e total cuidado. Eles cortam meu cabelo com excelência não importa o tempo que levar.",
+   "resposta_dono": "obrigado!"
+  },
+  {
+   "autor": "Luciano Estrela",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Top demais, os melhores barbeiros, Wi-Fi cafezinho, água, ar condicionado pessoal top ..",
+   "resposta_dono": "obrigado!!!!"
+  },
+  {
+   "autor": "Osvaldir Martins de Oliveira",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Sao bom mesmo sou cliente deles jente boa indicação boa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Danilo Atacado Catarinense",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento de qualidade\nLocal climatizado\nShow de bola",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "José Vitor Sousa",
+   "nota": 5,
+   "data": "Editado 6 anos atrás",
+   "texto": "Corta muito bem !!",
+   "resposta_dono": "Obrigado!!!"
+  },
+  {
+   "autor": "Vagner Souza",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "A melhor barbearia da região 🤝",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Silva Vieira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "O melhor que nós temos....👊",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mateus Lima De Castro",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento de qualidade cortes perfeitos 👏👏👏👏👏",
+   "resposta_dono": "obrigado!!!!!!!!!"
+  },
+  {
+   "autor": "Mauricio Senna",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Barbearia top sup recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel H",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Muito bom, Recomendo !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Jesus",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Bom top endico",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Baianinho Sussegado",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "David Lima ™",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "José Paulo Nascimento",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Super indico",
+   "resposta_dono": "obrigado!"
+  },
+  {
+   "autor": "tarciso santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "O melhor 😏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Genesis Monteiro",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Maravilhoso",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hélio Alves Cardoso",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "The silent",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marques Altamir",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Denjonhso Divino",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Otoniel Freitas",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Uelerson Amelco",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joziele Duarte",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Murilo Batista",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "L.Felipe Rocha",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "MAICON LOPES DA SILVA",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Souza",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Shayenne nascimento",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Geovane Santos",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yaimel Ricardo Ricardo",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diogo Peixe",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Melk Vitorio FF",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fábio Antônio",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joscy Cerqueira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bira Vitória",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "johram vidal",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nickjow FF L.H.S",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "diego mota",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Raimundo Cruz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Dornelles",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriana Silva Alves",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "np_bvs2 ff",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gastro_sushi",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Pessole",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Brustolin souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wellington Aguiar",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Ozol",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Neguinho Vitor",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maic Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Free Fire",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jonatan Bittencourt",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "kaique sena",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "jose perez",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Felipe",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Eduardo",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marlon Campos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dj Guga Produtora Dreamers",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "david miranda malüe",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arlei Costa",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "DM",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Vitor",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Murilo Campos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gilvan Rodrigues",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Terhorst",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alex Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Costa",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

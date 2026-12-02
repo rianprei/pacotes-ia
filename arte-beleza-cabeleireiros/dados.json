@@ -1,0 +1,202 @@
+{
+ "slug": "arte-beleza-cabeleireiros",
+ "nome": "Arte & Beleza Cabeleireiros",
+ "categoria": "salao",
+ "endereco": "R. Paulino Pedro Hermes, 599 - Nossa Sra. do Rosario, São José - SC, 88110-693",
+ "bairro": "Nossa Sra. do Rosario",
+ "cidade": "São José",
+ "telefone": "048999651330",
+ "whatsapp": "5548999651330",
+ "nota": 4.7,
+ "num_avaliacoes": 25,
+ "maps_url": "https://www.google.com/maps/place/Arte+%26+Beleza+Cabeleireiros/data=!4m7!3m6!1s0x952749c2620051a3:0x2283186a3c2e9c02!8m2!3d-27.5831684!4d-48.6171807!16s%2Fg%2F1tm8ls1s!19sChIJo1EAYsJJJ5URApwuPGoYgyI?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://instagram.com/artebelezacabeleireiros?utm_medium=copy_link",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 10:00–19:00",
+  "quarta-feira: 10:00–19:00",
+  "quinta-feira: 10:00–19:00",
+  "sexta-feira: 10:00–19:00",
+  "sábado: 10:00–19:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "Maria Teresinha Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Gostaria de compartilhar minha experiencia no salao das meninas: Fui muito bem atendida, desde o atendimento no whatsApp, até presencial, elas sao excelentes profissionais. E amei meu cabelo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Petry",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Super recomendo, meninas super legais e super profissionais. Tanto no cabelo e nas unhas.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alessandra Machado Fernandes",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Essas meninas são nota mil, produtos ótimos atendimento EXCELENTE, eu AMEI e vou voltar com certeza 😁👍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caca Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Maravilhoso as meninas são profissionais, que sabem o que fazem… Super recomento 😍🙏🏽",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tatiani Machado",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Profissionais maravilhosas! Atendimento nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thaysi Kemilly",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Excelente profissionais! Ótimo atendimento! Super recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anne Jacqueline Flores Da Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Grandes, profissionais. Amo todas as funcionárias .🥰🥰❤😘😘",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriela Cardoso kuhn",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Sempre muito bem atendida!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriela Westphal",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo atendimento e preços",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Jr",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marissol Pereira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Muito bom atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sidney Machado",
+   "nota": 3,
+   "data": "7 anos atrás",
+   "texto": "Legal",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alesio kuhn junior",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriely Gonçalves",
+   "nota": 3,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristiane kuhn",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Selma De Jesus",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roberto Lazaretti",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eliz Coutinho",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "filmzx dylan",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo Rodrigues",
+   "nota": 3,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nelba Ferreira Brandão",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Laís Linhares Mendes",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iolita Paim",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniela Monteiro Will",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Michele Kuhn Matos",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

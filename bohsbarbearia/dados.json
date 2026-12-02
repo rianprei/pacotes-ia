@@ -1,0 +1,296 @@
+{
+ "slug": "bohsbarbearia",
+ "nome": "BohsBarbearia💈",
+ "categoria": "barbearia",
+ "endereco": "Av. das Tipuanas - Palhoça, SC, 88136-300",
+ "bairro": "Palhoça",
+ "cidade": "Palhoça",
+ "telefone": "048998157106",
+ "whatsapp": "5548998157106",
+ "nota": 5,
+ "num_avaliacoes": 32,
+ "maps_url": "https://www.google.com/maps/place/BohsBarbearia%F0%9F%92%88/data=!4m7!3m6!1s0x9527356074b2b855:0xfc8b8767f68d8929!8m2!3d-27.6425314!4d-48.6963405!16s%2Fg%2F11n9wc2d03!19sChIJVbiydGA1J5URKYmN9meHi_w?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 08:30–20:30",
+  "terça-feira: 08:30–20:00",
+  "quarta-feira: 08:30–20:00",
+  "quinta-feira: 08:30–20:00",
+  "sexta-feira: 08:30–20:00",
+  "sábado: 08:30–20:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QQYxK8sNC9k8MxNTB03iJ3MyLitmhqfX8Da-kG8ZK5A0UAqK5dvgq8JzLO60eIMJmPYPsbhJO2qW5gvL3QGgVU0XyHwC6YWreD275wibHvolpm4O22uMvs04O96lgQ6AoXr-WnHAbr4DG4=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qkx70djCs28c7_S7KxUMAXtyH2J56_6tRPzdayUh1zvEx0VPt-Zc74mfgoxFlZqgDlm0K4bZQxpn8jMrXryQZisT-aY2GO9XmQKw8c-sYtUu5etWNUiVWfa6eKx47QhW-tqcqxdaQePZvG=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R8oAuUIHy_ng8CyTL_p_CAOHruYmcVquG8UuaIY4cSk6gmPxr-k6K57Z1b6BHPmPaBDqICQgJA7Hlw_kPlA8kPOvRG9mSmTAzZSxQjPUDZHzikkYXz-ViruxadybfMxnMev813qpnHwGw=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SkhygxRam4GwZ7ymsgkCPv8EEWdRlYhWUoKuFbNIsr8vWOYhJNo89t247NrKlr3HZ4TgORL-xgXTPPHp6sG7nuJ2M1fRB4exI4n5gqR_ZU92_PTS07350fEO0iauWOosYoKOXJmITIgGeW=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TUhZ_TeXnByYEtpP1OAAgMr5U5jBQTGwjTCQWL8YZlgFXsrmnUVCL1uYY8lzI6wTZ-O5j2ttzUxT4YBE8hTC1Hltjsh0IPt6cruiKJgS3SAnGitZbCwDmh2r7Y6HDVUmDfA_ag1Z_F9gVB=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TFjLJoNF1rtgZ0hpXDE9lELjxbPqh-dbwnKbOuXgQ30UumQgsXe3bNWJt7kaOpkqX8m8n0Y_Lb9Kgw1NF3fRcxwmvx3Uh7AuguCKcvEdwFcrC2wuD8AYWuKbf6gRfundhVGtQT5skIMpAA=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TrDi8SV7THuFOgRT2ExC0F_FRf_aPj5pO3JAEKw5LWD_S6QtxCS2CcQWtZ1s0nyJpuspj5WbiRhzAo3KTo0yfkESMunWoWsVsK3JUHv3A9D5nP5slVolSXXr_Y6HjdaiUfKz2jEsKvvGkO=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tmsf0ZzR6PMlIkwSwVJZrgvNBTh3dM1lAr-c8u8RqV_4sssLBOj3PxE_f_aoOBdavhBeLr85utM4spF5bbHx-CO5wM0FlQH4N96BOJ747Tpsy2YMtSrnT9inOoUB8XLIEtUGTwHUTJKUCG=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q7h2m0VNTCdLylY0g2R6tsugGsgBcsKQh_g-ww8NQLQb7edXvIK31_jkKIrFhIEdlKQli5rXC_hpJ5EHrBa9wz-AwiDwLRWMQcGvk7JJLSeWkigojXciVNNiyugXYMOwaXkSoqhBD2dF4=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sp80Yj7snrOVAaNja5Ony4hyUXD-8P9ilFq_Rr8jyJJad_xQ47Gmq1vZ8LRoRuLCNZxMI2VA26NS1llLbLf3-4vnGmndSXAO7lxgPmVyQsgYK7UR130mlmJk5lxThWaWSVZG54UYclwKk=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QCRM__wQHTpZFElvV0jnBsw32F3RJFQYUKgF2zm_u1Vnrv8RCENdHobaSFF955YucqHZlDxlbUvGjxO6VOTINoS9ryN7suswXjWk9n9lMmtAGgDVE10eP8HbI090yzWrv2duoTSJSL10U=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Anapaula Silva",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Muito bom o serviço da rapaziada quem quiser ir eu recomendo são muito bom profissional é de qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Fernandes",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ambiente top , fui super bem atendido tem até área Kids top mesmo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivan Lima",
+   "nota": 5,
+   "data": "4 semanas atrás",
+   "texto": "Melhor barbearia da palhocinha de meu Deus, atendimento excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andrews Fleischmann",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Lugar ótimo, atendimento excelente, preço justo e o corte fica do jeito que pedimos, recomendo muito",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Stefany Dos santos da silva pereira lima",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Lugar maravilhoso,meu marido só corta com o cleiton,topp\nAlém do lugar aconchegante ele arraza no corte e na barba🥳🥳🥳 super recomendado",
+   "resposta_dono": "Agradeço pela sua avaliação 🙏\nNosso objetivo é sempre oferecer o melhor atendimento possível 🤝 …"
+  },
+  {
+   "autor": "Kaio Cassio Feijo Tavares",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Serviço de qualidade e ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jaqueline Souza",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Levei meu filho lá, um ótimo atendimento, trabalho excelente, profissional com experiência e qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Geison Roque",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Por mais barbearias como essa, obrigado pelo atendimento meus amigos",
+   "resposta_dono": "Obrigado amigo pela sua avaliação 🤝 …"
+  },
+  {
+   "autor": "Tiago Felipe Pereira Lima",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Barbearia Show de bola. Ótimo Ambiente aconchegante e bom atendimento. Sem falar no corte ✂️ de cabelo q o Cleiton é Féra. 🙏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Torres",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Excelente ambiente,ótimo atendimento, climatizado, e um ótimo trabalho.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Clodo Aldo da Silva",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Cortei a primeira vez e já virei cliente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Henrique Carvalho",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Profissional caprichoso eu sempre corto meu cabelo com o Cleiton pq não é qualquer cabeleireiro que acerta meu corte e minha barba",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Evh",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "O melhor corte do madri!!!\nPra quem quer renovar o visual na régua 👏👏👊",
+   "resposta_dono": "Obrigada pela sua preferência"
+  },
+  {
+   "autor": "Miguel Oliveira",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Atendimento top recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alberto ernande Bohs",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Excelente profissional 👏🏻🙏🏻",
+   "resposta_dono": "Agradeço a sua avaliação 🙏 …"
+  },
+  {
+   "autor": "leonardo sousa",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Usguri são fera!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gato Botas",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ótimo trabalho.",
+   "resposta_dono": "Obrigado pela sua preferência 🤝 …"
+  },
+  {
+   "autor": "Anderson Andreti",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Atendimento top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicius Skonieski",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Melhor da região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Ferreira",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Filipi Santos Pires",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Julio Souso",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Gonçalves",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kauã Vidarte",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arthur Luz",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudia Da silva Estácio",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pyetroalberto",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Inês bohs",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "🙏 …"
+  },
+  {
+   "autor": "Reginaldo Dias",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "🙏 …"
+  },
+  {
+   "autor": "Felipe Alex",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela sua avaliação 🤝\nEsperamos te ver novamente em breve🙏 …"
+  },
+  {
+   "autor": "CHAJI3",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Gratidão pela sua preferência 🙏 …"
+  },
+  {
+   "autor": "Peterson Oliveira",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

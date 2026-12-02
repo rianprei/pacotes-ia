@@ -1,0 +1,622 @@
+{
+ "slug": "barbearia-velha-guarda",
+ "nome": "Barbearia Velha Guarda",
+ "categoria": "barbearia",
+ "endereco": "em frente ao posto de gasolina - Av. Pedra Branca, nº 220 - Lj 01 - Pedra Branca, Palhoça - SC, 88137-270",
+ "bairro": "Pedra Branca",
+ "cidade": "Palhoça",
+ "telefone": "048998212870",
+ "whatsapp": "5548998212870",
+ "nota": 4.9,
+ "num_avaliacoes": 78,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Velha+Guarda/data=!4m7!3m6!1s0x9527359f453367af:0xf7d0b9eaf245cd52!8m2!3d-27.6255393!4d-48.674945!16s%2Fg%2F11fhy2g6n4!19sChIJr2czRZ81J5URUs1F8uq50Pc?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://www.instagram.com/barbeariavelhaguardaa/",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–20:00",
+  "terça-feira: 09:00–21:00",
+  "quarta-feira: 09:00–21:00",
+  "quinta-feira: 09:00–21:00",
+  "sexta-feira: 09:00–21:00",
+  "sábado: 09:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TxUUbV4fcRYVE78-023t8mzfgxzvDnqzkmEwtYP3LPWeQ2Y4JfwuPdIGeSwm0kXAFAFi0KIYpi_qs37YkLjHfentDhaTjzX3uafx5IgF951yW_ndMSMPUvo4eR4l1Yd_z5T17m=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SVhuLHhcFUM8G7Ogz-o7gXy8jyDQPcC-VAshDw67S1vArC5ojHYuZsubAPaFJbaN4QPi2qOnu4J0snjQ0b6RlLpQOh07Tbly5xPQOB1Ysn6P2LCFARwXU7BGpbQg9OSZ705sLa7Q=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SNX3Y6ebKBeq2ooNonTzULmpo35_lC32gBCLTh8SHxreoB3cTmM-yI1f9pDsWnNOThxjnfV8lOUJJNvRYB0PNi7gb_66LRJ9nwokiutVkCVA4QDMY3DXZSwmM4hTIIaAO9Gccn=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TSs6gOzW8OgSu7rit6TCFS69rHlw39rFQ1-mu_n6IbZMwRjNG1NJSQ5GSRLBWYh-2kp0sQhEHdIUOQqFm4DHbmm5JTDi7AGhIzOf4amequU7YeQdj4CkbRozlu8URoNquyKEA=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QqhbA_jSzwTkcvx2uhlIuO9iMx8hG8bybbs0YMg6KsSZTU4fJCTFA4L9GgAMkJGqtWT_WZumytGDU9ZmAzzFmM6njWvf-0PV0AY-U5TwdzJt1juUGwebxWi9iQvmHrvKBeFPzu=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ScGne-eL7DKWQR0bvnQnFue8PVt2FPWs1y0GY8VsLS9Wbt-mnXjTuu2y8w7OxPknnFJUApPft_nT5JU4JauhmfeHxgDR4FyNUca07QARc_g9_JZjq-woT2KIn5_I-2IbjTegCc=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TOniL8_eos4S436iVFweRMcRykJCzRm3dGZhNtmLw7bP2DRkuflO3oeFV97CWc9EfndDZBNbfiQTqLWNEaWMZ_4cOpWb63JO2Yle_YuwEBW0QUE82wJdzJalARKnH0hN7B2OIy4g=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZYrqlaoZwkfyR5UUTH3lQD-4vhLHPb5pCfWs1qXxzK1bm6i2X75nqFvZddsd1KlKW1JOC8BLhx7guhuZK_F-JROOLRPuoxF75KytpsDyhDsCld4ANe0UDn31AUSmL7VNsY_x62A=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R3SDcAdFaxFkrfCpMQlnz7jlo1WZEW7dSkM2rPhxLfH_wd7SPZ_KEh4JPigHZ-xM29ZvyZVrXtU6Z68-UaUc1ukmihM5bNJApHuqR0Kb7mYOr67uadJxLDZlx9XasT3-F0usEa4w=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RMizq4rVoqM_ZjAfmdnjWUYrcCe224pvUcrD3xN00uuJUYzjaXs4wCc1hyZ6xdceRnkOSUtaZXG_RseOsAoLAG9zGk1u9ILGuDI9UegSMEsW4JibLL9tAd2vDIGGGeZI3AHIlEJw=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QwdFjjEAloIcZBHF43FVXc7XGds5-gP65BVdTuWTfVjcavGUrRr6CXBKXV_ZC3seAncf3-iQrdO1AdoDAcIqi_eoJ55NJdMRSOIUGbOPeZ1e7rJdKwz26MvMSG3BtGjJahxvff=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QnZYZidol8Zn7OoUL2JvkzAqfGPSnsvWgcnkQUnbchY5IzZeqRsKGjrMe2TCo3M3m42_pVbgmm5IajoMQQI8-CtqiigzzE-r720OFJFPm0qfjm8JVPmPdu_Jf4-0dGc6tyrfCw=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Dimitri de Oliveira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Local agradável com profissionais qualificados, atendimento diferenciado! Super recomendo!",
+   "resposta_dono": "Super obrigado pela preferência! Você é de casa! 8)"
+  },
+  {
+   "autor": "Edna Edna",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "Ambiente bom e acolhedor. Gentilmente ofereceram a bebida na 1a visita como cortesia. Mas o corte é um pouco rude.",
+   "resposta_dono": "Obrigado, convido a vir mais uma vez ao nosso estabelecimento."
+  },
+  {
+   "autor": "Prof. Leonardo Fornari",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento excelente. Fazem conforme gosto do cliente, mas dando sugestões ótimas quando é necessário. Lugar fácil de estacionar e preço justo, o que torna ainda melhor. Recomendo muito.",
+   "resposta_dono": "Obrigadão Leonardo! Adoramos que você gostou aqui da Velha Guarda :D seja bem vindo, sempre."
+  },
+  {
+   "autor": "Kiotsuki Amatsuki",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Serviço excelente, ambiente sempre limpo e bem condicionado com ótimos profissionais. Recomendo demais 👍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Brennda Queiroz",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Proprietário gente boa, brincalhão e querido, onde sem dúvidas você se sentirá em casa, super indico !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Rosmanini",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento excelente, ótimos profissionais, ambiente agradável, música boa e cerveja gelada.",
+   "resposta_dono": "Obrigadão! Tu já é de casa :D"
+  },
+  {
+   "autor": "Robson Netto",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo lugar, trabalho impecável e o barbeiro é super gente fina. Vale a pena conhecer (e tomar uma gelada)!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabiano Bianchi",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Vale a pena conferir . Ambiente descontraído.  Corte top. Preço justo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Teixeira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento lindo, ambientação impecável, trilha sonora de qualidade e um trabalho com profissionalismo exemplar 💯",
+   "resposta_dono": "Muito, muito obrigado Gabriel pela avaliação :D amamos! Sempre será bem vindo aqui na Velha Guarda."
+  },
+  {
+   "autor": "Kleber Ceballos Vilela",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótima barbearia, atendimento top, barbeiros muito bem treinados e atenciosos. O local é aconchegante é o melhor é que tem bebida de cortesia!",
+   "resposta_dono": "Muito obrigado, Kleber! Você e seu filho, Heitor serão sempre bem-vindos aqui. :D"
+  },
+  {
+   "autor": "Marcelo Gross",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Lugar pra se sentir em casa, meu filho de 5 anos só corta o cabelo com Roger, amigão dele!!!",
+   "resposta_dono": "Obrigadão, Marcelo! Vocês já são de casa... Valeu pelo comentário, abraço para o nosso amigão ! hehe"
+  },
+  {
+   "autor": "Juliana JúH",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ambiente agradável, preço justo, atendimento Excelente.",
+   "resposta_dono": "Obrigada, Juuuu! Vocês são de casa. :D"
+  },
+  {
+   "autor": "Rafael Candido da Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Local com excelente atendimento, profissionais qualificados e com preço justo.",
+   "resposta_dono": "Muito obrigado, Rafael por escolher a Velha Guarda. Sempre bem vindo :)"
+  },
+  {
+   "autor": "Vitor Corassini",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Lugar top, ótimo atendimento e excelentes profissionais! Indico",
+   "resposta_dono": "Obrigadão, Vitor! Tu é de casa, sempre bem vindo aqui na Velha Guarda."
+  },
+  {
+   "autor": "Leonardo Rabaioli",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento excelente, preço justo e aquela cerveja estupidamente gelada.",
+   "resposta_dono": "<3\nUau!! Tamojunto."
+  },
+  {
+   "autor": "Vinícius Serafim",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimos barbeiros, cheguei como cliente e sai como amigo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo Jonker",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Lugar TOP, excelentes profissionais e produtos de primeira.",
+   "resposta_dono": "Ricardo, nossa equipe agradece :D és sempre bem vindo aqui na Velha Guarda!"
+  },
+  {
+   "autor": "Marcos Antônio",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento excelente, rapaziada da hora parabens aos profissionais envolvidos ....",
+   "resposta_dono": "Muito, muito obrigado! Sempre és bem-vindo. 8) Aqui você é de casa!"
+  },
+  {
+   "autor": "Thiago M.",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo atendimento, lugar aconchegante, bem localizado e bom preço.",
+   "resposta_dono": "Agradecemos a sua preferência, Thiago !! :D"
+  },
+  {
+   "autor": "augusto de Freitas Olsen",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Boa barbearia! Pessoal super atencioso e sabem cortar muito bem o cabelo. Recomendo",
+   "resposta_dono": "Muitíssimo obrigado, Augusto! És sempre bem vindo aqui na Velha Guarda. :)"
+  },
+  {
+   "autor": "Anderson Vieira Amorim",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "Muito bom atendimento, lugar tranquilo e de fácil acesso.",
+   "resposta_dono": "Muito obrigado, Anderson! Em breve teremos novidades, apareça sempre. :)"
+  },
+  {
+   "autor": "Paulo Tonietti",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Amorim",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "A barbearia onde me sinto tranquilo para fazer a barba e cortar o cabelo como eu gosto. Excelentes profissionais.",
+   "resposta_dono": "Muito, muito obrigado Anderson nossa equipe agradece ! Tu é sempre bem vindo aqui na Velha Guarda. :D"
+  },
+  {
+   "autor": "Gabriel Bertotto Granella",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Top demais, atendimento excelente",
+   "resposta_dono": "Obrigado! :D"
+  },
+  {
+   "autor": "DouG",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo lugar, serviço de qualidade, recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandro Araujo",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Melhor barbearia . atendimento top e aquela cerveja bem gelada ...... Show",
+   "resposta_dono": "Muito, muito obrigado Leandro! Volte sempre que estaremos te esperando com um ótimo serviço e aquela gelada! hehe :D"
+  },
+  {
+   "autor": "Querello Tenczna",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Além de um grande Profissional. O Roger é um grande amigo. RECOMENDO!",
+   "resposta_dono": "Aeeeee! Muito obrigado amigo. Tu é de casa !  Tmj."
+  },
+  {
+   "autor": "Felipe Gomes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimos profissionais espaço aconchegante e ótimo atendimento",
+   "resposta_dono": "Obrigadão, Felipe! Tu é de casa, parceria!"
+  },
+  {
+   "autor": "Giovanni Matiuzzi",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Pessoal mto bom, excelentes, lugar de amigos",
+   "resposta_dono": "Muito obrigado , Giovanni! :D"
+  },
+  {
+   "autor": "Frederico Eduardo Di Lullo",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Promoção de quarta-feira vale muito a pena!",
+   "resposta_dono": "Obrigadão, Frederico!! \\o"
+  },
+  {
+   "autor": "João Kuhnen",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Muito bom, profissional nota 10",
+   "resposta_dono": "Obrigadão, João !  Volte sempre. :D"
+  },
+  {
+   "autor": "Richard Parisoto",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Qualidade excelente do serviço e preço acessível.",
+   "resposta_dono": "Obrigadão, Richard és sempre bem vindo! :D"
+  },
+  {
+   "autor": "Gustavo Soares",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Excelente atendimento e o corte ficou perfeito!",
+   "resposta_dono": "Obrigado,Gustavo! :) Seja bem-vindo a Barbearia Velha Guarda."
+  },
+  {
+   "autor": "José Luiz Kirchner",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "O proprietário é xarope mais o trampo é 10...",
+   "resposta_dono": "Hehehe É verdade... Mas você não larga dele. Hehehehehe Tu já é de casa!"
+  },
+  {
+   "autor": "Márcio Luiz Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Excelente atendimento!",
+   "resposta_dono": "Muito obrigado, Márcio! Aqui você é de casa! 8)"
+  },
+  {
+   "autor": "Rodrigo Dalposso",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo promocionais!",
+   "resposta_dono": "Obrigado, Rodrigo! :D"
+  },
+  {
+   "autor": "pedro",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Muito bem no atendimento",
+   "resposta_dono": "Obrigado pelo elogio, Pedro ! :D"
+  },
+  {
+   "autor": "Vandre Maciel",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Melhor barbearia de palhoça",
+   "resposta_dono": "Aeeee! Obrigadão, Vandré. Tmj!"
+  },
+  {
+   "autor": "Riverlan Kaufmann Teixeira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Melhor barbearia da Pedra Branca",
+   "resposta_dono": "Poooxa! Que honra :D ficamos muito felizes de você fazer parte da nossa história. Obrigado !"
+  },
+  {
+   "autor": "Roger Bertottogranella",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriano Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mike",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sandro Fortkamp",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo Serafim",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thali Maciel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daison Chitolina",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roberto Junior",
+   "nota": 4,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Paiva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Filipe Rafaeli",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandro Brandão",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela preferência, Leandro! :)"
+  },
+  {
+   "autor": "Natalia Dotto",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Natália! :)"
+  },
+  {
+   "autor": "roger bertotto granella granella",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ":)"
+  },
+  {
+   "autor": "Adson Leal",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado, Adson ! :)"
+  },
+  {
+   "autor": "Tw",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado! :D"
+  },
+  {
+   "autor": "Geferson Batista",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigadão, Geferson! :)"
+  },
+  {
+   "autor": "Thabatta Cuchinski",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Diego D'Ornellas",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado, Diego ! Volte sempre :D"
+  },
+  {
+   "autor": "Ronimarcio Hoinaski",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado! Volte sempre :D"
+  },
+  {
+   "autor": "JP",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Juan!"
+  },
+  {
+   "autor": "Carlos Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Carlos ! :D"
+  },
+  {
+   "autor": "Moises Ferreira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Moisés! Seja bem vindo aqui na Velha Guarda. :D"
+  },
+  {
+   "autor": "Jean Rovaris",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Jean !"
+  },
+  {
+   "autor": "La Canasta",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado! :D"
+  },
+  {
+   "autor": "daniel Jendich",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Daniel !"
+  },
+  {
+   "autor": "Rubens Radowitz Campos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Rubens ! É sempre bem vindo aqui na Velha Guarda."
+  },
+  {
+   "autor": "CLAUDIO R SALVADOR",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado, Claudio! És sempre bem vindo aqui na  Velha Guarda. :D"
+  },
+  {
+   "autor": "Chris Lemos",
+   "nota": 1,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Christian! Caso tenha alguma sugestão de melhorias estaremos abertos para escutá-lo. Toda crítica para o nosso crescimento e desenvolvimento é bem-vinda. Ótimo final de semana para você."
+  },
+  {
+   "autor": "Wesley Razzera",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado meu querido, tamo junto sempre!"
+  },
+  {
+   "autor": "Aline Zimmermann",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Aline!"
+  },
+  {
+   "autor": "Analu Barcelos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Analu! Seja bem vinda. 😁 …"
+  },
+  {
+   "autor": "Eduardo Wegner",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Eduardo !"
+  },
+  {
+   "autor": "Norberto Luchmann Corretor de Planos de Saúde",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Norberto!"
+  },
+  {
+   "autor": "Maicon Cardoso",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Maicon ! Tu é sempre bem vindo aqui na VELHA GUARDA. :D"
+  },
+  {
+   "autor": "Camila Gomes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado! :D"
+  },
+  {
+   "autor": "Tiago Gustavo Waide",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado! :D"
+  },
+  {
+   "autor": "Patricia Alves RP Parts",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado! :D"
+  },
+  {
+   "autor": "Angelica Machado",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado! :D"
+  },
+  {
+   "autor": "jaqueline zago",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

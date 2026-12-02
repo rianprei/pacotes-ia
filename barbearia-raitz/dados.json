@@ -1,0 +1,365 @@
+{
+ "slug": "barbearia-raitz",
+ "nome": "BARBEARIA RAITZ",
+ "categoria": "barbearia",
+ "endereco": "R. Dr. Tancredo Neves, 154 - Jardim Janaina, Biguaçu - SC, 88162-130",
+ "bairro": "Jardim Janaina",
+ "cidade": "Biguaçu",
+ "telefone": "048998637555",
+ "whatsapp": "5548998637555",
+ "nota": 5,
+ "num_avaliacoes": 43,
+ "maps_url": "https://www.google.com/maps/place/BARBEARIA+RAITZ/data=!4m7!3m6!1s0x95274da988a15b6b:0x6b63a6003e6d4933!8m2!3d-27.5230003!4d-48.6413917!16s%2Fg%2F11q1wy3xx1!19sChIJa1uhiKlNJ5URM0ltPgCmY2s?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 10:00–12:00, 14:00–20:00",
+  "quarta-feira: 10:00–12:00, 14:00–20:00",
+  "quinta-feira: 10:00–12:00, 14:00–20:00",
+  "sexta-feira: 10:00–12:00, 14:00–20:00",
+  "sábado: 09:00–12:00, 14:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S4lATVfuJ6kPohL7H5_WcO06MB_IR_UfseMHd8Ml-MSMIXjk8_evDt_ZRzCauLSspNyQ9cPoj2I8u8f2BlNYHrUxunBDtpZFtEImWx6C0RpGsAb2reLNm02vJjeVCikVFHXMDmYg=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RfVgKgyIZElwqJe0IyB0EtKLwwC40jIKo_EFojHhvRnK64RG3F-EAoo6K-XSs3iqcRwxQSTJSQacilHuaC6If6YGtuLBA1go2vT3_UvfUZMGqQEX0ra7JYJC8WApwoxsc_i2v8=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RXzembMN5MXTZofsrEf-YE_uAqwJi_6EHMc191fkIh71sTUwDC2cul5gs6M3m7ANW-dcpQr1hnz-n7zIxkMplAMTG7TQqNw36AfMa_WFeTVn2m9E_HGiZDdo00nPIMdq2v6kqN=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QrqllkEuTTD2rOglRHfXm-bQ5LZgjHmFsneQMFZRZOaBZQpXs8EpfEaKzubkqubHAsmUX78N04wM3jf0uE5dmlmG0b9lguG_Ad6b5eueXlXFB1U5Q41kPS164ZnuqR-oCpgllR=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ScasnCUcYqDYfjCoxKF2OWuGWOlU6WlAUSvk_VdqH-553NHDNAyvka6mARw4Cc6wOwOPMtVfMCY7zqf2WpuQfv3D9m0ILrE1rvF1n4KnG5EEHQ22Cq6aygZvUgTxr7fRg3G30_=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RXdAtTojf-cg2GVMLvfTt5T621Ppq9i1Vc-NbcUjGSPTf_WqkYUhM8kSemQdUCHfNxDtDIYtQpkTwT18mVmN6YsA4aBFL8q_96BskjTo2xU5GqqPmNRfevYxOhW_N2SL5W3Fgi=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RClvI6Dt4BV6qYh2vqslCbbkGQuhxmyAk97AAD6hLIrY6p2AaDffNEDpr5gHC4pmyqpRfHX0kiH0NoILLuXoRE6eErmYx0fPABLpF0lsB7HC92i3oAVGTV3aeOUWGYzyVaxu9u=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QvJN2VAUlAvyH1la2ozb2-W11jCGQurQATf3JDRg6jfzLOseoLWDlRyHm7qEjksoZqfrifdStgMdEyZUWnVpvFXv0zYhf54IcXnLKA8x2cM4XifALcb37tn6YDP7UTYDPAmnNX=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R2wIZi58EGv6NSx_EONJ_vZRCa3UY6dMLHDxa0FY5BSmbY1Oy7VY3dQald5ym70aDWCb8Ym9dcNDdDwOP0PoXPxaUGPWuWb-334x_pj5rfTRuAKQX5VBMULTc-tY0eA1p_hOe4=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Guilherme Ferreira",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Fabio ótimo profissional e muito gente boa!\nGanhou mais um cliente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jean e Giselle Conceição",
+   "nota": 5,
+   "data": "Editado 2 meses atrás",
+   "texto": "Ótimo atendimento! Barbeiro muito qualificado e profissional, cortou meu cabelo exatamente como eu desejava!  Estacionamento fácil, custo benefício excelente. Recomendo muito sem dúvidas!",
+   "resposta_dono": "Obrigado Jean! Precisando é só aparecer por aqui!"
+  },
+  {
+   "autor": "IA Acadêmico",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Experiência inovadora, meu filho com TEA ama cortar o cabelo com o Fábio.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jonatan Martins",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento, melhor barbeiro da região.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André Vitorino",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito boa  barbeiro.super gente fina e muito atencioso super indico trabalho top nota 10.",
+   "resposta_dono": "Muito obrigado mestre!😎 …"
+  },
+  {
+   "autor": "Valmir Moreira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento ótimo, o melhor da região eu e meu filho somos clientes há mais de 1 ano",
+   "resposta_dono": "Obrigado pelo feedback mestre!👍 …"
+  },
+  {
+   "autor": "Cleiton De Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Melhor barbearia da região sem dúvidas, Fábio é um baita profissional 👊🏻",
+   "resposta_dono": "Obrigado mestre!"
+  },
+  {
+   "autor": "Luiz Gabriel Hack Elias",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Recomendo muito!!!\nAmbiente agradável e barbeiro nota 10!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "CIGA Floripa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Fabio é bem caprichoso. Meu barbeiro há dois anos!",
+   "resposta_dono": "Obrigado mestre!"
+  },
+  {
+   "autor": "Rafael Barbosa Da Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo profissional e ótima barbearia também, indico de olhos fechados",
+   "resposta_dono": "Obrigado meu brother!😎 …"
+  },
+  {
+   "autor": "Rajare Blank Januário",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Experiência ótima, o ar-condicionado no verão é show.\nRecomendo.",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Joaopaulosevero Severo",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom atendimento diferenciado parabéns gostei\nRecomendo",
+   "resposta_dono": "Obrigado pela avaliação. Precisando é só chamar!"
+  },
+  {
+   "autor": "Paulo Elias",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Lugar limpo e agradável, profissional qualificado e amigável",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Augusto Alves",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Barbearia aqui do bairro muito boa",
+   "resposta_dono": "Valeu Guilherme. Obrigado pela avaliação!"
+  },
+  {
+   "autor": "Pastor André Moura",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito boa muito bem atendido",
+   "resposta_dono": "Obrigado mestre!"
+  },
+  {
+   "autor": "Joel Monteiro",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento e trabalho.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eric Luiz",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito boa",
+   "resposta_dono": "Obrigado pelo feedback!"
+  },
+  {
+   "autor": "jose carlos da silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Bom atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arlindo AZEVEDO JUNIOR",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Show de bola 😃",
+   "resposta_dono": "Obrigado !🤜🤛 …"
+  },
+  {
+   "autor": "Gabriel Ferreira Campos",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sérgio L. Santos.",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Henrique Schurhaus",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "👍 …"
+  },
+  {
+   "autor": "Thiago Lopes Ventura",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "👍 …"
+  },
+  {
+   "autor": "Anderson Elias",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "👍 …"
+  },
+  {
+   "autor": "Juliano De Oliveira Luciano",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "👍 …"
+  },
+  {
+   "autor": "Leandro Junior",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "👍 …"
+  },
+  {
+   "autor": "Tiago Pinheiro",
+   "nota": 5,
+   "data": "Editado 4 meses atrás",
+   "texto": "",
+   "resposta_dono": "👍 …"
+  },
+  {
+   "autor": "Maycon Fernandes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "👍 …"
+  },
+  {
+   "autor": "Sabrina Henrique",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "barbearia de primeira",
+   "resposta_dono": "Grato pela avaliação!"
+  },
+  {
+   "autor": "Arthur Bandeira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "1 Cardoso",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jandir Oliveira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "👍🏻👍🏻👍🏻 …"
+  },
+  {
+   "autor": "Lourival Pereira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "👍🏻 …"
+  },
+  {
+   "autor": "Gisele Ribas",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor Garcia",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jeovana Diomar Pinheiro Januário",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andre Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo teixeira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ismaylyn Fagundes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Henrique",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marinson Jonathan Da Rosa Olivera",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "👍 …"
+  },
+  {
+   "autor": "Ines Germano",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "👍 …"
+  },
+  {
+   "autor": "Crizel Oliveira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "👍 …"
+  }
+ ]
+}

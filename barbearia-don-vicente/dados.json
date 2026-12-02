@@ -1,0 +1,256 @@
+{
+ "slug": "barbearia-don-vicente",
+ "nome": "Barbearia Don Vicente",
+ "categoria": "barbearia",
+ "endereco": "R. Alfredo Erckmann, 121 - Brejaru, Palhoça - SC, 88133-620",
+ "bairro": "Brejaru",
+ "cidade": "Palhoça",
+ "telefone": "048999129279",
+ "whatsapp": "5548999129279",
+ "nota": 5,
+ "num_avaliacoes": 28,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Don+Vicente/data=!4m7!3m6!1s0x95273576a3cb7f0f:0xf4f6db3238ed7d92!8m2!3d-27.6191729!4d-48.6670879!16s%2Fg%2F11h92w5q8j!19sChIJD3_Lo3Y1J5URkn3tODLb9vQ?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://instagram.com/barbeariadonvicente?igshid=jlr6wtjvwzo4",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 08:30–19:00",
+  "terça-feira: 08:30–19:00",
+  "quarta-feira: 08:30–19:00",
+  "quinta-feira: 08:30–19:00",
+  "sexta-feira: 08:30–19:00",
+  "sábado: 08:00–15:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SOJ5puVEcQ8bVAISRST9w6mXEoomlQzyFmJKPg3iToqapWpyWtyxnD01Xzl1r6XNU6zzsY2ztLPbrtsTzm7Yu2MWRh3OnQTI23hOhQtMRdKBWd4G6Xw2Z9j1UrR7WEyag1xcQ8Ag=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qrhv_QrQzCKCB3sNSYCzORBGNFAmpqAgW8gijx2GUABmhxyi62KFM23GMIOF2y62m_erDzAR6dXSH7hkQiaqwo7UvdPxBRMiSL_ZDn6z7_lpuGEwCvNvj3nI0Ge5PhXgsQZKh9jg=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TjABLlkWz0WnmfhKR14EuiF1VzEtLv5tPt2KMd7cKfdAOrTA3u2h9mb7OajfC-0WcaBY91fCYEu-2qNJ4gAjOHVgGIGiMvSycdLGgJBqcvVm8N157Tf3QDANRrgJmBQUyRgCVuag=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SzaZqvEEdMOvMqbMikzVqt5Q3UGqRW82XAkTLOhnSR0imGYF0tmCV2QMD9PSRTERFGvSVFEz5WY3njPiWh4pS1FwqrWxMYA6nXgwPIaGSHUfO8byw4ahZdRIIpHO0jU96UhxC7=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RDP-W9IQoE3eD2ywhQ9ora5Otd8GU9VH42Yx5pS5J3CTO6nlTXAxg6SmGLhwsnqpasVT3BTg7RDpwdepnTCJ0Uou5wdniIO3vjd_OrMVMLmU0099SnmH2FRqLxYbBoscc80LGY=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RF5LP4qPmE1YOe-owfHwtNEwTVUDf264MikJHatjWxuDE1vjBSylKgqbdfj1dJiAReEUKLZSWhwN_HUw8DEecKWoG49Gf38El8jutVagIRDyhc_HR17ZCdCdmVsfJSRY2SmDo52w=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T61UiaOhq8sxhFz8Hhuga4Uvqx3kzfI_zyYMruRoWMkq7mw6Ww7fyf04KhxiWJFByxA24NzTcQZfCZZWFPzxnAUSQR4Ap6oYEenGWsb91fOjFvAHLgZoKrfS989retFIuBM9p_Cg=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q20y8wSVRLx41sY_Kl0t1T_Pp6D0iTBKOzgiOsJiyzMDJXN6CxeYKPji3g7NFXAevVbTUG9AAOaFpNJb9quYByifPFW0YKB9RjZ35rL-7cqvJ9lW-L9APiScncxCjcOIn4FnrABQ=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Ana Luiza Martinez",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "💯 nota excelente para eles\nAtendimento e um profissionalismo muito bom.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Danilo Costa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor atendimento sempre! São feras!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Henrique",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente, trabalho muito bom, rápido e muito bem feito. Ganhou um cliente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andre Filipi Botelho",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "Ótimo trabalho\nÓtimo atendimento\nGostei muito",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandre Portilho",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Victor",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Ótimo atendimento e um bom papo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Assisbruno Sousaneri",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento, excelente trabalho",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Arns",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A melhor da palhoça, atendimento no 10. Corte nota 10. Os meninos são feras",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Fragoso",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar incrível. Ambiente agradevel. Já ganhou 3 clientes fiel",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ademar Antunes Vanin",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito boa barbeiro top senhor Uilsom amigão super recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Emerson Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Os caras são top's",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wilson Cardoso Barbosa",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Excelente profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wesley Targino",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Cordazzo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Barbearia Top! excelente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josué Lange",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kelvin Kretzer",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elvis Silva de sousa",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lana Cristina",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ico gromann",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Junior Goudel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Fernando",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arminho Santana",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Francisca Gomes",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "leandro medina",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Oviedo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jânio Anselmo",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "JOINBREAK _",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Paim Alflen",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

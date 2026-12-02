@@ -18,9 +18,9 @@ Você vai criar UM arquivo `index.html` completo (HTML + CSS + JS dentro do mesm
 8. Endereço exato + mapa do Google incorporado (iframe com https://maps.google.com/maps?q=<nome+endereço codificado>&output=embed) + botão "Como chegar" (https://www.google.com/maps/dir/?api=1&destination=<nome+endereço codificado>).
 9. Ordem das seções: Topo (foto, nome, nota, bairro/cidade, botão WhatsApp) → Avaliações → Galeria → Endereço e horários → Mapa → Rodapé.
 10. Rodapé discreto, exatamente: "Demonstração criada por Rian · fotos e avaliações públicas do Google". Nada de "todos os direitos reservados", CNPJ ou e-mail inventado.
-11. No <head>: <meta name="robots" content="noindex,nofollow">, viewport mobile, <title>BARBEARIA SOUZA LTDA 1997. — Barbearia em R. Padre Justino Cortegens</title>, e tags Open Graph:
-    og:title = "BARBEARIA SOUZA LTDA 1997. — Barbearia em R. Padre Justino Cortegens"
-    og:description = "4,8 estrelas no Google com 200 avaliações. R. Padre Justino Cortegens, São José."
+11. No <head>: <meta name="robots" content="noindex,nofollow">, viewport mobile, <title>BARBEARIA SOUZA LTDA 1997. — Barbearia em Jardim Cidade de Florianopolis</title>, e tags Open Graph:
+    og:title = "BARBEARIA SOUZA LTDA 1997. — Barbearia em Jardim Cidade de Florianopolis"
+    og:description = "4,8 estrelas no Google com 200 avaliações. Jardim Cidade de Florianopolis, São José."
     og:image = "https://barbearia-souza-ltda-1997.pages.dev/fotos/01.jpg" (troque 01 pela foto que você escolheu para o topo)
     og:url = "https://barbearia-souza-ltda-1997.pages.dev/"
 12. Visual: mobile-first (perfeito em 390px de largura), moderno e premium. Tema de barbearia: fundo escuro (#0f0f10 a #1a1a1c), detalhes dourados/âmbar, tipografia forte para títulos.
@@ -36,7 +36,7 @@ Você vai criar UM arquivo `index.html` completo (HTML + CSS + JS dentro do mesm
 - Nome: BARBEARIA SOUZA LTDA 1997.
 - Tipo: Barbearia
 - Endereço: BARBEARIA SOUZA - R. Padre Justino Cortegens, 395 - Lj 5 - Jardim Cidade de Florianopolis, São José - SC, 88111-150
-- Bairro / cidade: R. Padre Justino Cortegens / São José - SC
+- Bairro / cidade: Jardim Cidade de Florianopolis / São José - SC
 - Telefone: 048999977665
 - Link do WhatsApp (usar nos botões): https://wa.me/5548999977665?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio.
 - Nota no Google: 4,8 (200 avaliações)

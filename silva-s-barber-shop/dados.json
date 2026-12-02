@@ -1,0 +1,398 @@
+{
+ "slug": "silva-s-barber-shop",
+ "nome": "Silva's Barber Shop",
+ "categoria": "barbearia",
+ "endereco": "R. João Luiz Duarte, 938 - Bom Viver, Biguaçu - SC, 88160-640 - Bom Viver, Biguaçu - SC, 88160-640",
+ "bairro": "Bom Viver",
+ "cidade": "Biguaçu",
+ "telefone": "048998544131",
+ "whatsapp": "5548998544131",
+ "nota": 5,
+ "num_avaliacoes": 46,
+ "maps_url": "https://www.google.com/maps/place/Silva%27s+Barber+Shop/data=!4m7!3m6!1s0x95274963c7e3e359:0x8c74eb2e9a55d46!8m2!3d-27.5324982!4d-48.6384162!16s%2Fg%2F11rj542dsk!19sChIJWePjx2NJJ5URRl2l6bJOxwg?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://www.instagram.com/silvas.barber.shopp?igsh=MTBra3RkazRjaG1ldw==",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 09:00–20:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QOaJ19frr9FDdoj0AXTcux1xyFAZVpdxTrtfm5nldpWmZQai1yKgHQ9oD3d28-DTvB-K0NDKx7L1lN7qx2svlMAl7cBHfgZ3p6xvVxTehdx50Lv4ZEPghzSR6w56GiQY3w-VOPFZ3A0Z0G=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2iJoaByCUd5YlROVDY7Hja0fsNgReI8WMtNFuyUFvHpj7BPYZm09OUZbs8mW9U5f4hhQZxnVktri-XoEVv_vX1ascC_p2Z6GoH-5350PXkN8UCNi-6BTVxISxgsmgL1JbUnblJPmIl6c=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SLM6ZpLeJR4-I_iTc-6Hq5W_s8Ugx551tM-13E2o5mjo2VvA7exSkih_AHLjqKwRBWxDTZRUeIxpWAIjSz_NSVWTVHU3lbAeO117EiJfC7hhxp2tuAujBqk96AI18nRu_l6CHEaOlZXS-S=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TV3zWQPPOeWf4Vm2PNGO7eItFK-3wgG7ITHNTbQgMW4LcRd4PfU3kEhdwdVcbiDSi0loKIO1oNm3qhaqz0oLhYOfUNkFM1tKChMN-3nRCpN9nqy2EhlYUsYrajMSDCP0YduvExy2vSbIs=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZ9JxcEiJzcIly_N_jJL5iL0KMfz3YNbrH6VBpW2bpt3fEuUeDKdhqUAfVpaDUYkPuvUpyKmfuQtPVwBLKaejEb3sUEL5WEaPSmb4HYJroCi3tgEMP0UfO01rGBlvsMYZPctZyWOk5ud4=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QFNMCnwcWdbg0ZwNR5LfKA7MUZPemkBLCuSfhbAPSgBMb1GmNAbCqL7N7sxPF9XO_lMOYfYmUtz3F78m4X5uawMr7nvlh7p0-ZHSG4Wk6_Og-w6FnE34PsaUxw_mijFp8-Yu3BLm_qqLKw=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWgwAxcSsOnJb68SVM5aGEJ6TqxWTc-HMa_nLpnwZ5L2SNHV2ljI5Bu93Q9nRoB-8quWM4lQPZCbtrL-L2iHxAq89hv4n9NfYbIM6ewYH3R6diAdwdWXiPr41_us1nc2K0fhexZ6sKmdxL=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RYoB1AFCvkR2hiMH1FVaPas_IfNwQ3J3JDBBk_LbL_MRAG5cB-JCjVn-h0HsHDvlP3mW8VrIfaeiIlOtYNr7lLOsL-GGji-zCYqrXhh3UdBQGApJQVzETLYBNMNcq0wrAj2fGjABPJc8BK=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SOsTHipuyIcF2kzlreX9sm5GQ3TfmaRpryLRM0rZZsEy-bNtetwPEfrtPtWRC56HF9GMIU1fvZIiS4eex6HAxA9n_h046743p15II97mJaMo098lr9yClvAe37SiePZDBfxVWLH-C3MQ84=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SpVxUPLi-f6IBzAn3hRLfhrLJdg_SI4i1d45IZCwAoebhkjpA7yvssCq84Io3u3rlMAFtxI2-jN4SAsS4wLZx3IhGkN6x2Q9-xxhbm9JFj4Gb9_FEqkj4iypcTsW5CCRBP-fDIh7QOTj52=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S43-M6lGYXPFxWTbH97uVgSkqwGwiyuj7F2P0v2Ir3wAsD_kiehQr-4GlfftuRmGRhMkanDMRzUm9X6aztrmVfcnHZ04l2t7G4VbP1B88cRl9Hu7apDGE2lUxjrrk7lt5Xd1jAzNygijQ=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9REl-Hfr7eC0yhXjPiqOKpxU2eqg0WX8HDeTaT1UZzgqTwUXgllwSUvL5Ct2iV4gPo9erjE77NRbLCr9ljS_tU5hAMO1MNV4ALwTYG_T9Ja7N3K7TzO8ulAt3QjBNWOF6Bh_RGxCj4LWCyR=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "José Flavio",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Fui a primeira vez hoje e já vi que é diferente, muito bom o corte, bons equipamentos, bons produtos, top.",
+   "resposta_dono": "valeu meu querido, tamo junto!"
+  },
+  {
+   "autor": "Kalitha Schvambach",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Ambiente muito aconchegante e climatizado, profissional muito atencioso e muito bom mesmo! Indico pra todos vir conhecer",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Nunez Aguiar",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Serviço excelente e cortes de cabelo modernos e estilosos. Nota 100 de 100.Fiquei muito satisfeito, venham conferir vocês mesmos.",
+   "resposta_dono": "Muito obrigado amigo, volte sempre!"
+  },
+  {
+   "autor": "michel henrique da silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente bem planejado e um excelente profissional capaz de entregar o serviço que lhe foi padido . Barbearia bem localizada e com muito atrativo . Super recomendo . Parabéns e sucesso",
+   "resposta_dono": "Muito obrigado, volte sempre!"
+  },
+  {
+   "autor": "Wilson Fioravante Pietro",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Primeiramente pra mim não tem barbearia melhor do que silvas  Barber shop eo atendimento é sem palavras parabéns pelo seu trabalho",
+   "resposta_dono": "Obrigado meu jovem tmj! Volte sempre"
+  },
+  {
+   "autor": "Dom Campos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbearia 💈\nMelhor da régiao\nTratamento especial conforto e qualidade no corte com preço Bom de mais, pode chega que índico.\n\nTropa do cachorro louco.🐶🐾",
+   "resposta_dono": "Eu que agradeço volte sempre!"
+  },
+  {
+   "autor": "Jeferson Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "É o melhor corte que você vai encontrar na região. Eu atravesso a cidade pra cortar cabelo lá.",
+   "resposta_dono": "Muito obrigado, volte sempre!"
+  },
+  {
+   "autor": "Thuany Pereira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento, só corto meu cabelo com o Éverton, show de bola!!",
+   "resposta_dono": "Muito obrigado volte sempre!"
+  },
+  {
+   "autor": "Caroline Cruz Da Fonseca",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento, excelente profissional, barbearia com fácil localização e estacionamento.",
+   "resposta_dono": "Muito obrigado !!"
+  },
+  {
+   "autor": "Leandro Farias",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Top o atendimento e corte excelente",
+   "resposta_dono": "Muito obrigado jovem, volte sempre!"
+  },
+  {
+   "autor": "R N N Y FF",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Corte muito bom, o melhor da região.",
+   "resposta_dono": "Obrigado meu jovem tmj! Volte sempre"
+  },
+  {
+   "autor": "elielton pinheiro",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissional atencioso e com trabalho de muita qualidade, super indico!",
+   "resposta_dono": "Muito obrigado, volte sempre!"
+  },
+  {
+   "autor": "Marcus Vinicius",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "O cara é bom parabéns mn que Deus te abençoe também",
+   "resposta_dono": "Obrigado meu jovem tmj! Volte sempre"
+  },
+  {
+   "autor": "Matheus_FLORIPA",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbearia top e atendimento diferenciado",
+   "resposta_dono": "Vlw Mateus tmj!"
+  },
+  {
+   "autor": "Vinícius Antonio",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente trabalho, super indico.",
+   "resposta_dono": "muito obrigado! volte sempre!"
+  },
+  {
+   "autor": "Igo Franca",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissional corte de ótima qualidade",
+   "resposta_dono": "Obrigado meu jovem tmj! Volte sempre"
+  },
+  {
+   "autor": "Cairo Vinhote",
+   "nota": 5,
+   "data": "Editado 8 meses atrás",
+   "texto": "Corta bem e é paciente!",
+   "resposta_dono": "Obrigado meu jovem tmj! Volte sempre"
+  },
+  {
+   "autor": "Hiago Parise",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Serviço e atendimento muito bom 🙌",
+   "resposta_dono": "Valeu meu jovem, volte sempre!"
+  },
+  {
+   "autor": "Rodrigo Cunha",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Régua máxima, recomendo!",
+   "resposta_dono": "Muito obrigado, volte sempre!"
+  },
+  {
+   "autor": "Reinny Rivero",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótima experiência 👍🏾",
+   "resposta_dono": "Muito obrigado, Volte sempre!"
+  },
+  {
+   "autor": "Marcelo Ramos dos santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": "Muito obrigado!"
+  },
+  {
+   "autor": "Igreja Quadrangular João Paulo Fpólis SC",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente qualidade",
+   "resposta_dono": "Obrigado meu jovem tmj! Volte sempre"
+  },
+  {
+   "autor": "Adelson Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Perfeito",
+   "resposta_dono": "Vlw meu querido"
+  },
+  {
+   "autor": "JOSÉ PEREIRA",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top\nÓtimo atendimento",
+   "resposta_dono": "Muito obrigado, barbearia Silva's está sempre a disposição!"
+  },
+  {
+   "autor": "Elias Brito",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Uma experiência maravilhosa e excelente.",
+   "resposta_dono": "Obrigado meu jovem tmj! Volte sempre"
+  },
+  {
+   "autor": "Emanoel rian Da silva lima",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Raphael Kamers Filho",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Moreno Moreno de Luxo",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Fernando Lucinda",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Francisco Coito",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natan Alencar",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lourival Borges da Costa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Benhur lemes da Silva",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luis Carlos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Erick Ruffo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Costa Cruz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Motog6 Play",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "william nardello",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "LEANDRO FERREIRA",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Dani",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Duarte de Souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "dj leeo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sidinei Leal Batista",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabrício Júnior",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Katherin Fernandes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Cadorin",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Vlw mano tmj!"
+  }
+ ]
+}

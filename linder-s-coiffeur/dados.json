@@ -1,0 +1,582 @@
+{
+ "slug": "linder-s-coiffeur",
+ "nome": "Linder's Coiffeur",
+ "categoria": "salao",
+ "endereco": "R. Maria Filomena da Silva, 388 - sala 05 - Nossa Sra. do Rosario, São José - SC, 88110-630",
+ "bairro": "Nossa Sra. do Rosario",
+ "cidade": "São José",
+ "telefone": "048998307180",
+ "whatsapp": "5548998307180",
+ "nota": 5,
+ "num_avaliacoes": 72,
+ "maps_url": "https://www.google.com/maps/place/Linder%27s+Coiffeur/data=!4m7!3m6!1s0x9527498429958307:0xdd2500246ede58b3!8m2!3d-27.5776851!4d-48.617287!16s%2Fg%2F11fn2j49gh!19sChIJB4OVKYRJJ5URs1jebiQAJd0?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://instagram.com/linderscoiffeur",
+ "servicos": [
+  "api.whatsapp.com"
+ ],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:30–19:00",
+  "quarta-feira: 09:30–19:00",
+  "quinta-feira: 09:30–19:00",
+  "sexta-feira: 09:30–19:00",
+  "sábado: 09:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXkoVetewFlWZV1RSNvaE4WkS0DBkT01o3NaYmJhmkHnOfHhWYuRzcQwKdTNJbn-dcOClcUN3SZK7nL2lR1m6s7E_7ZITu5S7WAxtkMCLE5ro6HDpK9dPpmqCmWrXx8ft-Mi-Row=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qn6r1OgnP6cWW_fFqUw58auCTWD1WbX9b_hnweEHpMD88aJHmFuGhBVBGPY2c6vPwURb7wqqBZ6EX6x4mPqR210Rs0YAB7PMiQDnaus2NIOJg0UigqLsM9XQbbv4pg_tLYBaW6=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TxMahIY0hqyKvC2mvpiikQq_9Dz1JsZ6VDk2UNeaBuXSAYEgayoqTzii3UKAZp_47XaX6thjuqjyEMqLMYodR515pdSo_d2dJS7FNcz5vID2B1WPzsC18rPKZNcMX-dpikQlqY=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RPpYSbupLekuTYkhK6wHWaxSmX0dtq7W0tsGo4Qwbbz0tqRpeDd7iponU8BMIy-HaA85YBpsX7z6CyqO4lySfp6Irb1Vlk4g0SBUhsTnAoCgHZFjFQZrDzvqp9puhdTHcVp1VE=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T5bl0Kw7Df6suhKgDtCQJuxnuhnQhagMCRG2_qvgs91IqC-Oob_qjLFE3bdblfzFPEQfrzXFTFwsaahrYsewr1hz53pC5ToIZZJ_yQdEgbbEtM8JL6LI2uCobV5yGlp0Grhkc=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9STBCRdRpP0jUwZwZh8IsfOhRSw6ntkSSK6VKCQ87uMDwJtxUAnpS43BYege_gp46Bw6oI_ORDbbbiJ9HJgqik39zp5wievXW2w3ntPhU15dnXsj5p_ZxmzqsQOfQqouAYZOq5w=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SfpJhR6Yb_DHmbT-onHjwAwwMKOB5O9G5VHkI7zWMnThsBBoobSLEVrBTJKYpLmx1Xu_o2bKJAsfhFK1osjSGLf-u5OwBJl0vNFGfcyJLBPGOhxVITWj-cSZv_IOVtfF-MlKIN=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SoXAHFliTbfkfxYPm9ZSKfpwRC0h1FOyylKgJ59U6iucrI536kvIMei5af9C-KPqUd7DgvOG6jO9QrFUcfDLMsgeaV2ZzRoAOWPaoVPfc_dXMC4L1uCQF5Fy9xcWSKHtVadaMI=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ToMNmg_s2HiF5vPwOI7A7mWUiD9vgrKWzvHeRxiBGPiAGl1i89Yy8KdKMxycYnD3iD4ukU-RsBVvdWAe1RLF9oC2Qu1GXVHqH4NlX8F6YGPcWpNXef8tmKBJLfNJ9_zXzINygP=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rnrb9uefqgAL3R0oj-21knBuWc1b4NfJHd4axyHdNXhn31hIQvaG5gWfcQF2PiNSIa5v2bZd76yi3DzpON_SdFTTmeX63TdHjblfd4lu526VsJmxrSN1LpGxKDOg_p4UEc0ljF=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q4DDywU1YrzFL4FRqvuqPN3TMWFdAKfmx37EFN6l63qjnVRHFyl7VRulTk9acf5bvPHzQQ8q7yYncRFJ-iWIHaPE0cqVMDYv-TYYdEwICP6ayeng6U-bPY3V_EVE_dLzyiVTZ1rA=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RG_i7_o7mTlbimWVHOe4JEzKIHhPaO_lIsztNCUFVpfqa9tw38ZGtriNIRm-a86SSEdP1qaiizTCcYRrH2aqstJpzuQb19o9RuojPIraRNPfDtHxAryiuEiyof5XOHTrXmOG1djQ=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Maitele Bueno",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento impecável e ótima qualidade dos produtos!! Fiz corte, pintei o cabelo de uma cor que nunca imaginei e fiz inclusive coloração pessoal!\nSuper indico!!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sther Fashion Job",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor atendimento♥️ com profissionais que são referência na área de cabelos e maquiagem, sem contar o acolhimento e exclusividade no atendimento, um lugar que te oferece um ambiente tranquilo e aconchegante para o autocuidado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gertrudes Suave",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Conheci o salão  atravez da minha filha que é  cliente, as primeiras  vezez foram cortes de cabelo, agora  ja faço  com elas o iluminado, a pintura  da raiz,fiz recentemente  maquiagem e  penteado, eu Ameii,e as pessoas  me perguntam  onde é  esse salão e me elogiando  que linda que você  ficou.Quando penso em um salão  p ir só  consigo pensar na linder's.\nA Renata  é  uma querida, ótima  profissional, está  sempre  se atualizando ,sua mae tbem  sempre me atende  com muito carinho, e profissionalismo, sempre tem um cafezinho  gostoso  p oferecer.\nDou meus parabéns  p elas,que Deus abençoe  muito,e que tenham  muito sucesso. Super  recomendo  o salão.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Priscila Rosete de Sousa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A Vânia e a Renata são as melhores. Estou com as elas tem anos e não tenho coragem de trocar. Elas tem a delicadeza, sensibilidade e honestidade na hora do atendimento, além de toda qualidade do serviço. O espaço também é bonito, sempre muito limpo e confortável. Atendimento é mais reservado e atencioso, visto que não enchem o Studio e nem atendem várias pessoas ao mesmo tempo. Estar lá é um momento para si mesma.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dani Dal Pozzo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sem dúvidas, um dos melhores lugares da região! Extremamente competentes, atenciosas e inteligentes. Estou fazendo tratamento para o cabelo crescer e está sendo maravilhoso, porque elas usam produtos de qualidade e sem agredir o cabelo. Eu sou apaixonada pelo salão e as mulheres de lá!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Michelli Niotti",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Local maravilhoso! Vania e Renata são profissionais incríveis! Há 7 anos chego, sento na cadeira e não o preciso dizer nada pra Vania, ele sempre faz o corte perfeito. Na verdade tudo elas fazem com perfeição,  luzes, maquiagem, tratamentos. Indico muito. E desejo sempre mais sucesso à vocês!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mayara Filgueiras",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente aconchegante, de acolhimento e conversas deliciosas. A Vânia e a Renata, são duas pessoas maravilhosas e excelentes profissionais! Há mais de 10 anos faço make somente com a Rê. Trabalho impecável!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "JerusaSchmitt",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Minha segunda casa. Vânia e Renata dispensam qualquer comentários, pois são excelentes em tudo o que fazem.\nSou cliente há anos e é sempre maravilhoso quando estou lá.\nSe você está em São José ou nas proximidades, entregue seus cabelos nas mãos delas com tranquilidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roana Koerich Nebias",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Todos os serviços do Linder’s são excelentes. Sempre faço reconstrução, corte e mechas e sempre saio extremamente satisfeita com o resultado. A maquiagem da Renata também é impecável. Amo demais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andrelize Ribeirok",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Superou todas as minhas expectativas,  arrumei o cabelo e fiz maquiagem para um casamento e a Renata simplesmente arrasou, mesmo após horas de festa eu ainda continuei com o cabelo e maquiagem perfeitos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renata Brum",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sou muito bem atendida pela Vânia e pela Renata, sempre cuidam muito bem do meu cabelo. Mesmo sendo longe da minha casa faço questão de ir a esse salão!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andréa Eliza de Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "⭐️⭐️⭐️⭐️⭐️\nSou suspeita em deixar avaliação sobre o Linder's, são mais que profissionais, já se tornaram minhas amigas!\n\n\"Estou muito satisfeita com o Linder's!\nO atendimento é sempre excelente e as profissionais Re e Vânia são super qualificadas e atenciosas.\nO ambiente é acolhedor e bem cuidado, o que faz toda a diferença na experiência. Cada vez que venho aqui, saio renovada e com a autoestima lá em cima.\nRecomendo muito para quem busca um serviço de qualidade e um atendimento de primeira.\"",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vanessa Mendes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Eu super recomendo esse salão maravilhoso.\nA Re e a Vânia arrasam, trabalho impecável e eu amo estar lá.\nElas arrasam seja nas mechas, corte, coloração e penteado. Eu Amo 🤍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kelly Amorim",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Eu adoro estar nesse local, o ambiente é agradável, tranquilo, lindo, a gente vai pra fazer um serviço e sai muito mais feliz, não só pelo resultado, mas pela atenção e profissionalismo da Vânia e da Renata. Eu sou chata com corte de cabelo e a Vânia sempre fez o que eu pedi, me deixando do jeito que eu imaginava. Recomendo sempre que posso. Elas são ótimas.",
+   "resposta_dono": "Ahh Kelly estamos emocionada com esse depoimento 😍!! Nós amamos o que fazemos e nosso maior propósito é que se sintam em casa e que fiquem felizes!!! Muito obrigada pelo carinho e pelo feedback, é sempre um prazer atender você!! Um beijão …"
+  },
+  {
+   "autor": "Karolina Westfal Buratto",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "O Linder’s é um salão incrível, não só pela qualidade dos produtos mas também pelo cuidado que a Vânia e a Re tem com o meu cabelo. Posso confiar de olhos fechados pra que elas cuidem dos meus fios e tenho a certeza que o resultado vai ser incrível!\n\nAlém disso o espaço é super acolhedor e confortável, diria que ir ao salão é quase uma tarde de terapia! ☺️",
+   "resposta_dono": "Karol, nosso muito obrigada por sua confiança em nossos serviços em tantos anos. Nos divertimos muito e temos o maior prazer em te atender. Buscamos sempre o melhor para vocês, nosso objetivo é sim que se sintam em casa e felizes sempre ☺️☺️☺️"
+  },
+  {
+   "autor": "Caroline Rodrigues",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Local onde você pode confiar para qualquer serviço, corte, penteados, coloração. Sem falar nas makes maravilhosas!\nRenata e Vânia, excelentes profissionais. sempre preocupadas com a satisfação da cliente e utilizam produtos de alta qualidade.\nSuper recomendo.",
+   "resposta_dono": "Muito obrigada Carol!!! É sempre um prazer poder atender você. Agradecemos a confiança e o carinho."
+  },
+  {
+   "autor": "Rebeca Assuncao",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Excelente profissionais, trabalham com os melhores produtos, espaço perfeito, amplo e aconchegante. Vânia e Renata sempre tratam as clientes como se fossem únicas, super gentis. Sempre a melhor opção em coloração, maquiagens e penteados. Eu super recomendo! ❤️❤️❤️",
+   "resposta_dono": "Ah ficamos até emocionadas com o carinho!!! Obrigada. Fazemos tudo de coração, pra proporcionar o melhor para nossas clientes. Um beijão"
+  },
+  {
+   "autor": "Dalila Hemckmeier do Nascimento",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Renata e Vânia são ótimas profissionais. O atendimento é sempre muito bom e os produtos são de ótima qualidade tanto nos cabelos quanto nas maquiagens. Local sempre impecável e clima divertido. Recomendo!!!",
+   "resposta_dono": "Muito obrigada Dalila!! Ficamos tão felizes em saber disso. Buscamos sempre o melhor para vocês! Agradecemos a confiança e o carinho de sempre:"
+  },
+  {
+   "autor": "Georgia Hille",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Melhor salão de beleza da grande Florianópolis com as melhores profissionais do mercado, Renata e Vania são super atensiosas. Recomendo e indico. Agendamento pontual, os melhores produtos e excelente recepção. Café expresso, frigobar, etc...",
+   "resposta_dono": "Muito obrigada! Ficamos felizes em ver nossas clientes ainda mais lindas e satisfeitas."
+  },
+  {
+   "autor": "Lisiane Kelly Ferreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ameiii!!! Você arrasou Rê ❤️ Tudo que é feito com amor existe um diferencial. Parabéns pelo seu talento, dedicação e por esse  olhar diferenciado nos pequenos detalhes que fazem de você uma profissional super competente. Me senti linda e elegante ☺. Desejo que vc brilhe cada vez +++++ 💫💫💫💫💫💫 #make-upandhair",
+   "resposta_dono": "Muito obrigada pelo carinho, Kelly!!!!!"
+  },
+  {
+   "autor": "Renata Veiga",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo espaço, bonito, tranquilo, agradável. Vania e Renata são ótimas profissionais. Gosto do jeito que atendem, explicando os procedimentos e produtos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Viviane Piacente",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Simplesmente o melhor! Sou cliente da Vânia e da Rê há mais ou menos 16 anos... sempre com ótimo atendimento, excelência e dedicação no que fazem, além de muitas risadas e o melhor cafezinho ☕🤎💫",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thaís Scarton",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente! As meninas tratam meus cabelos como nenhuma outra profissional tratou! E os produtos que elas indicam são realmente bons! Valem a pena!",
+   "resposta_dono": "Vocês são clientes incríveis. Muito obrigada por isso! Buscamos sempre o melhor para vocês. Muito obrigada pela confiança, afinal é uma troca. Feliz em saber disso! Será sempre bem vinda."
+  },
+  {
+   "autor": "Eveline Boppré Besen Wolniewicz",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bem atendida, adorei a coloração do meu cabelo, os produtos utilizados no meu cabelo são de  ótima qualidade! Com certeza voltarei. Indico!",
+   "resposta_dono": "Muito obrigada, Eveline!!!!!"
+  },
+  {
+   "autor": "Amanda de Oliveira Nunes",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "São as melhores!! Tenho confiança em todos os serviços, atendimento excelente, profissionais capacitados que se preocupam com a saúde dos cabelos.",
+   "resposta_dono": "Muito obrigada pelo carinho e confiança!"
+  },
+  {
+   "autor": "Leriane Souza floriano",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "O salão é lindo, a Rê e Vânia são super atenciosas. Fora os produtos que são utilizados, que são maravilhosos. Meu cabelo é outro. 🔝🥰",
+   "resposta_dono": "Muito obrigada, Leri!!!!"
+  },
+  {
+   "autor": "Catia cristina Michreff",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Profissionais excelentes!! Atendimento mais que personalizado!! E sempre recebemos informações importantes para home care dos cabelos!! Adorooo!!",
+   "resposta_dono": "Muito obrigada Cátia pelo carinho e a confiança que tens conosco!! Adoramos ter você aqui. Vamos sempre buscar o melhor pra vocês!"
+  },
+  {
+   "autor": "Gabriela Jorge",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Confio e admiro muito o trabalho de vocês, são impecáveis! Há 3 anos fazendo mudanças no visual sem desespero, graças à vocês! Não troco por nada! ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vanessa Grams",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento impecável que inicia já no contato via WhattsApp para agendamento de horário. Conheci o Linder's através de indicação e desde então saio extremamente satisfeita.",
+   "resposta_dono": "Muito obrigada, Vanessa!"
+  },
+  {
+   "autor": "Daysi Nanci Fabeni Habkost",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Foi tudo excelente. Amei a maquiagem e o penteado. Atendimento agradável e atencioso. Super recomendo esse espaço.",
+   "resposta_dono": "Muito obrigada, Daysi! Volte sempre"
+  },
+  {
+   "autor": "Victória Conde Bicca",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "A Re e a Vânia são maravilhosas! Sou cliente a muitos anos e não troco por nada! São atualizadas e competentes, arrasam!",
+   "resposta_dono": "Ah Vic muito obrigada pelo carinho e pela confiança de tantos anos! Somos muito gratas e felizes por saber disso. É sempre um prazer te atender ☺️"
+  },
+  {
+   "autor": "karoline Wessler",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento incrível e ambiente acolhedor . E o trabalho impecável . Amei tudo !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cassielly Spindola",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento maravilhoso! Penteado e maquiagem impecáveis do jeito que eu pedi.",
+   "resposta_dono": "Ah muito obrigada Cassi querida, é sempre um prazer atender você e sua família!!"
+  },
+  {
+   "autor": "Paola souza sebastiao",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento, ambiente lindo e agradável e os produtos são simplesmente maravilhosos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Heitor Bedin",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento personalizado, mão de obra qualificada, estrutura diferenciada. O melhor da região!",
+   "resposta_dono": "Olá querido! Agradecemos o carinho, muito obrigada."
+  },
+  {
+   "autor": "Ester Correa",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente atendimento. Profissionais de qualidades e confiança. Recomendo de olhos fechados.",
+   "resposta_dono": "Muito muito obrigada Estér pela confiança!! Fazemos tudo com muito carinho para que vocês se sintam ainda mais lindas!"
+  },
+  {
+   "autor": "Jenifer Delfino Fernandes Capistrano",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Espaço acolhedor, excelentes profissionais que entendem o quê você precisa!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruna Tavares",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente ambiente e profissionais qualificadas!!! Recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandra marçal",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento ótimo e serviço de qualidade. Profissionais top.",
+   "resposta_dono": "Muito obrigada Xanda pela confiança e pelo carinho de sempre!!"
+  },
+  {
+   "autor": "Fernanda Donário",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento impecável, local aconchegante",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gloria Koerich",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Agradável,produtos de qualidade,bom atendimento, estacionamento",
+   "resposta_dono": "Muito obrigada, Glória!"
+  },
+  {
+   "autor": "Rodolfo Assunção",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Melhor salão de todos! 👏🏼👏🏼👏🏼👏🏼👏🏼",
+   "resposta_dono": "Muito obrigada pelo carinho ❤️"
+  },
+  {
+   "autor": "Fernanda Souza",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Melhor salão!!!",
+   "resposta_dono": "Obrigada Fê. Agradecemos a confiança e o carinho de sempre!!!"
+  },
+  {
+   "autor": "Raíssa Reis",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Uma experiência única de autocuidado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daiana Da Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo",
+   "resposta_dono": "Muito obrigada, Daiana!"
+  },
+  {
+   "autor": "Isabelly Ferreira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento maravilhoso!",
+   "resposta_dono": "Muito obrigada pela sua avaliação!!!"
+  },
+  {
+   "autor": "Raquel Müller",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Maravilhoso☀️",
+   "resposta_dono": "Muito obrigada, Raquel!"
+  },
+  {
+   "autor": "Valdete Linder",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo",
+   "resposta_dono": "Muito obrigada, Valdete !"
+  },
+  {
+   "autor": "Maria Caroline de Souza Melo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Alice Martins",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sandra Sarmento",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcela Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada, Marcela!"
+  },
+  {
+   "autor": "Maria Schmidt",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada, Maria!"
+  },
+  {
+   "autor": "Khetlyn Fernandes",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada por sua avaliação!"
+  },
+  {
+   "autor": "Jéssica C.",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua avaliação!"
+  },
+  {
+   "autor": "Mary",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela sua avaliação Nanda!!!"
+  },
+  {
+   "autor": "Léa Prado",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada pela avaliação Léa!!"
+  },
+  {
+   "autor": "Adriana Fragas",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada pela sua avaliação Adriana!"
+  },
+  {
+   "autor": "Thuany Schutz",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada pela sua avaliação Thuany!"
+  },
+  {
+   "autor": "vitoria costa",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada pela sua avaliação Vi!"
+  },
+  {
+   "autor": "Camila Wernke",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela sua avaliação Camila!"
+  },
+  {
+   "autor": "Grasieli Francisco",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela avaliação!"
+  },
+  {
+   "autor": "Manuella Ibagy",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isabeli Assis",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada!!!"
+  },
+  {
+   "autor": "Patricia Casagrande",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jessica Abreu",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela sua avaliação Jessica!!!"
+  },
+  {
+   "autor": "Camile fabre",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela sua avaliação!!!!!"
+  },
+  {
+   "autor": "Francieli Lima",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada pela sua avaliação"
+  },
+  {
+   "autor": "Camilla Martins",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada por deixar sua avaliação Camilla!!!"
+  },
+  {
+   "autor": "Deise Cruz",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada pela sua avaliação"
+  },
+  {
+   "autor": "Marcieli Guimaraes",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada por sua avaliação!"
+  },
+  {
+   "autor": "Jeruza Marta Ramos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada por deixar sua avaliação!!!"
+  }
+ ]
+}

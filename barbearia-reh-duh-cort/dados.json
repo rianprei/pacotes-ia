@@ -1,0 +1,160 @@
+{
+ "slug": "barbearia-reh-duh-cort",
+ "nome": "Barbearia Reh duh cort",
+ "categoria": "barbearia",
+ "endereco": "R. Treze de Maio, 187 - Brejaru, Palhoça - SC, 88133-650",
+ "bairro": "Brejaru",
+ "cidade": "Palhoça",
+ "telefone": "048996404416",
+ "whatsapp": "5548996404416",
+ "nota": 5,
+ "num_avaliacoes": 12,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Reh+duh+cort/data=!4m7!3m6!1s0x952735e6780f4d99:0xc05dd6b019aa56c1!8m2!3d-27.6146284!4d-48.6671935!16s%2Fg%2F11ldqd564q!19sChIJmU0PeOY1J5URwVaqGbDWXcA?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–00:00",
+  "quarta-feira: 09:00–00:00",
+  "quinta-feira: 09:00–00:00",
+  "sexta-feira: 09:00–00:00",
+  "sábado: 09:00–00:00",
+  "domingo: 09:00–00:00"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qz_zBXbQ6Yvm_jQ5WsYG9JavvTfYbE_TGnFzvQZHpyHNI5BFHq8Xye2-Js8OEqlAGXQaICdAvwXrAk2l3vFbNGChxZniAfijIq3KmC34qbTIxdvivm6tGHKs1IegQ26n-3ZN6S=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rm9c21f2ELzw985FCndyJK3TIzE33cO6Bg8xqK8srsOW3eqTstxuiwwIZrVdDDOTiM2-C0HRg9Q_WPJTtodETUKlloBhIFnMoXHjcF7-kjb9ahrtF7co7XhreYf3KkLymn6D5q=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S7MhFf3J9zev_Uh7blkqOmHC4xb2ByM55xAyBLBK8L9pYD_HkqmatpsGyqkQG-kyY5wwVG9LCRgDHbwGsQDfPzIC1qVYW86tND1wekx_GgmXuMrXXqT7W8ArTkhnXJdnPR33ET=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sg5YJ4bMjPvZoeAGTsbQnGpSDwEq15u-oGYku2Ugbdz1b2_QHk9o6V6aGdLL-Y8qQqKF1tu4p_5_6avMFFVbD6IcKWzVYKb3FjgL4hq4vxfgjZc3nXZAvPvEsCIgORsJ8u1shb=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RiE3AugyDMvX3WA6-oYHJD5FXEhFygXWWHG3B4qI3J5EDGGuXZ0J2fVEWKvouLmTIZknx5tNjFVvzDbVxnMgR7tRjKkZIm8AXOtNhJ-jkeMEEjc_iH4oNnt81Wr9YPFgM8ZrRO=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QFnfxz1jPb-5Rop6fpGjaCKSfGlKYxCjCPvNG9HrnqW7F4VC85WVLRaU6NBTRYUewEEtcTChAZnHzfOaw2tlH7FWIEHU5SF9rvRoA9HKXh88d9xjrjbCr7a4fuxCw1VXnVZRCcRg=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T-WwnDruoYeGs_JTyLO0bUF96CO3qfcnRqewknxvpPMlcxYkQ6TuRe9vYfuUIdWjRciSwVgJAJEPPrxu6Xb8kYT4E65fSsdXkbY4oAZyUZSunu0mDeQUSa15TR-aqeHrNTcOilsg=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TkknmCj_tn11E-lCQBPaDc1m7dX8NCroqIPfaBzANw4txkEfoggGHc9dAfgTXgKBybu3hCE1BySgKa_AscGdZzpjsa_Y1gN-cUoriehlqGGakI7P1UjJ68zKhls7_cqaZO7Ttg=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qv4jWvgOM1-aF0Oo8Q1eoOC6GzFfqUoOGSehHkKCqq4ys1eWQpyhdSvP0NMlHrENJo3od0sLWDnRGalnv4Qekz0rpa0B5fUpJ_4guFZQ5m3m5o0Q1Nn8YhD6QhQVFKQODCMYNDuA=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TRaNufQt1A133lJtedB_79JL2TsGZqbeoqR2ptkjpCnakjuo0m1vqJ-RoYC2_21GsVBIQgcXPpCu7yVuHnZ1jwlFQj_wth9atuBV0ccNrVGsIjyk7PHlR2agBTp_vvV2M2Q7xz=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TnkXuWiAkLJhBr8PDRe1RYfoeAbdTAd0cQ7UC1plgdspRxFZMyByncrJmykZZwaLif3clri3xdTlGiNr0FYH903Ldt2522gj8fuix6nqMNA5-PGQkn0tmzy4AI6QzaJmV4B2ig=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SQwhTVNtIMBa_lGikEH0WDcdcTHZumNvTOoVSRdTFRqkpIysY-5ifPpPAzg2-k_R920zop-vlnz12sxvsx_fd5fmxHgcXzqWvqQBTAuwKrbTzuXKBWL6juu7GPObFvbmmY-REu=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Jack Elemental",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbearia, profissional excelente em todos os quesitos, a mudança para o melhor é certa depois de cortar com o Reh. 🙏🏼🥇",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guto Lima",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento top ,ambiente dentro do padrão sem falar que melhor barbearia da região parabéns!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "José Weber",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento, e cortes de qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jamilson Oliveira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A melhor, sem dúvidas...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Erick Marlon",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Renatinha sabe muito!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nerli Ribeiro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "top muito bom 👍🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Manuela Santos Vieira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento😁❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "IAB São José SC",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tainara de Oliveira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renata barbearia",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iago Oliveira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Meri Marques",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

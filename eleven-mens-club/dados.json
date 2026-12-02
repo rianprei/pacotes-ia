@@ -1,0 +1,538 @@
+{
+ "slug": "eleven-mens-club",
+ "nome": "Eleven Mens Club",
+ "categoria": "barbearia",
+ "endereco": "Av. Atílio Pedro Pagani, 1301 - Sala 03 - Pagani, Palhoça - SC, 88132-149",
+ "bairro": "Pagani",
+ "cidade": "Palhoça",
+ "telefone": "048984093048",
+ "whatsapp": "5548984093048",
+ "nota": 5,
+ "num_avaliacoes": 66,
+ "maps_url": "https://www.google.com/maps/place/Eleven+Mens+Club/data=!4m7!3m6!1s0x9527357f04e2750b:0x8b627f856294b44d!8m2!3d-27.6404497!4d-48.6830288!16s%2Fg%2F11zfk5cxp3!19sChIJC3XiBH81J5URTbSUYoV_Yos?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://www.instagram.com/eleven_mens_club?igsi=aTd4a25seW15aTA4",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–20:00",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 08:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RluauGKC4U96_sErD78jmPtE43hVtzK-AjTHx7L8LIpQZ3HqsndnV-2HkNkpwb2l8qT-4MTJPoy_6Bpr-S3znxGZ6ZstmrQbdWdAAsqf2Q4Im4N1Cg1ztpIGZoVsDC60uK4YZ4JpaaIxQz=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TTWEQTIjHklfNCKdw7ry57kp9nwvsXiOyzaDPrXyQiyzDSGs9v1tx_5piVYb4w2dKJMCJvheC33_vgF-XbVgjJLo3_WpCWcr9w-MCffKCCvNWDLBlmwqCM98I278_YTwMw4ndZVhGUfsI=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QLVvSAF1aYQVPyCgxlr2gT-PJsX3jUgRzYofCqifEdJ6e5kmOHDlbRjn83lVar6m4nfPk4J0Bs8qxEqz95TNIO4x04Yu_lgCv2geThyCzY1C2rMCyMhF1afj5KQN6D8zms4qIADkttkTRW=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QngvCsJiweEh7wy3oPJg3rscywIzKdV-lMYPwVofLMVo4dJ1Zz9kEPzDHxFdg1noOfDKhP5-ZEtRdBay0Sc1eGpnLkQJbEBJoIuWldkrsdP2TeQHzIQ3ijjb3myFsShRqkLW8WAjcVbQA=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TwQfvWPWe2j9y6oAC2eCZ9tlWW1-lxXm89G7KlIDF0u-oWGd9z388HHzr96ouMuT0oeEQsC7SaKkVjnwkjhSUqIhICbEuUXbt9oW3jGSrqDYw8aJ8Go3zWLr1DAov9VIvp-bOb2WfX8d2l=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SOeVwRTK60tXOEqQPfW5uOuaxnh6v6vP4MBfgh55P9Kl1DloJ8-egSnITrUo17yzmgz9KscEDEo49kRPrlGFMIFp5cBoFzlO-fR190TMo_G__wR3MLpuIk5w-YOqVU-V9JbwwcVS8MWxU=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ry56wuzagNDUwF4mh_xGUKBF_sOcSb9Sp_IleR7YLi9l-JxZr84Dme2S5AUJvaFtWCU4dcBPDcsE-CciNdVy_qgxzybG1oPagKtqdPs49KrcF5XYDsHwxDMReXheNlFWPLH27CZL5OYgU7=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q6rhe6rG3DclPXGu8lGPH_4ooyp6t-pU6Hvxb-Vn3wN8llFgm0HAGJ6JTkY68XIoACBybj_sytGK8O79-hNU18-8GKmDOYX_BLX9D0rDXLajKozBVCSjTRkNWINs5CJkk_5uWUixU191E=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SFQrnn0-xlXNw1GoNLRAt11LIrBMJNFpkN_8OoJ16rBOw02ROnlOoci-NHw-4WMVW1Mb3vyCy4eVSwTEjRJCxbW85zB1JHggUSfEWBxNX1C1TvFr6q_-RWHJaHMQRub0_iEa_B4nKqhszr=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sqrpfl8_H4ZeKjXmDtPstKOMDW1skRl6TKH3_J0mohwWHFn3No9prkZF8VeUaogSydwOR2jY3DO_TFLD6240-tY-86bHhfnTAa1q4CtVTqWEPVSXrtf-iRKDLIngKXdUo6xbulto014EE=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SXzCFtGINV60S1Au6zNELnkvhqdt-FPPJtJtdI-PDrPfZ8MOtxbT-cVXxvny49JzNmtWfFfIF2R_vZ-HEE1tG-ry1M9KrVkVaJL9bIsPHLZqazA1-Wq51ULKNEbOqOpK-9Bd9LSDbuh3og=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QVsjfiM3BHlqpIEBo8eCDmJ8FmKav-PN7-3v706pCYnNdNf_ZzAvMD040JffV41MMPWiK8KZnR6SpoWPvyFag2XkvIjuu_u89OSeJgFhjgLWNROmLqqjx2iRgC9h4Mm9qnTyo0QXnJ328u=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "matheus sampaio",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Ambiente climatizado, serviços de qualidade, profissional Alisson é fera! Parabéns ao proprietário Juliano e sua esposa. Que Deus abençoe grandemente vocês!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ezequiel vieira alves",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Excelente atendimento,  todos os profissionais educados e prestativos. Ambiente premium! Parabéns.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Kuhnen de Oliveira",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Excelente lugar! Venho aqui há mais de 7 anos e recomendo o trabalho deles. Atualmente corto com o Alisson, ótimo profissional!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mara Vasconcelos",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ambiente agradável, profissionais qualificados, em especial  Matheus Constante com quem já corto faz um tempo, gente fina, sempre fiel ao que é solicitado, trabalho impecável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Digo Oli",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ótimo atendimento, ambiente tranquilo e agradável. Parabéns em especial Matheus Constante pelo bom serviço prestado...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Emerson Lopes",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ambiente top e com excelentes profissionais! Não posso deixar de elogiar o Gabriel, o cara manda muito bem! 👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Nascimento",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Excelente atendimento, ambiente moderno e acolhedor, profissionais muito qualificados!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "David Lohn",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ótima barbearia, ambiente limpo e aconchegante. Fui muito bem atendimento pelos profissionais, principalmente pelo barbeiro Matheus Constante, me explicou muito bem sobre os serviços, planos e o melhor corte para mim. Voltarei outras vezes.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo Oliveira Vieira",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Estou com o pessoal desde o início. Atendimento excelente. E o Matheus que faz minha barba é um grande profissional. Sempre atento e prestativo com as necessidades do cliente. Parabéns!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "José Júnior",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Atendimento espetacular!! Equipe muito bem treinada.\nServiços com muita qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Vicente",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ótimo atendimento, trabalham muito bem, dão ótimas recordações pra quem não sabe que corte fazer. Tem muitas outras áreas pra beleza masculina que eles trabalham.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Misia Baia",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "O atendimento é excelente, os meninos são super competentes, atendimento de primeira, eu e meu filho amamos.😍😍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "LUCAS CASTRO",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ótimo atendimento, ambiente bom.\nAtendente Henrique muito competente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Morgoni",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Uma barbearia muito boa e com os melhores planos para conseguir manter o cabelo no estilo, visagismo e entendimento do rosto.super indico o barbeiro Matheus atencioso e corta muito bem",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Machado",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Top demais, qualidade e agilidade em um só lugar! Valeu Matheus Constante 🙏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Augusto",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "serviço otimo barbeiro atende com qualidade e é atencioso te ajuda a achar o melhor corte pra você serviço nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nicolas Farias",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Experiência incrível, desde a recepção até a atenção nos detalhes, muito bom… Recomendo!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ralf Salvador",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Sou cliente da barbearia a 10 anos, desde a unidade da ponte do imaruim.\n\nSempre fui extremamente bem atendido.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Estevao Soares",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Ambiente moderno e sofisticado, profissional atencioso e detalhista.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luan Gabardo",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ambiente organizado, climatizado, limpo, atendimento de qualidade dos profissionais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dominyck Sobreira",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ambiente muito aconchegante, com barbeiro muito qualificados só elogios a barbearia",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Rafael",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Corto desde inauguração da unidade Pagani, e é um lugar diferente de todos, sempre índigo e confio nos profícuo ais que já cortei",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Constante",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Serviço excelente e profissionais muito bem capacitados",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Karine Oliveira",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "A melhor barbearia de PH!\nAtendimento nota 10.\nConfio e indico",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yuri Bittar",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Excelente barbearia com clube de assinatura.\nServiços de qualidade e atendimento personalizado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Clovis luiz Martins",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Foi bom o atendimento top parabéns",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Evandro Junior",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Excelente espaço, barbeiros muito profissionais e atenciosos!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jean Pedro dos Santos",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Equipe de profissionais com atendimento excepcional.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gerica Souza",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Bom atendimento e atenciosos com meu filho.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Allan Pyetro",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Atendimento diferenciado! Qualidade nos serviços!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Danilo Peres",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Otimo atendimento ótimos profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kauã Machado",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Alisson amassa nos cortes, ambiente muito bonito e agradável, 10.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliano Souza",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Aqui a imagem não é detalhe. é identidade 💇🏻‍♂️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Osvaldo Bossolan",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Barbearia top! Excelentes profissionais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eder Tavares",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Melhor barbearia da região, Henrique melhor barbeiro recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luis Melo",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ótima experiência, recomendo muito....",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Vargas",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Experiência top,atendimento impecável",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bernardo",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Emocionante, a melhor barbearia do Brasil.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Moraes",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Matheus sempre deixando na régua 🫡",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivan Cesar Ratti",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Profissionais excelentes!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gibran Ariel",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Atendimento excelente 🚀",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Willian Martins",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Trabalho do pessoal topw",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Fernandes",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ótimo profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daygoro Santana",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Excelente atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kaio Do n.v",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Melhor da palhoça",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dani Souza",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Sensacional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adenilson Feitosa",
+   "nota": 4,
+   "data": "2 semanas atrás",
+   "texto": "Ok",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "bruno paz",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Custódio",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinícius Moreira",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Translotti Transportes",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "NICOLAS CARDOSO",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Meirinho",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Flavio Machado",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josimar Deucher",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Braga",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo Silva",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Damke",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "juan bunn",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicios Freitas",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Makowiesky",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "marconi carvalho",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "samuel cicogna",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Micieli",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Sodré",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Bueno",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

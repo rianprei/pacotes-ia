@@ -1,0 +1,526 @@
+{
+ "slug": "barbearia-popai-palhoca",
+ "nome": "Barbearia Pôpai - Palhoça",
+ "categoria": "barbearia",
+ "endereco": "R. João Martins Filho, 15 - Bela Vista, Palhoça - SC, 88132-723",
+ "bairro": "Bela Vista",
+ "cidade": "Palhoça",
+ "telefone": "048988340887",
+ "whatsapp": "5548988340887",
+ "nota": 4.9,
+ "num_avaliacoes": 66,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+P%C3%B4pai+-+Palho%C3%A7a/data=!4m7!3m6!1s0x952735b70112391f:0xcc124fa04d4800d8!8m2!3d-27.6563082!4d-48.6885697!16s%2Fg%2F11qfqhb27m!19sChIJHzkSAbc1J5UR2ABITaBPEsw?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://www.instagram.com/barbeariapopaipalhoca?igsh=Yzg5dXd5bDM2bTNy",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:30–20:00",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 09:00–15:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SXNL5_-51yBfQYVNPftRQMPVhffejxI8mWaGNFAfhyVg6yCffboDLICy4R0MOB15cMmLMErw2U46YrRrwEllOLoYF1EIexL7tJ9_5ljW3gV4oJA1OHa3wNUEKe4FIzlonKulXMNs6PhBep=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RYYtBjo_92w66_UWCUcHbC-eVF5zwYCrqxLVPsx4GYcLDqBFa0SqmuoB4-jhBHBLyMEsEn5AF54giCVSlBri_d0lORxJ1nx_8M0RdHeD-GckO05R352fGz7cyunPCsUxJlarnCbfJ-pQw8=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SGLtVXL70VBbQvq4H9V3dO1toqWHLLBDQvKmx5_IFDLFdXKhd1DRlZKe73kJB9ERa9_AapW9ylxZCxxw2UtEI80-jy3aj0lUCNJ1IABWlBGwn39YujygWym24zEsEeRcfJbOhewdgoTIkU=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QMaCjLqMseAX3oYsA3YDe3Sntvw72z6Kr4Vifncs6ImFoHLqbiYrpFZn_7PVek2Ct8fg-jSqX2Q0UiI83rvsZdR26b6pEbYbCGxpF7L8FJTngX_ndh61lDaxNEygXtdEA0xuC3ShwQ4eln=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TAVsu-AcHLiBPattv1z6jsRvST6Ql-PYAYkCAAoIcB9gj5Sb8de1waC9dcJO48X32dZAX_nmUQNrrbKoV4T0rXjv7PkR_MQFZrWABK8uzMbFkQvkSGLEOKQomfImjunCy145jBvC6uFuI=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RiImARK4UnauIJYv8aOLtOBnr4J3934QKFEDx_6mt7UII1VZiAMRN9EI15U-cEXQitK5tEpUvNyuRLfPUybzkaej1_bg9VLwfm4sfbtX3fQvIEUF5klk__iAJUnDIxcGdMUxuSUzLpD-cA=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Se7Kqe_2y6lj8mowcH1PiTq-xNhblG6c8uB8RbmOSgd31Q8c4lf8T7fyXM-XFjQD8RuvWh_xNNqWZIcjSd0CYN2axA89WB4G15C6RvostuEQVFea0Q2MU3AXr64pKCBxa5Pi081CU4VKTs=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QRrzggyZ1trPwD22D4FR8nUv5ahgHKnlFQuoNxzI0jQKFKr6yx1blq6OvuEBzRKnYQqf7gbmrH-1ZVi1KM59WcH9kqlXfB1s_YnVNP_JNSyM50MyxlGmOa30u2TMSwLn6Rn_Tu279ryoA=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SJzzgxbBv5-wxoVr9sRw0626vFR8haZNqy0EK1piLaQJMnJgYZOPRIeNvnVhIZKhzRdQj8kLmrg-UfBmR1BTQvlKIjEq43duA2tPj2XBq1dAwaV7BcOVZY3qMnaoG7nSY66KBVKsqaWq_p=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "comercialnd",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Nicolas Adora Tia Raquel\nAmbiente top e acolhedor",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandro Furlan",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente familiar, eu e meus 2 filhos sempre cortamos o cabelo e o João e a sua esposa raquel sempre dão a maior atenção, cuidando dos pequenos com a tencao e carinho, o corte na melhor qualidade, indico não somente as famílias mas para todos que prezam por respeito e qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudio Ferreira",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Ótimo atendimento, ambiente agradável e familiar.\nParabéns, super indico.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vanessa",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Cortei o cabelo do meu filho e ficou maravilhoooso, amei",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Vinicio",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente atendimento, pessoas boas, ambiente tranquilo, familiar, nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mapeamento Brasil 360",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento de excelência, recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Acacio da Silva",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelentes profissionais!!! Recomendo a todos!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ra Importssc",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbeiro João muito gente boa , sempre atende eu e meus filhos da melhor maneira possível\nRecomendo demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kauane silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor atendimento os barbeiros são muito queridos um lugar de paz melhor lugar que tem pra cortar o cabelo vem pra barbearia Popeye",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexsander Silveira de Carvalho",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Atendimento excelente recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Silvia Helena",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo corte, João e Raquel são extremamente capacitados e o ambiente é ótimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Junior Elio Melim",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento e profissionalismo de excelência! Excelente local pra fazer a barba e iniciar o final de semana relaxado!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luisa Corina",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Profissionais qualificados e especializados , arendimento excelente recomendo qualquer um dos dois Profissionais demais .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eudes Damasceno",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "O serviço é sensacional, galera é ferra de mais, atendimento top!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "FABIO MOTTA",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Pessoal super gente fina e profissional, nota 10.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jhonathan Charles C",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "A melhor barbearia da cidade!\nPreço, serviços ,e sem dúvida, o ambiente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Geovani Correia",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "É minha barbearia, atendimento nota 1000,\nQualidade top 🫂🫂",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wanderson Gonçalves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissionais qualificados, atendimento diferenciado!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alfredo Macêdo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento excelente, serviço ótimo e preço justo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tales Fernandes Borges",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento perfeito,corte de qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Luiz Martins",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Top os melhores profissionais na área e o melhor preço",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caio Cabral",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo lugar. Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jean",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Uma das melhores barbearias da bela vista",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edson Staroscky",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Otimo local e atendimento. Servico de qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo FRETES E MUDANÇAS",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Agilidade e ótimo preço.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jm transportes Transporte e guinchos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Aí são ferras nas tesouras kkkk os melhores",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nelson Neves da Silveira Junior",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Meu grande amigo João. autos corte !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Genilson Alexandre",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Lugar MT bom indico a todos",
+   "resposta_dono": "Obrigado por avaliar nosso trabalho! É uma satisfação cuidar do seu visual a cada ano que passa."
+  },
+  {
+   "autor": "Jonas Ramos Gonçalves",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Legal vou lá de vez em quando",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adimir Souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento muito com excelentes proficionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Evandro Mello",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Só corto na Popeye",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kleber Machado",
+   "nota": 2,
+   "data": "3 anos atrás",
+   "texto": "Tem que melhorar nos acabamentos dos cortes.",
+   "resposta_dono": "Perdão Kleber por não atender suas expectativas, infelizmente não conseguimos encontrar sua ficha de atendimento em nosso espaço essa semana. Assim que encontrarmos,o avisaremos e visando manter nosso lema Excelência e Qualidade, ofereceremos um procedimento por conta da casa. Muito obrigada por seu Feedback."
+  },
+  {
+   "autor": "HULK",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótima barbearia com grande profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "SILVANO FONSECA",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento de primeiro, ambiente sensacional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "RAFAEL BOURDOT",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento de primeira e serviço top.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alessandro Ferreira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "O Melhor Barbeiro dá Região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vander Vagner de Souza",
+   "nota": 4,
+   "data": "4 anos atrás",
+   "texto": "Bom lugar",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andrea Leivas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito bom o atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dario Souza da Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótima barbearia.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Everton lucas",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "AUm Ótimo Profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Levi Pereira Pereira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Otima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Barcelar maso",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jean Souza",
+   "nota": 4,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Bourdot",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ELIAS ANTONIO COSTA",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eneias Play",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Diniz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Ely",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "JOAO ELI",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ramon Dell",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Giovan Costa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Odete Oliveira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "william toledo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "luan silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "GUILHERME LINHARES DOMINGUES",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Passos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "almir almir",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Silvano",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Klipper",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "TheDogui 91",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "wellison silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jhonatan P. Marcelino",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vanio71 Cardoso",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Franz",
+   "nota": 4,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "canal DG Lemos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

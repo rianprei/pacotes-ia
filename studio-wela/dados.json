@@ -1,0 +1,447 @@
+{
+ "slug": "studio-wela",
+ "nome": "Studio Wela",
+ "categoria": "salao",
+ "endereco": "Av. Delamar José da Silva, 85 - Kobrasol, São José - SC, 88102-100",
+ "bairro": "Kobrasol",
+ "cidade": "São José",
+ "telefone": "048996910245",
+ "whatsapp": "5548996910245",
+ "nota": 4.9,
+ "num_avaliacoes": 53,
+ "maps_url": "https://www.google.com/maps/place/Studio+Wela/data=!4m7!3m6!1s0x95274900549170e3:0xf60d358d8ff88df5!8m2!3d-27.5944397!4d-48.6144903!16s%2Fg%2F11w8kvhdfm!19sChIJ43CRVABJJ5UR9Y34j401DfY?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 09:00–19:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TRLxgkoqZ2rfz-U6I6oJ_kDyWwS_jabGzgJTT8qtXaRWb8cn86ermeNBs3a6wC3Dv7sQXGNPh4CQmaS5Ta5GhjZC7mzziRi-iuhhMUR11umUgKxPCKkqVCWCf9oyxenU0R2PhhTpIEQ44=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TgSJYTlPEmdux7CdHaWBiGWnX-xvoq9YPEuEeJOwmQ34Z9BTXS2lBcukso8ZWoy0_VZevNBbFqCQiACE-l5JSovViCXqJKfLqI06azBLu0QBBsy6Nv_1xOBZfYvL1Pio-In4KGx_FctH0=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SHUKb90CGad1Nql-pBOqtWFpPHglWpEq-ZDWZ14xUlTAde4SgetyOeD1WEVJJOfXdvCHu1KMAbT7j17tHpEody5fCuYrBp05kGfsUIj4aW6zkn5TGIeS8cEkaYm31hUc2rfAh8_tKFFKgS=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TNXHO6vu2asP4-Xq8k9oeUJmR_26Smwx0mdmXmavQ5GwqrK4Lch2vVmeE4sa28RHIc0EWHYAQRzBw4GzOnEIZ9PzKM3uxdeBZymsASvesu9mtmWCXeWBtjNmE2BgbTYGxRh5gPy6l-MEQD=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RhYZLEKBoe1A-UWt749iHl2s6MX7Ad7k0StS9LGCq-SNqvuiG7DIis3n-KcEg1BTyIzHUo3Tdlr8Fr0qVZpJt7hTuTI1Zt9Bbhwb425-ffm2XqyMkbV7xNTjmJU2NSb9GfBBs0ovFuZNDB=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rk4Y7qS3iqVEupPPO_dklWZH-2gGy_4P6jyGX4cqgiM52cCSkCW-tLFsAoYZK2IPgcvpfFtgK6ysDXHRTJGiyVmi3Yek2eSqdpN57Bp2w-EOJ_hGE6s6d6vj9hGsLsifx1KIOiZRuDjoCx=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RtKXRqqaJ8ONjOeEC4Ap-Yx-VauJBszIXBXMNVMS3EonfH7inQERN4DtxOpsg6NHu7ceT0yd3h9AM47g1yPvn9bc4rAMEo4WcJAynnRK-DEDROEmWXjNk47IGwnpGtd2EGyl4Ejk2zhUji=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SdfmOfKbjOTK0cXlKya58Eb3dz_Vh3QNMgEkAua5KWY43TSGcIUQvMNCBd4bLF1cWaxGFLeAqpJROCS-HlTx6Ln8Vynqm1EIt72ecyDgqtm7nlofmSM5qSN4z7MEhHw2zzDvoLU4LCt-zu=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SUnNb0DlqzzmNIzc0B_NJj4JPXH7gtaeIKMEK5FQNYTxsIQN69m4wOFWo11JEdEGOMD74vqbE2PuzDH2a6LCGP1uvjRaNgOich601jQibwfPfClS5Xetj9m7XwmOMmf_oXb9BvqcJntPM=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RDc7seb3k1YbuzV98JFB6bUPcMhdD46bSZq2BgBm5WnWfXVUo--31K5K2X2T9kKRIxQI6wnEQjYgZqzCornbbYGpEAzQA2KbX3AWXmk-QpCUl0bXpiWVqyweKo9IxCTognQA1fOtmdbPPh=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q5S2Kslvcr14B8leRhs4CKI_50-nOQz7ZwqvlZ4BliKC7qfDCpETGUjgkQZ3A69QVoUKqqUVcx1Gi6tItgsXfK0yTVLW_NTnvMVHUqR9qxRe4jo5DCrMc1WfzAu3YHK66xfDYKE6n9a-o2=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RrV_W53JR4uQq6VEavPKn0YIHzILBcXYWb5IDvhleYaV6gMmc2a7TktblWZvSaGviqsFZTIfmxgZMZUQ2oWwRnTMO3t_8Dy0tjwdb2A1S6Gk-2-VLsYzyiZjZhmH6Pg7E6tN9_z_MAIssz=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Elimar Pacheco",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "A experiência no salão com Raquel e Marcia foi ótima; elas fazem um trabalho impecável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fatima Paz",
+   "nota": 5,
+   "data": "Editado 2 meses atrás",
+   "texto": "A manicuri Márcia merece 1000 estrelas.\nCutícula muito bem feita, esmaltaçao impecável.\nFiz uma hidratação com e um corte com a profissional Raquel,  estou muitíssima feliz com meus cabelos.",
+   "resposta_dono": "Obg querida"
+  },
+  {
+   "autor": "Cleusa Cunha",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente..mto tempo q eu frequento o salão...profissional  competente...uma parceria  p vida toda.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Beatriz Quinto",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Sou cliente da Raquel faz anos. Ela tem muita técnica e profissionalismo e sabe fazer cortes modernos!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cibele Cristiane Rocha",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento excelente, ótimas profissionais, amo fazer meu cabelo e q unha lá com as meninas",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maite Guckert",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Amei, qualidade do atendimento muito boa. As meninas são maravilhosas.\nMárcia arrasa na unha.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jocelia Penha",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Muito bom atendimento .\nExcelente  manicure\nEspaço agradável e aconchegante.\nSuoer recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Michelle Sueyla",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Amei o atendimento às meninas muito educadas e simpáticas, fiz meu cabelo e amei o resultado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosangela Correa",
+   "nota": 5,
+   "data": "4 semanas atrás",
+   "texto": "Studio maravilhoso, atendimento especial, cabeleireira super profissional e manicure ótima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "aline orso",
+   "nota": 5,
+   "data": "4 dias atrás",
+   "texto": "Muito bom , gostei do atendimento com profissionais competentes e dedicadas.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dhandara Priscila",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento impecável, amei o corte e pretendo retornar sim!❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Folchini",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "A Raquel é muito atenciosa, uma pessoa muito alto astral!!! Eu e minha filha adoramos o atendimento dela, sempre voltamos porque ela entende exatamente o que a gente quer, orienta no que as vezes não vai funcionar e direciona para o que realmente fica bom para o nosso estilo.",
+   "resposta_dono": "Obrigada maravilhosa"
+  },
+  {
+   "autor": "beatriz vidal",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Eu amo!!\nA Raquel é super atenciosa, ela faz cortes maravilhosos e amo retocar o meu ruivo com ela!!\nE claro a Samantha sempre deixando as minhas unhas impecáveis!",
+   "resposta_dono": "Gratidão"
+  },
+  {
+   "autor": "Valmira Anastacio",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Profissional maravilhosa,sempre atenciosa, produtos de alta qualidade.\nSalão com estrutura para atender e tratamentos capilares excelentes.Atendimento nota Mil.\nSou cliente há 25 anos e não troco essa mega profissional (Raquel) por nenhuma.",
+   "resposta_dono": "Muito obrigado"
+  },
+  {
+   "autor": "Ivair Gomes",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Para minha surpresa também fazem corte masculino. Ficou ótimo.  Além do profissionalismo,  um atendimento de excelência, uma boa conversa, e um excelente capuccino. Show de bola.",
+   "resposta_dono": "Muito obrigado 😊 …"
+  },
+  {
+   "autor": "Adivaldo Artur",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Corto o meu cabelo a muito tempo com a Raquel,  não tem ninguém que sempre acerte no corte como\nela. Excelente profissional.  Recomendo.",
+   "resposta_dono": "Obg"
+  },
+  {
+   "autor": "Coração Valente",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Ótimo atendimento da Manicure Márcia!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "luiza souza Leite",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Simplesmente amei tudo, muito atenciosa! Obrigada e ganhou uma cliente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "MICHELI HINGHAUS",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "O ambiente e muito acolhedor, os servicos sao maravilhosos. Super recomendo. Tratamento vip. A Raquel sempre fazendo o melhor, muito simpatica e sincera. Sou cliente a muito tempo e nao abro mao do atendimento da Raquel.",
+   "resposta_dono": "Obg pelo carinho"
+  },
+  {
+   "autor": "Cristina Santana",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Atendimento maravilhoso, agora virei cliente. Obrigada Raquel.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elizandra Espindola",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Lugar aconchegante  manicure top recomendo .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "PAULA Vela",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "O atendimento é maravilhoso. Trabalho realmente profisional e ao mesmo tempo acolhedor. Cabeleireira  e manicure excelente. Realmente recomendo.",
+   "resposta_dono": "Obg"
+  },
+  {
+   "autor": "DIRCE LOPES DE CAMARGO",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Amei o trabalho da manicura tradicional  lugar aconchegante",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Lucia Bernardo Amaro",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Equipe maravilhosa, atendimento vip. Meu cabelo ganhou vida nas mãos poderosas da Raquel e com esses produtos excelentes. Por que lavar os cabelos em casa se posso desfrutar de um gostoso momento no Studio Wela. Parabéns equipe top. Desejo que Deus continue abençoando vocês. ❤️❤️",
+   "resposta_dono": "Cliente maravilhosa ❤️ obrigada pelo carinho 💋💋 …"
+  },
+  {
+   "autor": "Raiane Souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Conheci o espaço por causa da campanha do outubro rosa. Fui para cortar o cabelo e realizar minha doação.\nAdorei a iniciativa da Raquel e adorei o atendimento. Recomendo e pretendo voltar.",
+   "resposta_dono": "Obg querida"
+  },
+  {
+   "autor": "Jane Ferrari Tanello",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ótimo a Raquel me surpreende cada dia, sempre se inovando é um salão com ótimos profissionais.",
+   "resposta_dono": "Obg querida"
+  },
+  {
+   "autor": "Catarina Doliria Correia",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Ótimo atendimento, amei minhas unhas",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Lúcia",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Raquel sempre gentil, preços justos, qualidade e produtos garantidos! Eu e minha filha somos clientes há anos. Super indico.",
+   "resposta_dono": "Gratidão"
+  },
+  {
+   "autor": "Rosângela Souza",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Sou cliente há 30 anos, lugar aconchegante e os profissionais são muito bem preparados. Recomendo!",
+   "resposta_dono": "Cliente fiel adoro"
+  },
+  {
+   "autor": "Staccy Derogene",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Amei as unhas, lugar aconchegante",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gláucia Magalhães",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "O atendimento é fantástico e as meninas são excelentes profissionais. Eu amo.",
+   "resposta_dono": "Obrigada pela preferência 😘😘 …"
+  },
+  {
+   "autor": "Alice Stephanie",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento maravilhoso e qualidade em todos os procedimentos que já realizei!",
+   "resposta_dono": "Obg"
+  },
+  {
+   "autor": "Myriam Callado de Oliveira Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissionais excelentes, e ambiente aconchegante. Lugar onde me sinto muito bem!",
+   "resposta_dono": "Obrigada pelo carinho 😘 …"
+  },
+  {
+   "autor": "Marcia De Souza Mesquita",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Studio super aconchegante ,com profissionais maravilhosos,com ótimo atendimento e com produtos de qualidade ♥️super indico",
+   "resposta_dono": "Obrigada querida pela preferência 😊 …"
+  },
+  {
+   "autor": "Marian Gertrudes Nagel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Local tranquilo, profissionais excelentes, trabalho impecável, atendimento diferenciado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andreia de Souza Peixoto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Um ambiente agradável,  profissionais preparados e qualificados.",
+   "resposta_dono": "Gratidão"
+  },
+  {
+   "autor": "mayzinha _",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Foi maravilhosa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sara Moraes",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "atendimento maravilhoso!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sah De Liz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "O melhor lugar para ficar lindíssima,",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marina Viegas",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Achei maravilhoso o atendimento ☺️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "roberto bitencourt",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Nivel de excelência.",
+   "resposta_dono": "Muito obrigado pela sua avaliação"
+  },
+  {
+   "autor": "Maria Saraiva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": "Obg maravilhosa"
+  },
+  {
+   "autor": "Carla Souza",
+   "nota": 5,
+   "data": "um dia atrás",
+   "texto": "Local super acolhedor.\nA profissional,super simpática e faz somente o que a cliente pede .\nSou do Balneário Arroio do Silva ,para cortar meu cabelo com essa mulher maravilhosa.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mariana Lara",
+   "nota": 5,
+   "data": "5 dias atrás",
+   "texto": "Fui muito bem atendida!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Scaini",
+   "nota": 5,
+   "data": "5 dias atrás",
+   "texto": "Atendimento top!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mônica F. G. De Lima Mônica",
+   "nota": 1,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aline de Lima Toschi",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elygleyça Jardim",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pop Losers",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosemary Chevriet",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosimeri Severo",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliano Faria",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosana Mattos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

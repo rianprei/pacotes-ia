@@ -1,0 +1,271 @@
+{
+ "slug": "crystal-spa-beleza",
+ "nome": "Crystal Spa & Beleza",
+ "categoria": "salao",
+ "endereco": "R. Vereador Mário Pires, 949 - Campinas, São José - SC, 88101-280",
+ "bairro": "Campinas",
+ "cidade": "São José",
+ "telefone": "048996084726",
+ "whatsapp": "5548996084726",
+ "nota": 5,
+ "num_avaliacoes": 33,
+ "maps_url": "https://www.google.com/maps/place/Crystal+Spa+%26+Beleza/data=!4m7!3m6!1s0x952749d8f31b95cf:0xd135fe057db7b84!8m2!3d-27.5924309!4d-48.6117728!16s%2Fg%2F11f3_71kgw!19sChIJz5Ub89hJJ5URhHvbV-BfEw0?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 09:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Smz1yJ6ilkWVgJKpixu5fAaSpzWwEEIO_TxyAWynSHPT37L6EUUCf3vDeL6oAkwg3mFGWHrlzN6D-ZYBPWFg_6zKK55EvjEK_r9XE2hd1xC_XaqjZ5gc9gsaA71VzNmq0f6s0=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RuxVi82pT59Oj3BnIgndrNCZ2yvfzOysGbAPKk8Q3-i0XfPoXyhC7IKoyIXBhLoQesueZcD3byUixaq-1kS9bbjzxA4KLolpKhIe3IwWlh0F5q7iOYBAr1Tg8WKYCmNesYSRl2=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R9O_z-HW-SZ7SVDK-Dg_tX3TFVR3XkhkLPuG9j7fmuJZnqHJUslwmjGvumopExXzSGRHYRfO7XzCpf-7BiIfvl8z4adYIy4Oj2_fNdcZcmqchcQltPBO0EtEziShNYq4Mxa77SNw=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Narciso Cardoso",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Parabéns pelo atendimento de toda equipe e proprietária",
+   "resposta_dono": "Obrigada pelo carinho 🥰 …"
+  },
+  {
+   "autor": "Grayce Fontão",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Um lugar onde se é tratado com atenção e respeito, com muito profissionalismo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Jomar",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente muito agradável, ótima recepção e sem palavras pra podóloga Suelen.\nÓtima profissional, não sinto nenhum incomodo e agora o alívio voltou.\nParabéns.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andreza Lima Cunha",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Eu amo esse lugar, o ambiente, atendimento e as profissionais!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jéssica Flores",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Eu adoro o clima do espaço! É muito tranquilo e passa uma paz!! Nem parece salão! Nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Helena Guth",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento personalizado, amei o resultado.  Parabéns  Pietro pelo trabalho.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Telma Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Local agradável,  atendimento e serviços excelentes!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sandro dos Santos Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo espaço, com requinte, bom gosto e excelentes profissionais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniela Baron",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Amei lugar que traz paz!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tarcila de Dorn de Oliveira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelentes profissionais, em especial a Adri.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciano Brinhosa",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo atendimento e conforto!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniele Carvalho",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Equipe top! Alto astral❤",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cláudia Schmidt",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente limpeza de pele! Massagem de sonho!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lorenara Coelho Lore",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Tem o melhor cabeleireiro.,Pietro !👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rita De cassia",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Cortam muito bem o cabelo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabio De Moraes Cardoso",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "Achei fantástico o espaco",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Laura Berkenbrock",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimas profissionais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Suêde Martins",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "odilei vieira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top ...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Suélen Borges",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristina Guimaraes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alfredo Augusto santos soares",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Bett",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juraci Siqueira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thays Albuquerque",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luis Henrique Simon",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "marcio carlos de souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "agnaldo silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Lidio",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Pires",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliana Rosa",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mirela Schmidt Virgilio",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tanara Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

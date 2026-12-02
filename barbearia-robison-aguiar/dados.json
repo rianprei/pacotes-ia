@@ -1,0 +1,1357 @@
+{
+ "slug": "barbearia-robison-aguiar",
+ "nome": "Barbearia Robison Aguiar",
+ "categoria": "barbearia",
+ "endereco": "R. Cônego Rodolfo Machado, 1098 - Lj 7 - Rio Caveiras, Biguaçu - SC, 88161-732",
+ "bairro": "Rio Caveiras",
+ "cidade": "Biguaçu",
+ "telefone": "048998372952",
+ "whatsapp": "5548998372952",
+ "nota": 5,
+ "num_avaliacoes": 183,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Robison+Aguiar/data=!4m7!3m6!1s0x95274ea83d61fce7:0x2e93ecf1f73b5a82!8m2!3d-27.5063345!4d-48.652234!16s%2Fg%2F11f19s614s!19sChIJ5_xhPahOJ5URglo79_Hsky4?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://instagram.com/robisonaguiarbarbearia?igshid=YWVjMmZiZjg=",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–12:00, 14:30–20:00",
+  "terça-feira: 09:00–12:00, 14:30–20:00",
+  "quarta-feira: 09:00–12:00, 14:30–20:00",
+  "quinta-feira: 09:00–12:00, 14:30–20:00",
+  "sexta-feira: 09:00–12:00, 14:30–20:00",
+  "sábado: Fechado",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9To3qxjlAmqY-40HP7G68HTvA6-fKAhPdTgRkFfX0woNMo2QjLiiMmwaqW7-5shAO_w9uimGAf3l1ACdsAwPEuxtn1k95zFigv1TPIeoxTWMi4XPWL7WJ3yzCcw7Jfx7QimkznpQQ14yjs=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3Fv5qHV0n3IWmdVV2m7n6l4d3tceXxeDPeHeVsCLxCZc1Z66xhlcJpPCvD-_KuO1IAcTCUDpqipVU2ELk8QZGNzEYotQt0MOsN1lDvGvV6rkmt0YqsDkYrpCsG8jbSo1kiRxBarvRShXC=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T5YNA7KFIJ18NTRZzQn4fHjIr3nIzCT6oz2MQFRpF4ZJ60jWc9EXXzAdeq3iFQrlDKbIubmoB324yfRzY9w-qaKJxitGidMMUM4d0eSQn5stjnGlXuXShhAgvc5bR8-o_t-Bc7Os6jUu4G=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tgw-zOVj6uRKFvalDL5KyhRwn3XoVwLOLDDogrYAGeK0SfwmU1KI6WC5SUZ9-0E7nA4ladcwJ7HIzH9l_kpBtHJyZs-43miz7Hr8rxyDnK5nf8L-xIQvAtpRl7CchurG4W0EHgLBiFiQku=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QrZax-Oif79ilt8DzsFf7qhG-OkFTGAg6EmeMV3mAS1icBKhXKCV2kBzvNmuMHpJ4E5aPKetKWcCdBU-lbx8ghTMul56vr0Wyn40Y-RP0_soDxWWLPW8772eCU0tgpsIlLhpHpqdOZ2x-8=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDn5h0fNJFy974gMhBkwR3UIc7c8LtjgaJKcciC98oacBoPRzUcjWv6facBoYWydHe9heGYGUsFrvETe_OFp4xFBeKu3TCP_jh4Rcnyl5rD1pGd0GwiAxAHN6B7kz_ryCVvEQ7=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RjshSq5-WKDAKX-9PpERSUJCJHKJL1iSBq6zAvD47izcjGu_SDwEz3BM6A9ouma3vom9qwxITuJrzZZ0soEWSeZCZ4tk-eRsAupRaG20yQEp7FgR1nz8eRX2pbdBvEpBdhZGLHReQsBs0=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RrPCJ7ZfGpCasWvOPYCAdLHZbMp0mZeaEXhuTAt3TAsJP49L1C9z1liFsekukMadWRo5oQqY2RBOvvuquKW7o4VMCzrtms77_UOwykf3yVvNapPK-cbYHA4pUcKZBdLHav5Vuhe--cej2Q=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RxplPXsz2n9WOZdTsGC4sbB0jw_KRjWp41dY5ov4KB-t-6cOmtQcIUWAY57ubK1rBc1VpoePsQPCtywDvXrbiTP2puEFzjyGtNPmu86k08xgvxYfiuRnl0c5IMtR95C25Z6HAbZOsWwL0C=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q5XodcvxBW8xXzTsdfs7pR0uYdTE-y6Yk6m3bo8O89mIUdgMF3IF6m897im5k1Nax9HGWNqSyJZ--YeIEBClYCp88pf0dGyrjdb-jO1mf6yuw-OJszK0PW6e2Q06vtVF0y5RA4JBmPxp4=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TNiYmoT3OeOuEv4sPdbWvDlVoZQXpHJyN2lk0Q4_00lYiRP7XwuHRCwtfHMHZ6Pb4YLj-cR0HTJUVNfWssAo-sZnL7877FBN2_ZdpYIlqAAm5lr1xtQVqwojowkDSaIKd2060vHghHnkWe=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sl0RBDNk9uotvZi-c0lb9rfc4mbJmnvzsTU3wwF-gBF4Uwjo3YvDH9idi9SYR96P6qQO1IVA5wMJJAlokX6LfRKRabkzCKUGXdqMbiH-3etOT7L9cbUjRHKJHC1WiJeKQqCv7UJ8-_Kcc=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Igor Varela",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Gostei muito do atendimento na barbearia. O corte ficou perfeito, exatamente como eu buscava, o que há muito tempo eu vinha procurando e estava sendo difícil de encontrar.\n\nNa hora de fazer a barba, teve direito a vapor com um cheiro muito bom e também a uma leve massagem na região do peito e dos braços, feita com uma maquininha. Muito bom para dar uma relaxada na correria do dia a dia.\n\nFiquei muito feliz com o resultado. Além disso, é um local bem silencioso e tranquilo, porque o Robson atende sozinho, então acaba sendo um atendimento bem mais reservado.\n\nGostei bastante e, com certeza, voltarei.",
+   "resposta_dono": "Obrigado Igor pelo feedback, seja bem vindo 🙏🏼 …"
+  },
+  {
+   "autor": "Italo Heron",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Uma equipe super carismática e muito competente, tendo um ambiente muito limpo e profissionais altamente preparados. Todos respeitando as diretrizes da pandemia e instruindo a todos em vídeos a seguir desta forma de prevenção.\nCom nova fachada, a equipe segue evoluindo e mantendo um atendimento e serviço do mais alto profissionalismo.",
+   "resposta_dono": "Olá Ítalo, muito obrigado pelo retorno!"
+  },
+  {
+   "autor": "Suey Medeiros",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente profissional. Um querido. Super bem humorado, tem muito conhecimento na área. Ambiente super limpo e bem decorado, cheiroso.",
+   "resposta_dono": "Obrigado pela feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Thiago Severino",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Já corto com o Robison há mais de 6 anos…\n\nAssinei um plano de R$ 99,90/mês que dá direito há ilimitados cortes ao mês.\n\nPrimeira barbearia em Biguaçu a promover esse plano!\n\nTambém sou atendido pelo João e Lucas, profissionais exemplares!\n\nSuper indico a Robison Aguiar barbearia!",
+   "resposta_dono": "Obrigado pelo feedback Thiago  Severino 🙏🏼 …"
+  },
+  {
+   "autor": "Eduardo Santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Top! Atendentes educados e serviços de excelente qualidade, também possuem algumas facilidades e planos para fidelização do cliente.\n\nAprovo e recomendo.",
+   "resposta_dono": "Olá Eduardo, muito obrigado pelo retorno. Isso nos incentiva a melhorar cada vez mais por nossos clientes."
+  },
+  {
+   "autor": "Jean Peres Almeida",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito profissionais e educados, Robson muito habilidoso no corte e sua esposa Mariane excepcional e rápida no atendimento tanto presencial e no agendamento por WhatsApp, barbearia muito bem equipada, aconchegante e organizada, estão de parabéns, ganharam mais um cliente!",
+   "resposta_dono": "Olá Jean muito obrigado pelo feedback"
+  },
+  {
+   "autor": "Cristian Pazzetto",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Atendimento sensacional e diferenciado!\nSem palavras, nota 1000!",
+   "resposta_dono": "Obrigado Cristian, seja bem vindo 🙏🏼 …"
+  },
+  {
+   "autor": "Samuel Silva Cardoso",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento de excelência, primeira qualidade, ambiente agradável, barbeiro profissional entendendo bem o que o cliente quer e precisa, cuidado com o cliente, recomendo!",
+   "resposta_dono": "Muito obrigado Samuel pelo feedback"
+  },
+  {
+   "autor": "David Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Os barbeiros sãos excelentes - tem o poder de tirar sua feiura e transformá-la em beleza de “Brad Pitt”. O ambiente é super agradável, lhe oferecendo uma experiência única. Se você tem fome, eles servem salgadinho e refrigerante, tudo para agradar você. Vem conferir pq é babado viu!",
+   "resposta_dono": "Olá David obrigado pelo feedback, conte sempre conosco 🙏🏼 …"
+  },
+  {
+   "autor": "Natanael Alano",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento: muito bem recebido, e com um café muito bom.\n\nCorte: corte muito bem feito e o barbeiro fez exatamente como solicitado.\n\nPapo muito legal e o barbeiro foi atencioso também com algumas dicas de cuidado com o cabelo, lugar muito bom!\n\nSe ainda não tem um lugar pra cortar ou quer conheçer um novo, este é o local!",
+   "resposta_dono": "Natanael, ficamos muito felizes em atende-lo. Seja sempre muito bem vindo, obrigado pelo feedback!"
+  },
+  {
+   "autor": "Rayel da rosa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "A equipe é muito profissional e atenciosa, sempre buscando entender o que o cliente deseja e oferecendo sugestões de acordo com o estilo de cada um. Recomendo a todos que buscam um atendimento diferenciado e de qualidade!",
+   "resposta_dono": "Obrigado pelo feedback Rayel 🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Douglas Medeiros",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento Top e serviço diferenciado. Possuo o Club que me permite ser atendido na hora marcada, quantas vezes eu quiser, sem esperar. Prático, rápido e eficiente. Super indico!",
+   "resposta_dono": "Olá Douglas, muito obrigado pelo retorno!"
+  },
+  {
+   "autor": "Rick Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Serviço de referência!!! Profissional da melhor qualidade, atendimento super cordial, lugar agradável. Excelente!!!",
+   "resposta_dono": "Olá Ricardo, obrigado pelo feedback"
+  },
+  {
+   "autor": "Roberto Rosa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Sou uns dos primeiros clientes da barbearia Robison Aguiar sempre fui muito bem tratado pelos profissionais.\nAmbiente limpo e familiar as conversas lá são agradáveis e saudáveis onde trocamos ideias e risos\nNunca tive problemas com horário e nunca me deixou na mão enfim ótimo profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Depois que você conta o cabelo um vez nunca mais para de ir.\nAmbiente limpo, Robson e equipe baita profissionais.\n\nSe fosse permitido eu daria 10 estrelas.",
+   "resposta_dono": "Olá Diego boa tarde, muito obrigado pelo feedback, sempre um prazer te atender 🙏🏼 …"
+  },
+  {
+   "autor": "Matheus Cercena do Nascimento",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Já fui atendido tanto pelo Robison quanto pelo João e ambos foram muito bons no serviço. Cortam bem e como o cliente quer.",
+   "resposta_dono": "Matheus muito obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Camila sauthier",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Primeira vez que fomos, o barbeiro Igor cortou o cabelo do meu filho de 2 anos. Muito atencioso e gentil. Ambiente agradável, um bom preço. Vale a pena, levarei meu neném mais vezes se necessário :)",
+   "resposta_dono": "Olá Camila, obrigado pelo retorno!"
+  },
+  {
+   "autor": "eugenio netto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbearia que já frequentei. Excelente atendimento, e serviço impecável. Primeira vez que vou a barbearia para fazer a barba e me surpreendi positivamente. Espero continuar cliente e conquistar uma barba de respeito 🧙‍♂️",
+   "resposta_dono": "Muito obrigado Eugênio pelo feedback, estamos sempre a disposição 🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Leonardo Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendentes ótimos e ambiente super agradável! Eu e meu pai somos clientes faz muito tempo e não nos vemos trocando de barbearia, tudo excelente!",
+   "resposta_dono": "Olá Leonardo, muito obrigado pelo seu retorno!"
+  },
+  {
+   "autor": "Jonas Barrim",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente super higienizado, atendimento espetacular, profissionais muito qualificados. EXCELENTE TRABALHO!!!",
+   "resposta_dono": "Obrigado Jonas pelo feedback, será um prazer te atender novamente🙏🏼 …"
+  },
+  {
+   "autor": "Rubens Amparo",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Muito bom!!! Excelente atendimento! Parabéns!!!",
+   "resposta_dono": "Obrigado Rubens seja bem vindo."
+  },
+  {
+   "autor": "Carla Acunha Mohr",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Sempre tivemos uma ótima experiência na barbearia! Atendimento ótimo e serviço de qualidade!",
+   "resposta_dono": "Obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Adanson Cleyton Hauptli",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente top, atendimento nota 1000 e questão de profissionalismo muito top.\nEstão de parabéns Robson,João e Mariane.",
+   "resposta_dono": "Obrigado Adan pelo seu feedback, é muito importante para estarmos evoluindo mais 🙏🏼 …"
+  },
+  {
+   "autor": "Allef Pacheco",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Lugar excelente, profissional competente preço justo.",
+   "resposta_dono": "Obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Neto",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento, serviço, valor. Vale muito a pena ser atendido pelo Robison, e seu colaborador. Uma referência em barbearia pra toda região da grande Florianópolis.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sonia Paim nunes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Meu filho veio lindo pra casa , ótimo trabalho excelente. Estão de parabéns com certeza seremos clientes fixos",
+   "resposta_dono": "Olá, bom dia!\nSerá um prazer atender vocês, sejam bem vindos 🙏🏼 …"
+  },
+  {
+   "autor": "Jhonsons Baby",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "otimo atendimento, lugar bem apresentado e de fácil acesso, corte de cabelo de qualidade, recomendo!",
+   "resposta_dono": "Obrigado André, seja bem vindo 🙏🏼 …"
+  },
+  {
+   "autor": "Gustavo Pereira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Barbearia top de mais, profissionais capacitados,para melhor atendimento, corte rápido sem enrolação, mais com uma qualidade sem igual,eu ando 15 km só para cortar com os feras,vale apena eu indico sem dúvida.",
+   "resposta_dono": "Obrigado Gustavo sempre um prazer te atender 🙏🏼 …"
+  },
+  {
+   "autor": "Daniel Rohden Speck",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Barbearia excelente, ótimos profissionais. Sempre tive muito pé atrás com barbeiros inexperientes, e nessa barbearia me senti muito a vontade e gostei muito do corte feito pelo Robison. Recomendo a todos, ótima localização, fácil acesso e estacionamento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Umberto Giusti",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento.  Ótimos profissionais.  O Igor é extremamente atencioso e educado. Vale cada centavo.",
+   "resposta_dono": "Olá Umberto obrigado pelo retorno!"
+  },
+  {
+   "autor": "J Carlos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O robson foi muito bacana, foi o unico que me explicou sobre o corte, e como deveria ser feito, gostei de mais recomendo.",
+   "resposta_dono": "Obrigado pelo feedback Carlos será um prazer te atender 🙏🏼 …"
+  },
+  {
+   "autor": "Bash",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "A barbearia é muito boa, o dono Robison e os outros que trabalham la te atendem super bem, foi um dos melhores lugares que já cortei o cabelo, recomendo!👌",
+   "resposta_dono": "Olá, muito obrigado pelo retorno."
+  },
+  {
+   "autor": "Abimael Quadros",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Melhor barbearia da grande Florianópolis.\nAtendimento top, show de bola.\nProfissionais excelentes.\nSuper indico.",
+   "resposta_dono": "Olá Abimael, obrigada pelo retorno!"
+  },
+  {
+   "autor": "Jorge Pipper",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Trabalho profissional! Ambiente limpo e organizado além de oferecer ótimos preços nos serviços oferece também bebidas geladas.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Anginoni",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente muito organizada e o atendimento impecável e o corte nem se fala.\nCom certeza retornarei.",
+   "resposta_dono": "Obrigado Felipe pelo feedback é um prazer ter você como cliente 🙏🏼 …"
+  },
+  {
+   "autor": "Michel Calcagno",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento top merece 6 estrelas",
+   "resposta_dono": "Obrigado pelo feedback Michel"
+  },
+  {
+   "autor": "Wellington Costa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento, maior atenção ao cliente, espaço lindo e limpo, clima agradável, excelente serviço.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marciano Lima",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Bah. Muito top, excelente recepção, bem cuidadoso com o Cliente, excelente execução nos cortes e aplicações. Show de bola.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marta Rosa Peres",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento nota 10, super atenciosos, meu bebê saiu lindo",
+   "resposta_dono": "Muito obrigado pelo feedback Marta 🙏🏼 …"
+  },
+  {
+   "autor": "Giovani Oliveira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente barbearia, com profissionais atenciosos e que prestam um serviço de muita qualidade. Pra mim a melhor da região!",
+   "resposta_dono": "Olá Giovani, obrigado pelo seu retorno!"
+  },
+  {
+   "autor": "MARIO D ACAMPORA",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Competência e acolhimento são características de Robison e Ygor, o que me estimula a sair de minha cidade e ser atendido nesta barbearia.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Erick Da Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente profissional, ótimo ambiente.",
+   "resposta_dono": "Obrigado Erick pelo feedback"
+  },
+  {
+   "autor": "Breno Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ambiente muito agradável e profissionais excelentes, não troco de barbearia nem se me pagassem.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "HELIO GALVAO",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Clima agradável, organizado, limpo e com profissionais focados em prestar o melhor serviço. Eu recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Papi",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor barbearia de todas que já fui, por isso sou cliente há 5 anos.",
+   "resposta_dono": "Olá Lucas, obrigado pelo seu retorno e fidelidade, a barbearia é grata pela parceria todos esses anos!"
+  },
+  {
+   "autor": "Luciano Picolli",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excelente e profissional!",
+   "resposta_dono": "Obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Guilherme Garcia",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Equipe qualificada, atendimento diferenciado, ambiente acolhedor que faz a gente se sentir em casa",
+   "resposta_dono": "Olá Guilherme, muito obrigado pelo retorno. Sua opinião é muito importante para nós!"
+  },
+  {
+   "autor": "Eduardo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito boa a experiência.\nLocal muito agradável.\nMuito Profissionais e atenciosos.",
+   "resposta_dono": "Obrigado pelo feedback Eduardo 🙏🏼 …"
+  },
+  {
+   "autor": "Alexandre Dos Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento bons profissionais excelente tratamento com cliente super indico 👍👍👍👍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos André Martins",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Já sou cliente antigo e sempre saio satisfeito. Sempre bem atendido.",
+   "resposta_dono": "Olá Carlos, obrigado pelo retorno!"
+  },
+  {
+   "autor": "Franciel João Rosa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento excelente, barbearia com muito conforto e profissionais de alta qualidade!!!",
+   "resposta_dono": "Olá Franciel, muito obrigado pelo retorno, é muito importante e nos incentiva a melhorar cada vez mais!"
+  },
+  {
+   "autor": "Juliano Rosa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Super recomendo, excelente atendimento e excelentes profissionais.",
+   "resposta_dono": "Obrigado Juliano será um prazer te atender novamente 🙏🏼 …"
+  },
+  {
+   "autor": "Gabriel Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Meu barbeiro de fé, não erra nunca. Qualidade e atendimento diferenciados.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Camargo Boeira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "A melhor que temos em Biguaçu é região 🚀🚀🚀🚀",
+   "resposta_dono": "Obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Odilon Augusto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento e trabalho . Índico a todos",
+   "resposta_dono": "Obrigado Odilon, seja bem vindo 🙏🏼 …"
+  },
+  {
+   "autor": "Henrique Cunha",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento nota 10. Serviço prestado nota 10. Grande profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Filipe de Andrade Correia",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Sempre muito bem tratado e sou cliente tem anos.",
+   "resposta_dono": "Obrigado Felipe pelo feedback"
+  },
+  {
+   "autor": "Geovany Rosa",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Melhor barbeiro de toda grande Florianópolis, sempre alegre ,muito atencioso",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego V8",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Ótimo lugar para cortar o cabelo, ambiente muito organizado e agradável 👏🏻👏🏻👏🏻👏🏻👏🏻",
+   "resposta_dono": "Olá Diego, obrigado pelo retorno!"
+  },
+  {
+   "autor": "Victoria Leal Pipper",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento, serviço impecável e produtos de ótima qualidade!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gerson Kazz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Faço cabelo e barba com o Igor, educado e super atencioso aos detalhes.",
+   "resposta_dono": "Olá Gerson, muito obrigado pelo retorno!"
+  },
+  {
+   "autor": "Wagner Ferreira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento de qualidade, e um ambiente super legal. Recomendadissímo",
+   "resposta_dono": "Olá Wagner muito obrigada pelo seu retorno. Agradecemos a preferência!"
+  },
+  {
+   "autor": "kelly avila",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento ótimo para crianças, paciência e atenção. Recomendo",
+   "resposta_dono": "Olá Kelly muito obrigado pelo retorno!"
+  },
+  {
+   "autor": "Rudinei Rodrigues Neto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimos profissionais e atendimento!\nRecomendo!",
+   "resposta_dono": "Rudinei obrigado pelo feedback, seja bem vindo!"
+  },
+  {
+   "autor": "Matheus Rodrigo Laguna",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito bom, corta muito e é gente boa, sucesso",
+   "resposta_dono": "Obrigado Matheus 🙏🏼🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Patrícia Pinheiro",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Recomendo",
+   "resposta_dono": "Obrigado pelo feedback"
+  },
+  {
+   "autor": "Wellington Machado",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento serviço de qualidade profissionais atenciosos",
+   "resposta_dono": "Olá Wellington, muito obrigado pelo retorno. Sua opinião é muito importante para nós!"
+  },
+  {
+   "autor": "Lucas Reguel",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Sem dúvidas Robson, o melhor barbeiro de biguaçu e região!!!\n\nSuper recomendo!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Aguiar",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Trabalho excelente, profissionais de qualidade máxima!!",
+   "resposta_dono": "Olá Tiago, muito obrigado pelo retorno!"
+  },
+  {
+   "autor": "Maycol Pecos Nascimento",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Sensacional, melhor barbearia que já fui, valeu João",
+   "resposta_dono": "Olá Maycol, muito obrigado pelo seu retorno. Isso nos incentiva a melhorar cada vez mais para os nosso clientes."
+  },
+  {
+   "autor": "Murilo Gomes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento e profissionais de muita qualidade!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Frances",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento top. Barbeiros muito bons.",
+   "resposta_dono": "Obrigado Daniel pelo feedback seja bem vindo."
+  },
+  {
+   "autor": "Allan Ruan Fries",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente!!! Melhor barbearia de Biguaçu!",
+   "resposta_dono": "Obrigado pelo feedback Allan, sempre um prazer atender você 🙏🏼 …"
+  },
+  {
+   "autor": "Daniel Siqueira",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "excelente, qualidade de primeira, atendimento diferenciado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Filipe Alano",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbearia de Biguaçu",
+   "resposta_dono": "Obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "William Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento e serviço excelentes!",
+   "resposta_dono": "Obrigado William, seja bem vindo 🙏🏼 …"
+  },
+  {
+   "autor": "Douglas Fagner Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Melhor barbearia da região, atendimento, qualidade.",
+   "resposta_dono": "Olá Douglas, obrigado pelo seu retorno!"
+  },
+  {
+   "autor": "Marcelo S Mânica",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Recomendo, atendimento especial de primeira.",
+   "resposta_dono": "Olá Marcelo, obrigada pelo retorno!"
+  },
+  {
+   "autor": "Dione N. Dezingrini",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Excelente barbearia, excelente atendimento.",
+   "resposta_dono": "Olá Dione, obrigado pelo retorno!"
+  },
+  {
+   "autor": "GABRIEL DUARTE",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente, os caras mandam bemmm!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eliane Nilza marcelino",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento excelente e faço propaganda.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jedielson Dos Reis",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Excelente atendimento, e trabalho de qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Enio Moraes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimos profissionais excelente 👏👏",
+   "resposta_dono": "Obrigada Enio seu feedback é muito importante para continuarmos evoluindo 🙏🏼 …"
+  },
+  {
+   "autor": "Eric Santos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Fantástico o atendimento e os cortes também",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roberton Warnk",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Indicado para quem é exigente com a propria barba.",
+   "resposta_dono": "Obrigado pelo feedback Roberton é sempre bem vindo 🙏🏼 …"
+  },
+  {
+   "autor": "Cristiano Nascimento",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Estrutura e atendimento top!",
+   "resposta_dono": "Obrigado Cristiano pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Fabio Degliuomeni",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento  nota 10",
+   "resposta_dono": "Olá Fábio, muito obrigado pelo retorno!"
+  },
+  {
+   "autor": "Matheus Leonel",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor barbearia de Biguaçu! Recomendo.",
+   "resposta_dono": "Olá Matheus, obrigado pelo seu retorno!"
+  },
+  {
+   "autor": "Tiago Dias",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente o atendimento.",
+   "resposta_dono": "Obrigado amigo, sempre um prazer te atender"
+  },
+  {
+   "autor": "Gustavo Rodrigues",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Qualidade e atendimento excelente!",
+   "resposta_dono": "Obrigado pela avaliação estamos sempre a disposição 🙏🏻 …"
+  },
+  {
+   "autor": "Daniel elias dos santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "muito bom",
+   "resposta_dono": "Olá Daniel, obrigado pelo seu retorno!"
+  },
+  {
+   "autor": "Vander Felippe",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wilian Goggia",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Uma das melhores barbearias do Brasil ❤️❤️",
+   "resposta_dono": "Olá Wilian, muito obrigado pelo retorno!"
+  },
+  {
+   "autor": "Cleber",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "👏🏼👍🏼",
+   "resposta_dono": "Olá Cléber obrigado pelo retorno!"
+  },
+  {
+   "autor": "Sérgio Murilo",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Top...",
+   "resposta_dono": "Olá Sérgio, muito obrigado pelo retorno!"
+  },
+  {
+   "autor": "Igor Rodrigues",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Serviço excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mateus Fernandes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimos profissionais!",
+   "resposta_dono": "Olá Mateus obrigado pelo retorno!"
+  },
+  {
+   "autor": "Rangel Martins",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente atendimento.",
+   "resposta_dono": "Obrigado pelo feedback Rangel 🙏🏼 …"
+  },
+  {
+   "autor": "Ednei Gorges",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo barbeiro!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Villa Nova",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Barbearia top, com excelentes profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Pedro Luz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento de qualidade",
+   "resposta_dono": "Olá João Pedro obrigado pelo retorno!"
+  },
+  {
+   "autor": "Jonatan Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente.",
+   "resposta_dono": "Obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Marlene de Lima",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Amei",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sérgio Ezidio",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente atendimento.",
+   "resposta_dono": "Olá Sérgio, muito obrigado pelo retorno!"
+  },
+  {
+   "autor": "José Romero",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Henrique",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento!",
+   "resposta_dono": "Olá Pedro, obrigado pelo retorno!"
+  },
+  {
+   "autor": "Fabio Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Bomba",
+   "resposta_dono": "Olá Fábio, obrigada pelo retorno!"
+  },
+  {
+   "autor": "João Victor",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado João Victor seja bem vindo 🙏🏼 …"
+  },
+  {
+   "autor": "jhou pereira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Adriano Grigolo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Adriano pelo feedback"
+  },
+  {
+   "autor": "Júlia De Gois",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Alison obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Felipe Farias",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Felipe 🙏🏼 …"
+  },
+  {
+   "autor": "Vinícius Garzo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Vinicius pelo feedback e seja bem vindo 🙏🏼 …"
+  },
+  {
+   "autor": "Tomaz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Tomaz obrigado pelo feedback 👏🏼 …"
+  },
+  {
+   "autor": "pedro schmitt filho",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Pedro pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Juliana Dias",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Juliana seja bem vinda🙏🏼 …"
+  },
+  {
+   "autor": "Leonardo Ferreira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo feedback Leonardo, seja bem vindo 🙏🏼 …"
+  },
+  {
+   "autor": "P. Faluba",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Rodinei Knaul",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Gabriel Pereira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Philipe Casanova",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Philipe, muito obrigada pelo seu retorno!"
+  },
+  {
+   "autor": "Paulo Roberto Fernandes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Paulo, obrigado pelo retorno!"
+  },
+  {
+   "autor": "Douglas Goomes",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Douglas, muito obrigado pelo retorno!"
+  },
+  {
+   "autor": "viny Hp",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Viny, obrigado pelo retorno!"
+  },
+  {
+   "autor": "Diego Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Diego, obrigado pelo retorno!"
+  },
+  {
+   "autor": "Fabiana de Fatima Aguiar Americo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Fabiana, muito obrigado pelo seu retorno!"
+  },
+  {
+   "autor": "Jhon Lennon Cardoso",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Jhon, obrigado pelo retorno!"
+  },
+  {
+   "autor": "PROF MESQUITA",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Mesquita, obrigado pelo retorno!"
+  },
+  {
+   "autor": "Genivaldo Almeida",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Genivaldo, obrigado pelo retorno!"
+  },
+  {
+   "autor": "Ezequiel Sebastião",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "William Moura peixoto",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá William, obrigado pelo retorno!"
+  },
+  {
+   "autor": "isaias lopes martins",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabiana Fátima",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nilton Jacques",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kellen Cristiana Rodrigues",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Otávio Livramento",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "renato",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fatima Aguiar",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Junior Rosa",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo feedback Júnior"
+  },
+  {
+   "autor": "Emerson Schmitz",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ederson Braga",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "bieo skt",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Gabriel pelo feedback"
+  },
+  {
+   "autor": "Gyovani Aguiar",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "vinicius rocha",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Edu Andrade",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Jonas Schablesky",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Olá Jonas obrigado pelo feedback"
+  },
+  {
+   "autor": "Willian Vitorio",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo feedback 💪🏻🙏🏼 …"
+  },
+  {
+   "autor": "Everson Rosário Ferreira Rosário",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Everson 🙏🏼 …"
+  },
+  {
+   "autor": "Almir Junior",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Almir pelo feedback 🙏🏼💪🏻 …"
+  },
+  {
+   "autor": "Guilherme Rodrigues",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Guilherme pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Sandro Ferreira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Sandro obrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "bianca cristiny damazio",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada Bianca seja bem vinda🙏🏼 …"
+  },
+  {
+   "autor": "Renan Fernandes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Renan pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "israel costa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Israel pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Alvarino Junior",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo feedback 🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Fabio Henrique Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela avaliação Fábio 🙏🏼 …"
+  },
+  {
+   "autor": "Luciano Borges Harada",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo retorno Luciano 🙏🏼 …"
+  },
+  {
+   "autor": "Kaio Bonorino",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo feedback Kaio 🙏🏼 …"
+  },
+  {
+   "autor": "Eduardo Putezel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Eduardo, boa tarde!\nObrigado pelo feedback 🙏🏼 …"
+  },
+  {
+   "autor": "Breno Di Domenico",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela avaliação Breno, sempre um prazer te atender 🙏🏼 …"
+  },
+  {
+   "autor": "Pablo Saibel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "kelven Mello",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏼🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "ueslei cavassin",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Rodrigo Simões",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏼🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Vitória Freitas",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "João Pedro Monteiro",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Guilherme Rizzaro",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Hemerson Marques",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏼🙏🏼 …"
+  },
+  {
+   "autor": "Deyvid Rabello",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Deyvid, muito obrigada pelo seu retorno!"
+  },
+  {
+   "autor": "Everton Luiz Fagundes",
+   "nota": 4,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Everton Luiz, muito obrigado pelo seu retorno!"
+  },
+  {
+   "autor": "Igor Leandro",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Igor, boa tarde obrigada pelo retorno! Sua opinião é muito importante para nós!"
+  },
+  {
+   "autor": "Elisa Gonçalves Batista",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Elisa, obrigado pelo retorno!"
+  },
+  {
+   "autor": "Gabriel Burgie",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Gabriel, ir pelo retorno!"
+  },
+  {
+   "autor": "Guilherme de Andrade Correia",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Guilherme, obrigado pelo retorno !"
+  },
+  {
+   "autor": "Luan Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Luan, obrigado pelo seu retorno!"
+  },
+  {
+   "autor": "Maycon Schmitz",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Maycon, obrigado pelo seu retorno!"
+  },
+  {
+   "autor": "Alysson Santana",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josué Luiz",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela avaliação estamos sempre a disposição 🙏🏻 …"
+  },
+  {
+   "autor": "Jonas Rodrigues",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela avaliação estamos sempre a disposição 🙏🏻 …"
+  },
+  {
+   "autor": "Ivonete Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "rodrigo osni da Silva",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudecir De Souza",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

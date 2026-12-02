@@ -1,0 +1,146 @@
+{
+ "slug": "barbearia-lquadros",
+ "nome": "Barbearia Lquadros",
+ "categoria": "barbearia",
+ "endereco": "R. Rosa Lourdes Cruz Prestes, 204 - Bom Viver, Biguaçu - SC, 88160-720",
+ "bairro": "Bom Viver",
+ "cidade": "Biguaçu",
+ "telefone": "048996483604",
+ "whatsapp": "5548996483604",
+ "nota": 5,
+ "num_avaliacoes": 10,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Lquadros/data=!4m7!3m6!1s0x95274b001792ac91:0xcdd7f6692bb6dc48!8m2!3d-27.5383405!4d-48.6495019!16s%2Fg%2F11z21f9w_r!19sChIJkaySFwBLJ5URSNy2K2n2180?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 08:00–15:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SFOPkf22thTPrBQHfp6jv8nCFhZDNXcy2eNynVUEjKQNx_P01uVaLN3stAPiCtGU0869AMwrigIKbO0uFFeMVVsx3HP1vcceSvmCkTS7kPIiCzQpTmOFzbIwTc19VgPp3XZA_IFZhN3hY=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R7ddT9rwiWo469-aBWQywJp9vYSnEZUKZGaExN0oSwA-nvcSSalVGJGDqg2Tm0AxLtGI1Dvp8sznKO93t5gzaFB9RcsQ8LjdWHHK3w5DrHR34Yiruo8KgtbIdqGUiJZ2PPNaKMe4swzEPQ=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q78MKbpZ-mpmr-_60Dft1jpmBwIr3AkW4iMa5sJ99qG0yZgZ5pIrRbasrTbfkwuAUw4eTUCJPOaPLoOOuIU2rDbbngIud05BuSNIFzKZf0LRJQbMrLBlwpIOhXu_31xZmfR8LOtqoXz_9F=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RUF-QZKCMiiXUgBIiX3sm4C5asMio-86igi5y8ZLzonrJ7OgAmsu_upMMoipBFs8qb2-UGRF8vWgRIcqwKUSTPqB1j2-WbiMck1tmqZNQCb5LC2KlrqLmpCxEAxgCMVROAPGLvZmKAfNWA=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QZPvXFmyCIhrzHcTnJmI3KJT5Zh6QQEmvA8fxm5uF2yRmRVITay3Z71KuI24k6GwxFkTMRZ0Dfh_vUIyIdx6iug2naTbovLPgWO0eIRMbvsSpHpM0SkiHxkbcDi2stnvaGaq-4rwR3IBsK=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QMvHs6MAeac6JCaN7HqOP5kblg61fhptnW871tp32wxLiY8hN9pHMiuxH7kU8onjL7U4vdNA-ZerTfb3Eeb9kYc_v56qZcVTOzK5aTZrsj1AsEW2C4_voBv_GUixd8CjP4R_S-3GTwqiaH=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SRsZeYT5b06UgKfzkusEU_smH9F092X7nFQ256hsJF5zKRApMhuGScD7uAIbtOpS3WpWHxpAxCMcaHQqBxRp4gfcO0rP8oZQX8qN_GPLEhsYtADGtjzCuKpUfsfI3RzWDsnc3kwcDhC8c=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QsF9lgu7JTA-uJYf_Co-l6CF095ATCJ8sdnujEklvb3alAH_1UrcG6p2tAcG8PpBif4KtAn4vwBm7LQp3EyiQKD4JnzURNr-dGcKZBRCfN-LnDkWNQzaJkUVl6jHMnttLx4yLx1PsBjZjI=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RHlIGpmxYFA9kd7qGpDjgq6uEwb86TeajmyHT4C0j4sHAfm3Wi5px-61ymKx-tPZfCYDtI1Yb1dheftDPO6x8ux2NZYsgt-MWT8NLj7AwP6-cUnQmKoL2kSTTMAphRfGGgm9RzR0JsQhQ=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T1QjjiFF2gLfY_ZYJQQTr_gpgCpRtvnC8aWwwEEYYLa-CTMBDQZRkqQPOQKXKWUTlXqUOZO-eEQminm8Gea2dpOGTa9o8h6OFrnitBT4chzAuSb5MI4rSDAPx1UvkFjVwcZ-5XUJqtHloK=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RsLhwB5TSWgE3eraDVecDtMScfYZh6jxM6vZBmv8MdePYk4VVyXkE_81w50NpVjBIQbqnQNto7fPtCIi15P1sonomUXWpaBEd-jh3n9B77nHNSBge-159x9MyXejsXhexbiksUstjQaReb=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TJDarD3TCkPgzbQ1STVmN7GrEekV-Vt4SyVpot-THqsxZ0k7kQTzNZ1ZJI5WGY5kdlrRrfhPapOVlmntHpE97bQ7eHh3puFDNd52Zu26cXkBC7ID8KA9q7lcTw7T0crvhLXhUNKrkiByw=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Idione Terezinha",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento excelente! 👏 Muito capricho no corte e atendimento de primeira. Super recomendo! ✂️🔥",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Quadros",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Profissional de excelência!\nEspaço confortável e atendimento nota mil!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cesar Augusto Moreira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "TOP  ATENDIMENTO 100%.\nQUEM PROCURA UM BOM PROFISSIONAL , SÓ CHEGAR",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Beatriz Vicente Antunes",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Espaço acolhedor e organizado. Atendimento perfeito!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "bia_kj vicente",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelente profissional, super indico.🥰",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Antônio Freiberger",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Melhor barbearia de Biguaçu 🙏🏽",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andreia Bastos Antunes",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Pinto",
+   "nota": 5,
+   "data": "Editado 3 meses atrás",
+   "texto": "Lucas é um profissional incrível.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivan Garcia",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anna",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "slug": "barbearia-dom-pedro",
+ "nome": "Barbearia Dom Pedro",
+ "categoria": "barbearia",
+ "endereco": "R. Domingos da Silva, 752 - Jardim Janaina, Biguaçu - SC, 88162-144",
+ "bairro": "Jardim Janaina",
+ "cidade": "Biguaçu",
+ "telefone": "048984525125",
+ "whatsapp": "5548984525125",
+ "nota": 5,
+ "num_avaliacoes": 1,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Dom+Pedro/data=!4m7!3m6!1s0x95274d8fd648d93f:0xc14ac420400d7f18!8m2!3d-27.5272229!4d-48.6455788!16s%2Fg%2F11qn7fkq6w!19sChIJP9lI1o9NJ5URGH8NQCDESsE?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–19:30",
+  "terça-feira: 09:00–19:30",
+  "quarta-feira: 09:00–19:30",
+  "quinta-feira: 09:00–19:30",
+  "sexta-feira: 09:00–19:30",
+  "sábado: 09:00–19:30",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R5KayVeuiq7mEC3xe21baq-KFtpjxvt_x8_z4cUPqECzVxqTAp3ImnDQ1dTmdqO96-vvKAgEwJ5g-O8zTdlQFPan__ENvtaQrlVygS1grlNGUjN-FbSVZ0hi7VzJcK8lqhJZ0=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SBz629UJ1JSATj7FGxZyJlqND89YwfAbV1_69B1Wyqgqfwax25uYtquv-TYQrLvk4ubI6Y0bWcR7yprf2aKGOPCyMDIi0LNuGyxYh54YskoBQmbBsuwJhPafKWcjEXsPDlzg0kYA=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T4aR1fTTJ1CeOPdw-2Siy8K3ieLCZ79pfixF9uDOUrTPkmzyVpv0V1NZxaMILSeIDSG89WF8l-x_zMKj6x_MWp2DWlEYr6da11c84ofnw1n8SYD_vIVBbXnV0sHyEp8wzWCyC-=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TcnVzrbHyRbPbA1ETXkZx9wAUkK9oFH7Pc8r4TpORaQljMikIx9sQbzt7Jt4yExg_th2oY5L6KH58Yp1jnVDmioDFDjaNKYZAx2qWdcUOSoFa5-FVRTToNRMHllnE9XZtCPLwGUg=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RqNHqNGw5eT1maugcCde4XqxOLv2qDRRk_9rm7Sdrd8kiaXVz-2kwu4eQ-0IAtgomg2M6PoLZtH8dHkZOcXvJh4fwiR51B8DAGICvlMoWhOrMfmsIYWMrSPw2DbPCYpm0gs03g=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SRwFZx6AyMid3H5bFhFMIYvOhe2rB0-ihRr6LJVRWW89B8OHJxMbpHzI3ZWzksQFAI61GZNrWkuh1YQ8AwVhRk-tezjGWsimHkNLvxXn0kPLYA9mec5n2NJo9Ly_dFOHbd-_LM8w=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9To81EbwaVD0NOt6E8WemHh-oNI4icwWCGcF-3UHf-xdkfAt_cBx9Wb3SjwytnifGISvAgkuSZM0L71LakgaUQMWWNXargnc40YrIfRBrE65wh4KM-nEwYbOoIDYb10esBOCWKE=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QP6rya06-ijF7FVlWjm4Ze_tVRpxUCIEHRDKRE7S0b5rPrjJ1IMcwjBOb4WofLM6Bpy2acXzHqKJ0_C_EBESBzxD2RR9zIklYH34mUuxj-Wc-YDiKetpO46XH3MU5rrI3aoWL1=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RERgw0vPJ_6amhpJm9gc_2B73PNyWs7Eo46kmg7KPXsvp7A-D5d9gC0M-Y_t1UH8d-2mT00ohwSwXQsR0trnm4JUfEkkzcVLkTA9RtOl-wE3XBst0UsDVEERHDe83AQ4FUbAoa9Q=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RA0SQyoMIwVUOGb6FTCcOpAS3ZoVmUmfso07dL0sZQhAp1bHU2iZUwPkflYYFG2HanWNcK19R6SwECXFOkNH4fFg2jm6yc2RLd8SzneceEk2HjPKeecNKLSKg8ANm8tyuinG4w=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TufcexQH9-WN1s7mmBOxQfuzCjUD2m1392jUqPm_giAkDaewmhz1DEL1Og7lNQTATLHiF_9OXTV_gcxaJeFOVNwUCQcXvJplmgI8bcn5KdJHemsaPdV9yN785QmfZQWH_nVmdicg=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QSDdZH6Qmnr3kbhrmFwyAiyZgx30mIc88yIRZt9UteACWwJSPvLMzXbYem6HL3NwPFfKDKCc_Tct1lpuY1K-DycMo-8iB-YvZEcs9hXvGA2OyBENhJLE32nOg6qBwsi2_CI_5h=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Fernanda Ferreira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento , excelente profissional",
+   "resposta_dono": ""
+  }
+ ]
+}

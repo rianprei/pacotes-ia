@@ -18,9 +18,9 @@ Você vai criar UM arquivo `index.html` completo (HTML + CSS + JS dentro do mesm
 8. Endereço exato + mapa do Google incorporado (iframe com https://maps.google.com/maps?q=<nome+endereço codificado>&output=embed) + botão "Como chegar" (https://www.google.com/maps/dir/?api=1&destination=<nome+endereço codificado>).
 9. Ordem das seções: Topo (foto, nome, nota, bairro/cidade, botão WhatsApp) → Avaliações → Galeria → Endereço e horários → Mapa → Rodapé.
 10. Rodapé discreto, exatamente: "Demonstração criada por Rian · fotos e avaliações públicas do Google". Nada de "todos os direitos reservados", CNPJ ou e-mail inventado.
-11. No <head>: <meta name="robots" content="noindex,nofollow">, viewport mobile, <title>Coroa Barber & Chopp — Barbearia em Sl 01</title>, e tags Open Graph:
-    og:title = "Coroa Barber & Chopp — Barbearia em Sl 01"
-    og:description = "4,9 estrelas no Google com 60 avaliações. Sl 01, São José."
+11. No <head>: <meta name="robots" content="noindex,nofollow">, viewport mobile, <title>Coroa Barber & Chopp — Barbearia em Areias</title>, e tags Open Graph:
+    og:title = "Coroa Barber & Chopp — Barbearia em Areias"
+    og:description = "4,9 estrelas no Google com 60 avaliações. Areias, São José."
     og:image = "https://coroa-barber-chopp.pages.dev/fotos/01.jpg" (troque 01 pela foto que você escolheu para o topo)
     og:url = "https://coroa-barber-chopp.pages.dev/"
 12. Visual: mobile-first (perfeito em 390px de largura), moderno e premium. Tema de barbearia: fundo escuro (#0f0f10 a #1a1a1c), detalhes dourados/âmbar, tipografia forte para títulos.
@@ -36,7 +36,7 @@ Você vai criar UM arquivo `index.html` completo (HTML + CSS + JS dentro do mesm
 - Nome: Coroa Barber & Chopp
 - Tipo: Barbearia
 - Endereço: R. Francisco Jacinto de Melo, 1620 - Sl 01 - Areias, São José - SC, 88113-300
-- Bairro / cidade: Sl 01 / São José - SC
+- Bairro / cidade: Areias / São José - SC
 - Telefone: 048991645473
 - Link do WhatsApp (usar nos botões): https://wa.me/5548991645473?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio.
 - Nota no Google: 4,9 (60 avaliações)

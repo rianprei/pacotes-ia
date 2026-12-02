@@ -1,0 +1,818 @@
+{
+ "slug": "hsbarberclub",
+ "nome": "Hsbarberclub",
+ "categoria": "barbearia",
+ "endereco": "Av. Paulo Roberto Vidal, 2504 - Vale Verde - Bela Vista, Palhoça - SC, 88132-373",
+ "bairro": "Bela Vista",
+ "cidade": "Palhoça",
+ "telefone": "048988341011",
+ "whatsapp": "5548988341011",
+ "nota": 5,
+ "num_avaliacoes": 106,
+ "maps_url": "https://www.google.com/maps/place/Hsbarberclub/data=!4m7!3m6!1s0x952735d4ba9872cd:0xf33d6324d22c96e0!8m2!3d-27.6479537!4d-48.7132536!16s%2Fg%2F11zc42nd6v!19sChIJzXKYutQ1J5UR4JYs0iRjPfM?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–20:00",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 09:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q6WwAj-69dvowPNISxcBD9mx4LnqX_riZbAXGTO6iFsaanxDgjb6N7SP8AiT0bgyvhNjIdAD_QIdEgkCaVhEjI5mQa4k_IbFRMjJGrZ66vCf-xM9rgoAcMa-V3Ly1WMkjJU42NIEu9FcnF=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RUNseYV84KU1lVhAqntp9qw0xYSlN2Lv3bSVebor7pJKagreCGgufcQLkc6tJw714xKc1a3XdXF_7-JqaxQS1EQ7p0jqirDv9MS2_ZX-U7wbK-FXbV5YWpl-Vpdj-MjYEO4xtQl8bn_gCS=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RzCwzktzVnNEtBH_FToq8A1nal8kI2S7gEWygLtzzUN8KfQbeJfINCglsUIUEQGbO4r1wkhxL6UqERCGyrwNtuRhSyNpZfGtymKoDwTGIZZk_orYcsfiAgjoyAmMd5cZnMTf4azSppVQQT=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sj79xMA7Ea_Kf_VmWvLkXBqDOgZzBsecCsWAl9rEpC2IAFdHxPxSBN6O3Gbl44abMRfqwlRKeywQ57Wy18q-BvK1Xd9RCtahfJoZqH9zepY94y_OdmWsWAJdHmbfbsCTPOBLXwLGrv3FU=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QHOYihRjc9YlwUHR6rZrwpV3MKSam1lsmEYk01jWyJz-r3ax-_LnUrzrNAJ2U5fSVAb_xf3N0BfJz9H33WXoCqa3hJN_XBNy2iL7uYnsBWaTFMfrnBiYUJGGisZl1mwelJ6txYFxyDCfU=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QF6FhAy_uwq4aFpreC_Vk5FoYTBlL0HXguS0ySbBeLgSGNGOoSVnN_OhjGAM0qimVJ4Yv0dKB-BJCnPVKUohheT8yKXSzH3Kb_faiACnrtzB87WjOHx6PXYZQJ1mfdM3ESZVEMWcjf3VU8=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QCj2nvtsvwh3oMWzIs-Al2LTvZoS4x7JIOx0Tu8c3Otw_YPTiNiaWesoPVwKu9jPej9Pc2CZLbmaQo2nZiOMOkfv__yBiqYrulwAPi0m8IKi7YU-WYxWOW8BswpMbvYjg2qsmOnauW67M=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RqjGq-Z2jMwwIeVuteobUy2cUjFXq2cZe_2x2UR2sh_x0j3oRIWx9ejaJ2Cfr6EjTo6ddrFoche0WnA0_YM9YtUKNJ3hN0XTsezanIXbVlSHiyNc_oxFBT93yiBdVo39W0DKjMO8dASXh0=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sw2JtKBNZ1wgIljvavIuzQrdZcDIW2tdiIcQeRMg5GqKlJxI33xOv_kHj5O3klRBi5ebhiWF8GIOjnSHqLVs57WsvWm8QH0sAjDbKSQnnTmZyUqASmczBTjJkS6bUwDXv7OyZkmafI5feu=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QcYxswCXiw-7n3Oi3jfk60hhVQOLWWZla_RuMdB6G5llPRpowe7l4bRa8yvJlOs49slXMRaxrvqz9Ti2LhomQ-xNKIkykzy-LP0ICk9dyw-hzhWJxRIspxbBy4qqLrsouQd9v_mGp56MHH=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R_xXUVC3cwGZKddbpAXLzLgrVH6jWhty0YXoDVw_xJ5jWuNsNjSHi9vUee_R6e02OTTiiwtU_KOC2i7-2k1WB70GDrZSCBwfYLrNGb3E5zaaDcJsws102H8_FEqW78UvgisHPyExQVXnAB=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q1M3MShyK0TXsgvTvIPB0dwRUCuy9Dp3BTgkTVpoFno0wXDhC1OCl8njoydPtWjtKo2Qd5OZ19-mPzF0hcuVwh5SWEBDuZLfgHGOcSHM2corP0wj3WXPxpM9lqBQE0LlQcNxmDxG3UW_Bs=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Gabriel Gutjahr",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Local muito arrumado e aconchegante, profissionais capacitados, gente boa, irei retornar mais vezes",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Fernandes",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Melhor barbearia que eu ja frequentei, ambiente agradável, recepção carismática e os barbeiros são gente boa e práticos no corte. Fora que os atendimentos são com horário marcado no aplicativo facilitando muito os agendamentos. Recomendo para todos!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "rubiam valdir de andrade",
+   "nota": 5,
+   "data": "Editado 3 meses atrás",
+   "texto": "Atendimento diferenciado, corte de excelência, ambiente limpo e organizado!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Da Silva Correa",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "fantástico, venho aqui direto e já tive várias mudanças aqui dentro, fora que as conversas aqui dentro são top, um lugar pensado para o cliente, muita qualidade o ambiente, recomendo para todos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Christoffer Daniel Rosa severo da Silva Severo",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento de excelência, ambiente leve não dá vontade de sair, qualidade desde a recepção até a hora do corte.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jeferson Antonio Izaias Goncalves",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento diferenciado, a equipe da HS está de parabéns 👏🏼👏🏼 corte de cabelo e barba exatamente do jeito que eu queria. Super indico a todos!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Machado",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento muito bom, preços justos pelo corte e ambiente muito agradável para esperar e conversar.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Henrique Juttel",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Experiência excelente! Atendimento de primeira, ambiente muito agradável e, principalmente, um trabalho caprichado. Dá pra perceber o cuidado em cada detalhe e a preocupação em deixar o cliente satisfeito. Com certeza recomendo a barbearia e voltarei mais vezes! 💈🔥",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kaio De Oliveira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "atendimento excelente e profissionais muito bons. Vou voltar mais vezes.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Requintare",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "a melhor barbearia que eu ja cortei o cabelo, atendimento totalmente ótimo, são excepcionais e a qualidade nem se fala, indico pra todo mund. De longe a melhor barbearia que eu conheço e todo o bairro concorda",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eric Rabelo de Jesus",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento excelente, ambiente confortável e estão sempre inovando. Créditos ao barbeiro gu",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Santos",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ambiente acolhedor e profissionais preparados realmente para mudar sua auto estima, recomento muito!! 🚀",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alex Estabel Corrêa",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótimo atendimento, cortou cabelo do meu filho de 7 anos com muito cuidado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Puro Vendas",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "ótimo atendimento, espaço bem organizado e excelente trabalho!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ReCoil Plus",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "É muito bom estar em um ambiente como esse.\nAgradável!\nOrganizando!\nE o atendimento impecável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Geovanir Veloso",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótimo atendimento , lugar limpo e arejado . Ambiente familiar",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Márcio dos Santos Silva",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "HS Barbearia é, sem dúvida, uma das barbearias que vem se destacando em Palhoça! 👏✂️\n\nOs profissionais são excelentes, extremamente capacitados e o atendimento é simplesmente impecável. Desde a recepção até o resultado final, tudo é feito com muito cuidado e profissionalismo.\n\nO ambiente é super aconchegante, limpo e organizado, e ainda tem aquele cafezinho excelente que faz toda a diferença! ☕👏\n\nOutro ponto que merece destaque é o plano mensal, super acessível e com cortes ilimitados, uma ótima opção para quem gosta de manter o visual sempre em dia.\n\nO sistema de agendamento também é um diferencial em relação a muitas barbearias, trazendo praticidade e organização para o cliente.\n\nDestaco especialmente os barbeiros, que são excelentes profissionais e demonstram muita dedicação e talento no que fazem.\n\nPodem ir sem medo! Tenho certeza de que vocês irão sair muito satisfeitos com o atendimento e com a qualidade dos serviços.\n\nParabéns a toda equipe da HS Barbearia pela excelência, pelo profissionalismo e pelo cuidado com os clientes! 👏✂️☕",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Souza",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento muito bom e corte melhor ainda",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Samuel Machado Severo",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Um lugar muito agradável, com profissionais de qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joao Valdecir",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Fui muito bem atendido, local muito agradável, ótimos profissionais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rudyard Freitas Antero",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "A melhor do bairro, sistema de assinatura que facilita nossa vida e o dia dar aquele tapa! Parabéns rapaziada!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jonathan Augusto de Castro",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótima barbearia! Atendimento de qualidade, serviço bem feito e ambiente muito agradável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nicolas Ardigo",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótima melhor atendimento e trabalho impecável",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rai Machado",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Top, barbeiros muito bons, qualidade de outro mundo!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tonny Marquis",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Todos os barbeiros muito competentes mas o corte do Hassan é insano, o cara sabe fazer o que vc pedir, sempre procuro alguém que saiba cortar cabelo crespo e o cara deixa tudo na régua, fora os tratamentos capilares e o vaporizador para fazer a barba! Melhor barbearia da cidade sem dúvida!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Francisco oliveira santana",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ambiente bom, atendimento rápido e agradável",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Davy Medeiros",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Melhor barbearia de Floripa, corto a 3 anos aqui e nunca me arrependo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Igor Oliveira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Os rapazi são top nota 1000",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Adriano",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ambiente top, os guri mandam muito na régua",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Vitória Pedra",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento excelente e loja muito organizada, a molecada é monstra.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yuri Rocha",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Corte bom e rápido é o pessoal é muito receptivo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mohammad Salam",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótima experiência, lugar muito aconchegante e ótimos barbeiros !!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pietro Caled",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento muito bom, resenha garantida",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "silveira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "experiência otima, cortam bem e sao muito atenciosos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thales tau Coelho",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Muito bom o corte recomendo muito",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro henrique ALMEIDA",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Muito bom o atendimento e o trabalho",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "GUSTAVO TASSI",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "ótimo ambiente e barbeiros excelentes",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "miguel lobo",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "muito bom atendimento profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "marcelo santos silva",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "A melhor barbearia da região .\nAtendimento de excelência.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Brognoli",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Muito bom, barbeiros excelentes principalmente o mohammad, hassan e o augusto",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dominick Souza",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento bom demais, indico demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Rudnei dos Santos",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Barbearia muito boa, perto de casa e com um excelente atendimento, recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Schreiber da Silva",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Foi ótima, pessoal simpatico e profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "henry cabral",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "incrivel otimo atendimento e otimo serviço",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arthur Civiero Bento",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelente atendimento e entrega um resultado incrível",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pagani",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "muito boa, o atendimento e o corte é muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Sakman",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento muito bom e eficiência",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "guilherme szeskoski",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "corte mt bom lugar bom dms",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Vitor Meira Dias",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Muito bom, ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "fernando reis 07",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Muito bom, cortam p caramba",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Fernando",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Melhor barbearia que já teve no bairro",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Pedro",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótimos profissionais, cortam muito bem!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "zezinn YT",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Melhor atendimento da palhoça💪🏽💙",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Martins Barbosa",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Fui muito bem tratado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Stanck",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Trabalho espetacular dos profissionais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Marcelo",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Experiência top, valeu Augusto!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ygor Alves",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Os cara são top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Salim Said",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "E mais top .tratamento vip",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Da Silva",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Barbearia top, a melhor que tem!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Oliveira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "corte top, preços bons",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Belmonte",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Com certeza, os melhores da região🔥",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caio Henrique",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Os caras são bons",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "MINATO 77",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Deu um talento no meu cabelo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "DJ Edu Fernandes",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Profissionais excelente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leo Fontoura",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Higor Hp",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Tomasi",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Corte rápido não é Tramontina é Hs",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "eduarda de mello",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Super recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renan bento",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Muito toppp",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Davi De Matos freitas",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento personalizado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mine Loaf",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótima organização!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "VłNł",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Os cara é monstro",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Khauan De Souza",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "melhor barbearia",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gilberto Milton Coelho",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Arthur Poschi Ramos",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "corte bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "vilvert gabriel",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ryan Santos da Rosa",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Leite Mendes",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Giga World",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Yan Goncalves Berlanda",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "William Figueiredo",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Thierry",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Higor Souza",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pietro Silva",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "aquiles saldanha",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "erick figueira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caroline Silva",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "SOMARI CONSTRUÇÕES",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Henrique Nicoleit",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "COSTA 048",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luis Miguel Santos Silva",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "thiagp 79",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Esdras Varella",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Mariano",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Angelo Severo",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hassan Picles",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "David dh",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hendrick Bernardo Mallet",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Henrique Binhotti",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "PLAY PR",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Camylle Da Silva",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kauê Soares",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriano Nascimento",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yuri Kaua",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

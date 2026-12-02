@@ -1,0 +1,286 @@
+{
+ "slug": "barbearia-style",
+ "nome": "Barbearia Style",
+ "categoria": "barbearia",
+ "endereco": "R. João Luiz Pacheco - Rio Caveiras, Biguaçu - SC, 88160-000",
+ "bairro": "Rio Caveiras",
+ "cidade": "Biguaçu",
+ "telefone": "048998435786",
+ "whatsapp": "5548998435786",
+ "nota": 5,
+ "num_avaliacoes": 37,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Style/data=!4m7!3m6!1s0x95274c1c7bcb402d:0x674acbf53d22ba4d!8m2!3d-27.5155438!4d-48.6438495!16s%2Fg%2F11fps6_n9s!19sChIJLUDLexxMJ5URTboiPfXLSmc?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: sem informação no Google",
+  "terça-feira: sem informação no Google",
+  "quarta-feira: sem informação no Google",
+  "quinta-feira: sem informação no Google",
+  "sexta-feira: sem informação no Google",
+  "sábado: sem informação no Google",
+  "domingo: sem informação no Google"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "maicon cavalheiro",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Lugar top e descontraído. Ótimos profissionais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mário César Rodrigues Vilela",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo atendimento, local com vaga de estacionamento, climatizado e bem organizado, há um barbeiro que é o mesmo responsável pela barbearia. Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "jhonatan pereira",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Top, Leo manda super bem",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patricia Bittencourt",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento e qualidade nos serviços prestados.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kaue Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top demais, ótima pessoa e ótimo cabeleleiro....",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Alessandro",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento top...\nPadrão qualidade ....",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Krapp",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Barbeiro excelente! Ambiente agradável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pablo Cuty",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top serviço de primeira 👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nestor fernandes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente profissional!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Souza",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top de mais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "mestre tecnologias",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Barbearia top!!!! Muita qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Filipe Marques",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor barbeiro de Biguaçu",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Emanuel fermiano",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Toopp",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Michael Fraga",
+   "nota": 5,
+   "data": "3 dias atrás",
+   "texto": "Ótimo atendimento e um profissional excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marquito medeiros",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tita Carvalho",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ronaldo Pantaleão",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ezequiel Potulski",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Vitor Zonin",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Viperdips 12",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Suzanaroberta Silveira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Henrique Marques de Almeida",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Eduarda Leal",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André Alves",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor Moraes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kamilly Leal",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hariadny Lessa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yuri Stroifcka",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jordan Duran Ramos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vyctor Alexandre",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "PEDRO ARTUR DE SOUZA",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nande Silva (Nande_sillva)",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Machado",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andre Netto",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Emily Maier",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "EA ANGELO",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

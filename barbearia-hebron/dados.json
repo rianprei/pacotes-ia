@@ -1,0 +1,1805 @@
+{
+ "slug": "barbearia-hebron",
+ "nome": "Barbearia Hebron",
+ "categoria": "barbearia",
+ "endereco": "R. José Soares de Oliveira, 164 - Pte. do Imaruim, Palhoça - SC, 88130-513",
+ "bairro": "Pte. do Imaruim",
+ "cidade": "Palhoça",
+ "telefone": "048999293226",
+ "whatsapp": "5548999293226",
+ "nota": 5,
+ "num_avaliacoes": 247,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Hebron/data=!4m7!3m6!1s0x95273558cd03b5cf:0xe07b4a5804874fe0!8m2!3d-27.6299795!4d-48.6486619!16s%2Fg%2F11r3m7znw_!19sChIJz7UDzVg1J5UR4E-HBFhKe-A?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–19:30",
+  "terça-feira: 09:00–19:30",
+  "quarta-feira: 09:00–19:30",
+  "quinta-feira: 09:00–19:30",
+  "sexta-feira: 09:00–19:30",
+  "sábado: 09:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RqpIZMiwiNkWwcdYCzD8OO570E1pfyMwxbJGjhvbGEb5Qa0MRkTS-EaQ_SgT96urNh7RLiRw-Ydp3BX7y5NSChF3jk7GG5C_4q8P7Bf49KAFG0e30CvDn7LtQfXKmWas6m1YdDLg=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SMpW7m7lj5E0YE15yhdrlYJKisf21mbzYLYMkhElR2gXMD93mDdjvYbTzsZcjxOlnJeGW7rbjis3AdDye1-VoyUMlEKeL5pdDpbwhxcf-D2RgoJCD36kWSIom2IwhX_Xu6mJ9aJQ=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QlW6rnsNQMtVSIU0u2inGAp7zHCnm6O69PzGmiA439qn4px-8Dj0ToieZoan-F0_fLSDNKfhaz3F3KVWNI2tB5l-vWpD5u_DF2sUqAqCXmDCT8sQRkIXsHwsW5N1v6ifTKPw=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qe3Ib3n63o8N7s877Uk2CParp9ObCo0xNJvCvF_YSB6LigTmTVddu51bKIlr9r5i-w5z1fyGBpWRYosids6-gBb29ORlXtIyrwdUSxXN3ewYB3Qdh-5WzxFMXijw5n2-Pq5EsY=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qn3QKeNLmPn0dc58K7jxTnZKCHa4wXGy4rCSb5kfKxqhea8s2T9MzPk0ybAaqAHD3DJ9D3PygHY1QTPE0SlWKiQoJvs7h2FQAFFjtrUUhDaGZEKGESG7Rwkard1YkFFkrekKWz=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S5w6g7gYvdJgQYtZorHEMlIN1RNMfGihcsg32IFbeyaRFd3fgoZMb9M3Qjde_6mXxSLk3wmG4IpBgTLTqAmRBdSe4wamI3MakMRe-eKDimv7gnaLO4g7djlXylf8A5gfpTMJGL=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T8tBXh3pcHw5kSocfEYMD0jzo4XfN_Cz4XEUpUvqf5ccfZInXj_m77RDLIyPKTKmIAQ5VEwFCZ5Gl0FF57kFX5vSYtfBBSb3bmIWmhZngyiL4Bo5YQ9y0gmpbdxKK0KZ04dnM1mw=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QeC2KFsKo6DdcXuZw_HuEjwv-S-3iukxavWXTUT5cab9yhRSjCAIOu8ecxZi_7Ed36YX-M-84OiDepbBO2JDmsh3scBdWI5FOXfC7fIy-j9Ptgy_8EdBELVFqoXGvvclSP5ijZ=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T9tRNDBEepatPyNzS-jUCfHq_YIF-beLzH_Smii3PVGJkZKJ5YX4jBwQyHxQshaCuSYbmcCUG_7Ran-FcnCJuI9NMHCnD6q9JBsVeGllxlBXfdQpF7pS3aeKm3ZJ6gL1sXCy_8UA=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RcPtRtu8kzDwTgRKnyvcApKwfdwCUBmdwPXw2Ne_An6C3gZgvAIfQA8oSJSPbz6dbRClawS6HuQJMRkBk-qw3HPTujJ8GAvUKHw6GdR1wnTpDP8KM7A1n2eERyZpZPUwWKHRd7xA=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RxhODiW5ES1AXZTNrBI2vQOw0IRO8uY9vBaITQZ72ERWzSbGcSYIDb205bRx-ii6vGJaPYnX4xWAXsjnBGotNbuGo7WrUJicmdCKbTpM6r0ke6X1CQwK2I5IUWrB76TubjVC0=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QkIWbz6qRuNJzQLheOVpPuSqLNKUy4wooWou5XFwKbBwIS-iz76xkyZIP1QsV5V1saoCcQrg5Z5_mEiQHyeO-kP92CLz1WELybWN2cSWfpMFgm1GYAGPacvVt-o3AGOwuD07yE=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Arthur Kunz Bastiani",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Já corto lá faz um tempo gosto muito do atendimento  do Gui é um profissional muito bom e como pessoa também recomendo.",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Vic Schmidt",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "O melhor da região, esquece! Ambiente descontraído e a rapaziada gente boa demais",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Victor Faustino",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ambiente muito bom, rodei por várias barbearias e na Hebron encontrei um barbeiro com experiência para deixar meu cabelo no estilo que procurava!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Gabriel Henrik",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Atendimento muito profissional, superou minhas expectativas e vou volta mais vezes",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Josue davi silveira trindade",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Barbearia top 👊\nAmbiente bom, atendimento na parceria e os dois mandam muito bem no corte. Já sou cliente faz anos e sempre saio satisfeito 🔥",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Gustavo Josino De Sousa (LATAM)",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Atendimento impecável! Excelente estrutura! Ótimos profissionais! Recomendo!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Danone Padilha",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "excelente, otimo atendimento, profissionalismo, simpatia e atenção",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Pedro Antunes Vieira",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "corte de cabelo, atendimento e cuidado pelo cliente de exímia qualidade. Tanto o prezado Barbeiro Guilherme como o barbeiro Alair são profissionais como nunca visto antes. Nota 10/10 para o estabelecimento",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "BR Entregas",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Ambiente acolhedor, profissionais capacitados, preços justos. Indico de olhos fechados!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Marcelo Santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente, ótimo atendimento e também tem uma cervejinha para quem gosta... 💯",
+   "resposta_dono": "Obrigado!!"
+  },
+  {
+   "autor": "Rosane Pereira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Levei meu filho para cortar o cabelo e adorei o atendimento. Local nota 10, os rapazes são simpáticos e atendem muito bem crianças.  Vou voltar com certeza.",
+   "resposta_dono": "Olá Rosane Pereira! Que alegria receber a sua avaliação de 5 estrelas! 😊 Agradecemos imensamente pela confiança e pelo tempo dedicado em compartilhar sua experiência positiva. …"
+  },
+  {
+   "autor": "Vanessa Karolla",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Atendimento de alta qualidade, profissionais muito caprichosos super indico",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Filipe Oliveira",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Melhor barbearia da região. Serviço de qualidade e de um preço justo. Excelente!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Gabriel Figueiredo",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "excelente ambiente e profissionais de qualidade!!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Robson Medeiros",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Atendimento top!\nProfissionais excelentes!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "João Vitor Silva",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Tive uma ótima experiência na barbearia. Profissionais atenciosos, ambiente organizado e um serviço feito com muita dedicação. Dá pra sentir o cuidado desde a chegada até o resultado final. Com certeza voltarei!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Will Silva",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Pontualidade, cordialidade, experiência e ambiente confortável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabricio Toledo",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Muito bom, corte ficou perfeito.",
+   "resposta_dono": "Muito obrigado pelas palavras e pela confiança! 💈\n\nÉ uma satisfação saber que você gostou do corte. Vamos continuar nos dedicando para manter esse padrão em cada atendimento.\n\nEsperamos você novamente na Hebron Barbearia. Até breve! 🤝"
+  },
+  {
+   "autor": "Gustavoloren558",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento, profissionais competentes sempre dispostos a prestar um serviço de qualidade,boa localização, já cortei várias vezes é em cada côrte de cabelo que eu fazia, ficava cada vez melhor, ambiente confortável, dicas muito boas, super recomendo, 5 estrelas ⭐",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Ingrid Simão",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Maravilhosa 😍 muito atenciosos, sobre querer saber o melhor horário pro cliente  até msm na msg que mandam pra saber se ficou tudo certo sobre o serviço. Por mais profissionais assim 🙏, meu menino  é cliente  do Hebron e sempre ficamos satisfeitos, ótimos profissionais nossa melhor opção de cortes de cabelo super indico ❤️parabéns a equipe 👏👏👏👏👏👏",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Bruno Da Silva Cardoso",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Barbearia top demais!!!\n\nProfissionais de alta qualidade 👏🏾",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Marcelo Tramontin Manenti",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excelente, corte de qualidade e ambiente muito bom. A barbearia é bem completa e o Gui é um profissional muito dedicado. Recomendo!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "SP_TAVIIIN",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Corto a 5 anos com o guilherme e so tem evoluido cada vez mais a barberia, serviço de qualidade e extremo cuidado com o cliente",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Bernardo Martins",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Barbearia de qualidade, preço justo pela qualidade do corte, recomendo",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Leonardo Miranda",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito bem atendido, ambiente acomoda bem o cliente deixando confortável, serviço de primeira com cortes modernos e atualizados atendendo o gosto do cliente.",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Broering",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A barbearia cinco estrelas que visitei recentemente ofereceu uma experiência excepcional. Desde a decoração, até o atendimento impecável, cada detalhe refletia qualidade. Os barbeiros habilidosos demonstraram profissionalismo, garantindo cortes precisos e ajustes personalizados. O ambiente acolhedor, combinado com produtos de alta qualidade, proporcionou um momento de relaxamento e cuidado. Com certeza, uma opção premium para quem busca um serviço de barbearia de alto padrão.",
+   "resposta_dono": "Olá Eduardo, ficamos extremamente felizes em saber que você ficou satisfeito com nossos serviços! Obrigado por nos dar uma avaliação de 5 estrelas. Valorizamos muito sua confiança em nós. Se precisar de qualquer coisa, estamos à disposição. Obrigado novamente!"
+  },
+  {
+   "autor": "Eliane Rodrigues",
+   "nota": 5,
+   "data": "Editado 6 meses atrás",
+   "texto": "Atendimento sem igual, ambiente acolhedor e profissionais capacitados",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Jaqueline Polla",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Fomos super bem atendidos, ambiente limpo e lindo. Pessoal atencioso e muito profissional. Estão de parabéns!!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Luca Sérpa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente super limpo e confortável, ótimo atendimento, o profissional GUI super qualificado e talentoso!! Gente finíssima. Melhor barbearia da região✅",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "CRISTIANO LC PLAST",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Muito top, rapazes muito profissionais",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "berg silva",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Excelente ambiente com profissionais de qualidade. Recomendo a todos.",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "gabzinmaker",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótima!!!o barbeiro sempre se comunicando,o espaço é ótimo,tem ar condicionado,tudo do bom e do melhor para o cliente,melhor barbearia qua conheço!!!!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Julio Oliveira Da Rosa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento, pessoas simpáticas.\nÓtimos profissionais.\nMinha experiência foi muito boa.",
+   "resposta_dono": "Fala Júlio, tudo bem? Quero expressar minha sincera gratidão pelo seu feedback positivo! Ficamos muito felizes em saber que você teve uma experiência excelente em nossa barbearia. Sua avaliação de 5 estrelas significa muito para nós e nos motiva a continuar oferecendo serviços de qualidade e um ambiente acolhedor."
+  },
+  {
+   "autor": "Rafazote",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "corto já tem tempo, e não me arrependo, atendimento ótimo e trabalho muito bem feito!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Caroline Ribeiro",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento, ambiente aconchegante e valores justos.",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Darlan Duarte",
+   "nota": 5,
+   "data": "Editado 6 meses atrás",
+   "texto": "Barbeiros excelentes! Corte perfeito, adapta ao desejo do cliente. Super aprovado 👍",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "luiz luizin",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Servico nuito bom, rapaziada da barbearia muito educado. Sempre prezando pelo bom atendimento, Recomendo.",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "rafael dario",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Excelente atendimento,local climatizado,confortável,e qualidade nos cortes,excelente recepção e barbeiros atenciosos!!Parabéns pelo serviço 👏👏👏👏",
+   "resposta_dono": "Obrigado 😄 …"
+  },
+  {
+   "autor": "Elaine Mendes saraiva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Lugar agradável bem localizado com ótimos profissionais! Meus filhos e meu marido cortam cabelo lá e recomendo.",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Thayse Pires",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Fui até a barbearia para cortar o cabelo do meu sobrinho e fomos muito bem atendidos e o corte ficou lindo! Obrigada! Sem dúvidas levarei ele mais vezes.",
+   "resposta_dono": "Obrigado 😄 …"
+  },
+  {
+   "autor": "DOUGLAS MULBERZ",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento, ambiente confortável e bons profissionais.",
+   "resposta_dono": "Obrigado pela avaliação."
+  },
+  {
+   "autor": "Lucas",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Deixa aqui minhas cinco estrelas, mas merecia muito mais!!\nCorto a anos na Barbearia e não tenho dúvidas que é o melhor da região..\nRapaziada é feraaa🙏🏼👏🏼",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Maico da Rosa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor lugar pra ir, profissionais bem qualificados, atendimento humano.",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Maxwell Vilarindo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento, lugar limpo, organizado e climatizado.\nRecomendo",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "William Zanatta",
+   "nota": 5,
+   "data": "Editado 6 meses atrás",
+   "texto": "Muito bom o atendimento, o trabalho bem feito!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Raul",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito top o ambiente, já corto a 4 anos e n me arrependo nem um pouco",
+   "resposta_dono": "Olá! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Henrique Assing",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente experiência na barbearia! Profissionais habilidosos, ambiente acolhedor e serviço impecável. Recomendo totalmente!",
+   "resposta_dono": "Fala Henrique, tudo bem? Quero expressar minha sincera gratidão pelo seu feedback positivo! Ficamos muito felizes em saber que você teve uma experiência excelente em nossa barbearia. Sua avaliação de 5 estrelas significa muito para nós e nos motiva a continuar oferecendo serviços de qualidade e um ambiente acolhedor."
+  },
+  {
+   "autor": "Magno Josemir",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento e corte com muita qualidade e sofisticação!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Ney Passos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Boa barbearia, proficional eficiente e atencioso, fácil de agendar pelo app. Recomendo.",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Orlando Manoel dos Santos Neto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Galera profissional, desde a recepção até o serviço prestado com ideias e sugestões.",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Joel Fontenele",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente profissionais bom atendimento super recomendo",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Sonho de Brincar Locação de cama elástica",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Local de grandes profissionais\nAtendimento  fora de sério\nSuper indico",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Guilherme Melo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Corto a 3 anos com eles, recomendo afinal o lugar é incrível e trabalho dos barbeiros é excelente.",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "schaiane rodrigues luiz",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Atendimento maravilhoso, profissionais excelente",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Carlos Motovlog",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Corta muito bem ❤️😮‍💨",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Bill O barber",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Foi a melhor experiência que tive com barbearia, os barbeiros super educados. E corta bem demais, recomendo muito.",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Juliano Barcelos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento, ambiente climatizado e aconchegante. Profissional capacitado e qualificado. Ótima localização...",
+   "resposta_dono": "Obrigado 😃 …"
+  },
+  {
+   "autor": "Guilherme Schutz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento, excelente profissional parabéns",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Cleiton Stuhler de Souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Top o lugar, climatizado e fui bem recebido, recomendo!",
+   "resposta_dono": "Olá Cleiton! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Carlos Henrique",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Barbearia organizada , barbeiros gente boas",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Kleyton Gomes Fonseca",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo lugar, todos barbeiros extremamente qualificados e preço justo. Recomendo!",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Adriana Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Foi muita bom , fui atendido com o barbeiro Guilherme, excelente atendimento!",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Mauricio Souza",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Muito bom so corto lá",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rogério Jesus",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Lugar muito bom, climatizado, bom atendimento e ótimo serviço, indico muito.",
+   "resposta_dono": "Olá Rogerio! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Henrique Martins",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Um ótimo atendimento e um ótimo corte gosto sempre de vir aqui",
+   "resposta_dono": "Olá Henrique! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Silas Miranda Castro",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento de excelência. Melhor barbearia da ponte do imaruim.",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Daniel Silva",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Atendimento muito bom  , excelente cortes não vão ser arrepender",
+   "resposta_dono": "😄😄 …"
+  },
+  {
+   "autor": "Bernardo Borba",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "recepção muito carinhosa, sai de lá uma pessoa melhor.",
+   "resposta_dono": "Caro Bernardo, queremos expressar nossa gratidão pela sua avaliação incrível de 5 estrelas para a nossa barbearia! É um prazer saber que você teve uma experiência positiva conosco.\n\nAgradecemos por escolher a nossa barbearia e esperamos continuar oferecendo serviços de qualidade que atendam às suas expectativas.\n\nEsperamos recebê-lo novamente em breve!"
+  },
+  {
+   "autor": "Guilherme Valerim",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento, espaço incrível e o trabalho é impecável.",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Henry Ribeiro da Cruz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Bom atendimento, super gente boa com o barbeiro Guilherme",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Adriano Rosa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Barbearia top eu e meus filhos só Acordamos o cabelo lá Parabéns Gui do corte",
+   "resposta_dono": "Obrigado amigo!!"
+  },
+  {
+   "autor": "Ernâni Costa Valerio",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente agradável e excelente atendimento!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Daniel Cabral",
+   "nota": 5,
+   "data": "Editado 6 meses atrás",
+   "texto": "Atendimento sempre 5 estrelas!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Marlos marcondes junior",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente climatizado e ótimos profissionais, super recomendo.",
+   "resposta_dono": "Olá Marlos! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "maikon misturini",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Atendimento excelente e serviço de qualidade, recomendo.",
+   "resposta_dono": "Fala Maikon, tudo bem? Quero expressar minha sincera gratidão pelo seu feedback positivo! Ficamos muito felizes em saber que você teve uma experiência excelente em nossa barbearia. Sua avaliação de 5 estrelas significa muito para nós e nos motiva a continuar oferecendo serviços de qualidade e um ambiente acolhedor."
+  },
+  {
+   "autor": "Roberto Franca",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Cliente a 5 anos e sempre bem atendido\nProfissional top",
+   "resposta_dono": "Obrigado 😄 …"
+  },
+  {
+   "autor": "Pedro Azevedo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "ótimo atendimento e profissional",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Diego Dos Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento excelente, serviço de primeira, recomendo!",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Rejane Canonica",
+   "nota": 5,
+   "data": "Editado 11 meses atrás",
+   "texto": "Ótimo atendimento perfeito super indico",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Pedro Polastrini",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Lugar muito bom e agradável",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Aglecio Perez",
+   "nota": 5,
+   "data": "Editado 6 meses atrás",
+   "texto": "Ótimo atendimento! Serviço com excelência perfeição !",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Mario Costa",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Miguel Silva",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Ótima experiência, profissionais ótimos e atenciosos",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Tiago Vini",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento top\nReferência na região\nBarbeiro Pablo Botelho",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Douglas Celio Batista",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Qualidade. Agilidade.  Profissionalismo e ambiente limpo e organizado. 👏🏻👏🏻👏🏻👏🏻👊🏻",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Carlos Henrique Polla",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor atendimento possível, profissionais muito competentes",
+   "resposta_dono": "Obrigado!!"
+  },
+  {
+   "autor": "Danilo Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Lugar agradável  e excelentes profissionais",
+   "resposta_dono": "Olá Danilo Santos,\nQue alegria receber a sua avaliação de 5 estrelas! 😊 Agradecemos imensamente pela confiança e pelo tempo dedicado em compartilhar sua experiência positiva na barbearia Gui do Corte. \n …"
+  },
+  {
+   "autor": "Claudinei Adir",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento, ótimo serviço!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Julia Duarte",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ambiente climatizado, aconchegante! Profissionais qualificados e queridos!",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Bernardo Irala",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Corte de qualidade, pessoal gente boa pra caramba!",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "leandro Pruss",
+   "nota": 5,
+   "data": "Editado 6 meses atrás",
+   "texto": "Barbearia top, atendimento excelente, indico muito!!! A gurizada é fera!!!!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Natalia Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ameii  o atendimento,corta super bem.",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Felipe Marthan",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Preço justo, pessoal simpático e competente.",
+   "resposta_dono": "Obrigado!!"
+  },
+  {
+   "autor": "Mateus Nascimento",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótima barbearia, a equipe é muito qualificada e atenciosa.",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Gabriel Dario",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Atendimento vip,corte no talento e preço top",
+   "resposta_dono": "Muito obrigado!"
+  },
+  {
+   "autor": "Jhonatan Rykard",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Barbearia sensacional, atendimento de primeira qualidade, preço justo.",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "David dos Santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento diferenciado demais, melhor barbearia da região",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Cardoso Cabo",
+   "nota": 4,
+   "data": "3 anos atrás",
+   "texto": "Trabalho profissional e fe bo. Gosto",
+   "resposta_dono": "Muito obrigado amigo. \n\nGostaríamos de um feedback para melhorias, o que podemos fazer para obter 5 estrelas, abraço!!"
+  },
+  {
+   "autor": "MARCO Antônio",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótima! Os meninos mandam muito bem !",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Bruno Costella",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento, corte de qualidade",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Brayan Rodrigues",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Profissionais excelentes e ótimo atendimento",
+   "resposta_dono": "Fala Brayan, tudo bem? Quero expressar minha sincera gratidão pelo seu feedback positivo! Ficamos muito felizes em saber que você teve uma experiência excelente em nossa barbearia. Sua avaliação de 5 estrelas significa muito para nós e nos motiva a continuar oferecendo serviços de qualidade e um ambiente acolhedor."
+  },
+  {
+   "autor": "Marcelo Jacinto Avila",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente agradável.  Todos proficionais.",
+   "resposta_dono": "Olá Marcelo! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Felipe Cruz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "muito massa o corte e ótima recepção",
+   "resposta_dono": "Olá Felipe! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Diogo Gabriel prim",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "tooooppp 10/10",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Lucas Hernandes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Incrível, ótimo corte! Recomendo!",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Kauan Silveira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito boa, corte profissional 👏",
+   "resposta_dono": "Olá Kauan! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Cristiano Teixeira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Parabéns, gostei muito do atendimento.",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "arthur flores",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Melhor barbearia",
+   "resposta_dono": "Muito obrigado pelo carinho e pela confiança! 🙏💈\n\nLer um comentário como \"Melhor barbearia\" nos motiva a continuar buscando a excelência em cada atendimento.\n\nSerá sempre um prazer receber você na Hebron Barbearia. Até a próxima!\n\nHebron Barbearia – Homem, História e Honra."
+  },
+  {
+   "autor": "Kauan Marques",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "FOI BAO",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Tiago Lemos Guerra de Almeida",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito bom",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "JESSE LUIZ SILVEIRA",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo trabalho e atendimento.",
+   "resposta_dono": "Olá Jesse, ficamos extremamente felizes em saber que você ficou satisfeito com nossos serviços! Obrigado por nos dar uma avaliação de 5 estrelas. Valorizamos muito sua confiança em nós. Se precisar de qualquer coisa, estamos à disposição. Obrigado novamente!"
+  },
+  {
+   "autor": "Miguel Vargas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito bom o lugar o corte e as pessoas",
+   "resposta_dono": "Caro Miguel, Queremos expressar nossa gratidão pela sua avaliação incrível de 5 estrelas para a nossa barbearia! É um prazer saber que você teve uma experiência positiva conosco.\n\nAgradecemos por escolher a nossa barbearia e esperamos continuar oferecendo serviços de qualidade que atendam às suas expectativas.\n\nEsperamos recebê-lo novamente em breve!"
+  },
+  {
+   "autor": "Emerson Azevedo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top muito profissional 👏",
+   "resposta_dono": "Olá Emerson Azevedo,\n\n\nQue alegria receber a sua avaliação de 5 estrelas! 😊 Agradecemos imensamente pela confiança e pelo tempo dedicado em compartilhar sua experiência positiva na barbearia Gui do Corte."
+  },
+  {
+   "autor": "gordim dg",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Otimo atendimento e atenção.",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Davi Cdoso",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "altair16dare sobrinho",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Excelente atendimento.",
+   "resposta_dono": "Olá Altair Dare,\nQue alegria receber a sua avaliação de 5 estrelas! 😊 Agradecemos imensamente pela confiança e pelo tempo dedicado em compartilhar sua experiência positiva. \n …"
+  },
+  {
+   "autor": "Biel Nack",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Perfeito,ótimo corte!",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Guilherme Vargas",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Bom atendimento!",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Diego Ramos (Gotta)",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor de palhoça sem dúvidas",
+   "resposta_dono": "Olá Diego Ramos! Que alegria receber a sua avaliação de 5 estrelas! 😊 Agradecemos imensamente pela confiança e pelo tempo dedicado em compartilhar sua experiência positiva. …"
+  },
+  {
+   "autor": "Andre Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento com o barbeiro Gustavo",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "João Felipe",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia com melhores barbeiros da região!!",
+   "resposta_dono": "Olá João Felipe! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Anderson Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo profissional",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "gabriel Petry",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Profissional qualificado\nAtende por agendamento",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Gabriel Gabriel",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Bom atendimento com guilherme",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Tiago Angioletti",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Serviço excepcional!",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "kevin gabriel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito boa",
+   "resposta_dono": "Olá Kevin! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Luiz Garcia",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Lugar top",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Andre Pitz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Top nota 10",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Victor henrique",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "melhor da região palhoça",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Douglasangheben@hotmail.com Anghebendouglas",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Top de mais",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "anthony",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento!",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "João Felipe",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "O melhor da palhoça",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Arthur Navarro",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Um baita",
+   "resposta_dono": "Olá Arthur Navarro,\n\nQue alegria receber a sua avaliação de 5 estrelas! 😊 Agradecemos imensamente pela confiança e pelo tempo dedicado em compartilhar sua experiência positiva na Barbearia Gui do corte."
+  },
+  {
+   "autor": "João victor Amaral",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top o atendimento",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Ruben Fachini",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito boa",
+   "resposta_dono": "Fala Ruben, tudo bem? Quero expressar minha sincera gratidão pelo seu feedback positivo! Ficamos muito felizes em saber que você teve uma experiência excelente em nossa barbearia. Sua avaliação de 5 estrelas significa muito para nós e nos motiva a continuar oferecendo serviços de qualidade e um ambiente acolhedor."
+  },
+  {
+   "autor": "Samuel Ramos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "deliciosa",
+   "resposta_dono": "Caro Samuel, Queremos expressar nossa gratidão pela sua avaliação incrível de 5 estrelas para a nossa barbearia! É um prazer saber que você teve uma experiência positiva conosco.\n\nAgradecemos por escolher a nossa barbearia e esperamos continuar oferecendo serviços de qualidade que atendam às suas expectativas.\n\nEsperamos recebê-lo novamente em breve!"
+  },
+  {
+   "autor": "Gabriel Machado",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótima",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Douglas Dos santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente barbeiro",
+   "resposta_dono": "Caro Douglas, queremos expressar nossa gratidão pela sua avaliação incrível de 5 estrelas para a nossa barbearia! É um prazer saber que você teve uma experiência positiva conosco.\n\nAgradecemos por escolher a nossa barbearia e esperamos continuar oferecendo serviços de qualidade que atendam às suas expectativas.\n\nEsperamos recebê-lo novamente em breve!"
+  },
+  {
+   "autor": "Thaynara Moraes",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Onira Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Alison Rosa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Maurício Velozo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Barbearia top!",
+   "resposta_dono": "Muito obrigado!"
+  },
+  {
+   "autor": "Higor Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top",
+   "resposta_dono": "Olá Higor! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "roberto ouriques",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito boa",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Felipe Costa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Guilherme França",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top",
+   "resposta_dono": "Fala Gui, tudo bem? Quero expressar minha sincera gratidão pelo seu feedback positivo! Ficamos muito felizes em saber que você teve uma experiência excelente em nossa barbearia. Sua avaliação de 5 estrelas significa muito para nós e nos motiva a continuar oferecendo serviços de qualidade e um ambiente acolhedor."
+  },
+  {
+   "autor": "João Vitor Coelho",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Matheus Nunes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito boa!",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Nicolas Ferreira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Fabrício Gomes Souza",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "madalena locks",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Flávio Martins",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Rafael Dias de Oliveira Santos",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Tainara Meurer",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Lucas Orelo",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Joao",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Flávio Alves Ferreira",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Vanessa Fiori",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Luciano Lara",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Gabriel Andrade",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Fabiano Finco Tomaz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Elcio Ferreira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela sua avaliação de 5 estrelas! Ficamos muito felizes em saber que você gostou do nosso serviço. A sua satisfação é nossa maior recompensa.\n\nAté a próxima visita!"
+  },
+  {
+   "autor": "felipe",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela sua avaliação de 5 estrelas! Ficamos muito felizes em saber que você gostou do nosso serviço. A sua satisfação é nossa maior recompensa.\n\nAté a próxima visita!"
+  },
+  {
+   "autor": "Felipe Johnson",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Guilherme Bueno",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Luiz Henrique",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "CIDINEICJ E o trem",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Adonias Alves",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "genario genario",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado!!"
+  },
+  {
+   "autor": "Gustavo Henrique",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Gilson Duarte",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Inacio160",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Eduardo Krebs",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "David Dos Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Andre Amaral",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mauricio Clerici",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Daniel Garcia",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Lucas Melo",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "André Martins",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Jesoilson Ribeiro",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Luis Carvalho",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "kiara karoline",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "TIAGO BAIERLES",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Leonam Domingos",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Guilherme Garcia",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Barbearia",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Henrique Hirsch",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Ranieri Júnior (Juninho)",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Bruno Lorenzeth",
+   "nota": 5,
+   "data": "Editado 6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Evelyn Oliveira",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "André",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Miguel Alves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Nathan Adriano",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Marcio Sales",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Matheus Schmidt",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Miguel Alves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Samuel Quadros porto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Cibelle Pereira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "marcelo pedro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Cleiton Bonfim",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Igor Duarte",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Daiane Abreu",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Cyntia Martins",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "snoww",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!\n\nUm abraço,"
+  },
+  {
+   "autor": "Jean Nunes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado por sua avaliação de 5 estrelas! Ficamos felizes em saber que você teve uma ótima experiência em nossa barbearia. Esperamos vê-lo novamente em breve!\n\nUm abraço,"
+  },
+  {
+   "autor": "arthurcds2010",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Arthur! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Daud",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Daud! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Maria",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Maria! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "miguel fortunato da luz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Miguel! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Carlos Eduardo Passarela",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Carlos! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "messias Gomezz Sousa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Messias! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "João Silveira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá João! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Léo Veiga",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Léo! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Lucas Vinicius de Freitas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Lucas! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Osias Ribeiro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Osias! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "zZ Guinho",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Guinho! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "RAULINO",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Raulino! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Higor Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Higor! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Huntemann 02",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Lucas! Que alegria receber sua avaliação de 5 estrelas na barbearia! Agradeço muito pelo reconhecimento e confiança. Estaremos sempre aqui para oferecer o melhor serviço possível."
+  },
+  {
+   "autor": "Douglas Ventura",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Fala Douglas, tudo bem? Quero expressar minha sincera gratidão pelo seu feedback positivo! Ficamos muito felizes em saber que você teve uma experiência excelente em nossa barbearia. Sua avaliação de 5 estrelas significa muito para nós e nos motiva a continuar oferecendo serviços de qualidade e um ambiente acolhedor."
+  },
+  {
+   "autor": "Lucas Gabriel Antunes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Fala Lucas, tudo bem? Quero expressar minha sincera gratidão pelo seu feedback positivo! Ficamos muito felizes em saber que você teve uma experiência excelente em nossa barbearia. Sua avaliação de 5 estrelas significa muito para nós e nos motiva a continuar oferecendo serviços de qualidade e um ambiente acolhedor."
+  },
+  {
+   "autor": "Celio Correa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá! Queria expressar minha sincera gratidão pela sua avaliação positiva de 5 estrelas. É um prazer saber que você teve uma experiência excelente na nossa barbearia. Esperamos recebê-lo novamente em breve! Obrigado pelo apoio contínuo e pela confiança em nosso trabalho."
+  },
+  {
+   "autor": "Barbara Rianne",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá! Queria expressar minha sincera gratidão pela sua avaliação positiva de 5 estrelas. É um prazer saber que você teve uma experiência excelente na nossa barbearia. Esperamos recebê-lo novamente em breve! Obrigado pelo apoio contínuo e pela confiança em nosso trabalho."
+  },
+  {
+   "autor": "VB Serviços e Comércio",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá! Queria expressar minha sincera gratidão pela sua avaliação positiva de 5 estrelas. É um prazer saber que você teve uma experiência excelente na nossa barbearia. Esperamos recebê-lo novamente em breve! Obrigado pelo apoio contínuo e pela confiança em nosso trabalho."
+  },
+  {
+   "autor": "Konrado Fortunato",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Konrado, ficamos extremamente felizes em saber que você ficou satisfeito com nossos serviços! Obrigado por nos dar uma avaliação de 5 estrelas. Valorizamos muito sua confiança em nós. Se precisar de qualquer coisa, estamos à disposição. Obrigado novamente!"
+  },
+  {
+   "autor": "Bezinho Jao",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Bezinho, ficamos extremamente felizes em saber que você ficou satisfeito com nossos serviços! Obrigado por nos dar uma avaliação de 5 estrelas. Valorizamos muito sua confiança em nós. Se precisar de qualquer coisa, estamos à disposição. Obrigado novamente!"
+  },
+  {
+   "autor": "Hiago",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Hiago! Que alegria receber a sua avaliação de 5 estrelas! 😊 Agradecemos imensamente pela confiança e pelo tempo dedicado em compartilhar sua experiência positiva. …"
+  },
+  {
+   "autor": "Jocemar Miranda",
+   "nota": 4,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos pela avaliação de 4 estrelas! Valorizamos sua opinião. Gostaríamos de saber se há algo que possamos melhorar para tornar sua próxima visita ainda melhor. Sua feedback é essencial para nós"
+  },
+  {
+   "autor": "Aryh. 07",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Aryh! \nQue alegria receber a sua avaliação de 5 estrelas! 😊 Agradecemos imensamente pela confiança e pelo tempo dedicado em compartilhar sua experiência positiva.\n …"
+  },
+  {
+   "autor": "William Pedro da Silva",
+   "nota": 3,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos pela sua avaliação. Valorizamos sua opinião e queremos garantir que sua próxima visita seja incrível. Se puder compartilhar detalhes específicos para melhorarmos, ficaremos gratos. Estamos comprometidos em oferecer o melhor serviço possível.\n\nEsperamos recebê-lo novamente em breve."
+  },
+  {
+   "autor": "Jailson Pinho",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "jesse lima",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Emanoel Macario",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Raysha",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Isac Evangelista",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Arthur Santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Janison Pereira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Targuns",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Willian Luiz farias",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "ANTHONY Hugen",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Gustavo Henrique",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Fernando Steffens",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "EDINHO O MAIS BRAVO De Konohagakure",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado."
+  },
+  {
+   "autor": "Gustavo J De Lara",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela avaliação."
+  },
+  {
+   "autor": "Thalys Fernando Martins",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado!"
+  },
+  {
+   "autor": "Adriano Mohr",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Víctor Petry",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  }
+ ]
+}

@@ -18,9 +18,9 @@ Você vai criar UM arquivo `index.html` completo (HTML + CSS + JS dentro do mesm
 8. Endereço exato + mapa do Google incorporado (iframe com https://maps.google.com/maps?q=<nome+endereço codificado>&output=embed) + botão "Como chegar" (https://www.google.com/maps/dir/?api=1&destination=<nome+endereço codificado>).
 9. Ordem das seções: Topo (foto, nome, nota, bairro/cidade, botão WhatsApp) → Avaliações → Galeria → Endereço e horários → Mapa → Rodapé.
 10. Rodapé discreto, exatamente: "Demonstração criada por Rian · fotos e avaliações públicas do Google". Nada de "todos os direitos reservados", CNPJ ou e-mail inventado.
-11. No <head>: <meta name="robots" content="noindex,nofollow">, viewport mobile, <title>SOCIALITE Premium Salon — Salão de beleza em R. Antônio Scherer</title>, e tags Open Graph:
-    og:title = "SOCIALITE Premium Salon — Salão de beleza em R. Antônio Scherer"
-    og:description = "5,0 estrelas no Google com 94 avaliações. R. Antônio Scherer, São José."
+11. No <head>: <meta name="robots" content="noindex,nofollow">, viewport mobile, <title>SOCIALITE Premium Salon — Salão de beleza em Kobrasol</title>, e tags Open Graph:
+    og:title = "SOCIALITE Premium Salon — Salão de beleza em Kobrasol"
+    og:description = "5,0 estrelas no Google com 94 avaliações. Kobrasol, São José."
     og:image = "https://socialite-premium-salon.pages.dev/fotos/01.jpg" (troque 01 pela foto que você escolheu para o topo)
     og:url = "https://socialite-premium-salon.pages.dev/"
 12. Visual: mobile-first (perfeito em 390px de largura), moderno e premium. Tema de salão de beleza: fundo claro (off-white/creme), detalhes em rosé/nude ou dourado suave, tipografia elegante com serifa nos títulos.
@@ -36,7 +36,7 @@ Você vai criar UM arquivo `index.html` completo (HTML + CSS + JS dentro do mesm
 - Nome: SOCIALITE Premium Salon
 - Tipo: Salão de beleza
 - Endereço: Vancouver Residencial - R. Antônio Scherer, 737 - Lj 5 - Kobrasol, São José - SC, 88102-090
-- Bairro / cidade: R. Antônio Scherer / São José - SC
+- Bairro / cidade: Kobrasol / São José - SC
 - Telefone: 048996805669
 - Link do WhatsApp (usar nos botões): https://wa.me/5548996805669?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio.
 - Nota no Google: 5,0 (94 avaliações)

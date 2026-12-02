@@ -1,0 +1,47 @@
+{
+ "slug": "ml-barbershop-club",
+ "nome": "ML barbershop club",
+ "categoria": "barbearia",
+ "endereco": "rua nicacio - R. Nicasio Idelfonso Rosa, 06 - Bom Viver, Biguaçu - SC, 88160-750",
+ "bairro": "Bom Viver",
+ "cidade": "Biguaçu",
+ "telefone": "048988669723",
+ "whatsapp": "5548988669723",
+ "nota": 5,
+ "num_avaliacoes": 1,
+ "maps_url": "https://www.google.com/maps/place/ML+barbershop+club/data=!4m7!3m6!1s0x9527493ae6088cf3:0x9d4834cd6aa72447!8m2!3d-27.5316501!4d-48.6366666!16s%2Fg%2F11njbg26vp!19sChIJ84wI5jpJJ5URRySnas00SJ0?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–19:30",
+  "terça-feira: 09:00–19:30",
+  "quarta-feira: 09:00–19:30",
+  "quinta-feira: 09:00–19:30",
+  "sexta-feira: 08:00–19:30",
+  "sábado: 08:00–16:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SCY-MFWrrId1sZzkf8NjpX5fDn3RyR9-Crie9qEwFZNGfrs25Xb8lSmQ-lVL5CbWCaNgbFHCNKatCUgzIj8-BbCeCMSAbzas454FmwD_-nxnxdc0kHgfRWJBqhTfqWJU1aqFSMXGGqhBz3=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QqfQABA57VFGyRsdsIum14f5lxMwzWFbWi3lhhzf6Y9eGB4Quvx_0-JNlIkO3q0aPx-o4irtW9KKmJ_ri3GaGXziF3sMEaMNdyEqQD_HiXdsk6RuqNinY_nI9pUAWb5GjAeugnSskhBG4=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWoXUoWzlMwo6rx7qbXhRT-NFo60jIzEKbJ6E6urPXOt0lAND0F1h1OuXZkBAfV9KHjzS80CNloAfYXhEG_3pZrqdruvBLbGeAxYCRgxF5_TBuR0azC1iapGHv43BPjR688lAyKWu6Un-z=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Gabriel Santos",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Além de ser meu amigo ótimo profissional 🫵",
+   "resposta_dono": ""
+  }
+ ]
+}

@@ -1,0 +1,547 @@
+{
+ "slug": "barbearia-fagundes-palhoca",
+ "nome": "Barbearia Fagundes Palhoça",
+ "categoria": "barbearia",
+ "endereco": "Praça 7 de Setembro, 69 - Centro, Palhoça - SC, 88130-200",
+ "bairro": "Centro",
+ "cidade": "Palhoça",
+ "telefone": "048984163655",
+ "whatsapp": "5548984163655",
+ "nota": 5,
+ "num_avaliacoes": 67,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Fagundes+Palho%C3%A7a/data=!4m7!3m6!1s0x95273562783da407:0xbe299a9b807ae9e2!8m2!3d-27.6462149!4d-48.6673827!16s%2Fg%2F11srym2m83!19sChIJB6Q9eGI1J5UR4ul6gJuaKb4?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [
+  "wa.me"
+ ],
+ "horarios": [
+  "segunda-feira: 08:30–19:30",
+  "terça-feira: 08:30–19:30",
+  "quarta-feira: 08:30–19:30",
+  "quinta-feira: 08:30–19:30",
+  "sexta-feira: 08:30–19:30",
+  "sábado: 08:30–15:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qngg-B_WuSqXhvvxXwqnfEBCXL0RiwjxI93YNmTHLV0xpaMn15nZgIDdwxZqsOyQk5SBBuR2tss-PjmUNv_SK5zXBllNUerVM6Pj6xz0rY9mxQGfzZfF6c7_h_ypQtHMvndjOEzA=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TgXZDJXlf_kJVa-5tEh-2H-fxwb9jolueDQE10ydowTY9goxSp71g9_0A-myH6WygYg7kACP_4Oj-E4I8wPidBm-pEL1nNjnBj-sCWZVKYBlOl10xPo0_q7tmqrTKlvpwkko69=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TABnfjD1a9olrmTvVpgwRo9e_dRr_p103mMgOiDEVM-16Nu07xDexZ1U7Ok7KNh2VOUgxKswgQDKHTBJXjqS5mi5O4kid36tQUiY2_tRtsqJedVD0fPULAyyx2788hWcFA_EE=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QwczVBHMtR0V10qvyhGbXV0dGW0cMST56KI2fMi_LT2x9ocIyMJYYWL4UWlOamY2L3M3vsG_3ELit6IRBGoRJy9vZuJD4i5hnqUFu-1M5GpLxj82NbLtcL7ydR2qvB6pvw-7fo8Q=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tv_uJlY3BoyyM-HHSBk0v3CwDv0ZVKvnJVeUuJdZAi6Ng_nkj9BDUQxQ8T4zbErfAi9Eczmq0wL_rWNHROPAqg_kmLf7XsbpPdR-VOEc7Q689lUaphGyZOh081LOeCuVTjYEsH=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QjaHBnLCHi0ZbIpSh7mTFvYO3ZO_v23iV8K87f3Wgj1LfUo7-tp5jmwAN2Q0WdDuHMIBI1pdsP_R5QrEWnU71TTN1QpXD_OQlkDo_VZ4RF8_zIxIfebgM5A43H1xhnEnEA0ZJyOuPwIBGN=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q0E3vHr9B93C-1E9HHEeD8nfDYIldKXaQdM_uGNOMh7_t40eka2d_CFl0PBTsyXRfBRcbXIW7m6pnS4431tfJyheHHLe3dJYLpLG5OEZiVqvT4u3p5Y58GMn75pis9eLA-VF8P=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Si6RhhexdhchYZhePTmklC97En3EDWB1RADZvsH_o0YHlcYksaThezODHF2DUxUYgUIy_lvPMzs6KzaRCnItuAf4ba1GksBz2EFhj3EJkGaHxsMMAsKbFU3LaaFZhcF-QVGxtRH4GPyCRj=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q54njSamSifrAWX_zxe-DCol_TzjPGvdBzsX7rgtAXkSk525I0kebLZxOuzZf1edQjxKV5nxTLx_5JfwqoaP_Xoks4QNpWku4YK-Rem1LWKVo7PzjJGyR4Yei76hv_cuiSh9roMg=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SlTmQF_Mb8dBzsqkHdo5Kz7Ea11gCv1CA1J46Z43QDWzZry7eXFqhicKSahqUEBCi8og7ULHfZRmYCYP9xlb1XqBoQ4v0zuvR_ywhuskZ6f4v-BfjRMQm_ZmPDfzK0315-8Mu6ol3Usd_4=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QhOSWQ49MsTTojuE8EesFWMRt4t5Fwv7Bw_T2lZU18eUQj3D0d3pmK_5eCHxK3xVotZpNSL1Ei7asqn7HyA-EQe3unucZTmgown4SIhsAF8FC03oOCy2titbAGdk5nXNddnvWZ=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QjmCFse5NTOfR-c0UANtl34wBwGsCc_xRE0cARQMfL8bUFv9-Qv35BU5bwHDMWwKQZVNwZ6PwffajvBoI9Z19Ha-lfZK5xjpqDUM6IGPHxnSXlEZXzqt52Bvric0ESYxlyMMdy=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Luciane Escobar o f",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento muito bom, acolhedor e profissional. Meu filho adorou o corte de cabelo e só vai cortar com vocês a partir de agora! 👏🏻",
+   "resposta_dono": "Aguardamos seu retorno.  Gratidão pela confiança."
+  },
+  {
+   "autor": "Cirlene Tenorio",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Eu já cortou aqui a mas de 4 anos super recomendo são tops tá maravilhoso e tem uma moça que corta tbm junto com eles Dandara ela corta bem viu pode ir sem medo",
+   "resposta_dono": "Cirene, querida um prazer Eu Dandara te conhecer, atender e cortar teu cabelo. Conversa agradável com esta Bahiana. Fagundes e equipe agradecemos a avaliação até a próxima."
+  },
+  {
+   "autor": "João Nascimento",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Dandara cuidou do meu cabelo com muito carinho. Tenho um black Power e é bem difícil achar alguém de confiança para cortar meu cabelo. Ela entende as necessidades de um cabelo black. Barbearia com um espaço bem convidativo, cafezinho e um papo massa com todo mundo que trabalha no local",
+   "resposta_dono": "Valeu João é um prazer te receber aqui na Barbearia Fagundes! Agradecemos a confiança!"
+  },
+  {
+   "autor": "Brenda Letícia Nepomuceno Laureth",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Simplesmente salvaram meu cabelo, vou voltar pra continuar ajeitando a cagada que uma cabeleireira lisa fez em mim, se precisarem de alguém que entende de cachos pode confiar neles ❤️",
+   "resposta_dono": "Brenda fico feliz de ter conquistado tua confiança nesta situação delicada. Dandara e colegas agradecemos."
+  },
+  {
+   "autor": "VICTOR EVANDRO ESCOBAR INDA",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Super recomendo - top o atendimento - os Fagundes e a cabeleireira Dandara!!!!",
+   "resposta_dono": "Victor valeu. Dandara ficou feliz por escrever dela também! Obrigado"
+  },
+  {
+   "autor": "Valéria Sousa",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Ótimo atendimento, muito educados, atenciosos e profissionais. Meu cabelo é cacheado e a Eliana arraza muito cuidando dele. Nota 1.000.",
+   "resposta_dono": "Muita gratidão  Valéria.  Amo meu trabalho e este reconhecimento me incentiva a melhorar a cada dia."
+  },
+  {
+   "autor": "thiago",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Ótimo atendimento, recepção boa ambiente confortável fiquei satisfeito com o corte de cabelo, serviço de qualidade recomendo com confiança.",
+   "resposta_dono": "Thiago muito obrigada.  Estamos felizes com o reconhecimento."
+  },
+  {
+   "autor": "Wellington Ayres",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Ficou muito bonito mesmo, parabéns pelo trabalho.",
+   "resposta_dono": "Obrigado pela presença meu amigo .fico feliz em saber disso topppppp"
+  },
+  {
+   "autor": "mariana oliveira",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Ótima experiência! Meu cabelo é cacheado e eu sempre corto sozinha por medo de ir em salão/barbearia, mas cortei com a Dandara e ficou lindo!!! Eu adoreiii obrigada",
+   "resposta_dono": "Valeu Mariana ex vizinha de loja! Quando desejar cortar venha de novo! Lembra que pode ser de 03 em 03 meses!"
+  },
+  {
+   "autor": "Eliana Machado",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Cortei meu cabelo com seu ex barbeiro em 2019, chegando do RJ. No meu aniversário. E assim me tornei cliente do Barbeiro Fagundes. Muito bom ambiente, pessoal que trabalha lá. Deus os abençoe.",
+   "resposta_dono": "Valeu Dandara"
+  },
+  {
+   "autor": "Matheus Nascimento José",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "A melhor barbearia da grande grande Florianópolis , atendimento nota mil\nLugar aconchegante e resenha boa",
+   "resposta_dono": "Obrigado Matheus  valeu pela casa pela confiança"
+  },
+  {
+   "autor": "Papito Mendoza",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Melhor barbearia da palhoça ótimo",
+   "resposta_dono": "Valeu Papito. Gratidão"
+  },
+  {
+   "autor": "Jeferson Nicolau",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente Atendimento e serviço prestado!, cortamos cabelo e fazemos amigos!",
+   "resposta_dono": "Muito obrigado pela preferência"
+  },
+  {
+   "autor": "Natasha Gabriela",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Levo meu filho todos os meses la para corta o cabelo, atendimento excelente.",
+   "resposta_dono": "Obrigada Natasha Gabriela pela preferência!"
+  },
+  {
+   "autor": "Alisson Everson",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Bom dia galera o melhor corte da região do centro da palhoça, venha no melhor barbeiro 💈  da régio. Se quiser ter uma beleza top. Venha na barbearia Fagundes 🤗🤝🙌",
+   "resposta_dono": "Alisson obrigado pela moral!"
+  },
+  {
+   "autor": "Gisah Lüdtke",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelentes profissionais, muito atenciosos e educados. O atendimento é impecável. Estão de parabéns pelo trabalho!",
+   "resposta_dono": "Gisa olha estamos muito felizes com este retorno! Obrigada"
+  },
+  {
+   "autor": "Tiago Ody",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Barbearia top, preço justo com ótimo profissionais.",
+   "resposta_dono": "Gratidão pelo reconhecimento Tiago até o próximo atendimento."
+  },
+  {
+   "autor": "Kerolyn Steinhauser da Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Único lugar que consegue cortar o cabelo do meu filho, e o atendimento é nota mil",
+   "resposta_dono": "Kerolyn gratidão"
+  },
+  {
+   "autor": "Jociel Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "São ótimos profissionais super indico ,ambiente clatisado e aconchegante top .....",
+   "resposta_dono": "Muito obrigado Jocoel! Esperamos próximo atendimento!"
+  },
+  {
+   "autor": "Edvaldo Edvaldo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Sempre corto o cabelo e a barba com eles , atendimento nota 10 e trabalho de primeira qualidade , além do local ser limpo e seguro !Recomendo",
+   "resposta_dono": "Ficamos grato amigo pela presença sempre ... obrigado!"
+  },
+  {
+   "autor": "Adilso Mohr",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Bons barbeiros, e ótimas pessoas",
+   "resposta_dono": "Adilson é um prazer atender vocês."
+  },
+  {
+   "autor": "erick maia",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Fiz luzes e ficou top, excelente atendimento, a 01 de palhoça",
+   "resposta_dono": "Erick valeu"
+  },
+  {
+   "autor": "Antonio",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Muito bom pra cortar indico",
+   "resposta_dono": "Antonio muito obrigado!"
+  },
+  {
+   "autor": "Joao Azevedo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top, barbeiro experiente e atencioso com os melhores cortes, recomendo.",
+   "resposta_dono": "João muito obrigado pela preferência"
+  },
+  {
+   "autor": "Luiz eduardo Schmitz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Sempre bom o trabalho de toda a equipe lugar aconchegante!!",
+   "resposta_dono": "Luiz Eduardo obrigado"
+  },
+  {
+   "autor": "Talita Santiago",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Amei o atendimento! Maravilhoso 🫶❤️",
+   "resposta_dono": "Obrigado Talita ficamos muito grato  com sua presença"
+  },
+  {
+   "autor": "Reko",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Corte muito top, atendimento top, gostei muito",
+   "resposta_dono": "Reko muito obrigado"
+  },
+  {
+   "autor": "yurgan klisman",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Barbearia top , melhor da palhoça",
+   "resposta_dono": "Gratidão Yurgan Klisman!"
+  },
+  {
+   "autor": "Jhonathan Bruxo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento excelente, corta bem dms",
+   "resposta_dono": "Obrigado pela presença sempre!!!"
+  },
+  {
+   "autor": "Edison Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo lugar bom atendimento cerveja bem gelada...",
+   "resposta_dono": "Procuramos deixar sempre o cliente bem apontado.. muito obrigado.."
+  },
+  {
+   "autor": "Henrique Silva",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ótimo atendimento e cortes excelentes",
+   "resposta_dono": "Valeu Henrique obrigado"
+  },
+  {
+   "autor": "Ramces Ochoa",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Muito boa",
+   "resposta_dono": "Muita gratidão"
+  },
+  {
+   "autor": "Elaine Cristina Soares",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente atendimento!!!",
+   "resposta_dono": "Muito brigado Elaine"
+  },
+  {
+   "autor": "Julio Augusto Leal",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Lugar muito bom, profissionais e educados",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Mohammed Amr Amr",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Corte top",
+   "resposta_dono": "Valeu Mohammed"
+  },
+  {
+   "autor": "Guilherme Demetrio",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Os bixo são brabo",
+   "resposta_dono": "Obrigadooooooo!"
+  },
+  {
+   "autor": "Felipe Rogers",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Top.",
+   "resposta_dono": "Valeu!"
+  },
+  {
+   "autor": "Erick Marlon",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top, profissionais capacitados.",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Renata Benedet",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor corte e atendimento da Palhoça",
+   "resposta_dono": "Muito agradecido  obrigado, estamos sempre à disposição  e muito obrigado pela presença. Obrigado  Q bom q saiu satisfeita !!!"
+  },
+  {
+   "autor": "Christian silva esmeris",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": "Obrigado amigo por ter cofiado muito obrigado!!!"
+  },
+  {
+   "autor": "Jane Trein",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Educados e excelentes profissionais.",
+   "resposta_dono": "Muito obrigado. Ficamos felizes quando cliente sai satisfeito.."
+  },
+  {
+   "autor": "Arnaldo Filho",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Os melhores de palhoca",
+   "resposta_dono": "Graças a vocês nossos fiéis clientes!"
+  },
+  {
+   "autor": "jayme Daniel",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Bom atendimento",
+   "resposta_dono": "Obrigado pela preferência"
+  },
+  {
+   "autor": "davi",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "top demais",
+   "resposta_dono": "Gratidão"
+  },
+  {
+   "autor": "Pedro de Mattos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente Barbearia",
+   "resposta_dono": "Obrigado Pedro"
+  },
+  {
+   "autor": "Alberson Rodrigues",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento top",
+   "resposta_dono": "Gratidão"
+  },
+  {
+   "autor": "Gilson Leite Borges",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Gilson muito obrigado"
+  },
+  {
+   "autor": "JONATHAS ED MOURA",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Top demais",
+   "resposta_dono": "Obrigado Jonathas!"
+  },
+  {
+   "autor": "Eduardo S. Quint",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Ruan Gomes",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Filho",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado meu amigo!!!!"
+  },
+  {
+   "autor": "Patrick Everton",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Patrick valeu🤝 …"
+  },
+  {
+   "autor": "Robyson Santana",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Geovani Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Mateus Lopes dos Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Mateus"
+  },
+  {
+   "autor": "Rafael Neuberg Tavares da Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Bruna Serafim",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada"
+  },
+  {
+   "autor": "krystoffer lima",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela preferência sempre!!!"
+  },
+  {
+   "autor": "Ana Paula",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Vinicius Ricardo",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela preferência"
+  },
+  {
+   "autor": "Teodoro Fernando",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Gratidão Teodoro! Apareça!"
+  },
+  {
+   "autor": "João Vitor De Góis",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada um abraço"
+  },
+  {
+   "autor": "nicole machado",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Nicole muito obrigado"
+  },
+  {
+   "autor": "Sergio Camacho",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Valeu"
+  },
+  {
+   "autor": "Braian Pinturas",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Braianpriebe"
+  },
+  {
+   "autor": "Caio Fernades",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado. Pela confiança  amigo"
+  },
+  {
+   "autor": "Rodrigues G",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  }
+ ]
+}

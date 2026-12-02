@@ -1,0 +1,571 @@
+{
+ "slug": "jr-barbearia",
+ "nome": "Jr Barbearia",
+ "categoria": "barbearia",
+ "endereco": "R. José Francisco Sodré - Rio Caveiras, Biguaçu - SC, 88160-342",
+ "bairro": "Rio Caveiras",
+ "cidade": "Biguaçu",
+ "telefone": "048999655505",
+ "whatsapp": "5548999655505",
+ "nota": 5,
+ "num_avaliacoes": 77,
+ "maps_url": "https://www.google.com/maps/place/Jr+Barbearia/data=!4m7!3m6!1s0x95274c18a722c8b3:0xf11b44d4de86e2c!8m2!3d-27.5084869!4d-48.6442089!16s%2Fg%2F11gdk_695_!19sChIJs8gipxhMJ5URLG7oTU20EQ8?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 14:00–19:00",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 09:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RCuBnl5O5DcEEaX3gj7ozPFMDxQZ7xNTTZ_c3sqYHrhVALZ8hDyYFVWXOP955uDMNSVuK14CYi9YrVp_NbICLzbtBkSGSi632seAlow4Ehd76_4OqJhr7DFI-CUPOX9RfJCwex=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Deyvison Zanchetta",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Bom atendimento, cerveja gelada, preco acessível!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Marcos",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Super profissional. Passei por acaso a frente e parei pra acertar a barba, acabei pedindo pra cortar o cabelo também. Junior é muito profissional, atencioso e comunicativo, é claro, barbeiro fera. Ambiente super agradável, climatizado, acolhedor e limpo. Quando eu passar por Biguaçu, irei novamente 👍👍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mardani Loja",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Ótimo salão cortes modernos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jéssika Andrade",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "Ótimo atendimento, ambiente muito agradável, tem wifi, briquedos para as crianças e sempre uma boa conversa. Ideal para a família.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabiana Santos",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Corte bom e barato",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "The Rocker",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Sempre muito bem atendido!\nRecomendo a todos os amigos aquida região de São José e Biguaçu.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Mota",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Gente boa e excelente atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hugo Borges",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Excelente, muita qualidade no serviço e atendimento, preço justo. Recomendo muito.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "gean jose botelho",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo local para cortar seu cabelo e fazer aquela barba bem feita.\nE sair com aquele visual novo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andre luiz Schmitz",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "Ótimo lugar para faz amigos, atendimento nota 10 .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ALEXANDRE LISBÔA DA SILVA",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Bom lugar com boa conversa. Faz barba, cabelo e bigode. Preço justo. Serviço de primeiro.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aline Damasio",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Profissional excelente. Local arejado e ótimo atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cesar Steven",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótima localização, próximo da Doce & Pão, excelente atendimento, recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliano Borges Barcella",
+   "nota": 5,
+   "data": "Editado 6 anos atrás",
+   "texto": "Lugar muito legal !\nBarbeiros profissionais !\nAtendimento top !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Junior Maciel",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Melhor barbearia .top top top sem comparação\n\nJunior e Bruno os melhores...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo José de Sousa",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Lugar muito legal, atendimento dez",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Professor Leiroza",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Higiene e atendimento nota 10!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Quadros",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Preço honesto com serviço de qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo Pantolfi",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Mto bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ezequiel Muller",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "gordinho saliente corta mt",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandre Panceri",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente, recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Teodoro",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rogerio Coelho",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento toppp💪",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "William Perez",
+   "nota": 5,
+   "data": "Editado 6 anos atrás",
+   "texto": "Melhor barbearia da região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Tl",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Otimo atendimento e serviços",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mano Venicio",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "O Júnior é show!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel aniceto antonio",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sidnei Martins",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo atendimento !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Lupatini",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Melhor de Biguaçu!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandre Furtado",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristiano Simas",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Legal",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ariani Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "alexandro teotonio",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gilliard Correia",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cícero Luiz Santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mayco Ribeiro",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Principal",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Lima",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Casagrande",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Marcelo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Braz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gusttavo Henrique",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Alberto",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Irontadeu",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gelson Douglas Dos Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Versos e canções",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arlene Sagas",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iara da Luz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliana Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Scorteganha",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Costa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristian Alef",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vanessa Demetrio",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amarildo De Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Teilor Eduardo",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Iaroch Vieira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "h play",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wálisson Correa",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cleuber José Koerich",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Medeiros",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natalia Vargas",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel 85",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Eduardo Alves",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João pjr",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Alexandre",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Evandro Edsom",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Eduardo Alves",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Rieg",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Chupeta De torbal",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Magalhaes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Hasse",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Richardy De Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Eduardo Alves",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rian Oliveira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Eduardo Alves",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wanderson Souza",
+   "nota": 4,
+   "data": "Editado 7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maycon Cristiano",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciano Schmitt",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

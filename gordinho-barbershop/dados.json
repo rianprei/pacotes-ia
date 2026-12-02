@@ -1,0 +1,356 @@
+{
+ "slug": "gordinho-barbershop",
+ "nome": "Gordinho BarberShop",
+ "categoria": "barbearia",
+ "endereco": "R. Padre João Batista Réus, 2012 - Sl 05 - Caminho Novo, Palhoça - SC, 88132-300",
+ "bairro": "Caminho Novo",
+ "cidade": "Palhoça",
+ "telefone": "048991209080",
+ "whatsapp": "5548991209080",
+ "nota": 4.9,
+ "num_avaliacoes": 40,
+ "maps_url": "https://www.google.com/maps/place/Gordinho+BarberShop/data=!4m7!3m6!1s0x95273524f965c2ed:0xac48135039c92199!8m2!3d-27.6436873!4d-48.6872639!16s%2Fg%2F11rc0fnkrc!19sChIJ7cJl-SQ1J5URmSHJOVATSKw?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://instagram.com/gordinho.barbershop",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–20:00",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 09:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R7vavmcercWlKTw63EhB3Ddp4dl4oUc-_5lb03A0QbS_ec-DvN5mYDj2pYtnsq6Psz5Xz6sY6rmQVpWHPacobSQDhvAQUq-vCKXeDMra5iwNMTtNbynmEfXlUVtp4L23wZkTes9QlgyT4Q=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SQuUEbcNijl-xjtT7D28huCZmYxxfRxWJILt0eHINfh-vpUsKhnW5mzb_rhEKQjGMAD9npBUgw9e1qX_LzFioW6YbYzQW1cSafZesKW8TZdDsWPD8cma1M3B--7KBNhtBQvktml_Lm5XU=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SKMJS5Vvj-oTwI08h6P81HOWQahmUW9IYQr9Glbi1HL2DjwrDWQDexZMV3hXedPmLOK4Ia870curZBuG5076Vxz1QqyA7KaLzt8CuTGbY1I_BQ26I0kZPJdXVIIYNY0Xf98vWdjbkyseg8=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q05p4_Pm2SGiTPq9HaCdZrZ4dA0fQwy3VBIbJEXnC9L51_BdFqSqz0BtEM8HJKYYrkdqwO4cThlDcyi74Zcsr2FrR5GoTWbpeuiEejIbYx_gebj94gClPio045woR9sfUbjcXSiRloBgM=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RIkYP9uwK1gt4JhSt3qmT7P2H3UOJ4gIQceuf8Sb2nDHJ4g9ux-xAn4tWlu4w8oNPCDwmj5rDBTzihKmI_24t1s9lW6xlW_xHBJkwMSAOZwsKjqkffpq_ufS0Fqv7s55ozXc_h2r9ZCJae=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RfMfFKGiHV2g4ki_a1dAUGYPWQEuT84h1op1Kl3KdGEggk9YmEAdGNkAhSOfTN3JF0Ocggl7j2bPqzcm7P9zX6rRuzDy53lFSnaNdfVsK-92rOZKb3C4BSVBBH3xUJbrs3R0bN3znc8qs-=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R-gJIDsQq_Ohd0lYDEvOAmfuc1CfZte7KjakvWmnmj--fkwuKRkDSyTb7YMyZK3qqAO51JfheGkmvlNFxzmr1W8wBwxhcv7W7RXDhS9Kyz7ExBiMSSXpgJXm5QxD4pfynPMCEKT26D4lyM=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S4EkdIuY_quzBihSNs0JMpK1wneGTJputSBAZc1fGWn17IuBJYtKfLYpjTmy6Ygts1wKMdbMiHrX63bamUAO6ICMyHdyUKSRQza-6xVqFKs_f8SJin-o7XJXHE6m7dG1dpkHEEWhSKFoVQ=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QgL39LtPy8k_e6g0BBFz-ThlUtDxZg3t_tv0igmcUk9wJ7FhiI36gu3Xx75JuVI5tin_cmthQ-bjC_jg90wSNnJ-achveDEKfnltoV3ouWKR7Tr2YR6H5xgQNaKTo7LM-aEQB56Q=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tc0U0PY3PT_kXhd_5jmJGgqlN5mrY-LUSUCiu6g5H1QiLfNhrWh7V_1YOukimkQxOV9tcbN2OORLS60UXoiTdm7yJZRi0uLyTy99mwE7rAoPBbCTaP3GBjwu3tysVG8OUuEPTt_l7UIcQX=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TUDjEEnFMSs55oh2LcQmc-mZPlzAT3sgo7lfRzyHnFybNcmJpoXQ6x4U3fVmEYAIgLwIjq10Y7fm2BTZx2aXt8BIvRtdLQVhhm2meXxEO6ttE42539b1PwKs99Eeq-QldDL77WbSFlvGMV=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q8WdiNqEjrtR_WlPcH9ImQ4k0QYT3FXaxmBVSZ21JcOnUNwpksRr4XaGXvP32rvYOQPn9BZi39yyabek0yvXMspy_QebYpAO1UAzlsbZ7hac08LxqXbaWy8VXVHZnf6YHJjfdStMapUnqw=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Leonardo Moraes Ferraz",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Aqui é sem erro! Excelente atendimento, corte de qualidade e preço justo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mateus De Arruda Viegas",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento excelente!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Palloma Amanda",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Maravilhoso atendimento, ambiente aconchegante, e tratamento diferenciado. O melhor da região 👏🏼❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mateus De Arruda Viegas",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento de qualidade, ambiente organizado, clientes com uma atenção especial no atendimento.\nAmbiente show de bola!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sandro Silveira",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Reis",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelentes profissionais!\nPessoal gente boa demais. Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vivian Oliveira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Faz alguns anos que meu filho e meus sobrinhos cortam o cabelo com o Allan e não troco por barbeiro nenhum.. Ambiente limpo e organizado, ótimo atendimento, paciente, caprichoso.\nSuper recomendo ⭐⭐⭐⭐⭐",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Veiga",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Melhor barbearia da região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rogerio Nabhan",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Exemplar, tratamento vip , ótimo atendimento e serviço totalmente profissional!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edenilson Mongelo Junior",
+   "nota": 5,
+   "data": "Editado um mês atrás",
+   "texto": "A melhor da região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicius",
+   "nota": 1,
+   "data": "4 anos atrás",
+   "texto": "O cara fez um degradê sem disfarce em mim vtnc",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kelly Nascimento Macedo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elias Machado",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Recepção top, corte top! Nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristopher Bonette",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar e profissionais excelentes!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabryel Pedro",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar maravilhoso e atendimento top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nathan Santana",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Corte na régua, e fora a resenha que é de graça 🙅🏽‍♂️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Rosa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Degradê e atendimento diferenciado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pablo Henrique",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento de excelencia!!!\nQualidade no trabalho!!!\nMelhor barbearia da palhoça!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Antonio Silva - AST Representações",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top Demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "pคтคтყx",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Game Pass",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Pedro",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "JrSantos M.I.",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Gasperi",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriela Rios",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amanda Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isabelly Ferreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hector Dallacosta",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Davi Nascimento Macedo Silveira",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dirceu Junior Firmino",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vini Marley",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "C2",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "andrei corte",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alan Patrocinio",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "L Freitas",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Debora Perdomo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ryan Yitoo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Serapiao",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Prim",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Escola Soberano",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

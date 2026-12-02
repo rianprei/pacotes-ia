@@ -1,0 +1,447 @@
+{
+ "slug": "barbearia-corte-sagrado-palhoca-centro",
+ "nome": "Barbearia Corte Sagrado - Palhoça - Centro",
+ "categoria": "barbearia",
+ "endereco": "R. Ver. Osvaldo de Oliveira, 3974 - Sl 04 - Centro, Palhoça - SC, 88131-200",
+ "bairro": "Centro",
+ "cidade": "Palhoça",
+ "telefone": "048999575225",
+ "whatsapp": "5548999575225",
+ "nota": 4.9,
+ "num_avaliacoes": 53,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Corte+Sagrado+-+Palho%C3%A7a+-+Centro/data=!4m7!3m6!1s0x95273566ad440879:0xb1bb3386058ba656!8m2!3d-27.6545425!4d-48.6725313!16s%2Fg%2F11w3kg_s33!19sChIJeQhErWY1J5URVqaLBYYzu7E?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 09:00–16:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWJofsQ8SLNZKfqG_z7ABtfoUJ465pKB1sHNImxVaeD_f8Ejx55CQFQBVVAIlTSu0q_E_tcflYMF81NrX264y55dhXGmeAwxxY7U8z2fuAabaxiO1_CF_-k6Z8k3biA2rTePo=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RS_5zWlYimwK3_GJfV-THt8o5uCj37nLXR_jxooKgZZsZ7enMo5uw9CGDlFjK9F1MClOnb9mU6dbyJ-GPZO9qAID5SnYnUFaDm8vROvNamKScps8Rm-gxz086wworhVmcXrzKQKQ=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S8zVsBfre-gaqlIvDg87K4w5mh5RKyNmTfAIHMmdChR86YFKTEAK4GDuEp2uVwGGPABPQ5I_JSYen9XtX0j4Q6gDno42GEt--VQQgFVkkE2PY0rbiO6yorR-ZZi-SK75biv40a=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RtGyrH13vnfCpGsNrJ0JfKFE1JoAg6QVM0urKBbOA8OfIFQM0aulrpB714OSPWm7mJpiOK5_rEk40vmHstEOrdGsGQz6F5oIBlP_4HeVitKKal37RiT76YuUnA_Am_WOxFGbebBw=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QRZmnLTcBtbayVVWTtIT2SsVi1MwSAbGfuFDy4t4X9rv0tz5DFA_bed2xILj5gBY9fFkmab1Knav2qOVB8yKYA3WDJMnqshlBCqz-eFnKZpFD9LQCKNJi586hCdnUghTpllX4YNA=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RGQ5p-74304LBLgm578_dYW2zK-syjkUAjm-lTj-ZBh78exz0pjZ3PHwZ7TAJhgd1m3ILf0L2Anx6UIDa4exw0c40lwSCCPoNrTKEZfJ02ivBVMyKlFUpkth55Lw0bfrTiUQSv6g=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RRiJeAdFqLK9zNN-4fhcXQHgWZC4c_sc0zA_NxcFJSq9aNgGH4mBrso9CRbESNp2LAE82lYRVGqfigVnwWHoRYsVtwS-HRutmH4kHmzqfd-cadfWX7XhaoobGu30Ad7HFUsW0K=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TNfk9hIkMgMGhpbKVZvtRUUMT7NAnDWnWgFymYz-zyECLBsZsjLWBcCJvgTi2L6OOEdjgSHFDMg9jJ1wPSp5u_rs6F99mewePkHqhm1wl7lWNVb8CPw3QdbZx9hJ-I1p_4Lv2R=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SM_ANVvmtPJPfhMSmiQgkDaI61Q8PdFejTnjWxIzXXK8z3mfC2ETPfPHEJKTR1WHvchLNmL7bRV9-qif8y_HmTNkNHbGL90-9vL8-4muFEAIwmCMmaelyarRchjB0PQOd04DZ9=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TNShq9l-qVsl8DeeSoOda-Bxti_Sr_qGKSn8xnk77MqUtXyGLGXsOTb2jkKal_cYwSnMOq0xgBQwyWh-cj0ggrcv5NBQmYBPvOUV_t9PlZc06T_MSAS6vOHuQE6WK6FslAhyA=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rn-KiQRJVkTVaypICEeCswYpsSwJ_JJC7W-PCB3aMPdpL13lTrIqPiAw_AR51Gt3ik7EaxWSQwQhIpIooz4lSHXXBi6lUeplgpDONOh_nJj0jIKwOvYRYpTnE4R0WQBB0WB4k=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QXVuMIp08IABnse30iBBvO2P1SPgHJixto6AS2iO2BSO5sJ8ewnlGrZnsRbfB7RACvwJ7bgDh4WLQpyAvpU_jX9dtuKdPbSQNQvfmzUnz3UYRh6IWzQKt9-_JxcTPqYXTG7kqxgw=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "João Pedro Portier",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excepcional,\nAmbiente muito agradável, com excelentes profissionais. Fui muito bem recebido, recomendo para todos!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Henrique Szpoganicz",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Recomendo muito,ótimo atendimento,custo benefício é muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luan Alonso",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Barbearia top, atendimento excelente, recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fillipe s2",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O atendimento foi excepcional desde o momento em que entrei até o momento em que saí. A equipe demonstrou grande profissionalismo e atenção aos detalhes, o que fez toda a diferença.\n\nO ambiente é extremamente organizado e acolhedor, criando uma atmosfera relaxante e agradável para os clientes.\n\nAlém disso, o corte que recebi foi realmente diferenciado, superando todas as minhas expectativas. A qualidade e a precisão do trabalho são notáveis.\n\nParabéns a todos pelo excelente serviço prestado. Com certeza, voltarei e recomendarei a barbeariacortesagrado a amigos e familiares.",
+   "resposta_dono": "Obrigado pela preferência, Filipe.\nO sagrado toque de elegência."
+  },
+  {
+   "autor": "Hemersom Mota",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Uma Barbearia para você que procura um excelente atendimento com aquele corte de cabelo estiloso ou social com um preço que cabe no seu bolso.Super indico essa barbearia e deixo aqui meus parabéns…Vocês são benção para essa cidade😃👊👏🏻👩‍👩‍👧‍👦🏠👏🏻👏🏻😃❤️👊🙏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andrey",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Profissional no que faz! Atendimento de excelência!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Recomendo demais, atendimento pelo whatsapp rápido e prático, fui muito bem atendido pela gaby, uma ótima profissional e muito gentil. Voltarei mais vezes.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Miria Bueno",
+   "nota": 3,
+   "data": "2 anos atrás",
+   "texto": "Diz que só trabalha com horário agendado, chega na hora não abre o salão no horário agendado, sábado 9h da manhã, esperamos 15 min pra abrir, desistimos, já tinha 2 na frente esperando abrir, não marque horário, se não tem compromisso com o cliente.",
+   "resposta_dono": "Olá Miria, tudo bem? \nNão existem palavras para suprir uma péssima experiência, mas pedimos desculpas. \nRealmente tivemos alguns problemas nesse dia, mas alteramos alguns processos internos para que não aconteça novamente e que possamos sempre zelar e respeitar nossos clientes. \nAgradecemos seu feedback, pois é o que nos move para continuarmos crescendo e melhorando nosso trabalho. \n\nEspero que possamos receber sua visita e que você possa ter uma experiência completa em nosso local que sempre trabalhamos. \n\nObrigado e estamos à disposição."
+  },
+  {
+   "autor": "Júlia Vieira Fraga",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Levei meu afilhado nessa barbearia e ele me disse que foi a primeira vez que acertaram o corte de cabelo dele. Voltarei com certeza!",
+   "resposta_dono": "Ficamos felizes que ele tenha gostado, Julia.\nObrigado pela preferência.\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Thiago Ademir",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Que falar chato como sou detalhista com a barba e cabelo o Alisson top no atendimento tirando o lugar ambiente aconchegante top atendimento virei cliente mensal top mesmo super indico .....",
+   "resposta_dono": "Obrigado pela preferência, Thiago.\nO sagrado toque de elegência."
+  },
+  {
+   "autor": "Vandrigo Bento",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Cortam muito bem o cabelo adorei, também fui bem atendido o pessoal é muito bem educado! Parabéns!",
+   "resposta_dono": "Que bom que gostou da experiência Vandrigo!\nObrigado pela preferência.\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "vikings trader",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "excelente atendimento, minha barba é dificil de fazer e conseguiram perfeitamente, sem falar no pós barba, que foi sucesso;",
+   "resposta_dono": "Ficamos felizes que tenha curtido a experiência Vikings Trader !!\nEsperamos vê-lo novamente.\nObrigado pela preferência.\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Jonathan Gonçalves",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Por tbm ser barbeiro e ser chato e detalhista eles mandam muito, tanto no atendimento quanto no corte parabéns.",
+   "resposta_dono": "Obrigado pela preferência, Pity.\nO sagrado toque de elegência."
+  },
+  {
+   "autor": "Petra Luyse",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente acolhedor. Fui com meu marido que amou o corte de cabelo e o espaço. Parabéns!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "joao vitor cardoso de jesus",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Uma barbearia excelente, ótimo atendimento sem falar dor corte de cabelo que é o melhor da região",
+   "resposta_dono": "Obrigado pela preferência, João.\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Alexis Aguirre",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente corte de cabelo. Voltei mais vezes e os preços com esses planos são sensacionais.",
+   "resposta_dono": "Obrigado pela preferência, Alexis.\nO sagrado toque de elegência."
+  },
+  {
+   "autor": "Alex Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O Ambiente é bem aconchegante. E os profissionais são muito atenciosos. Trabalham muito bem. Super recomendo.",
+   "resposta_dono": "Obrigado pela preferência, Alex.\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Marcela Walter",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Recomendo. Meu namorado ficou mais bonito depois do corte de cabelo na Corte Sagrado 🥰.",
+   "resposta_dono": "Obrigado pelo retorno, Marcela.\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Marcos Pinheiro",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Carlos do corte sagrado muito obrigado,\nExemplo de barbeiro! cortou muito bem ! 🙏🏾👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Ciepielewski",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Serviço de extrema qualidade e lugar top demais, além da simpatia dos barbeiros!",
+   "resposta_dono": "Obrigado pela preferência, Gabriel.\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Rodrigo Oliveira - CUSTOMER SUCCESS",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Rapaziada show de bola.\nLocalização e estabelecimento ótimos.\nCorte muito acima do padrão.\nExcelente! RECOMENDO ;)",
+   "resposta_dono": "Obrigado pela preferência, Rodrigo.\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Alisson Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A melhor barbearia da palhoça , atendimento de excelência , padrão de qualidade impecável 🔥🔥🔥🔥",
+   "resposta_dono": "Obrigado pela preferência, Alisson.\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Jocélia Batista",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top! Pode confiar! Atendimento de primeira e ótima localização!",
+   "resposta_dono": "Obrigado pela preferência, Jo.\nEsperamos vê-lo novamente em breve!!\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Júnior Cordeiro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia bem localizada, amplo espaço e barbeiro muito profissional.",
+   "resposta_dono": "Obrigado pela preferência, Junior.\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Douglas Mesquita",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Os unicos até hj que conseguiram acertar meu cabelo.",
+   "resposta_dono": "Obrigado pela preferência, Douglas. \nO sagrado toque de elegência."
+  },
+  {
+   "autor": "Pedro dragãozinho",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Poderiam me tirar uma dúvida, vocês fazem moicano com luzes?",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dr. Lucas A. Batista",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento e excelentes profissionais!\nRecomendo!",
+   "resposta_dono": "Obrigado pela preferência, Lucas.\nEsperamos vê-lo novamente em breve!!\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "igor barbarotti",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "barbearia de respeito",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Motta",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Atendimento excelente e ambiente ótimo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Washington Rodrigues",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Coisa mais linda desse mundo ❤️🚀🙏🏾",
+   "resposta_dono": "Obrigado pela preferência, Ton.\nO sagrado toque de elegência."
+  },
+  {
+   "autor": "Mario B. Neto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Profissionais de excelência, super indico!!!",
+   "resposta_dono": "Obrigado pela preferência, Mario.\nEsperamos vê-lo novamente em breve!\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Maicon Soares Barbosa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbearia da Palhoça. 👏🏻👏🏻👏🏻",
+   "resposta_dono": "Obrigado pela preferência, Maicon.\nEsperamos vê-lo novamente em breve!!\n  \nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Jhonas Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Lugar top\n\nCom profissionais exelentes",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fhelippe Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Número 1 dos cortes os cara são bom",
+   "resposta_dono": "Obrigado pela preferência, Fhelippe.\nO sagrado toque de elegência."
+  },
+  {
+   "autor": "Diego Lionda",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A melhor que tá tendo famíliaaa, chamaa!",
+   "resposta_dono": "Obrigado pela preferência, Diego.\nO sagrado toque de elegência."
+  },
+  {
+   "autor": "Renato Santana",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ximena Fernandes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbearia disparada",
+   "resposta_dono": "Ficamos felizes que tenha gostado!!!\nObrigado pela preferência, Maicon Luiz.\nEsperamos vê-lo novamente.\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Guilherme Monteiro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento e estrutura.",
+   "resposta_dono": "Obrigado pela preferência, Guilherme. \nO sagrado toque de elegência."
+  },
+  {
+   "autor": "Tais Santarosa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excepcional!",
+   "resposta_dono": "Obrigado pela preferência, Tais.\nEsperamos vê-lo novamente em breve!!\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "cassio avila",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento Top!",
+   "resposta_dono": "Obrigado pela preferência, Cassio.\nEsperamos vê-lo novamente em breve!!\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Dillan Martins Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento!!",
+   "resposta_dono": "Que bom que gostou da experiência Dillan!\nObrigado pela preferência.\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Gabriel Griep",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "TOP DEMAISSS !! QUALIDADE !!",
+   "resposta_dono": "Obrigado pela preferência, Gabriel.\nO sagrado toque de elegência."
+  },
+  {
+   "autor": "Thais Sonnentrahl Niederauer",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tomás Granemann Torresini",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Salvatore Faria",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente serviço",
+   "resposta_dono": "Obrigado pela preferência, Tore.\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Jr",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Que bom que gostou da experiência !!\nObrigado pela preferência.\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "tomtom",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Violão Falante",
+   "nota": 1,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Padilha",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Br- Lokão",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Que bom que gostou da experiência Br - Lokão!\nObrigado pela preferência.\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Tiago Fonseca",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Que bom que gostou da experiência !!\nObrigado pela preferência.\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Jailson joão Pereira PH",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Que bom que gostou da experiência !!\nObrigado pela preferência.\n\nO sagrado toque de elegância."
+  },
+  {
+   "autor": "Luiz Augusto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Que bom que gostou da experiência !!\nObrigado pela preferência.\n\nO sagrado toque de elegância."
+  }
+ ]
+}

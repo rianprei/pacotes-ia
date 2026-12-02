@@ -1,0 +1,237 @@
+{
+ "slug": "zpires-concept-hair",
+ "nome": "Zpires Concept Hair",
+ "categoria": "salao",
+ "endereco": "R. São Pedro, 1215 - Lj 01 - Areias, São José - SC, 88113-250",
+ "bairro": "Areias",
+ "cidade": "São José",
+ "telefone": "048991391750",
+ "whatsapp": "5548991391750",
+ "nota": 5,
+ "num_avaliacoes": 23,
+ "maps_url": "https://www.google.com/maps/place/Zpires+Concept+Hair/data=!4m7!3m6!1s0x6c2c293ae19ada75:0x79df137f2b26e39!8m2!3d-27.558081!4d-48.6266966!16s%2Fg%2F11zf3qvmtd!19sChIJddqa4TopLGwROW6y8jfxnQc?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://www.instagram.com/reel/DTbsAT4jCJK/?igsi=Y21od29mamJtazBn",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–18:00",
+  "terça-feira: 09:00–16:00",
+  "quarta-feira: 09:00–18:00",
+  "quinta-feira: 09:00–18:00",
+  "sexta-feira: 08:00–18:00",
+  "sábado: 08:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RbQUXY3gdQAAMYIvV6tZ0ePM3INJHDal0wVCS96WFHXVf7PHGulwbXNeUid49uCEoYxCSGDgikt647C3xbjrx8rIVSn2BuJs_oN7XjHvAdr2vrt0x00I99oEtSYs2qwagKOKTW6kTUUJze=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RDOs2bxg1K7_SWBodAn1gn9fUUMgGvqyXfLPou-ZBfvsX5PaaJP6QoAp3xVDl_G_zzIEwaF_xlErw7Ac-wqv6Bl1VL5a9Hmuz4OZPL8Fd5Fx13lFFiKQSTPeHzMD1XSadBETVi9WXBPQ9e=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qee2x-mKnK9MNfB-5DDa8WufXAG-kLf1EbC8MZ3wYvVEgMFAvjwip1Q7ZprF8BAxMe-nLbR62qEP2368RTw0MBfSSs4G73v7TpddAQQ8xmXjR_y_PwRKeQYbHApnUOlmFCid21leLcK9m7=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qip61DgOXMC8i9cnYJW6Y68svrXi1Btk4Tau3e5Pj7iN_9_Q-OOVb5pktRnB4lpQMztI8Bu4i6HJHyWDGWjKYVvbelufKXO3zUX5HNyms73GS6Hk-EkRfYzLVOlNAq8GmrUEZpd5nE55jf=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QwiPDrpifOZp2Z6_luqCaXXyM500K1XGlzF_LoK_CWR4aYAyqpg8Hsz5sRcVnA4Q796TKAQcWdyA2rB1PIoo6L1Ll-jErrBfhFdnayb1c7SrFO4Ohqg37SZfn2PD80pbL_SbV1P32fdg31=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RCijG7ahwQiWrvoKUy7diCqky6WOEOCRsOkVKr4HqhiipLjmIEAExk43xfYl14BOjhTMB-WGASX4q1b5ddMegdooZFMbJZSEpsx6aJoQDKBrOcSM-5MGl_LkPu7jGf39JtPRHuzSZNe5l6=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QBDZqKdlyXD5E61prnOww-krTzRohr3xzttKGANB4k_IkL1atVFzg-R4BisP2m4u8FoH3ew1bC-LQJX2pKDnYLcqz3vyUPLP6VvLb3F-3JSdiaCrnco0BiGAEd0AmKFI7cvs-1c6le9PCp=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3upzrEIscBukFHZFb1Sa52qPFc4Vv9X93HmXNq4ZVdmBBLLm7r8g4o8849m82SWMcB3J7h8jk8ZU4FGv5gvPA8JheBikQhF9Rt1vKNgDkBL7a4b4VrPy2_kIYTXAKNKZLLOSUIlVSH_VE=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TfFMzCQaCuL_lcoiXbxRl2P9d3qwGXqGSm6vH3i2SGHUwrJzSBYtwaUEU5J8DiIvz0roW0G-fWqSK4bQ__XHjBF0EerekQ__PWPXU2N7w7mG2Sz6NGRMtsSIeYPE_7Le05hRCBCx9624J7=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TkZ1TXnvSEM2D1qAv4_QKgoZFuEAYIt_SiDYAVgDg8_iGwMppFmhUTAdId4uelw1HtCaWMX13uy3mlgvShd20DEZXK58e25Cy54xeOsJJBCGj1VWesqMjmCNwOsIQndVS1I1ROsO2O65I0=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TQrc1IYiCh5-EfO6LJEFw1VY7H7Nc_LjcOxpcDOV9F3x18B0dCEEGFpUXUXJkXupaG0u8rQ0PWfeUuNhO1R9slHPGbQtzH6PfvA0XL8QBwRSolEmcblFv4vzG6Oe2Tzek4g9rAU7i2C2Nm=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SY2CFRKu9qb80KhKoXxX8iU3F3-jXSwLJHD0v7j9rdQ-BYIsrA7iLHhiveVKVk8TUczBwUbIUeHA9H58JaZvvyeFzZfhiFeoZGC1tn7U8p8gf_mDL1FL4lRFpBZzlqTjfoaoDfdVRDs2sx=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Aline Pauli",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Uma profissional excelente com anos de experiência, muito cuidadosa e especialista em ruivos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vera Melim",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Super indico os serviços  da profissional  zileide. Competência  aliada ao profissionalismo so tem a dar certo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Larissa Figueredo",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Profissional excelente. O trabalho de muita qualidade. Eu recomendo de olhos fechados",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Zucleide De Oliveira Figueredo Rodrigues",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Otima profissional recomendo.Trabalha com otimos produtos e tem uma vasta experiência.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Catia Sell da Silva",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Se você procura alguém que realmente entende de beleza, pode confiar de olhos fechados! ❤️✨\n\nEla é simplesmente perfeita em tudo que faz: penteados, corte, mechas e maquiagem! 💇‍♀️💄\nCada detalhe é feito com muito cuidado, bom gosto e, principalmente, com aquele resultado que faz a gente sair se sentindo ainda mais linda. 🥰\n\nSou apaixonada pelo trabalho dela e super recomendo! Se você quer se cuidar, renovar o visual e ficar maravilhosa, ela é a escolha certa! ✨❤️",
+   "resposta_dono": "Cátia! Obrigada, sou muito grata, você é uma querida,  me lembro de quando te atendi pela primeira vez , não me conhecia mais confiou no meu conhecimento, e sempre cuidei com muito carinho e os resultados foi evoluindo hoje vejo um cabelo belo e saudável."
+  },
+  {
+   "autor": "Bruno Figueredo",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Profissional muito experiente e agradável. Trabalha c ótimas linhas de produtos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jéssica Osório",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Zileide profissional maravilhosa, entende realmente de cabelos e salvou o meu cabelo que tinha tido corte químico em outro local.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hendrich Klaus",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Eu recomendo ela é uma super profissional 👏🏻👏🏻👏🏻👏🏻faz tudo com muito amor e carinho 🙏🙏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carla Cardoso",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "A Zileide é uma excelente profissional. Suas técnicas são modernas e completamente consciente para cada tipo de cabelo. Seu corte é impecável. É super detalhista nos acabamentos. Sem contar nos produtos de alta qualidade ulitizados no seu salão. Sou cliente desde muito tempo e recomendo de olhos fechados.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Teté Coelho",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Eu adoro esse salão super recomendado profissional top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andreza Tatiana",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ótima  ambiente. Dona Zileide é atenciosa e experiente no q faz. Saio já pensando em voltar não deixa a desejar 😊😊",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Karina Bonk",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "A Zileide é uma profissional maravilhosa! Faz um excelente trabalho com alinhamento de fios, coloração, mechas, corte e entende muito de tratamentos e terapias capilares. Sou cliente e super indico!",
+   "resposta_dono": "karina!  Obrigada por dedicar um pouco do seu tempo para avaliar  meu trabalho,  procuro sempre fazer o meu melhor com conhecimento, e  técnicas aprofundadas, e claro com muito amor carinho e respeito. \nespero te ver em breve."
+  },
+  {
+   "autor": "Patricia Azevedo",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Profissional maravilhosa. Ótimo atendimento e produtos de excelente qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Shirlei Beauty Criadora Drentoxort",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Obrigada por salvar o meu cabelo, depois de suas mãos ele parou de cair e está lindo.",
+   "resposta_dono": "Obrigada Shirlei!  Você e uma querida."
+  },
+  {
+   "autor": "Luisana Rodríguez",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Ótima profissional,muito gentil ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jocilene Moraes Souza Vieira",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Super indico amo os trabalhos dela🙌",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gilciane Diniz",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Otimo trabalho, adorei minhas unhas 💅 ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arthur Gameplay",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Simpática e mão boa no cabelo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "CATIA SELL DA SILVA",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": "Cátia! Obrigada, pela confiança  no meu trabalho, é sempre  um prazer cuidar e valorizar  ainda mais a beleza que existe em você . Esse olhar para outro, e o que me faz amar cada vez mais o meu trabalho."
+  },
+  {
+   "autor": "CLÁUDIA CRISTINA DE CARVALHO",
+   "nota": 5,
+   "data": "22 horas atrás",
+   "texto": "Zileide sempre prestativa e muito atenciosa! Sempre um excelente trabalho.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edith Vagner",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Cristina Dos santos",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

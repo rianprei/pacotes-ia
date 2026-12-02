@@ -1,0 +1,1343 @@
+{
+ "slug": "dos-anjos-barber-shop-barbeiro-e-atendim",
+ "nome": "DOS ANJOS BARBER SHOP barbeiro e atendimento Particular a domicílio",
+ "categoria": "barbearia",
+ "endereco": "R. Dr. Tancredo Neves, 709 - Jardim Janaina, Biguaçu - SC, 88162-130",
+ "bairro": "Jardim Janaina",
+ "cidade": "Biguaçu",
+ "telefone": "048991937486",
+ "whatsapp": "5548991937486",
+ "nota": 5,
+ "num_avaliacoes": 181,
+ "maps_url": "https://www.google.com/maps/place/DOS+ANJOS+BARBER+SHOP+barbeiro+e+atendimento+Particular+a+domic%C3%ADlio/data=!4m7!3m6!1s0x95274d4c0ce3cb15:0xdfe12ae8bc53818b!8m2!3d-27.5258797!4d-48.6457998!16s%2Fg%2F11xs2ccdmz!19sChIJFcvjDExNJ5URi4FTvOgq4d8?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–20:00",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 08:30–18:30",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q2xT4p6wPSDtYACCnzD5iCwpc-RN6TRLLwxD1l0WWtE9pXA9jESMTUcKEHMrsuxYQEDCotPLZZiuBA3xdNvwcUwykadUjDJXQCm9rCSkoNQ1Kr8hUfO5gqUQV7WkbscWml6CFT0XZIajCA=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QHY3XkOykHj5h01V1CO624UGios1sjFtoKMoOOkHNiad6CZvUWeVhTHONEia0A27iCh7Xmr4wVoGZO4w9uodRlJUmShPqUvRELA9fWnYxd2pOb-8RuwbGEOvGqyNngv1HNbEefaAdbAy_i=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RkQG73ssBZC1sOnAJQGw8F7lcfP_HktWOI5WKLg8nGePHCVU80Ty7ITgMKxi5PRIvEcCpi-n6W4KqzCZZHsp2K7ik5oMWftMfgGsgAvLdHjDX7X4T_Dsr2TUB1GIfaAjuJz09RB_ZGIBA=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RYTxy3JBajz5gwPKKVID0EbYP4DuxSXPsXQVJ1sizQUuuSADWxywfAtAd8f4gqJpJD3wOYLa1GHnCF4GI2bQv67e8H0uPjRuS7ac3yWMTW5SNnrfxPnk8_2XJNFNKHX6s_5IydOuMcXFlw=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QrRQ5Rutwf5OT2i_exziLo0fPniqAj8Wr1ia6cFmuDM2RFuFYw_01Dsv9l1txC61j432o0YPbQMhJyITikvLtjhs0zcUr-pY5yX5lvp78wEVeF2xCcvgeVQbs61G4N3aXaDdM0UABmrqoB=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TD01GeAenp61ji-Je2blJEvyI4ldL5-q5UpIaCOjVcscG43z4xONfhUS3-Qty-pmkAEhlmt6fOHZxsl29QkwgIhs1ZcZId2Ps_YjcIqhHfYRoophDSuY8K7JubEtwE-uEVPzSvytEEwgYu=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RrhiDLqbkW4LgCk_ysGwoZP_fvqQf-vfaKJkSUIFEWG8YhedJXGYVMbX4mc1EP5LSrsPHo0lQOugIk9wW1TLGbTDGThoUleBhwXtHxdc4dYt0WueEF77o4KvUOoK69CY0LVjEaVif8PMXg=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TkRTqhq5DGsCEnZJeXkXCdkt-qzMz8DOywMOMO4CD0MwfYqd4GY1vJlCr8qG5BB0UB1K5QnyJzoTxDVgzqyjzpqLKjrWQwsvR_P32GLQtElb5KrmfFflVqV5SCXg_jUy-1a4pz0VkoZae5=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SVM_OAbIqwNoWeoeZu1qavFDZk6QJro_rzTl1_qdTnqJM2Y4Z5Ix2M5Q7W6j1mQ7PAgL4A4Vh_G5s3t-bBU_JNjohrjzzwi0DxhwSqaemPOCOCBA7AmvR_vniC2_OzdYZLgz7gr3S5nIU=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TufdfjTVrZ2-A-I_eL9pklHqo0xznMZlXX1G88sjrWiTBkzMXKuFvHh59GBYolGPPSzl17cbvYON8-ArDjdJLdh6P1m8ng6ycaPJwOjTLihMf_5ahDBWU6xXFagE3F7kua_1jf7Qoll-M=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TMDLwsS8MQqClCAC006pvJAZ8RLru2vEnpWXS_xTKCfyBmEMXsdETmoHMFLGqplvqixlNhV-lKn5cA50rz0ETAYiwVQ-HvNWzH8HSuZzQUyHjG_RLKma7U2t_o8FXHOxkUbVbbeU4w9z8W=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TY5idAzTR3k6G-girLrIdKnBadv_SKbs5tV0Zt5AoUNillNkZKgS9Mt6R6UHvfcTIxX7ETi82pG454cKqF0a2rgYZobeCL7lgvbE6ZfkO3Hju5Wuos2ttueTaOEPEgSOhwOdA1Dac34bs=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Vinícius Castelhano",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Corte top demais! O barbeiro manda muito bem, caprichoso no acabamento e entrega exatamente o que a gente pede.\n\nAlém do corte bom, a comunicação é excelente. Sabe conversar, explica o que está fazendo e deixa a gente à vontade.\n\nO ambiente é limpo, organizado, com música boa e um clima maneiro. Dá pra ver que tem cuidado em cada detalhe.\n\nRecomendo demais e com certeza vou voltar!",
+   "resposta_dono": "Muito obrigado Vinícius, É uma honra poder atender e entregar aquilo que você pediu, atender as suas expectativas elevando a sua auto-estima e conectando seu estilo. Deus abençoe meu amigo conte sempre com o nosso melhor"
+  },
+  {
+   "autor": "Felipe Scheidt",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Cara é surreal, trabalho excelente, local adequado organizado simpático ,preço justo e ótimo atendimento nota mil...",
+   "resposta_dono": "Boa tarde Felipe muito obrigado cara pelas tuas palavras pela tua preferência pela tua confiança, Deus abençoe sempre meu amigo"
+  },
+  {
+   "autor": "Alana Carvalho Cunha",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Mudamos recentemente para Biguaçu, junto com a mudança, vieram também aqueles pequenos recomeços da rotina. 💙\n\nHoje foi dia de levar o Isaac à barbearia e tivemos a sorte — ou melhor, a bênção — de encontrar alguém tão sensível, paciente e cuidadoso.\n\nOs pelinhos do cabelo na pele incomodam bastante o meu filho, e podem deixá-lo irritado. E foi lindo ver como, com paciência e delicadeza, o Carlos soube conduzir a situação, respeitar o tempo do meu filho e tornar aquele momento leve.\n\nNo fim, não foi só um corte de cabelo. Foi encontrar, logo no nosso começo nesse novo bairro, alguém que entendeu que cuidar também é saber olhar para além do que os olhos veem. 🥹💙\n\nQue Deus abençoe pessoas assim, que fazem o seu trabalho com técnica, mas também com coração. ✨",
+   "resposta_dono": "Que bom..  essa é minha intenção... Buscar sempre a excelência em poder atender cada vez melhor. Deus abençoe sempre e conte sempre conosco"
+  },
+  {
+   "autor": "Nicole Carvalho",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Sensacional! Levei meu filho de 4 anos e fiquei impressionada com o carinho, paciência e profissionalismo. Quem tem filho pequeno sabe como cortar cabelo pode ser um desafio, mas o Carlos soube conduzir tudo de forma leve e divertida. O corte ficou perfeito! Com certeza viramos clientes fiéis. Recomendo de olhos fechados!",
+   "resposta_dono": "É sempre uma honra poder atender... Contém sempre conosco aqui na DOS ANJOS BARBER SHOP. \nDeus abençoe 🙏🏻 …"
+  },
+  {
+   "autor": "Antonia Paim",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Fiz o primeiro corte no meu bebê ficou lindo também cortei e fiz a barba.. ficou muito perfeito igual ao da foto sugestiva... Super recomendo e voltarei mais vezes!!",
+   "resposta_dono": "Meu muito obrigado pela preferência e confiança. É uma honra ter feito o primeiro corte de seu bebê... Contém sempre conosco. Deus abençoe 🙏🏻 …"
+  },
+  {
+   "autor": "Marcos Antônio Dias",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelente profissional! Fiquei muito satisfeito com a qualidade do serviço e com a atenção dedicada durante todo o atendimento. O ambiente é muito agradável, limpo, organizado e tranquilo, proporcionando uma ótima experiência para quem deseja cortar o cabelo com conforto. Além disso, o atendimento foi ágil, sem perder a qualidade e o cuidado nos detalhes. Demonstra muito profissionalismo e competência no que faz. Recomendo com certeza!",
+   "resposta_dono": "Muito obrigado Marcos conte sempre com DOS ANJOS BARBER SHOP para conectar o seu estilo e elevar a sua auto-estima. \nDeus abençoe meu amigo."
+  },
+  {
+   "autor": "MAICON QUERINO",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Tive uma ótima experiência nesta barbearia. O atendimento foi excelente, com profissional atencioso e educado desde a chegada. O corte de cabelo ficou exatamente como eu queria, com muito capricho e atenção aos detalhes. O ambiente é agradável e organizado. Com certeza voltarei e recomendo para quem procura um serviço de qualidade.",
+   "resposta_dono": "É sempre uma honra e um prazer poder receber cada novo amigo e cliente.... Nosso espaço foi criado para elevar sua autoestima e conectar seu estilo... Conte comigo amigo... Deus abençoe sempre..."
+  },
+  {
+   "autor": "Williams Novaes",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Eu levei meu filho para corta o cabelo,\nNao foi so um corte, foi uma experiência  sensacional, o estúdio e muito acolhedor e aconchegante, meu filho saiu com um sorriso  de ponta a ponta, ele ficou satisfeito  com o corte, obrigado e meus parabéns ao profissional  que nos recebeu com muita genteleza e demostrou um carinho gritante pela a profissão, voltaremos senpre!",
+   "resposta_dono": "Que satisfação meu amigo Williams ... DOS ANJOS BARBER SHOP nasceu com esse intuito, conectar o seu estilo elevar a sua autoestima, minha maior satisfação é ver a satisfação no rosto de meu cliente.  Conte sempre conosco \nDeus abençoe 🙏🏻 …"
+  },
+  {
+   "autor": "renato chaves pereira",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Foi minha primeira ida na barbearia e achei toppp o atendimento e o corte ficou perfeito, parabéns Carlos",
+   "resposta_dono": "Muito obrigado Renato..  é um grande prazer poder elevar sua autoestima e ajudar a conectar seu estilo..  conta sempre com nosso melhor atendimento.   Deus abençoe sempre"
+  },
+  {
+   "autor": "Shardson Lopes Gonçalves",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Excelente profissional, perfeição nos detalhes, ambiente agradável e organizado. Podem ir sem medo!\nParabéns e sucesso 👏🏻👏🏻👏🏻",
+   "resposta_dono": "Muito obrigado meu irmão Shardson... Deus abençoe sempre amigo"
+  },
+  {
+   "autor": "samuel fernandes",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Fui super atendido, o Carlos  é um baita profissional, educado e gente finíssima. E o local é bem aconchegante e agradável. E eu recomendo demais !!!!",
+   "resposta_dono": "Muito obrigado Samuel... Deus abençoe sempre"
+  },
+  {
+   "autor": "Joao Levi Oliveira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Muito bom o profissional, ambiente bem aconchegante. Parabéns pela qualidade👏🏾",
+   "resposta_dono": "Muito obrigado pela confiança e preferência..  Deus abençoe sempre 👍🏻🙏🏻🚀💈 …"
+  },
+  {
+   "autor": "Gilson Goetten",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Lugar limpo arejado, otimo atendimento, otimo proficional, minha primeira vez e com certeza cliente fiel.\nObrigado pelo carinho e atenção.",
+   "resposta_dono": "Muito obrigado Gil É sempre um prazer fazer novos amigos e poder ajudar a elevar a sua autoestima e reconectar o seu estilo... Deus abençoe"
+  },
+  {
+   "autor": "mauricio alves",
+   "nota": 5,
+   "data": "Editado uma semana atrás",
+   "texto": "Ótimo profissional,o cuidado com o cliente faz a diferença,a excelência no atendimento é extremamente ótima, voltarei com toda certeza 😉",
+   "resposta_dono": "Muito obrigado Maurício Deus abençoe sempre"
+  },
+  {
+   "autor": "Alexandre Rodrigues",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente profissional! Muito atencioso aos detalhes e ao que o cliente pede. Melhor experiência que já tive em uma barbearia. Recomendo a todos!",
+   "resposta_dono": "Muito obrigado Alexandre pelas suas palavras dos Anjos barber Shop nasceu para elevar a sua auto-estima e conectar seu estilo atendendo os seus anseios. Conte comigo, Deus abençoe sempre"
+  },
+  {
+   "autor": "Lawrence Brasil de Oliveira",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente atendimento, profissional de primeira qualidade,vantagem de poder agendar o seu horário e, se nao fosse tudo isso, ainda cobra um valor justo. Ganhou esse freguês! Vou voltar!",
+   "resposta_dono": "Muito obrigado meu amigo Deus abençoe sempre Lawrence conta sempre comigo"
+  },
+  {
+   "autor": "Victor tiago",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Primeiramente falar da pessoa do Carlos...\nHumilde. Bom caráter. Extremamente Atencioso com os clientes...\nExcelente o trabalho dele com o corte..\nParabéns..sucesso...Deus te abençoe..ganhou um cliente",
+   "resposta_dono": "Muito obrigado Victor Deus abençoe sempre amigo conte comigo"
+  },
+  {
+   "autor": "Gabriel Rutz",
+   "nota": 4,
+   "data": "Editado 5 meses atrás",
+   "texto": "Barbeiro super daora,gente boa e super profissional.recebi o corte que pedi,mas q pena que não veio degradê,foi passado a zero nas laterais.de resto tudo perfeito",
+   "resposta_dono": "Boa m dia meu amigo Gabriel... Qua pena que não consegui atender suas expectativas 100%, prometo que vou buscar melhorar na próxima vez.\nPeço desculpas, sempre falo que meu cliente só deve sair da cadeira quando estiver 100% satisfeito... Da próxima vez pode me falar se achar que ainda não era o que vc queria 🙏🏻😉... Deus abençoe sempre. Bom final de semana..."
+  },
+  {
+   "autor": "Raphael Bastos Machado",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ótimo profissional, ambiente super agradável e o preço justo. Tive uma ótima experiência 👏👏👏👏👏😎",
+   "resposta_dono": "Muito obrigado pela confiança e preferência Raphael... Conte conosco... DOS ANJOS BARBER SHOP nasceu para conectar seu estilo e elevar sua autoestima."
+  },
+  {
+   "autor": "Marcus Philippi da Silva",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente profissional, pontual e caprichoso. Sempre sai um corte impecável, além do atendimento ser ótimo. Dá pra ver que gosta do que faz. Atendimento nota 10 e aquele papo bom durante o serviço. Recomendo de olhos fechados!!!",
+   "resposta_dono": "Fala meu amigo querido, obrigado pela sua avaliação, realmente acredito que tu pode recomendar de olhos fechados.😂.. Porque algumas vezes eu cortei o teu cabelo contigo dormindo né 😂😂 segurando tua cabeça para não cortar cabelo do lugar errado... Conta sempre comigo meu amigo meus anjos barber shop tem o prazer de atendê-lo... …"
+  },
+  {
+   "autor": "ALEXANDRE RAMOS",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "atendimento muito profissional,Lugar super agradável, preço justo\nsuper indico.",
+   "resposta_dono": "Muito obrigado por nós avaliar. É um prazer conhecer e poder atender suas expectativas."
+  },
+  {
+   "autor": "Thaís Zimmermann",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Trabalho impecável, meu pai e meu marido só cortam barba e cabelo com ele. Detalhista, sem falar no cuidado com a pele. Ótimos produtos utilizados meu marido chega sempre com um super cheirinho na barba tanto que até já compramos os produtos para termos em casa tbm. Super indico 👏🏻 sucesso",
+   "resposta_dono": "Muito obrigado pelo seu carinho nesta avaliação, DOS ANJOS BARBER SHOP nasceu para elevar a autoestima e conectar os estilos... Deus abençoe sempre é uma honra poder atendê-los"
+  },
+  {
+   "autor": "Jairo Sousa",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Primeira vez na barbearia mais já ganhou um cliente ótimo corte espaço top",
+   "resposta_dono": "Muito obrigado pela confiança e preferência Jairo. Deus abençoe sempre amigo 🙏🏻 …"
+  },
+  {
+   "autor": "Thâniti Santos",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Adorei o corte do meu filho e ja indiquei pro meu marido também! Profissional muito simpático e com muita paciência durante todo o atendimento, principalmente por se tratar de uma criança. Super indico! Obrigada desde já.",
+   "resposta_dono": "Agradeço pela sua avaliação, fico contente que tenha gostado, crianças necessitam de um atendimento todo diferenciado pois realmente eles cansam muito mais rápido e ficam entediados então toda paciência carinho e atenção para com eles é sempre muito importante\nA DOS ANJOS BARBER SHOP nasceu para fazer a diferença e poder atender com excelência a cada cliente...\nDEUS ABENÇOE 🙏🏻"
+  },
+  {
+   "autor": "Fernando GNV",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Já corto meu cabelo com o Carlos a um bom tempo e agora que ele está com sua própria barbearia ficou ainda melhor para eu ir toda semana. Grande profissional, recomendo.",
+   "resposta_dono": "Obrigado pela confiança e preferência meu amigo Fernando..."
+  },
+  {
+   "autor": "Thaís Caroline",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Primeira vez que corto com o Carlos e já virei cliente! Atendimento maravilhoso, muito atencioso e detalhista. Dá para ver que faz com dedicação. Saí muito satisfeita, recomendo demais!",
+   "resposta_dono": "Fico imensamente feliz por ter atendido as suas expectativas e você ter saído satisfeita com o meu trabalho, DOS ANJOS BARBER SHOP nasceu para elevar a sua autoestima e conectar sempre o seu estilo... CONTE SEMPRE CONOSCO DEUS ABENÇOE"
+  },
+  {
+   "autor": "Luíz Leonardo Souza",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Serviço de qualidade, atendimento muito bom, profissional pontual e bem detalhista. O corte ficou muito bem feito e o acabamento ficou perfeito. Ambiente tranquilo e bem organizado. Voltarei com certeza 😉",
+   "resposta_dono": "Obrigado pela preferência e confiança Luiz, fico muito feliz por ter alcançado suas expectativas. \nDos Anjos Barber Shop nasceu com esse objetivo...🤜🏻🤛🏻✂️🚀💈. \nDeus abençoe sempre... …"
+  },
+  {
+   "autor": "Letícia Antunes Reia",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "excelente atendimento e muito profissional o corte. Parabéns 👏",
+   "resposta_dono": "É um prazer atendê-los sempre... Deus abençoe 🙏🏻 …"
+  },
+  {
+   "autor": "Andréa Paula Kinhirin",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelente serviço, e o Carlos ótimo profissional, preço justo , muito bom.\nLevei meu filho para o cortar o cabelo e o mais importante , ele gostou kkkk.\nÓtimo serviço,  recomendo.\nDeus abençoe Carlos !",
+   "resposta_dono": "Muito obrigado Andreia, fico muito satisfeito quando os clientes são exigentes como o Tiago, isso me possibilita estar sempre me superando..."
+  },
+  {
+   "autor": "Renata Correa",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Atendimento maravilhoso e a qualidade do serviço sem comentários está de parabéns",
+   "resposta_dono": "Muito obrigado dona Renata."
+  },
+  {
+   "autor": "Fabio Correa",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Corte perfeito, detalhista, detalhes que fazem toda a diferença, gostei bastante e recomendo, trabalho de excelente qualidade e preço justo!!",
+   "resposta_dono": "Muito obrigado Fábio fico sempre à disposição para atender meu amigo, a DOS ANJOS BARBER SHOP foi criada com o intuito de levar a sua autoestima e conectar o seu estilo.\nDeus abençoe"
+  },
+  {
+   "autor": "Marcelo Freitas de Oliveira",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Lugar top, ainda está em fase de acabamento, mas a recepção, o serviço e a simpatia ganharam minha fidelidade, o cabelo ficou top, o tratamento de excelência, primeira vez que fui e agora me tornei cliente, top!!!",
+   "resposta_dono": "Que bom poder atender suas expectativas... Muito obrigado pela preferência... 🙏🏻🙌🏻 …"
+  },
+  {
+   "autor": "Daniel Neres",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "S E N S A C I O N A L!!!\nCheguei para experimentar (sou meio chato com barbeiro) mas fui impressionado pelo serviço e pelo atendimento. Ganhou mais um cliente!",
+   "resposta_dono": "Muito obrigado Daniel é um prazer poder receber esse feedback, DOS ANJOS BARBER SHOP nasceu para conectar o seu estilo e levar a sua autoestima buscar sempre um atendimento excelência"
+  },
+  {
+   "autor": "Edvan Felismino",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Um lugar excelente , atendimento vip. E um profissional nota 1000 ,  lugar tooopp... super que recomendo essa barbearia,  Parabéns pelo atendimento.",
+   "resposta_dono": "Boa tarde Edvan, muito obrigado pelas palavras amigo, DOS ANJOS BARBER SHOP está sempre à sua disposição..."
+  },
+  {
+   "autor": "Luan dos Anjos",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente atendimento e excelente profissional!\nAtencioso e muito bom no que faz. O cabelo ficou top! Ganhou mais um cliente!",
+   "resposta_dono": "Muito obrigado Luan, é uma satisfação atender e ajudar a elevar sua autoestima... Deus abençoe sempre...✂️💈🚀 …"
+  },
+  {
+   "autor": "Jeovane Ribeiro",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Bom foi meu primeiro corte, mais deixo meus sinceros parabéns pela educação, o jeito que ele corta , muito atencioso em cada detalhe show de bola parabéns. Recomendo a todos nota 10",
+   "resposta_dono": "Muito obrigado pela confiança, fico feliz por ter respondido suas expectativas ☺️... Sempre a disposição"
+  },
+  {
+   "autor": "Saturnino",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Barbearia excelente! Carlos é uma pessoa simpática, trazendo extrema qualidade e cuidado no corte e um ambiente agradável de estar. Nota 10 ⭐️",
+   "resposta_dono": "Muito obrigado Gabriel é uma grande satisfação atender a sua expectativa. Dos Anjos barber Shop sempre buscando elevar a sua autoestima e reconectá-lo com seu estilo."
+  },
+  {
+   "autor": "Kenich Abraham Avila Garcia",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Boa qualidade de atendimento gostei do capricho y delicadeza com que trata. O corte de cabelo profissional com certeza voltarei.",
+   "resposta_dono": "Muito obrigado pela confiança e preferência KENICH... \nDOS ANJOS BARBER SHOP nasceu para elevar sua autoestima e conectar seu estilo..  Deus abençoe sempre..."
+  },
+  {
+   "autor": "Marcelo Lopes fer",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Minha experiência foi muito boa muito atencioso e entender o que eu queria fazer na minha barba estou procurando um bom barbeiro faz um bom tempo agora acho que encontrei",
+   "resposta_dono": "S satisfação é todo minha empresa poder atender às suas expectativas. \nDos Anjos Barber Shop nasceu com o propósito de conectar seu estilo e aumentar sua autoestima. \nDeus abençoe sempre. \nMuito obrigado ✂️🚀💈🙏🏻"
+  },
+  {
+   "autor": "Jaison Mendonça",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento top e corte na régua! O Jaca ficou do jeito que eu queria, presença total, está de parabéns",
+   "resposta_dono": "Que bom Jaison uma honra poder te atender e saber que ficou satisfeito, que consegui atender as suas expectativas.\nDos Anjos Barber Shop nasceu para elevar a sua autoestima e conectar o seu estilo. Deus abençoe"
+  },
+  {
+   "autor": "Mateus Pilger",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento!\nFui muito bem recebido na barbearia, atendimento com educação, atenção e cuidado em cada detalhe. Profissional caprichoso e dedicado. Recomendo fortemente para quem busca qualidade.",
+   "resposta_dono": "Muito obrigado Mateus fico sempre à disposição para poder prestar um atendimento de excelência✂️💈👍🏻 …"
+  },
+  {
+   "autor": "josiane nascimento olenicz",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Otimo atendimento, ambiente organizado   corte no capricho",
+   "resposta_dono": "Muito obrigado Josiane conte sempre com o nosso atendimento dedicação e atenção. Deus abençoe sempre"
+  },
+  {
+   "autor": "Alejandro A.",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Lugar organizado, barbeiro educado e atencioso e competente. voltarei com certeza",
+   "resposta_dono": "Muito obrigado pelo elogio meu amigo... Conte sempre conosco Alejandro Deus abençoe"
+  },
+  {
+   "autor": "Eduardo França",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "otimo atendimento corte bom e preço bom",
+   "resposta_dono": "Muito obrigado Eduardo, ficamos sempre a disposição."
+  },
+  {
+   "autor": "Eliziane Ruel",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Meu filho por ser Autista, Barbeiro teve paciência. Por tanto, satisfeita.  Obs o corte ficou lindo",
+   "resposta_dono": "Eu que fico muito agradecido pela sua confiança.. conte comigo sempre que precisarem ✂️💈.  Deus abençoe 🙏🏻 …"
+  },
+  {
+   "autor": "Juan Pedroso",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Serviço excelente, espaço acolhedor e muita qualidade. O bairro está com um baita profissional da barbearia!",
+   "resposta_dono": "Fala Juan muito obrigado meu amigo... É sempre um prazer poder atender e levar a sua auto-estima e conectar o seu estilo... DOS ANJOS BARBER SHOP foi criado para isso... Deus abençoe 🙏🏻✂️💈🚀 …"
+  },
+  {
+   "autor": "Gustavo Burich",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento top, criterioso, atencioso e detalhista. Baita profissional, ganhou mais dois clientes fiéis, eu e meu filho.\nRecomendo demais!",
+   "resposta_dono": "Muito obrigado meu amigo"
+  },
+  {
+   "autor": "Thon Santos",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente corte bem gentil e profissionalismo nota 10",
+   "resposta_dono": "Muito obrigado Thom muito obrigado mesmo... Deus abençoe sempre amigo"
+  },
+  {
+   "autor": "Daniel Davi",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Atendimento diferenciado e muito top...virei cliente....",
+   "resposta_dono": "Muitíssimo obrigado Daniel, conte sempre conosco."
+  },
+  {
+   "autor": "Felipe Bismark",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Muito bom atendimento, e um trabalho fantástico, recomendo e com certeza voltarei mais vezes!",
+   "resposta_dono": "Muito obrigado pela confiança e preferência amigo Felipe... Conte sempre com DOS ANJOS BARBER SHOP para conectar seu estilo e elevar sua autoestima... Deus abençoe 🙏🏻. …"
+  },
+  {
+   "autor": "norberto silveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "O corte ficou como eu queria, e sabe receber os clientes com muita gentileza e profissionalismo, recomendo. EXCELENTE!!!",
+   "resposta_dono": "Muito obrigado meu amigo, é muito bom saber que atendi sua expectativa 🫡👍🏻👍🏻 …"
+  },
+  {
+   "autor": "Nicolly Medeiros",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Otimo atendimento, meu filho adorou.",
+   "resposta_dono": "Muito obrigado, é uma honra poder atender."
+  },
+  {
+   "autor": "Ueslei M",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Muito bom! Excelente profissional",
+   "resposta_dono": "Muito obrigado pela confiança e preferência... Deus abençoe sempre"
+  },
+  {
+   "autor": "Adrian",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Otimo atendimento e corte, recomendo!",
+   "resposta_dono": "Obrigado Adrian. Deus abençoe amigo."
+  },
+  {
+   "autor": "JORGE SANTANA",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento muito top! Confio muito no trabalho do Carlos e só corto o cabelo com ele.. super indico!",
+   "resposta_dono": "Obrigado pela confiança e preferência Jorge 🙂 …"
+  },
+  {
+   "autor": "Daniela Severo",
+   "nota": 5,
+   "data": "Editado 9 meses atrás",
+   "texto": "Muito o barbeiro sempre conversa com vc pra passar o tempo e ele é muito amigável e gente boa 😎",
+   "resposta_dono": "muito obrigado dona Daniela, agradeço pela preferência e confiança conte sempre com a Dos Anjos Barber Shop...\nDeus abençoe sempre. Fico a disposição."
+  },
+  {
+   "autor": "webert borges",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Um excelente profissional, atendimento top.",
+   "resposta_dono": "Muito obrigado Webert Deus abençoe amigo... Conte sempre conosco para elevar a sua autoestima e conectar o seu estilo"
+  },
+  {
+   "autor": "Alan",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Um bom proficional, muito simpático e educado, deixa o cliente bem a vontade. Mais um cliente satisfeito.",
+   "resposta_dono": "Muito obrigado meu amigo..."
+  },
+  {
+   "autor": "Paulo Roberto Fagundes Lopes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito satisfeito com o tratamento de primeira qualidade e o corte de cabelo conforme o desejado, recomendo.",
+   "resposta_dono": "Muito obrigado Sr Paulo..  fico sempre a disposição..  é um prazer poder ajudar a elevar sua autoestima 😉✂️💈🚀 …"
+  },
+  {
+   "autor": "alex delimamicaloski",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "“Ótimo atendimento e corte perfeito. Recomendo!”",
+   "resposta_dono": "Muito obrigado pela confiança e preferência Alex, DOS ANJOS BARBER SHOP foi criado para atender as suas expectativas, conectar o seu estilo e elevar a sua autoestima. \nDeus abençoe sempre muito obrigado."
+  },
+  {
+   "autor": "SS CENTRO GERIATRICO - ADM",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Presta um serviço maravilhoso para os nossos idosos, cuidando da beleza deles com carinho e amor! Todos adoram ele, ótimo profissional!",
+   "resposta_dono": "E muito gratificante poder atender e oferecer um pouco de atenção e carinho para eles..."
+  },
+  {
+   "autor": "fred kammholz",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "otimo barbeiro, faz o corte do modo que pedimos!! parabens continue com o otimo trabalho 👏👏👏",
+   "resposta_dono": "Obrigado pela preferência e confiança... 🚀💈✂️🙏🏻 …"
+  },
+  {
+   "autor": "Silvano sanson junior",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelente atendimento,  super recomendo,  atendimento de muita qualidade,  preço ótimo e ambiente muito bom também",
+   "resposta_dono": "Obrigado pelo carinho e pelas palavras Silvano , é um prazer poder alcançar as expectativas dos meus clientes 🙏🏻🙌🏻 …"
+  },
+  {
+   "autor": "Aline Policarpo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Serviço de qualidade e ótimo atendimento. Indicamos a todos que possível pelo belo trabalho realizado pelo Carlos.\nObrigada 🙏🏻",
+   "resposta_dono": "Muito obrigado pelas palavras pela confiança e preferência...🙏🏻😃 …"
+  },
+  {
+   "autor": "Nayra Lucia",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Excelente proficional, atencioso e muito competente. Super recomendo!!!",
+   "resposta_dono": "Muitíssimo obrigado dona Nayra...\nDeus abençoe sempre...\n pode contar o nosso melhor atendimento sempre 😉 …"
+  },
+  {
+   "autor": "Kassandra Munoz",
+   "nota": 5,
+   "data": "Editado 11 meses atrás",
+   "texto": "Trabalho de excelência, trata o cliente com atenção, escutando o que ele quer.\nTem visagismo ao olhar a pessoa.\nMuito atencioso e eficiente.",
+   "resposta_dono": "😉😍 …"
+  },
+  {
+   "autor": "Luiz Afonso Athayde",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Foi uma experiência muito positiva e agradável. Sem pressa e com a atenção necessária. Recomendo.",
+   "resposta_dono": "Foi uma grande honra poder te atender Luiz... Que bom que gostou e consegui atender suas expectativas. Essa é minha satisfação ✂️💈💯 …"
+  },
+  {
+   "autor": "Ramon Santos",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Muito Top. Super recomendo.... Tá de parabéns pelo serviço",
+   "resposta_dono": "Obrigado pela confiança e preferência... FELIZ ANO NOVO 🎇 …"
+  },
+  {
+   "autor": "tauanne santos costa",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Atendimento top! Corte sensacional!",
+   "resposta_dono": "Muito obrigado Tauane Deus abençoe sempre"
+  },
+  {
+   "autor": "Ricardo Souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente profissional, simpático, educado e detalhista. Tenho certeza de que é o melhor da região.",
+   "resposta_dono": "Muito obrigado Ricardo, uma satisfação poder atender suas expectativas ✂️💈🚀🚀\nMinha missão é levar a sua autoestima e conectá-la a seu estilo …"
+  },
+  {
+   "autor": "Monteiro Telhas",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Estabelecimento exelente, me atendeu bem do inicio ao final, recomendo.",
+   "resposta_dono": "Muito obrigado pela preferência e confiança..  é sempre um prazer poder atender com excelência... Deus abençoe sempre..."
+  },
+  {
+   "autor": "Renan Garcia",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Recomendo! barbearia e atendimento top.\nDos anjos barber shop 💪",
+   "resposta_dono": "Fala Renan,  obrigado meu amigo... Precisando estou sempre à disposição pode contar comigo para ficar na regra ✂️🚀💈 …"
+  },
+  {
+   "autor": "almir fernandes",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Excelente, uma ótima e boa atuação nos menores detalhes e uma boa recepção!",
+   "resposta_dono": "Muitíssimo obrigado Almir, é um prazer poder sempre atender conectar o seu estilo e a levar a sua autoestima."
+  },
+  {
+   "autor": "William Silva",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Incrível!!! O cara manda muito bem, gente boa, recomendo a todos.",
+   "resposta_dono": "Obrigado pela confiança meu amigo... Tamo junto... Deus abençoe sempre 🙌🏻🙏🏻 …"
+  },
+  {
+   "autor": "Paulo Menezes",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Maravilhoso, muito bem atendido.",
+   "resposta_dono": "Muito obrigado seu Paulo, É sempre um prazer atender e ver a satisfação do cliente."
+  },
+  {
+   "autor": "Ederson Jose Da Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Super recomendo, serviço diferenciado de qualidade, bom atendimento profissional sem palavras",
+   "resposta_dono": "Muito obrigado pela preferência e confiança... Sempre um prazer poder alcançar suas expectativas... Deus abençoe sempre..."
+  },
+  {
+   "autor": "Gerreton Porto",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Preço justo! Corta muito bem! Recomendo!!!!",
+   "resposta_dono": "Muitíssimo obrigado GERRETON pela confiança e preferência, DOS ANJOS BARBER SHOP está a seu dispor para conectar o seu estilo e elevar a sua auto-estima...\nDeus abençoe..."
+  },
+  {
+   "autor": "Mizael Martins da Silva",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Agradável, super profissional.\nAmbiente limpo e bom.",
+   "resposta_dono": "Muito obrigado Mizael, Deus abençoe sempre meu amigo e precisando estamos às ordens ✂️👍🏻🚀📏 …"
+  },
+  {
+   "autor": "Geovani Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente profissional barbearia nota 1000… virei cliente 🙏",
+   "resposta_dono": "Obrigado pela confiança Geovani... É muito bom poder alcançar as suas expectativas ☺️"
+  },
+  {
+   "autor": "BRUNO GABRIEL",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente trabalho, atendimento ótimo, voltarei sempre.",
+   "resposta_dono": "Muito obrigado Bruno fico às ordens um prazer poder atender as suas expectativas"
+  },
+  {
+   "autor": "Eliton Ferreira tata",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Top nota mil ótimo barbearia DEUS ABENCOE",
+   "resposta_dono": "O meu amigo Eliton, agradeço imensamente pela confiança e preferência..  DOS ANJOS BARBER SHOP foi criada para atender as suas expectativas, elevar a sua autoestima e conectar o seu estilo. Conte sempre conosco. Deus abençoe imensamente 🙏🏻✂️🚀💈 …"
+  },
+  {
+   "autor": "Alex Chappuis",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Ótimo profissional, bom atendimento, indico muito!!!",
+   "resposta_dono": "Muito obrigado pela sua preferência e confiança Alex ficamos sempre à disposição para elevar a sua autoestima e te deixar conectado com seu estilo"
+  },
+  {
+   "autor": "lucas guilherme",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Educação, profissionalismo, ambiente muito bom.",
+   "resposta_dono": "Muito obrigado pela confiança e preferência Lucas..."
+  },
+  {
+   "autor": "Adriano Costa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Parabéns amigo pela ótima conversa um excelente trabalho super recomendado.",
+   "resposta_dono": "Obrigado Adriano... precisando estou as ordens 🫡 …"
+  },
+  {
+   "autor": "Gustavo Costa alves",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente profissional👏",
+   "resposta_dono": "Muito obrigado Gustavo, uma honra poder atender as suas expectativas, e levar as fontes-estima e conectar o seu estilo. \nDeus abençoe sempre amigo,\nconte conosco."
+  },
+  {
+   "autor": "Elane Lima",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Eu amei o corte do cabelo do meu filho, atendimento ótimo",
+   "resposta_dono": "Fico muito feliz por ter atendido as expectativas e poder atender. \nSempre a disposição... Muito obrigado ☺️"
+  },
+  {
+   "autor": "Alexandre Souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento impecável e descontraído, corte perfeito. Recomendo!",
+   "resposta_dono": "Obrigado pela preferência Alexandre... Ficamos muito felizes com sua satisfação"
+  },
+  {
+   "autor": "Mychely Lopes",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "O serviço é ótimo. E o atendimento também impecável.",
+   "resposta_dono": "Muito obrigado dona Michely...\nA satisfação dos meus clientes é uma busca incansável...\nFico muito contente em ter alcançado suas expectativas. Contém sempre com os nossos serviços ficamos à disposição... Deus abençoe sempre 🙏🏻✂️🚀💈 …"
+  },
+  {
+   "autor": "Severo Henrique",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento top , serviço de qualidade e o Carlos altos cara , gente boa demais .",
+   "resposta_dono": "Obrigado pelas palavras Henrique... Fico feliz por ter respondido suas expectativas... Seja sempre muito bem vindo... ✂️💈🚀 …"
+  },
+  {
+   "autor": "amanda dino gamer",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Corte sempre bem feito\nRecomendo  gostei  muito",
+   "resposta_dono": "Muito obrigado, fico sempre à disposição para poder prestar um atendimento de excelência 🙂✂️💈 …"
+  },
+  {
+   "autor": "Filipe Oliveira",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Muito bom o atendimento, atenção e com assuntos que agregam. Recomendo!",
+   "resposta_dono": "Fala Felipe obrigado , pelas palavras meu amigo pode contar sempre conosco, ficamos sempre à disposição para um bom papo e um cabelo na régua ✂️🫡💈🚀 …"
+  },
+  {
+   "autor": "Jefferson Francisco Motta Genro",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Ótimo profissional atendimento de primeiro super recomendo",
+   "resposta_dono": "Muito obrigado pela preferência Jefferson... Deus abençoe sempre... Ficamos sempre à sua disposição ✂️💈🚀 …"
+  },
+  {
+   "autor": "Denilson Sousa Borges",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Foi muito bem atendido\nTrabalho de muita qualidade",
+   "resposta_dono": "Obrigado pela confiança e preferência... Deus abençoe sempre"
+  },
+  {
+   "autor": "Leonardo Marques",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Ótimo atendimento e corte padrão.",
+   "resposta_dono": "Muito obrigado pela preferência e confiança Leonardo, Dos anjos Barber shop foi criada para elevar sua autoestima e conectar o seu estilo. Conte sempre conosco"
+  },
+  {
+   "autor": "Leonardo Barbosa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Um trabalho excelente e um preço muito bom.",
+   "resposta_dono": "Obrigado meu amigo, ficamos à disposição para poder sempre prestar um atendimento de excelência para você. ✂️💈🙏🏻 …"
+  },
+  {
+   "autor": "Augusto Antonio koerich Neto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Manda muito bem! Acertou de primeira a minha barba",
+   "resposta_dono": "Obrigado pela confiança Augusto, um prazer atender as expectativas"
+  },
+  {
+   "autor": "Froiran Mota",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Excelente atendimento muito educado boa atenção parabéns recomendo",
+   "resposta_dono": "Muito obrigado Froiran, \nDos Anjos Barber Shop foi criada para elevar sua autoestima, conectar seu estilo e atender suas expectativas... Conte sempre conosco, \nDeus abençoe 🙏🏻 …"
+  },
+  {
+   "autor": "marcos vieira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento e um ótimo profissional.",
+   "resposta_dono": "Muito obrigado pela confiança Marcos, fico muito contente por ter atendido exatamente o que você queria. \nFico sempre à disposição..."
+  },
+  {
+   "autor": "ariane rozicki",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito atencioso com meu pai, excelente profissional",
+   "resposta_dono": "Muito obrigado dona Ariane, é sempre um prazer poder conversar com seu Antônio dar um pouquinho de atenção e carinho que ele merece pode contar sempre comigo ✂️💈👍🏻🙏🏻 …"
+  },
+  {
+   "autor": "felipe silva",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Corte de qualidade, bom preço, excelente barbeiro",
+   "resposta_dono": "Muito obrigado Felipe, precisando estamos sempre à disposição.\nDOS ANJOS BARBER SHOP nasceu para conectar o seu estilo e elevar a sua autoestima."
+  },
+  {
+   "autor": "Ana Carolina Amaral",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Recomendo, trabalho muito bem feito!",
+   "resposta_dono": "Muito obrigado pela preferência e confiança..  Dos Anjos Barber Shop fica a disposição para elevar a autoestima do seu filho e esposo ✂️🚀💈\n …"
+  },
+  {
+   "autor": "Luky Daian",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Recomendo demais! Excelente Profisssional!",
+   "resposta_dono": "Obrigado Luky... É uma honra sua avaliação 🙏🏻😃 …"
+  },
+  {
+   "autor": "Wellington Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissional excelente, muito bom.\nSuper recomendo.",
+   "resposta_dono": "Obrigado pela confiança meu amigo... Conte comigo sempre"
+  },
+  {
+   "autor": "gabriel azambuja oliveira",
+   "nota": 5,
+   "data": "Editado 5 meses atrás",
+   "texto": "Atendimento vip\nTop de mais, recomendo.",
+   "resposta_dono": "Obrigado Gabriel sempre à disposição meu amigo vamos para cima, ✂️💈🙏🏻 …"
+  },
+  {
+   "autor": "Talita",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento de excelência e o trabalho é impecável!",
+   "resposta_dono": "Obrigado pela preferência e confiança... Fico muito feliz por ter respondido suas expectativas... Uma alegria poder atender."
+  },
+  {
+   "autor": "Igor Cauã",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excelente,irei mais vezes",
+   "resposta_dono": "Obrigado pela confiança e preferência meu amigo, ✂️💈 …"
+  },
+  {
+   "autor": "Edson Bilica",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Ótima, fui bem atendido, valeu",
+   "resposta_dono": "Muito obrigado Sr Edson, fico sempre a disposição..  Deus abençoe, boa semana."
+  },
+  {
+   "autor": "NICOLE AMANDA",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Muito atencioso com crianças",
+   "resposta_dono": "Muito obrigado pela sua confiança e preferência dona Nicole, nossa missão é atender bem reconectar o estilo, elevar a autoestima"
+  },
+  {
+   "autor": "karuliny marques",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Corte excelente",
+   "resposta_dono": "Muito obrigado Karuliny, Deus abençoe sempre"
+  },
+  {
+   "autor": "Nicolas Marques",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento muito bom. Voltarei",
+   "resposta_dono": "O meu amigo foi um prazer te conhecer seja bem-vindo ao nosso bairro e volte sempre... Sempre um prazer fazer novas amizades e poder prestar um atendimento de excelência, buscando realizar aquele corte que o cliente espera..."
+  },
+  {
+   "autor": "Gere Nuñez",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ótimo atendimento  top de mais\nMuito agradecido",
+   "resposta_dono": "Eu que agradeço..  é uma grande satisfação poder atender suas expectativas... Deus abençoe sempre..."
+  },
+  {
+   "autor": "Ben-Hur Farias",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente atendimento!",
+   "resposta_dono": "Muito obrigado Ben Hur... Estamos sempre à disposição para prestar um atendimento de excelência. Deus abençoe"
+  },
+  {
+   "autor": "Ramirez Teixeira",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ótima experiência, recomendo!",
+   "resposta_dono": "Muito obrigado Ramires, DOS ANJOS BARBER SHOP agradece a sua preferência e confiança Deus abençoe"
+  },
+  {
+   "autor": "Richard Viese",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Serviço bem caprichado",
+   "resposta_dono": "Muito obrigado Richard Deus abençoe meu amigo boa semana 👌🏻👍🏻🙏🏻✂️💈🚀 …"
+  },
+  {
+   "autor": "Petrick Esteves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito top! Recomendo demais!",
+   "resposta_dono": "Muito obrigado pela preferência e confiança... Nossa missão é elevar sua autoestima 🚀🚀🚀✂️💈\nSempre a disposição 🫡 …"
+  },
+  {
+   "autor": "Jaime Pacheco",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ótimo profissional recomendo",
+   "resposta_dono": "Muito obrigado Sr Jaime, sempre a disposição ✂️💈👌🏻👍🏻 …"
+  },
+  {
+   "autor": "Euler Brito",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Parabéns muito bom.",
+   "resposta_dono": "Obrigado meu amigo pela preferência."
+  },
+  {
+   "autor": "Ana Martins",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Muito atencioso e serviço excelente!",
+   "resposta_dono": "Muito obrigado pela sua avaliação"
+  },
+  {
+   "autor": "Gabriela Almeida",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Muito atencioso, o atendimento é muito bom",
+   "resposta_dono": "Muito obrigado pela confiança e preferência... Deus abençoe sempre.."
+  },
+  {
+   "autor": "Maycom Douglas",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Muito bom recomendo gostei muito",
+   "resposta_dono": "Bom dia Maicon muito obrigado meu amigo, DOS ANJOS BARBER SHOP foi criado para isso elevar a sua autoestima conectar o seu estilo...."
+  },
+  {
+   "autor": "Alexsander Santos",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente profissional!",
+   "resposta_dono": "Obrigado pela confiança meu amigo Alexsander... Fico feliz de ter conseguido alcançar suas expectativas... ✂️🚀💈 …"
+  },
+  {
+   "autor": "Duda Ferreira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento diferenciado e trabalha top, recomendo",
+   "resposta_dono": "Obrigado por sua avaliação, fico sempre à disposição para prestar o melhor atendimento possível sempre 👍🏻😉 …"
+  },
+  {
+   "autor": "Romulo Martins",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbeiro da região!!!",
+   "resposta_dono": "Obrigado pela confiança e preferência 👍🏻 …"
+  },
+  {
+   "autor": "Luana Anjos",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente profissional!!!",
+   "resposta_dono": "Obrigado pela sua preferência Luana"
+  },
+  {
+   "autor": "Bruno Reis",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Atendimento sensacional!!!❤️❤️",
+   "resposta_dono": "Obrigado pela confiança... Início de uma boa parceria ✂️💈🚀... Deus abençoe sempre amigo 🙏🏻 …"
+  },
+  {
+   "autor": "Eder Sabino",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Profissional nota 10.",
+   "resposta_dono": "Éder muito obrigado por sua avaliação , poder elevar a sua auto-estima é uma grande satisfação, foi para isso que DOS ANJOS BARBER SHOP foi criada, elevar a sua autoestima conectar o seu estilo.\nDeus abençoe."
+  },
+  {
+   "autor": "Silmara Rupel",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ótimo profissional",
+   "resposta_dono": "Obrigado pela sua preferência, espero que essa parceria seja duradoura..."
+  },
+  {
+   "autor": "Gabriel Pereira",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente!!!!",
+   "resposta_dono": "Muito obrigado Gabriel, seja sempre bem-vindo obrigado pela preferência"
+  },
+  {
+   "autor": "Eduardo Cordeiro",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Eduardo. Uma honra poder te atender"
+  },
+  {
+   "autor": "David Kauhê",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "Meu amigo David, meu muito obrigado pela preferência e confiança. Deus abençoe sempre"
+  },
+  {
+   "autor": "Wagner Lianes",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado meu amigo. Conte conosco 🙂 …"
+  },
+  {
+   "autor": "Baiano01",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Massa de mais",
+   "resposta_dono": "Obrigado pela preferência... Tmj meu amigo..."
+  },
+  {
+   "autor": "Marciel Luciano",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado meu amigo Maciel... Deus abençoe sempre sua vida meu amigo 🙏🏻 …"
+  },
+  {
+   "autor": "Douglas Barros",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento top",
+   "resposta_dono": "Muito obrigado pela confiança 👍🏻 foi uma honra poder te atender e elevar sua autoestima 🚀💈✂️ …"
+  },
+  {
+   "autor": "Rafael Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente profissional 💈",
+   "resposta_dono": "Muito obrigado pela preferência Rafael sempre um prazer poder te atender"
+  },
+  {
+   "autor": "jean carlo anderson",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança meu amigo Jean.\nConte sempre conosco.."
+  },
+  {
+   "autor": "Joao Tehives",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente",
+   "resposta_dono": "Obrigado pela presença meu amigo, bom reve-lo"
+  },
+  {
+   "autor": "carlos alberto",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Carlos, foi um prazer poder te atender"
+  },
+  {
+   "autor": "William Maia",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado William Deus abençoe sempre amigo"
+  },
+  {
+   "autor": "Lucas Fargon",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Lucas Deus abençoe."
+  },
+  {
+   "autor": "Leandro Luiz",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "Meu amigo Leandro, meu muito obrigado pela confiança e preferência. Deus abençoe sempre"
+  },
+  {
+   "autor": "Thiago Ramos",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "Boa tarde Thiago muito obrigado meu amigo. Deus abençoe"
+  },
+  {
+   "autor": "Jhone Vieira",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado amigo Jhone, Deus abençoe, estamos aqui para elevar a sua autoestima e conectar o seu estilo..."
+  },
+  {
+   "autor": "Daniel Mendes",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança..  Seja sempre bem vindo..  Deus abençoe 🙏🏻 …"
+  },
+  {
+   "autor": "KiLLeRfe C4S",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança e preferência meu amigo..  Deus abençoe sempre..."
+  },
+  {
+   "autor": "Lucas Policarpo",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Lucas... Quando precisar fico a disposição 🚀✂️💈\nDeus abençoe sempre... …"
+  },
+  {
+   "autor": "Emeerson Manschein",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Emerson pela sua avaliação é muito importante para nós da DOS ANJOS BARBER SHOP... Conte sempre conosco...🚀💈✂️ …"
+  },
+  {
+   "autor": "Crislly Tiscoski",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado"
+  },
+  {
+   "autor": "Rennan Barbosa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela preferência Cícero..."
+  },
+  {
+   "autor": "andre andreluis@hotmail.com",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "✂️💈❤️ …"
+  },
+  {
+   "autor": "Carlos Costa",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "",
+   "resposta_dono": "Muitíssimo obrigado meu xará... Deus abençoe 🙏🏻 …"
+  },
+  {
+   "autor": "Edgard",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado meu amigo."
+  },
+  {
+   "autor": "luiz sousa",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Luiz. Conte sempre conosco."
+  },
+  {
+   "autor": "Hyago Oliveira farias",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela preferência e confiança Hyago.. conte sempre conosco. Deus abençoe"
+  },
+  {
+   "autor": "Lucas Silva",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado meu amigo... Deus abençoe sempre"
+  },
+  {
+   "autor": "Célio junior",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "muito obrigado meu amigo Célio..  Deus abençoe"
+  },
+  {
+   "autor": "ivanilda parizotto",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Deus abençoe sempre 🙏🏻 …"
+  },
+  {
+   "autor": "Fernando Damasio",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Fernando Deus abençoe sempre amigo, conte sempre com o nosso melhor atendimento."
+  },
+  {
+   "autor": "Carlos Martins",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança e preferência.. Deus abençoe sempre 🙏🏻 …"
+  },
+  {
+   "autor": "Maicon Alves",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Fala Maicon muito obrigado meu amigo, Deus abençoe aí uma ótima semana"
+  },
+  {
+   "autor": "Thiago Vinícius",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela preferência e confiança Thiago conte sempre com DOS ANJOS BARBER SHOP para elevar sua autoestima e conectar seu estilo"
+  },
+  {
+   "autor": "Dieimison Ribeiro",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela preferência e confiança meu amigo Djeimison... Deus abençoe 🙏🏻👍🏻.  …"
+  },
+  {
+   "autor": "Huerleson Simões",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado meu amigo... Conte sempre conosco..."
+  },
+  {
+   "autor": "Vitória Campello",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado dona Vitória Deus abençoe sempre"
+  },
+  {
+   "autor": "fabricio adriano",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Fabrício"
+  },
+  {
+   "autor": "Natan Maia",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Nathan pela preferência e confiança, DOS ANJOS BARBER SHOP foi criado para elevar a sua autoestima e conectar o seu estilo... \nDeus abençoe"
+  },
+  {
+   "autor": "Carlos Arthur da Motta Villela",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado meu amigo Carlos, desejo uma ótima semana, DOS ANJOS BARBER SHOP está à sua disposição sempre que precisar."
+  },
+  {
+   "autor": "Matheus Felipe",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Matheus, conte sempre com o nosso melhor atendimento, conseguir atender suas expectativas é a nossa missão.\nDeus abençoe"
+  },
+  {
+   "autor": "Jose",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado José, seja sempre bem-vindo e conte com o nosso melhor atendimento."
+  },
+  {
+   "autor": "Victor Laureano Valdez Ferreira",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Seja sempre muito bem-vindo Victor... Estamos sempre à disposição para elevar a sua autoestima e conectá-lo ao seu estilo ✂️🚀💈 …"
+  },
+  {
+   "autor": "Maycon Santos",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Boa tarde Maicon obrigado pela sua avaliação, dos Anjos barber shop está sempre pronto para elevar a sua autoestima e conectar o seu estilo...💈✂️🚀 …"
+  },
+  {
+   "autor": "Rafael Bejar",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela preferência e parceria meu amigo. \nDOS ANJOS BARBER SHOP, sempre pronto para elevar a sua autoestima e conectar o seu estilo 💈✂️🚀 …"
+  },
+  {
+   "autor": "Tiago Natã",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela confiança Tiago... Que bom  conseguir alcançar e reproduzir aquilo que você queria. 👌🏻🫡 …"
+  },
+  {
+   "autor": "Luciano Klein",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança.. foi um prazer poder atender"
+  },
+  {
+   "autor": "anderson santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela preferência Anderson"
+  },
+  {
+   "autor": "jesse anger",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela preferência e confiança Jesse.."
+  },
+  {
+   "autor": "Kleber Vieira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Kleber, conta comigo pra ficar na régua 💈✂️ …"
+  },
+  {
+   "autor": "Ana Maria Schamann",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança e preferência 🙏🏻😃 …"
+  },
+  {
+   "autor": "Eleandro Rogério",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "👍🏻✂️💈😉 muito obrigado  …"
+  },
+  {
+   "autor": "Maria Aparecida Corrêa Martins",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança e preferência 🙂 …"
+  },
+  {
+   "autor": "Rodrigo Junges",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Rodrigo sempre um prazer ... Fico sempre à disposição ✂️💈 …"
+  }
+ ]
+}

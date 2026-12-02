@@ -1,0 +1,399 @@
+{
+ "slug": "troia-barbearia",
+ "nome": "Troia Barbearia",
+ "categoria": "barbearia",
+ "endereco": "Rua : Prefeito Reinoldo Alves, 1086 - Passa Vinte, Palhoça - SC, 88133-150",
+ "bairro": "Passa Vinte",
+ "cidade": "Palhoça",
+ "telefone": "048996560148",
+ "whatsapp": "5548996560148",
+ "nota": 5,
+ "num_avaliacoes": 49,
+ "maps_url": "https://www.google.com/maps/place/Troia+Barbearia/data=!4m7!3m6!1s0x95273566172eb0ed:0x9c1fc978b60d5c12!8m2!3d-27.6361145!4d-48.6722414!16s%2Fg%2F11s9yvf2ts!19sChIJ7bAuF2Y1J5URElwNtnjJH5w?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 07:00–19:00",
+  "terça-feira: 07:00–19:00",
+  "quarta-feira: 07:00–19:00",
+  "quinta-feira: 07:00–19:00",
+  "sexta-feira: 07:00–19:00",
+  "sábado: 07:00–19:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rw_Wqf09XHRnU6oVWaITXucNFkrjtVClUGIl8gttxEwQ9uDCeQ3RKjZ8wr0WeqOdwy5raVgkvytckmLQzuS7m8VTJU_VrwU9_kIAU0Ln_Co5_EUvLFrmNRYa96IeK-0S2L4FGt=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RkW8dkALxHejS033qu-DkLivx-ydWlRfVVHaWIr-4EClS8EpLqxaukk60oFGo45Lk7TqgbBM_XDaMSrRaPxiHE70m4m-d15Mys2deNMyuaHfHgW5Q6QoHG0YUyoxE30AKu-Ra5=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R7HMA2EHa9oF-CTJcV9MYk_3FAltn70wy6QYUGUzzjSx9xwFq22-PYTXIzyixRnkZq1iKahWEzHlfxV6a98Mbp2-f_Wt9LWS6kHoVl_rIj6n-JgYLjYFV0wzzVjyPOzlCzYIfHaA=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6WnsWZ0lSs-R66F2-CmZfY5ikb2N1Kmod-IBVpfBaq4v_IePhveYXhKjLWtLk5PIHzPK3DkA3OKzYnMHI9Su8NU_KvuQbvln1n4JbZjw_8g4vai6E0LGxcYgRWpBAMpSKiQaF=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SbVrBnryCcvHguwhGCwD6yiL6CiEG_qzTmTPMGM5j3dg6pT6qgDTrVR6p4wtlItflvFe-drkmyrd564FRAkx286fFI7Ru4yFggD1Cf1zpluH8lSF9GHrfpp_xQ8_wkBSEC30FT=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SnbC31M9bfnww3yttJdrvAKa7hMq_xOkNhA10CKYo9EKlNeWbbaJUwv__5sKc5yz68UbjllpAs75fh-iHE68adSznrVWSIm3H8-4mKbAttWcU7Ig90tPGr0_XodQEqmiKGQMYK=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RG8r2CSP85qvtjx3cTARdwlZ9GG8GrWEQQetBXIouey1VijLpmCsWZP1aQe2ongSaUD--uyxBxnn0xjqRaEbCoT8eZ3PjKhR7PpH1Z6ROXoxJF1n1EzN8lMpzN9Rxa3dm7l0gqEQ=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Marco Antonio Pereira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Bom profissional, ótimo atendimento e Ambiente agradável!\nVale a pena conferir!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Deivid Melo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Perfeito!\n\nAtendimento excelente e profissional qualificado.\n\nCom certeza se você procura um lugar bacana e com qualidade, aqui é o lugar certo...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "José Gomes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento diferenciado, excelente profissional e o ambiente muito bom, ótimo e fácil de chegar.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Salomão Ambrósio de Lima Mello",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento, ótimo profissional, muitas risadas e papo cabeça, super recomendo. Virei ator de Hollywood 😁",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "murilo da silveira bortuluci",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Meus parabéns, além de um excelente trabalho, um atendimento de forma muito educado!\nDesejo muito sucesso!\nGanhou um cliente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Beto Littig",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor  da região.. super recomendo, tanto o atendimento quanto ao serviço de primeira.. Parabéns 👏👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "PAULO SERGIO GONÇALVES",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento Vip, parabéns pelo ambiente, recepção e atendimento profissional diferenciado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pétrus Matheus Rodrigues Lima",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Brabo  de mais!!!! Atendimento  ótimo o barbeiro  Ramon  muito  gente boa  e nem se fala o corte ficou muito bom índico de mais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lorenzo Willi",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Simplesmente a melhor barbearia.\nO atendimento é atencioso, o serviço de corte de cabelo é extremamente profissional e o ambiente é muito confortável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "COMERCIAL CHUMBOPESCA",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento, muito detalhista e cuidadoso.  Preço muito bom, vale muito a pena conhecer.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Macedo Couto",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo profissional, cortes diferenciados e de bom gosto! Recomendo muito!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "sidney silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor Barbearia da Região, com um ambiente moderno, tudo limpinho e um excelente atendimento, estão de parabéns. super recomendo 👏👏👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elisberto Reinke",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento, qualidade no serviço e bom preço. Recomendo sempre",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elisson Camargo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Local limpone arejado, preço honesto, profissionais capacitados e ótimo atendimento. Satisfeito.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "La casa do BJJ - BrazilianJiuJitsuLifestyle",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo profissional, a gente entra feio e sai bonito. Virei cliente..",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ramon Ribeiro",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "NOSSO PRINCIPAL OBJETIVO  ALÉM DO CORTE PERSONALIZADO UM ATENDIMENTO COM BOAS RISADAS E ASSUNTO PRODUTIVO 🚀",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Teylor Pereira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Corte e atendimento de muita qualidade, barbeiro Ramon muito atencioso e perfeccionista em todos os detalhes.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rilion Gracie Palhoça Nettão Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissional de alto conhecimento sem contar do atendimento diferenciado,  equipamentos de ponta com cereza irei voltar.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alex Matos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ambiente top demais e um trabalho excelente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "jeferson sinnott",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento perfeito. Corte profissional!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "George Neis",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente barbearia! Ótimo profissional!\nLocal agradável e muito bem organizado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Rodrigues",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Um ótimo lugar e também um ótimo profissional recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leo Quirino",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento, local e corte excelente!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "JUNIO GOMES",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Serviço de qualidade, técnica para vários tipos de corte, bom papo, Recomendo 👏🏽👏🏽👏🏽👏🏽👏🏽",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Robson Valverde",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente profissional ótimo serviço indico a todos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andre Bernardes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top demais, excelente atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juan Branco",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ramonzinho da aulas!!!! Futuro brilhante, vai pra cima irmão!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jose Vital",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissinal incrível e estrutura ainda mais incrível",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thales Bittencourt",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "EXCELENTE PROFISSIINAL E AMBINETE AGRADAVEL",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Deia Machado",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento é um excelente trabalho",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Campaneli",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor barbearia! Recomendo 100%!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor Gomes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo ambiente, excelente barbeiro",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Klockner",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissional de altíssimo nível!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "victor trindade",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bom, uns dos melhores recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jucelino da Silva Costa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gleydson G. Dos Santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento top!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Moreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótima por de mais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Gouveia",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O melhor de todos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Canal do Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "luiz fernando jeremias",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Recomendo , top👏🏻👏🏻👏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriano Machado",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jonatas Rodrigues",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O homem é brabo👏🏼👏🏼👏🏼",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jurua Miranda",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Aquela Emoção",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dirceu Schulter",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas I. Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joelma Aguiar",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Júnior Cruz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andy Homem",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sandro Voos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

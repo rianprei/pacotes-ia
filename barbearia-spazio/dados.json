@@ -1,0 +1,2430 @@
+{
+ "slug": "barbearia-spazio",
+ "nome": "Barbearia Spazio",
+ "categoria": "barbearia",
+ "endereco": "Av. Pedra Branca, 303 - Sl 03 - Pedra Branca, Palhoça - SC, 88137-270",
+ "bairro": "Pedra Branca",
+ "cidade": "Palhoça",
+ "telefone": "048991469518",
+ "whatsapp": "5548991469518",
+ "nota": 4.9,
+ "num_avaliacoes": 335,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Spazio/data=!4m7!3m6!1s0x952735f1211b5bfd:0x92dffb5f07efb579!8m2!3d-27.6260696!4d-48.6759245!16s%2Fg%2F11pkdtg634!19sChIJ_VsbIfE1J5URebXvB1_735I?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://www.instagram.com/barbeariaspazio/",
+ "servicos": [
+  "instagram.com"
+ ],
+ "horarios": [
+  "segunda-feira: 09:00–20:00",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–21:00",
+  "sábado: 09:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QHFBIAsLFIEO2UrYTBx8fZbvej-o6uS5wsZl9ytgfU7kjgDha13U9v4XmTT7UXVFdDeGftxjhfGU5wfJdOLkbgUohchXnNEBrVKXVLgq8T9pPlTiLRyQIAObFw5D2AkPTnjDmLROfRA7Ur=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWgcK5jJLlPqByCh2jIkiuAfAr9Y9naIkGlyJK3L9nIQM5dUTpGZA7rf3oDIfY4eYc3kwBcBWjsvX7XLlhvBagSDthI0eQSyHZ2l8rcrKK4MYTy8vdehSrTo7s1TS8XDz6kkk=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sa4shaLg2CQBANa21t0AqTLSEZkRH4q5jDX7YAPDaV1n_a7CS9reHtY15wGZ3HYcQTgsxo96UuErvNuaBLVziVVO5TUf_5PYr3t37SO9DcwdQ5lu_up33EKjFSXqep0IAA-v8=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9To17mDh4IkmCgKMc-Ylnr6X0WwmeyT6cAEpCoI1oPfU6uEjkj-9HySIkMYkWLwCJFFEtcINOFRcyRCe-aWxNNOa77ARcyiDUl9vHMy0nlk4pC1-h19VP_las5Qk2IMzZQMq_Zu_T8ajdSi=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TRAybDcDdKELtxDbWBRfj-P35cGktwDO280gFzkBOyWbC5PkCmTT8sK1L7maU0a6JL1hMgkhuO_iSTR8PEbbun1En0xkjk2wljenq25EhDm_reOMTj_wD98kJn0FzhxVpw2YvD4g=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tbeap67ifuK4ZCK3S0hjpNqBNw7NLoYnWyWiLAPVjrkbSoGdo6PwToK1zkN_HmD5xraQnrliyQoG8pMzswageKD1NC3kotKzxw3MuFbdx8GSVFlogDff4osfyjgWXJi4SHJltoHbcnHD9U=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T2_CUY3o5H0UIbRUCimNnuus4p3sRyFRToKXhJUOxmbjgtUWaVRQbXTp-PIBC5RL-I48jd0u8XxjzSy_Smc_jD-P8B7s4Qoz6qTsbipsjcH4LPpswyQWinBihqSzvcTWw2IQIB=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sss5LL2JQRBwCD2o_Y8l8vScOZUTVe3RuNVS_qVdQq4Y8GCVhD07oJ35ziAo-Ub09RTcrYG9gWyXnrW_NmYWRPsKtIol2ZeMGuiHuM-x5Mn0M5gZjH3xNoZPtpYOfpWoilN1Ck=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9ypfwJ-lUGtfNndlYd_zNP2H8TdvXeaMNJUIluDUn37R9g4OeQtxppfpVx7LCYAQEQLxyRWT3qzxCoeWJIVXQIYFnY3ZKlerNy_gx77IYoa76ZkuLdgTG7K1j9z3_OC7DzOxC=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ToEToozM8NMi8NT-HS_ElrjtWI8iaSfCYOlP1HrNBFAgjVmmOPKAyvX1zD-XSeRsJi9UZHuLN5CNpw0hIjzeF3JxiEa1xX2GYY9qKcA7SV13bdcMg_FHuog-eLv2PHlRh88EM=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tg6GlD51ThIwphEgPYW1gOlPhL0_AnO-KpejS2IXKo7AvyTzAgehJcRBr2TUhOQgBBpfKDwipfqz5CCHIZcZ-AWMIr5hkn4EXqaPy5Vc0jokh6qeXSUC-s8WC1DScbOEeXYMTViJ0cHrsP=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZf7pppFB-7dZ0Slisgb-T84qiiO08IZf8dq09t1hzhWFjdNQJR5dMAQleu3YyjjZ5V24S3Ph9GWTg6QouD0hPoPGhVffwsNI1DqV3gBGlnbblX6BiJbUh2r238C5T0Bc4ycMDDw=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "andre sebold",
+   "nota": 1,
+   "data": "um mês atrás",
+   "texto": "Agendei o serviço de visagismo especificamente com o Jonathan para as 16h. Avisei previamente que chegaria 10 minutos atrasado e cheguei às 16h10.\n\nFui informado de que ele não me atenderia mais para não comprometer a agenda e que outro profissional assumiria o serviço. Não aceitei, porque contratei especificamente o Jonathan.\n\nO atendimento previsto era de aproximadamente 1h30 a 2h. Se os 10 minutos fossem um problema, poderiam simplesmente ser descontados do meu próprio tempo de atendimento.\n\nO mais incoerente é que permaneci cerca de 30 minutos aguardando e, nesse período, o Jonathan sequer veio conversar comigo ou explicar pessoalmente a situação.\n\nOu seja: 10 minutos do meu atraso foram considerados suficientes para retirar o profissional que contratei, mas 30 minutos do meu tempo de espera não receberam a mesma consideração.\n\nSaí sem atendimento. Não tenho crítica aos demais profissionais; minha crítica é objetiva: contratei um profissional específico e não aceito que o serviço seja unilateralmente substituído por outro.\n\nExperiência extremamente frustrante e, para mim, incompatível com o respeito que se espera pelo cliente e pelo que foi efetivamente contratado.",
+   "resposta_dono": "Olá. Seu horário original era às 16h e sua chegada ocorreu às 16h11. Em razão do atraso, informamos pelo WhatsApp que seria necessário reorganizar a agenda e alterar o profissional, reajustando seu atendimento para 16h30, para não comprometer os clientes seguintes.\n\nÀs 16h40, quando o profissional estava disponível para iniciar o atendimento, você optou por não realizá-lo e deixou o estabelecimento. Lamentamos os 10 minutos de espera após o horário reajustado, porém toda a reorganização foi feita justamente para viabilizar seu atendimento sem prejudicar os demais horários.\n\nTrabalhamos com agendamento e prezamos pelo respeito ao tempo de todos."
+  },
+  {
+   "autor": "Guilherme Davi",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Frequento a barbearia do Jonathan e corto o cabelo com ele há mais de 10 anos. Ao longo de todo esse tempo, nunca senti necessidade de procurar outro profissional, porque a qualidade do trabalho dele é realmente diferenciada.\n\nA barbearia é um espaço excelente: sempre muito limpa, organizada e acolhedora, com um atendimento impecável do início ao fim.\n\nO Jonathan é um barbeiro extremamente qualificado, competente e atento aos detalhes. Antes de iniciar o corte, ele faz uma análise visagista, levando em consideração o formato do rosto, o estilo e a personalidade do cliente. Isso faz com que cada corte seja personalizado e tenha um resultado muito acima da média.\n\nAlém da excelente técnica, ele sabe ouvir o cliente e transformar a ideia em um resultado que supera as expectativas. Recomendo de olhos fechados para quem busca profissionalismo e exclusividade em atendimento de alto padrão.",
+   "resposta_dono": "Guilherme, muito obrigado por dedicar um tempo para escrever uma avaliação tão completa. Saber que você confia no meu trabalho há mais de 10 anos e que nunca sentiu necessidade de procurar outro profissional é algo que valorizo muito.\n\nFico feliz que você perceba o cuidado que colocamos em cada detalhe, desde o atendimento até a análise visagista e a personalização de cada corte. Esse sempre foi o propósito da Spazio: entregar uma experiência que vai além do serviço.\n\nObrigado pela confiança de todos esses anos. É uma honra fazer parte da sua história e continuar cuidando da sua imagem. Nos vemos em breve! 👊🏼"
+  },
+  {
+   "autor": "Marcio Floriani",
+   "nota": 1,
+   "data": "Editado 5 meses atrás",
+   "texto": "Ruim. Mostrei as fotos da consultoria e expliquei ao barbeiro exatamente o que eu não gostava nos cortes feitos em outras barbearias. Em nenhum momento pedi um corte diferente do que estava na consultoria. O que ficou diferente foi justamente o corte que o barbeiro realizou.\nEm vez de encarar a crítica como um feedback construtivo, ele ainda ficou incomodado( o dono da barbearia, pois comentei com o mesmo no wattsap). E, em nenhum momento, fomos desrespeitosos. Apenas comentamos que o resultado ficou totalmente diferente do que havia sido pedido.\nInclusive, nossa intenção era fazer a barba também, mas como o corte não ficou bom, optamos por não fazer.\nE assim, aceite a crítica, e tente melhorar, tenta ser profissional  e aceitar o feedback dos clientes.\nNão ficou bom, não ficou, alias a julgar pelo seu comentário, vejo que isso é um reflexo do proprietário, intolerante e desrespeitoso.\nEstá avaliação foi editada várias vezes pois o proprietário ficou incomodado com está avaliação, desde o primeiro momento no wattsap, agora dizer que o trabalho ficou ruim é ser desrespeitoso?\nEnfim, lugar e atendimento ruim, proprietário desrespeitoso e intolerante.\nNão índico.\nE não acresentarei mais nada, pois as palavras do proprietário já falam por si.",
+   "resposta_dono": "Márcio,\n\nRespeitamos o seu direito de não gostar do resultado do serviço e de registrar sua opinião. Isso faz parte de qualquer empresa séria.\n\nO que não podemos concordar é com a forma como esta avaliação foi conduzida. Em nenhum momento recusamos seu feedback. Pelo contrário: após o atendimento entrei em contato diretamente pelo WhatsApp para compreender sua insatisfação e buscar uma solução. Essa oportunidade não aconteceu, pois você optou por nos bloquear não querendo diálogo sério!\n\nTambém não corresponde à realidade a afirmação de que não aceitamos críticas. O que não aceitamos é a falta de respeito direcionada aos nossos profissionais. Críticas são bem-vindas; desrespeito nunca será.\n\nOutro ponto importante é que esta avaliação foi editada diversas vezes, acrescentando novas acusações e alterando a narrativa dos fatos. Ainda assim, optamos por não expor conversas particulares, por respeito à sua privacidade e aos princípios que adotamos na condução da nossa empresa.\n\nNossa reputação não foi construída por um único atendimento. Ela é resultado de anos de trabalho, centenas de avaliações positivas e milhares de clientes atendidos com seriedade, respeito e profissionalismo.\n\nContinuaremos ouvindo críticas quando elas forem justas, corrigindo eventuais falhas quando existirem e mantendo o mesmo padrão de atendimento que nos trouxe até aqui.\n\nDesejamos sinceramente que você encontre um profissional que atenda às suas expectativas."
+  },
+  {
+   "autor": "Caio",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento de qualidade, ambiente limpo e organizado, profissionais atenciosos e corte impecável.",
+   "resposta_dono": "Agradecemos seu feedback, Caio. Seja sempre bem-vindo em nosso espaço"
+  },
+  {
+   "autor": "Eduardo Kappel",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Tive uma ótima experiência com o barbeiro Yago! Atendimento excelente, muito caprichoso e profissional. Gostei bastante do resultado e com certeza vou voltar. Recomendo muito!",
+   "resposta_dono": "Agradecemos por compartilhar sua experiência!\nNossa equipe te aguarda em breve para lhe atender com excelência!"
+  },
+  {
+   "autor": "1709Natula",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Fui muito bem recepcionada Pela Ana Cecília  e o atendimento com o barbeiro , foi incrível a experiência.\nLevarei meu filho mais vezes😉",
+   "resposta_dono": "Que ótimo saber disso, Natula! Obrigada pela preferência!"
+  },
+  {
+   "autor": "Alex Matos",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Barbearia de primeiro mundo, muito top atendimento e o melhor,  melhores profissionais do Ramo.\nJá sou cliente a mais de 2 anos e recomendo todos que puderem conhecer.",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Alex! Ficamos extremamente felizes em saber que você teve uma boa experiência."
+  },
+  {
+   "autor": "Mattyas Nascimento Dos Passos Delfino",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento excelente e excepcional, fui atendido pelo profissional Matheus que superou minhas expectativas. Recomendo muito!",
+   "resposta_dono": "Ficamos muito felizes em saber que você teve uma boa experiência conosco, Mattyas. Seu feedback é muito importante para a equipe e nos motiva a continuar entregando sempre o nosso melhor."
+  },
+  {
+   "autor": "Luca Sérpa",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Barbearia ótima! Espaço extremamente aconchegante, bem organizado e limpo! Atendentes super qualificados, uma menção honrosa para o meu barbeiro Iago, o cara é fera!!",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Luca! Ficamos extremamente felizes em saber que você teve uma boa experiência."
+  },
+  {
+   "autor": "Henrique Cardoso Lehmkuhl",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Barbearia referência na cidade, sou cliente a muitos anos e não troco tá cedo, atendimento do Jonathan e do Vinicius sensacional!",
+   "resposta_dono": "Obrigada por estar conosco a tantos anos! As portas sempre estarão abertas para te receber, Henrique!"
+  },
+  {
+   "autor": "Vitor de Souza",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Conheci a Spazio através da indicação de um amigo e foi uma ótima experiência do agendamento ao atendimento, ambiente agradável e com profissionais extremamente competentes, principalmente o barbeiro Marco.",
+   "resposta_dono": "Ficamos felizes em saber da sua experiência, Vitor. Estaremos sempre dispostos e prontos para lhe atender e entregar um serviço de alta qualidade!"
+  },
+  {
+   "autor": "Hiansen Bernardes",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Melhor barbearia da região, sempre me atendendo muito bem e um serviço incrível",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Belsarena",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Ambiente super agradável, corte e atendimento muito bons, recomendo a experiência.",
+   "resposta_dono": "Agradecemos pela preferência! Seja sempre bem-vindo, Marcelo."
+  },
+  {
+   "autor": "Janaina Maria Santa Cruz Silva",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Super competentes, levo meu filho e gosto bastante.  Recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Everton Trevisol",
+   "nota": 5,
+   "data": "Editado 4 meses atrás",
+   "texto": "Desde o primeiro momento que vim morar em Palhoça, tive a indicação da Spazio. Foi ali que consegui finalmente um lugar que acertasse o corte do meu cabelo. Ambiente aconchegante, atendimento top, e profissionais de mão cheia, completando assim uma experiência satisfatória. Indico de olhos fechados esta Barbearia a todos.",
+   "resposta_dono": "Que bom saber que, chegando em Palhoça, a Spazio já fez diferença pra você. Ficamos muito felizes em saber que encontrou aqui um lugar que acerta seu corte e te entrega uma experiência completa. Obrigado pela confiança e pela indicação é um prazer te receber sempre."
+  },
+  {
+   "autor": "Arthur Dauer",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Lugar sensacional, tudo muito bom. O Marco é a melhor opção, sem erro!!",
+   "resposta_dono": "Obrigada pelo seu Feedback, Arthur. \nTe aguardamos novamente em breve para te atender com excelência em nossa Barbearia!"
+  },
+  {
+   "autor": "Junior Borsatto",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Local limpo e organizado.\nAtendimento do começo ao fim, nota 10!\nParabéns a toda equipe Spazio.",
+   "resposta_dono": "A equipe da Barbearia Spazio agradece seu feedback!"
+  },
+  {
+   "autor": "Marcio Sgarbi",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Cliente há mais de ano, posso dizer que a equipe é muito talentosa, detalhista e competente. Recomendo muito.",
+   "resposta_dono": "Obrigado, Marcio! Ficamos felizes por estar com nós a anos. \nEstaremos sempre dispostos para lhe atender!"
+  },
+  {
+   "autor": "daner vicenzi",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Ótimo atendimento. Excelente ambiente o Cabeleireiro Matheus é muito profissional e ótimo no que faz.",
+   "resposta_dono": "Obrigado pelo seu feedback diante dos nossos profissionais"
+  },
+  {
+   "autor": "David Lohn",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Excelente atendimento, ambiente agradável e ótimos profissionais.",
+   "resposta_dono": "Obrigada pelo seu feedback, David! Ficamos feliz com sua satisfação."
+  },
+  {
+   "autor": "dionardo viana",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Excelente barbearia, um espaço aconchegante, profissionais qualificados, em especial o Vinicius o qual confio meu corte.\nParabéns",
+   "resposta_dono": "Ficamos felizes em saber disso, Dionardo! Muito obrigado!"
+  },
+  {
+   "autor": "Dafne Bittencourt",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento excelente! ambiente aconchegante e organizado.",
+   "resposta_dono": "Obrigada pelo seu feedback, Dafne!"
+  },
+  {
+   "autor": "Thiago Crisóstomo da Silva",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelente atendimento! Sou cliente a mais de 5 anos.",
+   "resposta_dono": "Ficamos felizes com seu Feedback, isso nos motiva a continuar entregando sempre o nosso melhor."
+  },
+  {
+   "autor": "Leandro Alves",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Atendimento nota 1000. Excelente corte realmente a melhor!",
+   "resposta_dono": "Excelente saber disso, Leandro. \nMuito obrigado!"
+  },
+  {
+   "autor": "Juliano Bairros",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Maravilhosos! Cheguei uma pessoa e saí outra! Recomendo demais!!",
+   "resposta_dono": "Ótimo saber da sua experiência, te esperamos em breve, Juliano! \nMuito obrigado!"
+  },
+  {
+   "autor": "Wilson Padilha",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Diferenciado o trabalho deles, Jonatan é fera e a galera nem se fala.",
+   "resposta_dono": "Agradecemos seu feedback, Wilson. A equipe Spazio agradece a confiança e espera te ver novamente em breve!"
+  },
+  {
+   "autor": "Nicolas Yago Zapora",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Ótimo ambiente, atendimento e serviço de qualidade. Vinicius é um otimo barbeiro",
+   "resposta_dono": "Obrigado pelo seu feedback e por avaliar nossos profissionais! Ficamos felizes."
+  },
+  {
+   "autor": "Matheus Constante",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Ambiente incrível, atendimento impecável e profissionais muito qualificados",
+   "resposta_dono": "Obrigado, Matheus! Ficamos felizes com a sua avaliação"
+  },
+  {
+   "autor": "Thiago Zimmer",
+   "nota": 5,
+   "data": "Editado um mês atrás",
+   "texto": "​Um dos espaços de barbearia mais incríveis que já frequentei! Do acolhimento inicial à execução dos serviços, passando pela atmosfera e pela assistência ao cliente, tudo é impecável. Os profissionais são altamente capacitados e ainda compartilham orientações e ensinamentos para aprimorar a aparência. O local perfeito para quem busca uma atenção diferenciada!",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Thiago! Ficamos extremamente felizes em saber que você teve uma boa experiência."
+  },
+  {
+   "autor": "Patrick Mendes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "A melhor Barbearia da Pedra Branca, e uma das melhores de Palhoça. Ambiente bem organizado e limpo, com ótimos profissionais e um ótimo atendimento, recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Evandro Murilo Lotti",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Muito bem atendido, ótimos profissionais, recomendo.",
+   "resposta_dono": "Muito obrigado pelo seu Feedback, Evandro!"
+  },
+  {
+   "autor": "Mateus Roger",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Corto semanalmente com o barbeiro Vinicius, atendimento excelente, profissional e de qualidade, recomendo.",
+   "resposta_dono": "Ótimo em saber disso Mateus. Obrigado pelo seu feedback!"
+  },
+  {
+   "autor": "Luiz Gustavo P Mota F",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Ótima barbearia, corto a um tempo já!! Atendimento perfeito",
+   "resposta_dono": "Obrigada pelo feedback, Luiz! Estaremos sempre dispostos a lhe atender da melhor forma!"
+  },
+  {
+   "autor": "Bruna Rodriguez",
+   "nota": 5,
+   "data": "Editado um mês atrás",
+   "texto": "matehus  machado o melhor profissional\na recepcionista uma querida e muito educada",
+   "resposta_dono": "Obrigado por estar conosco Bruna 🙏🏻 …"
+  },
+  {
+   "autor": "Sílvio Henrique Rode",
+   "nota": 5,
+   "data": "Editado 2 meses atrás",
+   "texto": "Atendimento Marco espetacular, baita profissional, e faz o corte tanto barba quanto cabelo, muito bem!",
+   "resposta_dono": "Obrigado pelo seu feedback! Que bom saber que seu atendimento com o Marco foi espetacular. Ele realmente entrega excelência tanto no corte quanto na barba, sempre com atenção aos detalhes. A equipe Spazio agradece a confiança e espera te ver novamente em breve!"
+  },
+  {
+   "autor": "Rodrigo Fernandes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Eu já corto o meu cabelo na Spazio há uns dois anos ou mais. Sempre bem recebido, os profissionais são muito amigáveis.\n\nJá cortei com três profissionais diferentes durante esse período e a qualidade se mantém.",
+   "resposta_dono": "Obrigado por acompanhar nossa jornada por tanto tempo! É uma alegria enorme saber que você sempre se sente bem recebido e percebe a mesma qualidade com diferentes profissionais. Trabalhamos exatamente para isso: manter um padrão alto em cada atendimento e oferecer uma experiência acolhedora em todas as visitas. Conte sempre com a Spazio!"
+  },
+  {
+   "autor": "Rafael Filipi",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito bom o atendimento é espetacular, na oportunidade fui atendido e estou sendo acompanhado pelo Marco um profissional excelente. Recomendo. Muito obrigado",
+   "resposta_dono": "Rafael, muito obrigado pela sua confiança e pelo feedback! 🙌\nFicamos felizes em saber que sua experiência foi excelente e que o Marco pôde te atender com a qualidade que prezamos aqui na Spazio.\nConte sempre com a nossa equipe. Será um prazer receber você novamente! …"
+  },
+  {
+   "autor": "Wesron Soares",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Local aconchegante profissionais muito bem qualificados atendimento humanizado  vale a pena o investimento não é sobre barbearia e sobre a experiência maravilhosa recomendo.",
+   "resposta_dono": "Wesron, muito obrigada pela sua confiança e pelo feedback! 🙌\nFicamos felizes em saber que sua experiência foi aconchegante e com a qualidade que prezamos aqui na Spazio.\nConte sempre com a nossa equipe. Será um prazer receber você novamente!"
+  },
+  {
+   "autor": "Artoni08",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Atendimento muito bom, excelente qualidade",
+   "resposta_dono": "Ficamos felizes em saber da sua experiência, Artoni.  Estaremos sempre dispostos e prontos para lhe atender e entregar um serviço de alta qualidade!"
+  },
+  {
+   "autor": "José Augusto Kuhn",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Frequento a Spazio há 9 meses, quando conheci o Jonathan. O meu principal objetivo era ter a opinião de um visagista, para identificar um corte de cabelo que fizesse sentido pra mim. O Jonathan tem uma vasta experiência e me passou muita segurança desde o início, o que me fidelizou como cliente. Recomendo a todos os homens que procuram um serviço de alta qualidade e que buscam fortalecer ainda mais a sua autoestima. Além do Jonathan, os demais barbeiros são selecionados a dedo, e o atendimento é impecável, desde a recepção.",
+   "resposta_dono": "Ler seu relato é realmente gratificante. Obrigado por confiar no meu trabalho desde o primeiro dia e por enxergar valor no visagismo como parte da sua evolução pessoal. Meu objetivo sempre foi justamente esse: entregar um corte que faça sentido pra você, pro seu estilo de vida e pra imagem que você quer transmitir não algo genérico.\n\nFico muito feliz em saber que isso te trouxe segurança e autoestima. E é ainda mais especial saber que você percebe o cuidado da equipe inteira, porque cada barbeiro e recepcionista aqui é escolhido pensando exatamente nessa experiência que você descreveu.\n\nValeu demais pela confiança ao longo desses meses e por indicar nosso trabalho para outros homens. A Spazio sempre estará de portas abertas pra te receber com o mesmo cuidado de sempre."
+  },
+  {
+   "autor": "Eduardo Garcia",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente serviço! Jonathan e equipe são referência!",
+   "resposta_dono": "Obrigado, Eduardo! Ficamos felizes com a sua avaliação"
+  },
+  {
+   "autor": "Leandro Lopes da Silva",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ambiente agradável e atendimento excelente!",
+   "resposta_dono": "Agradecemos e ficamos felizes em saber que você teve uma boa experiência! Estaremos sempre disposto em lhe atender, esperamos você em breve!"
+  },
+  {
+   "autor": "Dayton Fragoso",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Muito bem atendido , recomendo",
+   "resposta_dono": "Obrigada pelo seu Feedback e recomendação!"
+  },
+  {
+   "autor": "Thales Caldeira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Uma das melhores barbearias que já frequentei. Desde a recepção na entrada, atendimento, ambiente, musica e os serviços são excelentes, a equipe totalmente qualificada, e passam uma experiência e conhecimento sobre as melhores premissas para cuidar do visual. Local ideal para quem procura ter um cuidado especial com o seu visual. Recomendo.",
+   "resposta_dono": "Muito obrigado pelo elogio! Ficamos felizes em saber que a qualidade do nosso atendimento e serviço foi reconhecida. Cada detalhe aqui é pensado com carinho pra oferecer a melhor experiência possível. Volte sempre — será um prazer te receber de novo!"
+  },
+  {
+   "autor": "Lucas Gessner",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Atendimento excelente! Recomendo.",
+   "resposta_dono": "Obrigado pelo seu Feedback, Lucas!\nNossa equipe te aguarda em breve para lhe atender com excelência!"
+  },
+  {
+   "autor": "Berauraperfums26",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ótimo cortam muito bem",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Silva",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento nota 10.",
+   "resposta_dono": "Agradecemos seu feedback, Bruno"
+  },
+  {
+   "autor": "Pipo Quint",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Atendimento e serviço excelente!",
+   "resposta_dono": "Agradecemos por compartilhar sua experiência!\nNossa equipe te aguarda em breve para lhe atender com excelência!"
+  },
+  {
+   "autor": "Bruno Rutkosky pereira Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Uma Barbearia incrível,.atendimento impecável,toda equipe sempre preocupada em atender da melhor forma possível seus clientes,,lugar agradável,.aconchegante!! Super indico a todos!! Quem ainda não teve a oportunidade de conhecer,.nao perca mais tempo,irá se surpreender!!! Fica meu agradecimento ao Diretor Jonathan e a toda equipe de colaboradores!!! Parabéns!!!👏🏻👏🏻👏🏻👏🏻",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Bruno! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Marcelo G. Bassichetti",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente barbearia, ótimo ambiente e serviços excelentes.",
+   "resposta_dono": "Obrigado, Marcelo! Ficamos felizes com a sua avaliação"
+  },
+  {
+   "autor": "Luis Gustavo Souza Oliveira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "São extremamente profissionais no que fazem, entendem vejo que não tive um corte mas sim uma experiência, e o valor investido, no início achei mais alto do que costumo paga, mas o serviço que prestam poderiam estar cobrando até mais 👏🏻👏🏻",
+   "resposta_dono": "Obrigado pelo feedback amigo! Ficamos feliz em saber que estamos entregando uma qualidade acima da média. Obrigado por confiar em nosso trabalho."
+  },
+  {
+   "autor": "Kleber Batista",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Melhor barbearia da grande Floripa!",
+   "resposta_dono": "Ficamos felizes em saber disso, Kleber.\nObrigado pelo seu feedback!"
+  },
+  {
+   "autor": "Leonardo' Villanova",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Pensa em um lugar TOP, não só pelo trabalho das pessoas que são muitoo capacitadas, mas pelo conjunto empresa em um todo, des do atendimento ate o pós, nunca gostei dos cortes de cabelo que vinha fazendo a anos, no meu primeiro dia lá, fiquei quase 3h, me explicaram como funciona a questão de perfil de rosto e tudo mais, me sugeriram um corte de acordo com o formato da minha cabeça sai de lá, muito satisfeito, resumindo hoje tenho plano mensal 😅 super indico, profissionais que continuam estudando formas de surpreender seus clientes, tive uma experiência incrível, hoje me sinto mais bonito, mais seguro e com a autoestima a mil obrigado por me proporcionar  essa experiência incrível.",
+   "resposta_dono": "Muito feliz com seu feedback Leonardo. Principalmente saber que resolvemos seu problema de forma que lhe ajudou muito em sua vida pessoal! Isso é muito satisfatório pra gente! Grato pelo seu feedback! E obrigado por confiar no nosso trabalho! 🙏🏻 …"
+  },
+  {
+   "autor": "Daniel Rodrigues",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Melhor barbearia da grande Florianópolis.",
+   "resposta_dono": "Obrigado pelo seu feedback, Daniel!"
+  },
+  {
+   "autor": "DOM HAIR Therapy",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Que ambiente agradável, um padrão de atendimento incrível, cortei meu cabelo por mais de 8 anos em outro lugar, mas vindo morar perto da barbearia e pretendo ficar aqui por muito tempo. Parabéns!",
+   "resposta_dono": "Muito obrigado pelo seu feedback! Ficamos extremamente felizes em saber que vocês tiveram uma boa experiência conosco."
+  },
+  {
+   "autor": "Daniel Rodrigues",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Corto com o Eliel e o atendimento dele é simplesmente impecável! Cortava há 10 anos em outro lugar, mas depois que conheci a spazio mudei imediatamente. Equipe nota 10.",
+   "resposta_dono": "Obrigado por esse feedback fantástico meu caro. Honrado em atende-lo sempre!"
+  },
+  {
+   "autor": "shoppping online",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor experiência em atendimento desde a recepção, ao barbeiro! Nossa equipe toda, visitou a barbearia recentemente, e fomos muito bem recepcionados, e a qualidade no trabalho e a atenção nos detalhes para dar exatamente o que desejamos. Foi a melhor experiência em barbearia que já tive e que toda a equipe também demonstrou ter, com a competência extrema! Parabéns a barbearia spazio! Simplesmente uma aula de como atender e oferecer o melhor para agradar seus clientes! Indicamos com toda certeza! Uma barbearia com excelência!!",
+   "resposta_dono": "Obrigado Amigos, pelo feedback.\nSempre um prazer atender toda sua equipe. <3"
+  },
+  {
+   "autor": "Marcos Coser",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Aqui os barbeiros e atendentes são muito simpáticos e bom de papo. A música ambiente é relaxante e colabora com o espaço que é harmônico e confortável. Os profissionais são diferenciados e muito bem preparado para atender o público.",
+   "resposta_dono": "Obrigado pelo feedback amigo! Ficamos feliz em saber que estamos entregando uma qualidade acima da média. Obrigado por confiar em nosso trabalho. Uma honra ter voce conosco."
+  },
+  {
+   "autor": "marcos pastre",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sou cliente desde que cheguei em palhoça a uns 2 anos atrás, o atendimento da barbearia Spazio que recebo toda vez que vou cortar meu cabelo e barba é sensacional. Para quem gosta de atendimento bom e de profissionais eficientes e capacitados eu super indico a spazio!",
+   "resposta_dono": "Sempre um prazer recebê-lo amigo!\nObrigado pelo feedback ❤️"
+  },
+  {
+   "autor": "vitor correa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muitoooo boa a experiência, pessoal carismático, preço super justo.\nRecomendo 100%.",
+   "resposta_dono": "Obrigado Vítor, um prazer atende-lo"
+  },
+  {
+   "autor": "gerson gil fischer",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Marco me atende de forma diferenciada. Grande profissional com dedicação e foco. Parabéns!",
+   "resposta_dono": "Obrigado pela sua avaliação! Ficamos muito felizes em saber que o Marco te atende com dedicação e foco ele realmente entrega um trabalho diferenciado todos os dias. A Spazio existe para proporcionar uma experiência de alto nível, e ver isso reconhecido nos motiva ainda mais. Conte sempre com a gente!"
+  },
+  {
+   "autor": "Marco Pelepenko",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Já testei várias... barbearia VIP e outras... Faço questão de sair do centro de Floripa até a Pedra Branca todos os sábados. Nenhuma delas chega, nem de perto, na qualidade dos serviços da Spazio. Atendimento incrível e profissionais excepcionais!!!\nRecomendo e assino embaixo.",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Marco! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Maicon weber",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Cortei o cabelo com o Vinícius essa semana, é bom ver um trabalho de qualidade atrelado a bons skills de comunicação e atendimento ao público. Nossa região carece de bons atendimentos e ser bem recebido e tratado pela Spazio foi um dos pontos altos da semana, foi meu primeiro corte e já fechei um pacote para corte (que compensa financeiramente)",
+   "resposta_dono": "Obrigado Maicon. Ficamos felizes em saber que podemos contribuir muito para sua imagem! Uma honra ter você conosco!"
+  },
+  {
+   "autor": "Natan Martins",
+   "nota": 1,
+   "data": "2 anos atrás",
+   "texto": "Ual, a inflação destes barbeiros deve ser muito alta, em 5 meses o corte com visagismo ficou acima do dobro, e me falam como se fosse muito tempo... Mais que o dobro no mesmo ano, esquisito. Já existem profissionais com visagismo pelo preço anterior de vocês, creio que devam rever o orçamento a menos é claro que tenham o aumentado por conta do número de clientes já fixos, mas logo perdem!",
+   "resposta_dono": "Seu comentário, nao representa uma experiência. Se o preço aumentou, mudou, ou está diferente, não significa que somos inflacionados. Pelo contrário, temos uma alta demanda pela extrema qualidade que oferecemos, e trabalhamos muito pra chegar a isso.\n A politica de preços da nossa empresa, só diz direito a nós proprietários.\nAumentamos sim, e vamos continuar valorizando nossos profissionais, da mesma forma que nossos mais de 600 clientes fazem todo mês. \nTalvez seja caro pra voce, mas nós oferecemos qualidade, e não o melhor preço.\nTenta algum lugar que se encaixe no padrão de preços que voce  tem condições amigo. Aliás, voce foi muito bem atendido no whatsaapp que é nossa padrão, mas dar pontuação aqui no google sem nem ter vindo ao local, nao faz sentido..."
+  },
+  {
+   "autor": "Diego Leonardo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Já sou cliente do Júnior desde a antiga barbearia que ele trabalhava. Tive que acompanhá-lo nessa nova jornada Profissional, meu barbeiro favorito. 😜\n\nAmbiente aconchegante e atendimento de primeiro. Recomendo demais. 👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joao Lima",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo lugar, profissionais muito bons, galera manda bem. Amplo, arejado, tem área de espera, vídeo game, bebida. Estacionamento na rua. O preço é bem bacana também pelo serviço top. Horário agendado e sem atrasos. Muito bom.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sizenando Monteiro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O atendimento é muito satisfatório, quanto aos corte e barba são feitos com excelência, pensa em um lugar charmoso e acolhedor, gostei muito e super indico , sai muito satisfeito.",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Nando! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Miguel H. P. Figueiredo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor da região! Competência, qualidade do corte, ambiente agradável.",
+   "resposta_dono": "Poxa, que satisfação ler isso! Muito obrigado por reconhecer nosso cuidado no corte, no ambiente e na experiência como um todo. A gente se dedica de verdade para que cada cliente se sinta bem aqui dentro, e saber que isso fez diferença pra você é gratificante demais. Valeu pela confiança — estaremos sempre prontos pra te receber."
+  },
+  {
+   "autor": "Wando Mendes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Espaço super organizado e bem localizado, sempre fui atendido pelo Fernando, e so tenho elogios pelo trabalho dele. Super recomendo!",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Wando! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Matheus Castilho",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente local, com um atendimento ímpar. Profissionais extremamente qualificados e ambiente descontraído. Um abraço pro Júnior, que já corta meu cabelo a vários anos!",
+   "resposta_dono": "Valeu Matheus, obrigado pela avaliaçao!"
+  },
+  {
+   "autor": "Guilherme C",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Não é apenas a barbearia aconchegante e confortável, mas as pessoas que trabalham nela! Melhor atendimento, melhor papo e custo benefício perfeito!\n\nAí vai um concelho, quando te perguntarem o que quer assistir na TV não responda stand up....pois vc e o barbeiro vão começar a rir e esquecer de continuar cortando... Kkkkk\n\n#recomendo",
+   "resposta_dono": "Valeu meu irmão! Um prazer ter você conosco tantos anos! Obrigado meu amigo!"
+  },
+  {
+   "autor": "Thaise Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente. Foi agendado visagismo de barba e cabelo. Um pouco detalhe fez total diferença na aparência. Além da explicação do que fica bom de acordo com rosto e altura da pessoa. Superou as expectativas.",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Thaise! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Gabriel Bobadilla",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento excelente!",
+   "resposta_dono": "Ficamos feliz que tenha gostado! Obrigada!"
+  },
+  {
+   "autor": "Willian Mollero",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A melhor barbearia que eu conheci\nAntes quando eu cortava em outra baberaria era sempre o mesmo corte\nE o atendimento ruim\nHOJE E DIFERENTE A SPAZIO TEM UM DIFERENCIAL ALEM DO ATENDIMENTO NOTA  1000 MIL\nLA VC RELAXA CONVERSA  FICA AVONTADE  A HORA PASSA QUE VC NEM VE\nAH E SOBRE O PREÇO\nVC PAGAR  O QUE MELHOR PRA VC\nENTAO COMO DIZ O DITADO O BARATO SAI CARO.  FICA AQUI MEUS AGRADECIMENTO A BARBEARIA  SPAZIO  PELO ATENDIMENTO .\nE PELO BELO TRABALHO QUE VCS FAZ",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Willian! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Miguel HP Figueiredo",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Comecei a cortar com o Jonathan na VIP e pela qualidade do serviço, conhecimento e técnica, acompanhei ele na Spazio. Indico o serviço deles! Bom corte de cabelo e barba, ótimo atendimento, ambiente show!",
+   "resposta_dono": "Obrigado pelo feedbacks meu irmão! Sempre um prazer você aqui meu amigo!"
+  },
+  {
+   "autor": "Leandro Silva",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Muito bem recebido. Atendimento exemplar. Ótimos profissionais. Lugar super aconchegante. Detalhe: ganha uma bebida grátis pela primeira visita ao local.",
+   "resposta_dono": "Obrigado amigo. Esperamos recebê-lo mais vezes me nossa casa! Um forte abraço"
+  },
+  {
+   "autor": "Vinicius Silveira",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Conheci esse lugar passando de carro na frente. Não sabia na época como era, mas dei uma passada. Já faz mais de 2 anos que sou cliente e sempre que me perguntam eu recomendo este lugar.",
+   "resposta_dono": "Sensacional meu amigo! Obrigado pelo feedback, sempre uma honra ter você aqui com a gente!  🙏🏻 …"
+  },
+  {
+   "autor": "Pascoal Pinto Vernieri",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sempre bem atendido e recepcionado com um cafezinho de primeira! Excelente local para os serviços de barba e cabelo e para bater um papo de futebol com a galera!!!",
+   "resposta_dono": "Obrigado meu caro, uma honra recebê-lo sempre meu amigo!"
+  },
+  {
+   "autor": "Jhonatan Nilton Miranda Pereira",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "A melhor barbearia da região. Ambiente fantástico, profissionalismo, comprimento com o horário, produtos de qualidade, localização,... Vocês não vão se arrepender",
+   "resposta_dono": "Obrigado pela sua avaliação tão completa! Ficamos muito felizes em saber que você reconhece nosso compromisso com pontualidade, qualidade, limpeza e profissionalismo. Cada detalhe do ambiente e do atendimento é pensado para entregar exatamente essa experiência. Agradecemos a confiança e esperamos sempre superar suas expectativas. Conte com a Spazio!"
+  },
+  {
+   "autor": "Thiago Patrício - Arquitetura",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "A Barbearia Spazio é incrível. Sou cliente desde a sua abertura e é uma satisfação imensa acompanhar a evolução constante do espaço para melhorar o atendimento do cliente. Ambiente bonito e confortável. Atendimento impecável em todo o processo. Melhor barbearia da região!",
+   "resposta_dono": "Valeu Thiagão, obrigado pela preferencia de sempre!!"
+  },
+  {
+   "autor": "Dalcimar Fuck",
+   "nota": 5,
+   "data": "Editado uma semana atrás",
+   "texto": "Ótima localização! Atendimento VIP e alto nível de qualidade nos serviço prestados. Ambiente aconchegante, dispõe de bebidas de cortesia, vídeo game e instrumentos musicais. Recomendo para os que procuram confiança, conforto e tranquilidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Macedo Couto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Há muitos anos sou cliente fiel e recomendo! Qualidade, ambiente muito agradável e sempre fui bem tratado!",
+   "resposta_dono": "Valeu Fernandão! Obrigado amigo, sempre um prazer gigante ter você aqui conosco 🙏🏻 …"
+  },
+  {
+   "autor": "eJr",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar bonito e confortável, ós barbeiros são super gente boa, você vai cortar o cabelo e sai com um amigo, além do corte ser extremamente bom e profissional, n tem como cortar ali e se arrepender o barbeiro sempre entende o que tu pede pra ele fazer e realiza com perfeição.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Da Hora",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor Barbearia do Brasil!!\nAtendimento espetacular, nos sentimos em um grupo de amigos com esse verdadeiro time de profissionais!!\nEm relação ao serviço, o \"baixinho\" manda muito bem!\n\nSuper recomendo!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "bruno broering",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Atendimento top com matheus",
+   "resposta_dono": "Obrigado pelo seu feedback com nossos profissionais!"
+  },
+  {
+   "autor": "Fernando Medeiros",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito bem recebido, desde a recepção até o barbeiro Amorim, um excelente profissional, que me atendeu no horário marcado. Recomendo a visita.",
+   "resposta_dono": "Estamos muito felizes com seu feedback!\nTe aguardamos mais vezes em nossa barbearia …\nUm abração amigo!"
+  },
+  {
+   "autor": "Willian Rafael Pereira cezario Cezario",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Lugar muito agradável, com profissionais de altíssima qualidade e atendimento top!",
+   "resposta_dono": "brigado, Willian! Seu feedback é importante para nós e nos ajuda a melhorar sempre. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Thyago Vidovix",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimos profissionais, ambiente mega aconchegante! Atendimento espetacular, rapaziada animada!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Julio Cesar de Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento! Profissionais de extrema qualidade!",
+   "resposta_dono": "Obrigado por compartilhar sua experiência! É muito bom saber que o atendimento e a qualidade do nosso trabalho fizeram diferença pra você. A Spazio está sempre de portas abertas pra te receber do mesmo jeito."
+  },
+  {
+   "autor": "diego macario",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento do profissional Marco .\nNota 1000",
+   "resposta_dono": "Valeu Diego, ficamos feliz em saber que seu atendimento está em boas mãos! Esperamos você aqui 🙏🏻 …"
+  },
+  {
+   "autor": "Evandro Junior",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento sensacional, extremamente  profissionais e capacitados, ambiente agradável e aconchegante. Além dos cortes de cabelo e barba ainda tem todos os produtos pro dia a dia disponíveis pra compra na hora.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Helton Inacio",
+   "nota": 5,
+   "data": "Editado 2 semanas atrás",
+   "texto": "Ambiente confortável e convidativo pra melhorar o visual. Profissionais capacitados e atendimento totalmente personalizado. Recomendo!",
+   "resposta_dono": "Obrigado pelo feedback Helton, sempre um prazer ter você aqui conosco amigo."
+  },
+  {
+   "autor": "Evandro Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento excelente, ambiente confortável  e estiloso, com distrações para aproveitar o pré-atendimento. Serviço de qualidade por excelentes profissionais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "HENRIQUE",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bom o atendimento inciando pela recepcionista o posteriormente pelo barbeiro Júnior. Excelente espaço com tudo limpo e organizado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinícius Farias",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbearia que já fui na vida! Ambiente aconchegante, som ambiente, profissionalismo e limpeza chamam atenção, espaço amplo e moderno💆🏻",
+   "resposta_dono": "Obrigado, Pela seu Feedback Vinicius.\nNos ajuda muito, com certeza vamos entregar cada vez o melhor para atende-lo. Abração Amigo."
+  },
+  {
+   "autor": "Bruno Dilmar",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Melhor barbearia de Palhoça",
+   "resposta_dono": "Obrigada pelo seu Feedback, Bruno!"
+  },
+  {
+   "autor": "kevin Medeiros",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Além de fazerem um ótimo serviço, sempre que vou ao estabelecimento sou atendido com um carinho especial. Recomendo a todos!",
+   "resposta_dono": "Valeu meu amigo! Obrigado pelo carinho mano!"
+  },
+  {
+   "autor": "Rafael Depine",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Muito top",
+   "resposta_dono": "Agradecemos seu Feedback Rafael!\nEstaremos sempre dispostos e prontos para lhe atender e entregar um serviço de alta qualidade!"
+  },
+  {
+   "autor": "Rosan Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento de primeira linha, qualidade , atenção, empatia, não deve nada, se lá é VIP , aqui é TOP !\nParabéns , sucesso !!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicius Matos",
+   "nota": 5,
+   "data": "Editado 4 meses atrás",
+   "texto": "Um local de altíssima qualidade e sofisticação, com excelentes profissionais, não há melhor lugar para se cortar o cabelo, fazer a barba entre os outros vários serviços que se propõe la.",
+   "resposta_dono": "Obrigado Vinicius, sempre um prazer atende-lo!"
+  },
+  {
+   "autor": "Emerson Rodrigues",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "A Spazio tem um excelente atendimento e conta com barbeiros de alto nível, destaque para o Junior que é um profissional/pessoa excepcional!",
+   "resposta_dono": "Valeu Emerson, obrigado pela preferência e feedback!"
+  },
+  {
+   "autor": "Lucas Hirtz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente equipe de profissionais, ótimo ambiente e serviços de qualidade, sempre zelando pelo bem estar do cliente.",
+   "resposta_dono": "Obrigado amigo, pelo seu feedback.\nSeja sempre bem vindo aqui na Spazio.\nUma honra, recebe-lo!"
+  },
+  {
+   "autor": "Alexandre Daniel Weber",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento muito bom. Jonathan profissional de muito conhecimento e destreza. Gostei muito do resultado.",
+   "resposta_dono": "Obrigado pelo feedback Alexandre.\nSempre um prazer atende-lo Alexandre… Abraço meu amigo."
+  },
+  {
+   "autor": "pablo ganda",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Marcos me atendeu super bem.",
+   "resposta_dono": "Pablo, muito obrigado pela sua confiança e pelo feedback! 🙌\nFicamos felizes em saber que sua experiência foi excelente e que o Marco pôde te atender com a qualidade que prezamos aqui na Spazio.\nConte sempre com a nossa equipe. Será um prazer receber você novamente! …"
+  },
+  {
+   "autor": "Leandro Araujo",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Nota mil . Os caras são top",
+   "resposta_dono": "Leandro, muito obrigado pela sua confiança e pelo feedback! 🙌\nFicamos felizes em saber que sua experiência foi excelente e com a qualidade que prezamos aqui na Spazio.\nConte sempre com a nossa equipe. Será um prazer receber você novamente!"
+  },
+  {
+   "autor": "Edson Avila",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Ótimo atendimento. Lugar bem tranquilo e arejado.\nEles tem um atendimento bem focado na excelência do bom atendimento",
+   "resposta_dono": "Valeu meu amigo! Grato pela sua preferência de sempre!"
+  },
+  {
+   "autor": "enderson mendonça",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Barbearia top ! Atendimento diferenciado",
+   "resposta_dono": "Obrigado, Enderson! Ficamos felizes com a sua avaliação"
+  },
+  {
+   "autor": "Lucas Venturi",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimos profissionais, ambiente, tratamento Vip e corte excelente. Além do bom custo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Solda",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top demais. Fiz meu corte com o barbeiro Matheus e ficou excelente, recomendo muito.",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Gustavo! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "maikon Simas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Como sempre o melhor lugar a melhor barbearia excelentes profissionais!! Show d bola 🙏🏻🙏🏻❤️❤️",
+   "resposta_dono": "Valeu maikon, obrigado por estar com a gente!"
+  },
+  {
+   "autor": "Jani Seifert",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente! Todos muito educados, o trabalho e atenção do Júnior, foi espetacular.",
+   "resposta_dono": "Valeu meu amigo! Obrigado por estar com a gente!"
+  },
+  {
+   "autor": "Bruno Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelentes profissionais, ambiente agradável super indico!",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Bruno! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "William Soares",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Atendimento excelente",
+   "resposta_dono": "Agradecemos o seu feedback! Spazio estará sempre de portas abertas."
+  },
+  {
+   "autor": "Juliano Ricardo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente ambiente e ótimos profissionais!",
+   "resposta_dono": "Obrigado pelo seu depoimento Juliano. Ficamos feliz em saber que surgimos as expectativas. Seja sempre bem vindo em nossa barbearia 🙏🏻 …"
+  },
+  {
+   "autor": "adilton sebastiao de souza",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótimo profissional",
+   "resposta_dono": "Ficamos felizes em saber disso Adilton. Te esperamos em breve!"
+  },
+  {
+   "autor": "Enrico Gomes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Lugar excelente, sempre bem atendido. Todos profissionais.",
+   "resposta_dono": "Valeu meu queridão! Uma honra ter você aqui conosco!"
+  },
+  {
+   "autor": "Julian Lopez",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótimos profissionais",
+   "resposta_dono": "Ficamos felizes em saber disso Julian! Obrigada pelo seu feedback"
+  },
+  {
+   "autor": "Roberto Capela",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente e profissionais, entregam serviços de qualidade e cuidados, com seus clientes.",
+   "resposta_dono": "Valeu meu caro, uma honra recebê-lo Roberto!"
+  },
+  {
+   "autor": "Luis Cláudio Prado",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente Barbearia, muito bem equipada, ótimos profissionais, pontuais e na minha opinião uma das melhores da grande Floripa!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Kuhnen Doose",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Pontualidade nos agendamentos e um ótimo atendimento com excelentes profissionais. Recomendo conhecer.",
+   "resposta_dono": "Olá Leonardo. Obrigado pelo seu feedback.\nSempre um prazer ter voce com a gente..."
+  },
+  {
+   "autor": "Guilherme Laini",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento muito bom e qualidade do corte também. Recomendo.",
+   "resposta_dono": "Obrigado meu amigo! Honrados por sua presença sempre!"
+  },
+  {
+   "autor": "Vítor Farias Ferreira Vitor",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Atendimento 100% ambiente e barbeiros super especializados",
+   "resposta_dono": "Wow, Vitão, valeu mesmo pela avaliação! Sua opinião é super importante pra gente e nos ajuda a mandar bem sempre. Ficamos felizes em saber que curtiu nossos serviços e esperamos receber você de novo em breve, tá?\""
+  },
+  {
+   "autor": "Leonardo Cesario Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top demais, atendimento qualificado, ambiente muito agradável e os profissionais fora de série.",
+   "resposta_dono": "Obrigado Leonardo, pelo seu Feedback.\nSempre um prazer atende-lo."
+  },
+  {
+   "autor": "Adams Ludwig",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Gostei muito do trabalho dos profissionais e o ambiente é ótimo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pablo Jaques",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Barbearia com um ótimo atendimento e qualidade no serviço prestado, não é atoa que recomendo e indico para amigos e familiares.",
+   "resposta_dono": "Obrigado Pablo! Um prazer sempre recebê-lo aqui 🙏🏻 …"
+  },
+  {
+   "autor": "João Marcos Mouzartt Francisco",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente barbearia, ótimo atendimento, com destaque para a Jamili, excelente profissional, com trabalho primoroso!",
+   "resposta_dono": "Obrigado João, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Julio Trindade Fotografia",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissional impecável e um atendimento de alto nível. Gente finíssima, recomendo demais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arthur Oenning",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Melhor barbearia da região, atendimento excelente e profissionais muito atenciosos com o cliente.",
+   "resposta_dono": "Obrigado pelo feedback Arthur!\nSempre uma alegria recebê-lo!"
+  },
+  {
+   "autor": "Vinicius Souza",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Recomendo demais, lugar com profissionais excelentes e ótimo atendimento.",
+   "resposta_dono": "Obrigado amigo. Esperamos recebê-lo mais vezes me nossa casa! Um forte abraço!!"
+  },
+  {
+   "autor": "Anderson Rockfeller",
+   "nota": 1,
+   "data": "3 anos atrás",
+   "texto": "Não recomendo! Barbeiro que me atendeu, acabou com meu cabelo e barba.",
+   "resposta_dono": "Anderson, antes de qualquer coisa, gostaria de te agradecer por ter reportado a nós este problema. Acreditamos que ouvir nossos clientes e buscar feedbacks são os caminhos mais valiosos para uma melhoria constante e assertiva. Então, muito obrigado!\nTalvez nao possamos conseguir recompensa-lo, mas gostaríamos de conquistar sua confiança em nosso trabalho! Por isso queremos lhe retribuir com uma cortesia com nosso melhor profissional, e dar uma nova experiência conosco. Não encontramos seu contato em nosso sistema, poderia nos passar para que possamos entrar em contato e lhe dar um cabelo e barba novo ? \nSe olhar nossas mídias, vai ter uma boa imagem do nosso trabalho e vamos fazer o melhor ao nosso alcance para que voce tenha em nosso ambiente a melhor experiencia possível.\n\nUm abraço da Barbearia Spazio!"
+  },
+  {
+   "autor": "FELIPE ALFREDO JAHN",
+   "nota": 4,
+   "data": "4 anos atrás",
+   "texto": "Ambiente bacana, ótimo profissional!! Vale a pena experimentar!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas César",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Recomendo Vinícius Barbeiro",
+   "resposta_dono": "Obrigado Douglas"
+  },
+  {
+   "autor": "Willian Hoffmann",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento! Uma baita experiência e conforto!",
+   "resposta_dono": "Obrigado por confiar em nós meu caro. Uma honra te-lo aqui!"
+  },
+  {
+   "autor": "Wagner Bona",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento nota 1000👏 Excelentes profissionais e ambiente top👏👏👊",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Schmidt Consultor imobiliário",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente agradável e atendimento de alto nível! Recomendo!",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Gabriel! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Filipe Machado",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento fantástico e super profissional! Recomendo!",
+   "resposta_dono": "Obrigado pelo seu feedback Filipe! Ficamos muito felizes que você tenha gostado. Seu apoio é muito importante para nós."
+  },
+  {
+   "autor": "Marcos casas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento, a melhor que já fui sem dúvidas.",
+   "resposta_dono": "Valeu Marcos! Obrigado pela presença  na Spazio! Prazer recebê-lo!"
+  },
+  {
+   "autor": "Willian da Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Lugar muito top,atendimento ótimo, profissionais excelentes 👏🏽👏🏽",
+   "resposta_dono": "Obrigado Willian ! TMJ !"
+  },
+  {
+   "autor": "Bernardo Luz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Corte ficou top, lugar bonito e organizando, pessoal muito atencioso. Recomendo muito.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patrick de Lima",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O local é ótimo e o serviço da melhor qualidade! Confio e recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Israel Avila da silva",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Barbearia top ambiente",
+   "resposta_dono": "Agradecemos, Israel. Seja sempre bem-vindo!"
+  },
+  {
+   "autor": "bruno motos",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "A melhor",
+   "resposta_dono": "Muito obrigado, Bruno!"
+  },
+  {
+   "autor": "Alex Bernardo",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento personalizado",
+   "resposta_dono": "Muito obrigada pelo seu Feedback, Alex!"
+  },
+  {
+   "autor": "Renato Salvador",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente. Foi muito bom o serviço.",
+   "resposta_dono": "Obrigado pelo feedback Renato!\nTe esperamos mais vezes conosco!"
+  },
+  {
+   "autor": "lucio morais",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Serviço de qualidade, com ambiente muito especial e preços honestos",
+   "resposta_dono": "Obrigado pelo feedback Lúcio!\nSempre bem vindo a Spazio amigo"
+  },
+  {
+   "autor": "Jhonatan Matos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento e serviço de qualidade. Recomendo muito.",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Jhonatan! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Danilo Dos Passos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excelente, muito diferenciado",
+   "resposta_dono": "Obrigado pela sua avaliação! Ficamos muito felizes em saber que você percebeu a diferença no nosso atendimento. Trabalhamos para entregar uma experiência realmente acima da média em cada detalhe. Conte sempre com a Spazio!"
+  },
+  {
+   "autor": "Dionatan Araujo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Qualidade e muito profissionalismo! Um abraço para meus barbeiros, sucesso!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Barbosa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Qualidade de atendimento muito boa!!\nProfissionais experientes!!",
+   "resposta_dono": "Obrigado Gabriel! Obrigado por estar sempre com agente."
+  },
+  {
+   "autor": "Bernard Scholz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Cinco estrelas. Excelente atendimento. Local show.",
+   "resposta_dono": "Obrigado pela honra de sua presença sempre Bernard!"
+  },
+  {
+   "autor": "Gabriel de Souza Coelho",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar sensacional, aconchegante com profissionais féra. E a cerveja trincando!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Geraldo Luiz Rocha Moreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar espetacular, profissional de alta qualidade. Super recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Flores",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Local agradável, profissionais excelentes",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Eduardo! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "João Henrique",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissionalismo é pouco para descrever o trabalho dos barbeiros.\nAtendimento feito com excelência do inicio ao fim.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Varotti",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top, limpa, pessoal bem educado, preço e serviço excelente",
+   "resposta_dono": "Obrigado Thiago, uma honra ter você com a gente!"
+  },
+  {
+   "autor": "Pablo Trevisan",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissional e local diferenciado.\nTrabalho impecável ! Recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Martins da Conceição",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Atendimento sempre impecável e pontuais com o horário agendado.",
+   "resposta_dono": "Valeu maninho, obrigado pela preferencia de sempre!"
+  },
+  {
+   "autor": "luigi almeida",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Profissionais de qualidade, ambiente acolhedor👏🏻",
+   "resposta_dono": "Obrigado pelo seu feedback Luigi! Ficamos muito felizes que você tenha gostado. Seu apoio é muito importante para nós."
+  },
+  {
+   "autor": "Fabricio Augusto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo ambiente e serviços de excelência!",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Fabricio! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Guilherme Buchmann",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "excelentes profissionais e garantia da qualidade do serviço prestado!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Margarida",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia que tem especialização em fazer barba, tem muito profissionalismo, comprometimento com o cliente, recomendo a todos",
+   "resposta_dono": "Valeu meu irmão! Uma honra fazer essa barba sensacional!"
+  },
+  {
+   "autor": "Leonardo Senem",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento top, Juninho melhor barbeiro.",
+   "resposta_dono": "Obrigado pelo feedback Leonardo! \nSempre uma honra tê-lo conosco."
+  },
+  {
+   "autor": "João Pedro",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "A melhor barbearia da região. Venho de Balneário Camboriú para cortar com o Jona",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marlon Meyer",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar incrível e aconchegante.\nAtendimento nota 10!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Ricardo Alves",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo espaço, cerveja gelada, preço justo e serviço de qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Carlos Padilha",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótima localização e excelente atendimento, \"simplesmente\" TOP!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Robson Almeida",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A barbearia é ótima e os profissionais são melhores ainda!",
+   "resposta_dono": "Obrigado pelo feedback Robson.\nsempre um prazer recebê-lo!"
+  },
+  {
+   "autor": "Domingos S. Bonelli",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Plenamente satisfeito com o ótimo atendimento e excelentes serviços.",
+   "resposta_dono": "Obrigado amigo. Esperamos recebê-lo mais vezes me nossa casa! Um forte abraço!"
+  },
+  {
+   "autor": "Jamir boita",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Foi muito bom, como os demais atendimentos!",
+   "resposta_dono": "Sua opinião é fundamental para aprimorarmos nosso atendimento e proporcionar a melhor experiência possível em nossa barbearia. Esperamos vê-lo novamente em breve!\""
+  },
+  {
+   "autor": "Felipe Brum Riedel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Lugar e profissionais do mais alto gabarito.",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Felipe! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Jairo Rebello",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelente",
+   "resposta_dono": "Agradecemos seu Feedback, Jairo!"
+  },
+  {
+   "autor": "Anderson Marcelo Beltrame",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Profissionais com muito experiência recomendo 👏👏",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Anderson! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Raphael Galvão",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor corte que já fiz até hoje",
+   "resposta_dono": "Obrigado Rafael, com certeza vamos buscar melhorar o máximo de qualidade sempre! Obrigado pela confiança em nós!"
+  },
+  {
+   "autor": "Luciana Gervin",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimos profissionais! A mais top de Palhoça.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Opandaoficial",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento de primeira, e cerveja sempre gelada 🙌🏼🙌🏼",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Duarte Oportunidades Imobiliárias",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente profissional, super recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudiomar Medeiros",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Qualidade sem igual. Espaço relaxante e convidativo.",
+   "resposta_dono": "Obrigado pelo feedback Claudiomar.\nEstaremos prontos sempre pra lhe entregar o melhor"
+  },
+  {
+   "autor": "Flávio Filho",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo lugar, profissionais muito atenciosos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andrews M.",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "O barbeiro Amorim é mestre no visagismo, manja demais!",
+   "resposta_dono": "Obrigado amigo!"
+  },
+  {
+   "autor": "Joao Alves",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ambiente muito bom com profissionais muito competente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alessandro Grassmann",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Bens profissionais e preco justo.",
+   "resposta_dono": "Grato pelo seu feedback Alessandro! Um prazer ter voce conosco."
+  },
+  {
+   "autor": "Marcelo Boeing",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento e profissionais excelentes!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kayn Soares",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Barbearia excelente",
+   "resposta_dono": "Obrigada pelo seu Feedback Kayn"
+  },
+  {
+   "autor": "Gabriel Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sabem o que fazem, excelentes profissionais!",
+   "resposta_dono": "Grato Gabriel!"
+  },
+  {
+   "autor": "Geovani Avanor Floriano",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento de qualidade, super indico.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patrick Silveira Lopes Júnior",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente !!! Indico demais",
+   "resposta_dono": "Wow, valeu mesmo pela avaliação! Sua opinião é super importante pra gente e nos ajuda a mandar bem sempre. Ficamos felizes em saber que curtiu nossos serviços e esperamos receber você de novo em breve, tá?\""
+  },
+  {
+   "autor": "ILHA DOS LOBOS",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito legal, excelente atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "JacksonSena 93",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente Espaço Incríveis Profissionais 👊🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paula Bertochi",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "SUPER PROFISSIONAIS , ESPAÇO SUPER CHARMOSO !",
+   "resposta_dono": "Obrigado Paula! Grato pela preferência conosco!"
+  },
+  {
+   "autor": "Fabrizio Wagner",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Ambiente agradável e atendimento cordial",
+   "resposta_dono": "Obrigado por avaliar nossa barbearia no Google, [nome do cliente]! Seu feedback é muito importante para nós e nos ajuda a manter a qualidade dos nossos serviços. Esperamos recebê-lo novamente em breve!\""
+  },
+  {
+   "autor": "Eduardo Neri",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Espaço agradável, e profissionalismo de qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Franzoni",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top espaço perfeito e aconchegante.",
+   "resposta_dono": "Obrigado Carlos! Bem vindo sempre!"
+  },
+  {
+   "autor": "Marcello Amorim",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top e atendimento excelente",
+   "resposta_dono": "Valeu Marcelo, obrigado pela presença de sempre amigo!"
+  },
+  {
+   "autor": "Filipe Rafaeli",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento bom, bebida gelada",
+   "resposta_dono": "Obrigado pelo carinho e feedback Filipe!"
+  },
+  {
+   "autor": "REFRISUL - A marca do seu negócio",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor serviço da região!!",
+   "resposta_dono": "Muito grato pelo feedback Larissa!"
+  },
+  {
+   "autor": "Antony Areda",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Altíssima qualidade! Recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel",
+   "nota": 2,
+   "data": "3 anos atrás",
+   "texto": "corte caro e não é tão bom",
+   "resposta_dono": "Olá Jorgin, lamentamos que sua experiência em nossa barbearia não tenha sido como esperava. Gostaríamos de agradecer por compartilhar sua opinião e nos dar a oportunidade de melhorar. … Mais"
+  },
+  {
+   "autor": "Brendow Willian",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Melhor barbearia da região.",
+   "resposta_dono": "Valeu meu amigo! Obrigado por estar com a gente!"
+  },
+  {
+   "autor": "Marcio Cristiano Neris Rodrigues",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissionais excelentes!",
+   "resposta_dono": "Obrigado pelo seu feedback Marcio"
+  },
+  {
+   "autor": "Davi Nascimento",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo lugar e profissionais",
+   "resposta_dono": "Obrigado Davi! Sempre um prazer atende-lo."
+  },
+  {
+   "autor": "Andre Roedel - ESSENTIA FINANCEIRO",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Espetáculo de lugar e atendimento VIP!",
+   "resposta_dono": "Valeu meu irmão! Obrigado por estar com a gente!"
+  },
+  {
+   "autor": "Cristiano",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Juninho sempre fazendo milagre",
+   "resposta_dono": "Isso é verdade hem Juliano! Haha obrigado amigo!"
+  },
+  {
+   "autor": "Fabrício Fraga",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": "brigado, Fabricio! Seu feedback é importante para nós e nos ajuda a melhorar sempre. Esperamos vê-lo novamente em breve!"
+  },
+  {
+   "autor": "Getúlio GR",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor barbearia da Grande Floripa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Otavio Bittar",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Otávio!"
+  },
+  {
+   "autor": "Alan José dos Santos",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Muito ótimo o atendimento!",
+   "resposta_dono": "Valeu meu amigo, obrigado pela presença de sempre!"
+  },
+  {
+   "autor": "Nahan Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Matheuzinho é o brabo dos cortes 🔥",
+   "resposta_dono": "Obrigado pelo seu feedback Nathan! Ficamos muito felizes que você tenha gostado. Seu apoio é muito importante para nós."
+  },
+  {
+   "autor": "Marcelo Godinho Wolff",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Ótimo atendimento!",
+   "resposta_dono": "Obrigado pelo feedback amigo!\nTe aguardamos mais vezes em nossa casa!\nUm abração amigo…"
+  },
+  {
+   "autor": "Deivid Lima",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente tudo ótimo",
+   "resposta_dono": "Obrigado Deivid, felizes por sua satisfação!"
+  },
+  {
+   "autor": "Bartolomeu Almeida de Sa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ambiente muito agradável",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandro Be",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Excelente profissional!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Duarte",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O bixo é brabo mesmo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudio Edu Padilha",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar toooop 👏🏻👏🏻👏🏻👏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gerusa Scramocim",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Maravilhoso  ..top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jardel Alves",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Sensacional  , a melhor 😁",
+   "resposta_dono": "Muito obrigado pela avaliação, Jardel! Seu feedback é valioso para nós e nos motiva a trabalhar sempre com excelência. Conte conosco para continuar oferecendo serviços de qualidade em nossa barbearia."
+  },
+  {
+   "autor": "jose carlos delfino",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Incrível",
+   "resposta_dono": "Muito obrigado pelo seu feedback, José! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Wagner Marques",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento excelente",
+   "resposta_dono": "Obrigado Wagner, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Pedro Alberton",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandro Gonçalves",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "excelente",
+   "resposta_dono": "Obrigado amigo ⭐️"
+  },
+  {
+   "autor": "Charles Betiatto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Charles! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Carlos Lofi",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente!",
+   "resposta_dono": "Ôpa, Carlos, recebemos sua avaliação no Google e ficamos super felizes em saber que você curtiu nossos serviços! Agradecemos demais pelo feedback e estamos sempre trabalhando para proporcionar a melhor experiência em nossa barbearia. Até a próxima visita, hein?"
+  },
+  {
+   "autor": "Dauro Claudio de Abreu Junior",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Excelente!!!!",
+   "resposta_dono": "Obrigado Dauro!"
+  },
+  {
+   "autor": "Eurico Oliveira",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Excelente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "O brabo Dos cortes",
+   "nota": 5,
+   "data": "Editado 2 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Grato amigo"
+  },
+  {
+   "autor": "Luís Gustavo Egger Barichello",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela avaliação,\nLuís Gustavo."
+  },
+  {
+   "autor": "Max Junior Freyer",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pela avaliação,\nMax Junior!"
+  },
+  {
+   "autor": "Ana Cecília",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Ana Cecília."
+  },
+  {
+   "autor": "João Victor Martins",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, João Victor!"
+  },
+  {
+   "autor": "Giorgio Gonçalves",
+   "nota": 5,
+   "data": "Editado 6 meses atrás",
+   "texto": "",
+   "resposta_dono": "George, grato"
+  },
+  {
+   "autor": "Emanuelle Amaral",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Grato Manu"
+  },
+  {
+   "autor": "Luis Gustavo da Silva",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Luís"
+  },
+  {
+   "autor": "Mikael Queiroz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo feedback Mikael"
+  },
+  {
+   "autor": "Carlos Augusto Guimarães",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado amigo."
+  },
+  {
+   "autor": "Matheus",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Matheus!"
+  },
+  {
+   "autor": "Antonio Marcos Nascimento",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Antonio! Ficamos extremamente felizes em saber que você teve uma boa experiência."
+  },
+  {
+   "autor": "Thiago Rodrigues",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Thiago! Ficamos extremamente felizes em saber que você teve uma boa experiência. Sua satisfação é a nossa prioridade, e seu apoio nos motiva a continuar melhorando."
+  },
+  {
+   "autor": "Thiago Rodrigo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Thiago!"
+  },
+  {
+   "autor": "Leandro de Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Leandro!"
+  },
+  {
+   "autor": "Marcelo Puel de Oliveira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Gostaríamos de agradecer por dedicar um tempo para avaliar nossa barbearia no Google. Sua opinião é muito valiosa para nós e nos ajuda a melhorar continuamente nossos serviços. Esperamos sempre superar suas expectativas em sua próxima visita. Obrigado novamente pelo seu feedback!"
+  },
+  {
+   "autor": "Julles Pires",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renan Cardoso",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kauan Mattos goulart",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Ghizi Rebellatto",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Otávio Müller",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arthur Junckes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Garbinatto",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Batista",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Garagem G-A Garagem",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinícius Souza",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Vini, Obrigado pela sua avaliação.\nFicamos muito gratos por ter voce como amigo e cliente,  nesses tantos anos... que esse cabelo dure hem hahaha..."
+  },
+  {
+   "autor": "Marcos Luiz de Aguiar",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Gaspar Matos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandre Grenteski",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jair Mello",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dayane Romano",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "José A. Galizio Neto",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kauan Mattos Goulart",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aline Pereira Bastos Ludwig",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "George Lucas Peixer",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Lemos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "hiago moraes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kngking",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Filipe Campos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iago Henrique",
+   "nota": 5,
+   "data": "6 dias atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Mello",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Valdeci Sutil",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "emerson brum",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Emerson! Ficamos extremamente felizes em saber que você teve uma boa experiência."
+  },
+  {
+   "autor": "Adilson Correa",
+   "nota": 5,
+   "data": "4 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Adilson! Ficamos extremamente felizes em saber que você teve uma boa experiência."
+  },
+  {
+   "autor": "Rodrigo Ros",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos seu feedback, Rodrigo."
+  },
+  {
+   "autor": "Alexandre Spricigo de Sousa",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos seu Feedback, Alexandre!"
+  },
+  {
+   "autor": "Daniel Reginato",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado, Daniel!"
+  },
+  {
+   "autor": "Sebastian Lopez",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Sebastian!"
+  },
+  {
+   "autor": "Francisco Nilo Espindola Espindola",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Francisco!"
+  },
+  {
+   "autor": "Romulo Radowicz",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Romulo"
+  },
+  {
+   "autor": "Lauro Sallim",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Lauro!"
+  },
+  {
+   "autor": "Joao Vitor",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, João Vitor!"
+  },
+  {
+   "autor": "Marciano Vodzynski",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Marciano!"
+  },
+  {
+   "autor": "Pedro Zappa",
+   "nota": 5,
+   "data": "Editado 6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Valeu meu amigo!"
+  },
+  {
+   "autor": "Rodrigo Machado",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": "Grato amigo"
+  },
+  {
+   "autor": "RM Instituto de Terapias",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Grato amigo"
+  },
+  {
+   "autor": "josue ferreira",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado amigo"
+  },
+  {
+   "autor": "Joao Victor Marcondes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelas 5 estrelas! Ficamos felizes em saber que sua experiência foi positiva. Será sempre um prazer te receber aqui na Spazio."
+  },
+  {
+   "autor": "Eliel Marques",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pelo feedback Eliel. Bom ter você com a gente 🙏🏻 …"
+  },
+  {
+   "autor": "Mj Borges",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Ficamos felizes em saber que a qualidade do nosso atendimento e serviço foi reconhecida. Cada detalhe aqui é pensado com carinho pra oferecer a melhor experiência possível. Volte sempre — será um prazer te receber de novo!"
+  },
+  {
+   "autor": "danieliahn",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "",
+   "resposta_dono": "Valeu pelo carinho e presença de sempre meu irmão!"
+  },
+  {
+   "autor": "cleber goetmann",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Cleber."
+  },
+  {
+   "autor": "Henrique Almeida",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado amigo."
+  },
+  {
+   "autor": "AFIAÇÃO POLIFIO",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu amigo! 🤝 …"
+  },
+  {
+   "autor": "giovani vieira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Giovani!"
+  },
+  {
+   "autor": "Pietro Henrique",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pelo seu feedback, Pietro!"
+  },
+  {
+   "autor": "Felipe Ghizi Rebellatto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Felipe!"
+  },
+  {
+   "autor": "Rafael",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Rafael!"
+  },
+  {
+   "autor": "guilherme alchieri",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Guilherme!"
+  },
+  {
+   "autor": "leo JS",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu amigo obrigado!"
+  },
+  {
+   "autor": "Gabriel Bonelli",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Gabriel, obrigado!"
+  },
+  {
+   "autor": "Yan Hasperoy",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu meu queridão!"
+  },
+  {
+   "autor": "Roberto Alber",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu meu queridão!"
+  },
+  {
+   "autor": "Paulo Varaschin",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu meu caro!"
+  },
+  {
+   "autor": "Willian Rodrigues (willian02100)",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Willian, obrigado pela presença meu amigo!"
+  },
+  {
+   "autor": "zulmar Koerich Junior",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Zuma ⭐️⭐️⭐️⭐️⭐️"
+  },
+  {
+   "autor": "Matheus Mordorst",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Matheus ⭐️"
+  },
+  {
+   "autor": "Jhorase Costa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu meu amigo !"
+  },
+  {
+   "autor": "medeiros",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻🙏🏻 …"
+  },
+  {
+   "autor": "Cauã Jesus",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Olá Cauã\n\nCriámos o nossa barbearia para prestar o melhor serviço possível a todos os … Mais"
+  },
+  {
+   "autor": "Dieyson Jargenboski",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Dieyson, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Cleiton Estefenon",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Cleiton, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Victor Paixão",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Vitor, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Carlos Alessandro",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Carlos, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Arthur Buss",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Arthur, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Fabiano Bianchi",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Fabiano, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Luiz Oliveira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Luiz, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Gabriel Franck",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Gabriel, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Robson de Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Robson, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Cauê",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Caue, Sempre um prazer atende-lo. \nVolte sempre!"
+  },
+  {
+   "autor": "Djonathan Wessler",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado amigo, pelo seu feedback.\nSeja sempre bem vindo aqui na Spazio.\nUma honra, recebe-lo!"
+  },
+  {
+   "autor": "Marcelo Muller",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Marcelo!"
+  },
+  {
+   "autor": "Leonardo Andrade",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeo Léosãooooo"
+  },
+  {
+   "autor": "Léo Eduardo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeuuu Léo"
+  },
+  {
+   "autor": "Jair Walter Dias Dias",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Jair !"
+  },
+  {
+   "autor": "davi bobadilla",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "jefferson machado",
+   "nota": 3,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Tavares",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Marcelo!"
+  },
+  {
+   "autor": "Lucas Susin",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Maninho!"
+  },
+  {
+   "autor": "Bruno Ramos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado amigo. Esperamos recebê-lo mais vezes me nossa casa! Um forte abraço"
+  },
+  {
+   "autor": "Bruno Ricardo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Junior",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriano Souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renato Steimbach",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Carniel",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Figueiredo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "marlon santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Hugo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Henrique Ruiz Terapeuta (Ruiz Hipnoterapeuta)",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André Granemann",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

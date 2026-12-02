@@ -1,0 +1,76 @@
+{
+ "slug": "barbearia-ribeiro-s",
+ "nome": "Barbearia Ribeiro's",
+ "categoria": "barbearia",
+ "endereco": "R. Cônego Rodolfo Machado - Rio Caveiras, Biguaçu - SC, 88160-000",
+ "bairro": "Rio Caveiras",
+ "cidade": "Biguaçu",
+ "telefone": "048991830093",
+ "whatsapp": "5548991830093",
+ "nota": 5,
+ "num_avaliacoes": 7,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Ribeiro%27s/data=!4m7!3m6!1s0x95274d006494e147:0xf72ef3df51afecb6!8m2!3d-27.5128731!4d-48.6429384!16s%2Fg%2F11x8399wjx!19sChIJR-GUZABNJ5URtuyvUd_zLvc?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 08:00–19:00",
+  "terça-feira: 08:00–19:00",
+  "quarta-feira: 08:00–19:00",
+  "quinta-feira: 08:00–19:00",
+  "sexta-feira: 08:00–19:00",
+  "sábado: 08:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "Bianca Amaral",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Barbearia top, atendimento perfeito. Profissional educado, simpático e capacitado. Ótimo ambiente. Recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Souza de Sales",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Excelente barbearia, atendimento bom e qualidade no serviço!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudemir Moreira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Bom atendimento, excelentes profissionais, local de fácil acesso e bem localizado e um ótimo preço.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hewerton Rocha",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Rocha Nogueira",
+   "nota": 5,
+   "data": "um dia atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sophia Rakelly",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Monteirofilipe",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

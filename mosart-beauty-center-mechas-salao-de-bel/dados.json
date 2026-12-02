@@ -1,0 +1,2339 @@
+{
+ "slug": "mosart-beauty-center-mechas-salao-de-bel",
+ "nome": "Mosart Beauty Center - Mechas - Salão de Beleza",
+ "categoria": "salao",
+ "endereco": "Rua Luiz Fagundes, 2380 - Picadas do Sul, São José - SC, 88104-300",
+ "bairro": "Picadas do Sul",
+ "cidade": "São José",
+ "telefone": "048996057374",
+ "whatsapp": "5548996057374",
+ "nota": 4.9,
+ "num_avaliacoes": 324,
+ "maps_url": "https://www.google.com/maps/place/Mosart+Beauty+Center+-+Mechas+-+Sal%C3%A3o+de+Beleza/data=!4m7!3m6!1s0x952735f9b506441f:0x992fdfc7395badd8!8m2!3d-27.6092307!4d-48.6474864!16s%2Fg%2F11c44dkf3b!19sChIJH0QGtfk1J5UR2K1bOcffL5k?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "https://www.instagram.com/mosartbeautycenter?igsh=MTQ5aDJmMWgwdjRmeA%3D%3D&igsi=MTQ5aDJmMWgwdjRmeA%3D%3D&utm_source=qr",
+ "servicos": [
+  "api.whatsapp.com"
+ ],
+ "horarios": [
+  "segunda-feira: sem informação no Google",
+  "terça-feira: sem informação no Google",
+  "quarta-feira: sem informação no Google",
+  "quinta-feira: sem informação no Google",
+  "sexta-feira: sem informação no Google",
+  "sábado: sem informação no Google",
+  "domingo: sem informação no Google"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RLILKi0fR2SgdzuqSiw7wSA1or5RVfmYjFvuvJan_QU00kY8CCkCtfnBXbPSvtf2lJHLxzBchVoeymJVz7dv9EPticqJLFs7YggU88hlHyfwss7UWlZxeCZB25s6DxrRI97M_zELLCFR2m=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S4ekKKU0iM-NUQaNDjAXatrlVNVS4zPezu8qiLAV6cGf0F2fl2DsNtBgQMUdAx57dBnaoJdVnw_Tsl_kpQ5wYud6v_0TSl7gGlXMxshTV8dXEdUliV9eFpjqhANk7T9_K3m6mfpjV53ZBH=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RBH9nvWckEVSHHCY41dYfm6dpiajXX7Kyj9yAgGjDwPVZ34jC6Mx0qLj5PyWJqTwi_QnJLdnFATByhqktu6pHoMHXzMJdv0Ua7cfGbBrMjFKo8NZWLUHPvGIQlQJUyhEwaXxZxacTDF8M=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SonkM00PmH6gaZYldqA0-KSlIZoLGzTNLrX7iDYmFZyKUCNurWYzft2yWkgDj7LAeXB77d3JjGWVqw1dV-psNC9_XUR6_R6FkrroL9P6GgHvWwyPTNxxnQEGkiOdzSrmUkLUp8NfD1JLbl=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RD0dcVXV1AVxmIpb1nd-Lm_cllJ8xSklxTyGFwf0dL61fz93e_-cephERlrVv88_xYmS5P4u2V4wsk6dA6NUEkh5lzjQTulAsJV-VqWslcBnud3qm2Y20Swz1QG73B_P7laCXICvIoW3-L=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TQ-JyZQkehL7TxETSqtiCbRtshAkAHo2GWco9QM3bNhU3v5LsBcYDB3pIWh7Qsar6gupNmJq3E1EcYV64T6cTt-lVXW-mz3Jhpo00BYqn8CvJ_aUtD0CrnaVZGzhj1nlmqYyiy9sYfy154=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RLJRVDEheam3QnbOkq0a9Zyiq7lFqiMnifsk0ilfnB9nRxIwI6cdAI-rTIXIv0wF7Ci6ZiLjnVEI89jIgLq4ICuxLatAawkAcK_BG3UslLjapa-N-rCsHf5czD_YPAJEyQC2u-7A=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9aklO1Qtqsj9IXGZFm1RNCXIQSrbqFNk1zgtGuKXTAdE8_TI1PRc6R_EB8n6ZoW_TBDfZA6CAPUsXlazHPj1wZ5IkggEjr83H-CMOdZvGK6bUJIq3X9iOKFpOhzs3arTo3iw=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q_A84mnlka7FttytQ5JsWsLaAehmsCHyJqOHcwKcbL20p5bp-c54wGpilTiW0zndA2r-lvMx5FOFGABiZz-11sRoYxv0BT-zxvqq7NuCMbFzqYdIY_P-Ntk-WFuIb6TgapR_zv5w=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QJtHV4p1RILMV_JGVI-DDS-Ax0iML0S1F0WRdI2qP4y2AXAnFevwnumgVoOImJqsBbgx-xBcYFx9MklhczUOXIbr5Oln4bIyalojHTU2iXdTieL32zVO6cPzcPbG8u7c_wLGQA=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TfaE3v6dyQ9-6ugytEH9qn-QsQAM1KRN4qa_797-yaWxdc_h72HtlMz2sanLSd29UFoF_HZrVRXaeBwmmuHRd8uFTo6ehMUuTtsKmNSnHJpflt0NuyPnUqxSBLFm1n0_VCv_U=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9x21IquQi9wbnlinEeJI6Umudh2n_-gYQxRUeIBr0hr7Upk-HTi0pYOrPp3QXhww8NvxTLgEjnbJ9kiHSgKQ8-9aTmUPLcbH5768Z4eFB5Nux6BU82CMvv6vR-H4dnHvrw89-QOvq_D27=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Emily Flores",
+   "nota": 1,
+   "data": "3 meses atrás",
+   "texto": "Vim fazer uma reclamação sobre uma situação bastante constrangedora e chata.\n\nMarquei um horário para fazer pé e mão, e o salão confirmou meu agendamento para as 19h. No entanto, só fui atendida às 19h40. Quando perguntei à recepção, fui informada de que a profissional ainda estava finalizando outro atendimento. Inclusive, a própria recepcionista não sabia informar exatamente que horas eu seria atendida.\n\nApós 40 minutos de espera, finalmente fui atendida. Durante o procedimento, a profissional fez diversos comentários sobre as minhas unhas, dizendo que elas haviam sido cortadas de forma errada, que eram irregulares, entre outros comentários que me deixaram bastante desconfortável.\n\nAlém disso, durante o atendimento, ela me cortou quatro vezes.\n\nEsse foi o resultado final do serviço, que, infelizmente, ficou muito diferente do que eu esperava.",
+   "resposta_dono": "Olá, Emily!\nSentimos muito pela experiência relatada e lamentamos que você tenha se sentido desconfortável durante o atendimento .\n\nComo já estamos tratando a situação diretamente pelo WhatsApp, vamos seguir por lá para entender todos os pontos com a atenção necessária e buscar a melhor situação. 💛"
+  },
+  {
+   "autor": "Daniela Silva",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Adorei a experiência no salão! Desde o atendimento até o cuidado com cada detalhe, fui muito bem recebida e me senti super à vontade. Quero deixar um agradecimento especial à Sandra, cabeleireira que me atendeu com muita atenção, paciência e carinho. É muito bom encontrar um lugar onde a gente se sente bem e profissionais que realmente se dedicam ao que fazem. Parabéns a toda a equipe! Com certeza, recomendo! ❤️",
+   "resposta_dono": "Muito obrigado pela confiança e carinho"
+  },
+  {
+   "autor": "Viviane Tives bambinette heleno",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Sou cliente desde que o salão abriu, só tenho elogios, sempre fui muito bem atendida, um espaço agradável com excelentes profissionais.\nSempre oferecendo água, café e bolo de chocolate 😊\nFaço inclusive minhas unhas lá também, é  as meninas são maravilhosas.\nQue Deus abençoe sempre vcs e continuem entregando um excelente trabalho.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Francielle Stedile",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Amo esse salão! Já faço meus cuidados aqui há um bom tempo e sempre saio muito satisfeita. Atendimento excelente, profissionais caprichosos e um ambiente acolhedor. Dá para perceber o carinho e a dedicação em cada detalhe. Super recomendo! ♥️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "oriana ferreira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Quero deixar aqui meu carinho e elogio por essas profissionais incríveis! ❤️✨\nA Sandra, que cuida do meu cabelo com tanto carinho e capricho. Sempre saio de lá me sentindo ainda mais linda! Você arrasa demais! 💇‍♀️💖\nE a Juliane, que cuida das minhas unhas com uma perfeição e delicadeza que eu amo! 💅✨ Sempre impecáveis!\nVocês duas são maravilhosas, super profissionais e fazem tudo com muito amor e dedicação.  Recomendo de olhos fechados!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mariana",
+   "nota": 1,
+   "data": "3 meses atrás",
+   "texto": "Vão ser cheios de sorrisos até acontecer o primeiro erro. Aí vêm o silêncio e o descaso. Sua opinião deixa de importar, sua percepção é questionada e você ainda é constrangida pelo problema que eles próprios causaram. Foi feito um procedimento diferente do que eu pedi. Fizeram um reparo que se desfez no dia seguinte. Pedi uma nova assistência mas ofereceram para 1 semana depois. Pedi celeridade pois já era o reparo do reparo. Disseram que entrariam em contato para resolver. Nunca entraram. Nenhuma solução. E assim fiquei. Procurei autoestima. Encontrei decepção, tristeza e descaso. Depois de mais de 3 anos como cliente, o que mais doeu não foi o erro. Foi perceber como fui tratada depois dele. Erros acontecem. Descaso é escolha.",
+   "resposta_dono": "Olá Mariana, sentimos muito que sua experiência tenha chegado a esse ponto.\nRespeitamos sua percepção e entendemos que, após tantos anos como cliente, você esperasse uma experiência diferente.\nComo já estamos tratando a situação diretamente no WhatsApp, preferíamos manter os detalhes e as tratativas em um canal privado, onde podemos avaliar tudo com atenção e o cuidado necessário para buscar uma solução. \n\nSeguimos à disposição para conversarmos e resolver a situação da melhor forma possível."
+  },
+  {
+   "autor": "Bárbara Melo",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "O trabalho do Gustavo é IMPECÁVEL! Comecei a frequentar o salão depois de uma grande cagada que uma cabelereira fez e ele salvou o meu cabelo e a minha autoestima, não troco por outro! As meninas do salão são sempre muito queridas e atenciosas. 💖",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Júlia Jorge",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "atendimento humanizado, pensando no cuidado, sempre! toda a equipe maravilhosa, mas deixo menção honrosa ao Gu e a Talita que sempre fizeram o proposto. indico de olhos fechados 💘",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "isabella fonseca",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Mais do que um salão, este é um lugar onde a gente se sente cuidada de verdade.\n\nSempre saio com o cabelo impecável, mas o que realmente marca é a experiência: as conversas leves, as risadas sinceras e o carinho em cada detalhe.\n\nExiste talento, profissionalismo e, acima de tudo, amor pelo que fazem.\n\nGuuusta e Talita, que Deus continue abençoando essas mãos incríveis e a vida de vocês.\nGratidão por transformarem cada visita em um momento especial. ✨",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vanessa Gomides",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Maravilhoso! A equipe é incrível, o salão é super agradável e nos tratam com muito carinho! O meu cabelo é só elogios!! ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jade Calesco",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Eu amo estar no Mosart! Gu é o proprietário do meu cabelo há 2 anos e não troco a técnica dele por nada. Não é o tipo de cabeleireiro que vai te prometer qualquer cabelo do Instagram, ele é sincero quanto a resultado. Afinal, as referencias do Instagram tão cheias de Photoshop, né? rsrsrs A qualidade dos produtos e serviços do Mosart são impecáveis!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Eduarda Fantini Bueno",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Fiz o moreno iluminado e simplesmente amei o resultado! O atendimento foi maravilhoso, todos muito simpáticos e atenciosos. Estávamos sempre conversando, o que fez o tempo passar super rápido. Além disso, estavam sempre oferecendo café ou água, o que me fez sentir muito bem recebida e querida. Saí do salão me sentindo linda e muito satisfeita com o trabalho. Super recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lais Benedetto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Após sete anos sem coloração e muita pesquisa, encontrei o Mosart. Fiz meu cabelo com a Thaise, o Moisés e outros profissionais super atenciosos, como a Talita e o Gustavo. Meu cabelo ficou incrível — saí de lá muito feliz!\n\nConversamos bastante sobre a cor que eu queria, levando em conta as características e possibilidades do meu cabelo. A Thaise e o Moisés me explicaram pacientemente toda a parte técnica e conseguiram deixá-lo exatamente como a referência que levei — superando minhas expectativas. Saí do salão emocionada.\n\nAlém do resultado maravilhoso, vale destacar que, nas duas vezes em que estive lá, fui super bem tratada. Por isso, recomendo de coração o lugar e, principalmente, os profissionais. Muito obrigada à equipe pelo acolhimento, excelente trabalho, preço justo — pessoal, cada centavo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carolina Nunes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Fui pelas avaliações do Google. Estava bem loira, e queria voltar p/ moreno. Deixei nas mãos do Gustavo e simplesmente ele ahazou!!! Fez do jeitinho que eu queria! Deixo um antes e depois. Parabéns a todos!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lua",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Trabalho excelente! Meu cabelo estava em estado crítico, com três cores diferentes. Agendei um moreno iluminado, mas infelizmente não passou pelo teste de mecha. Graças ao Gustavo, obtive um resultado incrível: ele corrigiu a cor e fez um iluminado sutil. Super indico esse salão! Além do resultado incrível, o atendimento foi excepcional. Já estou ansiosa para voltar!\n\nOlhem esse antes e depois:",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Paula Weber",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Eu amo demais essa equipe, atravesso duas cidades inteiras pra ir até eles e nunca me arrependo ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kelen Netto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excelente, equipe super atenciosa e profissional. Saí muito satisfeita com o resultado! Recomendo muito!\nCabeleireira Sandra, arrasou no meu cabelo 👏🏽",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Eugênia Kenner Garbellotto",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Atendimento maravilhoso e o melhor salão pra cuidar e pintar os cabelos! Recomendo 1000%",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Stephany Silva",
+   "nota": 1,
+   "data": "11 meses atrás",
+   "texto": "No dia 24/12/2025 fui atendida por este salão MOSART HAIR para a realização de um procedimento de corte. O serviço foi executado com erro técnico, resultando em dano significativo ao meu cabelo, causando dor, abalo emocional e transtornos relevantes.\n\nEm razão do ocorrido, precisei cancelar compromissos pessoais e profissionais, pois não me encontrava em condições adequadas após o atendimento. (Vale ressaltar que era Natal, e eu cancelei todos eles, inclusive primeira Natal da minha bebê na data com 4 meses e eu não tive coragem de tirar uma foto com ela)\n\nNa primeira tentativa de solucionar o problema diretamente com o salão, a postura adotada foi inadequada, incluindo deboche e falta de empatia, o que agravou ainda mais a situação vivenciada.\n\nO próprio estabelecimento reconheceu totalmente a falha, realizando o reembolso do valor pago e informando a demissão do profissional envolvido. Ainda assim, o salão não assumiu integralmente a responsabilidade pelos danos causados, adotando postura de desídia e negligência diante das consequências do erro.\n\nHouve tentativa de resolução de forma amigável, inclusive por meio de orientação jurídica, porém o salão recusou qualquer acordo, demonstrando falta de comprometimento em reparar adequadamente o prejuízo causado.\n\nRegistro esta avaliação buscando uma manifestação responsável e coerente, compatível com a falha na prestação do serviço e com os danos sofridos.\n\nVale mencionar que eu já havia frequentado o salão outras vezes com o antigo dono Moisés, e fui muito bem atendida. Eu estava desde agosto/24 sem cortar meu cabelo e confiei inclusive na indicação do salão em cortar com o “especialista em corte” e no fim me entregaram um péssimo serviço uma assistência falha e no fim o dano não foi reparado. Sai de lá ainda mais abalada psicologicamente, emocionalmente e esteticamente, tendo que ouvir comparações de cabelo com barba, pra eu aceitar que vai crescer, e tratando como exagero a minha dor e o meu sofrimento.",
+   "resposta_dono": "Sentimos muito pelo ocorrido, como você mesma mencionou as medidas que o salão poderia ter tomado ele tomou, que foram: reembolsar o valor do corte e Demitir o cabeleireiro que errou no seu corte. \nDesde o primeiro momento oferecemos suporte pra resolução, refizemos o corte até te damos um alinhamento pra ajudar pois a sua queixa era que o cabelo tinha ficado volumoso! Sentimos muito, essa não é uma reclamação recorrente no nosso espaço, porém como novamente a senhora mencionou, já tomou suas medidas com uma ação judicial já que o salão não aceitou te pagar R$5.000,00 de indenização,  então recomendo que espere o processo sair.\nStudio Mosart sente muito pelo ocorrido…"
+  },
+  {
+   "autor": "Larissa Pasin",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "MARAVILHOSOS! Atendimento ótimo, me sinto em casa. Sobre a qualidade, tudo impecável. O Gustavo já é o proprietário do meu cabelo todinho hahah Apenas vão! As profissionais de make e unhas também maravilhosas. Só profissionais extremamente capacitados nesse salãoo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriela Amaral",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Gustavo renovou minha autoestima, além de eu me sentir em casa ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pamela Oliveira",
+   "nota": 2,
+   "data": "9 meses atrás",
+   "texto": "Realizei um corte de cabelo e uma escova. O corte até que ficou bom, mas o resultado ainda não foi o esperado (mas tudo bem), fiz um corte curto estilo long bob e em alguns momentos as profissionais comentaram que era um corte para um cabelo liso, que minha raiz estava grande, mas até aí ok, já havia informado que faço progressiva e que já iria fazer na semana do corte, pois tenho ciência de que esse tipo de corte é para um cabelo mais liso. Outro ponto, foi as profissionais comentarem que meu cabelo era crespo, por isso ao fazer a escova estaria um pouco mais alto, eu notei que ficou assim e pedi para passarem a chapinha, pois minha raiz havia crescido e só com a escova não ficaria alinhado e baixo, mas só passaram nas pontas, nem insisti, pois já havia notado que estariam com pressa. Enfim, não é um salão barato e nem  se quer me ofereceram uma água, acredito que o salão prefira fidelizar os clientes já existentes e não fidelizar novos clientes também, não voltaria novamente por esses pontos já citados",
+   "resposta_dono": "Olá tudo bem Pamela. \nSentimos muito pelo ocorrido. \nTem algo no corte que podemos ajudar pra que possamos diminuir essa ideia de experiência ruim que teve. \nNosso histórico é de ser um salão muito acolhedor, oferecemos água, café desde a recepção. Acredito que deve ter ocorrido algum erro, se tiver algo que possamos fazer pra amenizar isso."
+  },
+  {
+   "autor": "Greici Amaral",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Experiência perfeita!  Gustavo é\num profissional atencioso, talentoso e com um olhar diferenciado. Além de transformar o visual, ainda registra tudo com fotos lindas que aumentam nossa autoestima. Recomendo demais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Beatriz Gottfried",
+   "nota": 5,
+   "data": "Editado 9 meses atrás",
+   "texto": "Já sou cliente há mais de 5 anos e, desde o início, sempre fui muito bem atendida. Comecei fazendo minhas mechas com o Moisés, que sempre deixou meu cabelo simplesmente lindo, com um resultado perfeito e cheio de cuidado.\n\nHoje, o Gustavo tem continuado esse trabalho de forma incrível! Além de manter a qualidade impecável, ele vem fazendo o salão crescer cada vez mais. Dá para ver o quanto ele se dedica, se esforça e merece todo o reconhecimento pelo trabalho maravilhoso que realiza. 💖\n\nParabéns a toda a equipe pelo profissionalismo, carinho e dedicação. Vocês fazem toda a diferença!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Melize Laudelino",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Adorei a experiência, depois q conheci é o único q recomendo. Bom atendimento, humor diferenciado e alto astral, ambiente super confortável e agradável. Além de serem sinceros com os procedimentos, eles entregam o melhor. Sou suspeita a dizer pq amo fazer a reconstrução capilar onde vc conta com uma massagem adorável no cabelo que nunca vi igual. Moisés sempre impecável no resultado e cuidado dos meus cabelos. Obrigada Mosart Hair!🩷",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Simone Bonetti",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Sou cliente do  Studio Mosart há mais de 13 anos — se não fui a primeira, com certeza estou entre as primeiras! E continuo aqui porque simplesmente amo esse lugar. O Moisés sempre foi impecável no que faz, e agora com o Gustavo a experiência ficou ainda mais completa.\nÉ um lugar onde você se sente acolhida de verdade, com uma energia maravilhosa e um cuidado que vai muito além do profissional. Cada detalhe reflete excelência, e os meninos não deixam nada a desejar para os grandes salões do Brasil.\nUm espaço que cuida da beleza com alma, talento e muito amor. Recomendo de olhos fechados.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eloa Madalosso",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "✨ Atendimento impecável, equipe super profissional e atenciosa! O espaço é lindo e transmite muito cuidado em cada detalhe. Amei o resultado do meu cabelo, saí de lá maravilhosa e com a autoestima renovada. 💖 Sem dúvidas virei cliente fiel e já estou ansiosa para voltar mais vezes!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mariana Frutuoso",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Meninas, o salão é incrível em todos os detalhes, após Brasília e São Paulo, entreguei meu loiro para o talento do Gustavo Nasser. Sempre impecável a cada atendimento. O Moises é super detalhista e tem grande dedicação com as clientes, sou extremamente exigente com meu cabelo e por isso indico de olhos fechados. Eles sempre conseguem entender exatamente o que eu quero e o resultado é perfeito. Super recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elisa Damaris Pinheiro",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Profissional atualizado, técnica impecável e atendimento de excelência. Ambiente agradável e pontualidade no horário. Se você busca qualidade e resultado sofisticado, recomendo muito!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "C.",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Com toda certeza o melhor salão que já conheci na vida! Conheci em maio desse ano quando estava procurando um lugar para ficar ruiva, e desde então não largo mais!\n\nGustavo é muiiiiiiito talentoso e eu confio de olhos fechados!! Confio na sua visão, opinião e sei que ele se preocupa muito com a saude do cabelo!\n\nSempre fui muito exigente com a qualidade do lugar que faria meu cabelo, independente do procedimento, pois é algo muito delicado e importante que mexe com a nossa auto estima! Aqui é o unico lugar que confio pra mexer no meu cabelo! Os profissionais são nota mil, diferenciados do mercado! Já fiz mudança de cor, corte, progressiva, e em breve farei mais uma transformação!\n\nAlém disso, o ambiente é super divertido, descontraído e preço excelente!\n\nGustavo, Moisés, Thaise, parabéns e fico muito feliz por ter encontrado vocês! Muito sucesso sempre, e contem comigo como cliente fiel!\n\nPra quem que como eu sempre olha os resultados pra decidir ir pela primeira vez, pode conferir no insta: @mosarthair que sempre tem novidade ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bibliane Negreiros",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Foi incrível,  simplesmente eu amei tudo, fui um dia so pra fazer tudo! sobrancelhas, unhas, cabelo e simplesmente fui bem atendida,  os profissionais de cabelo são impecaveis quem me atendeu foi o Gustavo profissional incrível,  junto com o Moisés,  a que fazem unha daí impecáveis",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniela Ferreira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Mosart Hair , experiência que toda mulher deveria se proporcionar. Todos , simplesmente todos estão de Parabéns. Moisés e Gustavo fazem tudo com Maestria,  se importam com suas clientes , cada uma na sua individualidade .\nHoje me vejo novamente quando olho no espelho , depois de 1 ano passando nas mãos de profissionais desqualificados , hoje me reconheço graças a dedicação e olhar para  cada detalhe  da minha dor. Muito obrigada de todo meu coração!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vânia Regina Vieira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Eu amei o resultado do meu cabelo, Moisés é atencioso, gentil, um profissional incrível. A equipe dele, então?? As meninas, o Gustavo… nossa são maravilhosos!!! Eu super indico o Studio Mosart Hair ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Clara Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento incrível e trabalho impecável",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Katrina Wisniewski",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento maravilhoso!!\nExcelente profissionais!\nAmooo!!\nToda semana, com a  minha querida Andressa 💗\nAcho que vou fazer uma carteirinha 🤣",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marina Schmitt",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Experiência maravilhosa! Realizei um moreno iluminado com Moisés, só tenho elogios! No fim a realidade foi melhor que a expectativa. O profissionalismo da equipe é excepcional, pois estavam sem água no dia devido a problemas no abastecimento da cidade e mesmo assim se desdobraram para atender as clientes. Nota 10!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Heck",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Conheci o salão pelo Instagram, fiz meu cabelo com o Gusttavo e me surpreendi positivamente com o resultado, superou minhas expectativas. Trabalho impecável com um resultado maravilhoso. Além de que o salão é lindo e a equipe toda é muito querida, me senti super bem enquanto estava no salão, ambiente leve e divertido. Virei cliente e indico pra todo mundo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Schirley Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Espaço bonito e confortável! Atendimento humanizado, produtos de qualidade, o cabeleireiro Moisés é super experiente e atencioso. Sou cliente nova e com certeza continuarei cuidando dos meus cabelos com ele. Nota mil!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ani Cardoso De Souza",
+   "nota": 5,
+   "data": "Editado 9 meses atrás",
+   "texto": "Melhor cabeleireiro da minha vida, gente é sério, eu já não sabia mais oq fazer com cabelo do jeito que estava, com 3 cores, sem vida, sem corte, ia de um salão a outro ninguém dava jeito, foi quando procurei no Instagram e encontrei Gusttavo, cheguei no salão e fui recebida e tratada com tanto carinho e delicadeza, de cara já me senti mto bem e acolhida, me senti tão a vontade, e já no primeiro dia que Gusttavo colocou as mãos transformou meu cabelo em um cabelo com vida, com cor linda, isso mudou até minha autoestima, só recebo elogios, super recomendo. Equipe toda mto amada, exelentes profissionais e pessoas. Amo mtooo. Super, super recomendo, recomendo todos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Camila Sanick",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Não tenho palavras pra descrever o trabalho do Gu! Minhas expectativas foram totalmente superadas! Trabalho impecável, cuidadoso, rápido, realmente impressionante! Muito satisfeita com as mechas e com a saúde do meu cabelo! Voltarei sempre! 🫶",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Stephania Kastl Das Neves",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Lugar incrível, vc é super bem tratada, o trabalho deles é impecável, eles não “vendem” serviço, eles são sinceros e isso garante a confiabilidade no resultado. Eu amei meu moreno iluminado, super indico pra todo mundo, porque se tem uma coisa que é quase uma loteria é profissional pra cuidar do cabelo. Gustavo, Moisés e Alan vcs arrasam e merecem brilhar tanto quanto os cabelos que vcs entregam!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Giselle Barbosa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor Studio do mundo..\nFui muito bem recebida e o atendimento deles é maravilhoso. O serviço deles superou todas as minhas expectativas.. sem dúvida!\nSem palavras pro Gustavo e o Moisés, que desde o início me deixaram super a vontade, foram super atenciosos.. sem falar que são divertidos e engraçados, o que deixa o ambiente super leve e descontraído.\nMelhor experiência... Parabéns aos profissionais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patriz Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Depois de uma experiência negativa em outro salão, quase fiquei careca, foi então após algumas pesquisas que cheguei no Studio Mosart, faz aproximadamente uns 5 anos que realizo procedimentos e acompanhamento mensal em meus cabelos, não troco o meu cabeleireiro  por nada!!!\nO Moisés, se preocupa em satisfazer o cliente, proporcionando as melhores experiências e resultado,  analisando cada cliente de forma exclusiva, oferencendo protocolos exclusivos e personalizado de acordo com desejo e bem estar  do cliente!\nO Studio, possui excelente profissionais capacitados e tudo feito de forma exclusiva! Super recomendo!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jéssica Port",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Minha experiência foi sensacional. Bom atendimento, humor diferenciado e alto astral, ambiente super confortável e agradável. Certamente voltarei mais vezes! ❤️❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sarah",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Cheguei no salão com uma queda de cabelo muito intensa, inclusive com várias entradas com ausência de cabelo! De primeiro momento o Moisés fez uma avaliação e constatou uma inflamação do couro cabeludo, me sugeriu 10 seções da terapia capilar! Logo na terceira sessão meu cabelo estabilizou a queda, e começou a nascer muito cabelo novo! Hoje estou na minha última sessões e só tenho a agradecer! Moisés é muito profissional e realmente ajudou na queda do meu cabelo! Com certeza virei cliente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivone Schmidt",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Ambiente excelente com profissionais qualificados em todas as áreas amos todos principalmente Andressa minha especialista em mega",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "priscila soares",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Depois de uma transição e usando cabelo cacheado por 4anos, nao queria perder os cachos mas queria ele mais aberto. Fiquei com receio de cair na quimica de novo. Fui pela indicação de uma amiga e foi um achado!\nAlan me atendeu maravilhosamente bem e o trabalho foi impecável. No dia ate pensei em ficar lisa de novo de tanto que gostei, mas lavei o cabelo em casa e vi que gostei mais ainda do resultado, como eu esperava .\nRuim é que agora vou depender dele pro resto da vida.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Angelo Braz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Fiz corte, mechas e complexo vitamínico. Tudo perfeito e resultado excepcional!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elisandra Xavier",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Todo o atendimento foi excelente, e o resultado final do cabelo ficou exatamente conforme solicitado. 💕",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "andreia sell",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Vi as postagens pelo Instagram e tomei coragem marquei um horário.  Quem me atendeu foi o Moisés  e  ninguem mexe mas meu cabelo sem ser ele aquele sabe o que faz e digo mas a gente sai super satisfeita  com resultado confia .Lugar naravilhoso com energia boa .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bianca Gomes de Barros",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "O Moisés é maravilhoso e competente. Montou um super time pra atender, ainda melhor, o cliente. O clima do salão é muito bom! Meu filho, desde os 3 anos de idade, só corta o cabelo com ele. ❤️ Adoro!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliana Hencker",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito satisfeita com o atendimento, a Joci foi muito cuidadosa, me passou tranquilidade e acertou no corte e as mechas ficaram perfeitas sem danificar o cabelo. Fiquei muito feliz, super indico !!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tatiane De Lima",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Eles são maravilhosos, eu tinha realizado um procedimento em outro salão aonde não gostei, estava com a autoestima baixa, eles me salvaram 😍 em pleno sábado às 18 hrs sai de lá realizada 😍😍😍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sabrina Assunção",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sempre que vou lá, sou super bem recebida e atendida, é um ambiente ótimo, que nos faz nos sentirmos bem.\nÓtimos profissionais e produtos de qualidade.\nSou bem insegura em relação a salão de beleza, por experiências ruins que tive em outros salões, porém ali fico bem tranquila.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Giovanna Tani",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Amei o atendimento de todos em especial do Gustavo que fez o meu cabelo e ficou lindo. Todas as pessoas são incríveis, animadas e maravilhosas! Foi um dia muito animado e descontraído. Levei minha amiga e minha filha comigo e todas fomos muito bem atendidas",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cris Ramos",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Ambiente muito agradável, serviços maravilhosos, as meninas são ótimas. Super recomendo. Voltarei com certeza e me tornarei cliente. E além de tudo isso é bem pertinho do meu apto. Vou caminhando. 🫶🏻💕💋. Beijo queridas. Obrigada pelo atendimento e atenção.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduarda Tavares",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Simplesmente amei!! Toda a equipe estão de parabéns. Gustavo e Taís são maravilhosos! E entregam muito talento e simpatia. Meus fios de cabelo agradecem todo cuidado de vcs❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosana Andres",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento impecável, o Moisés é sensacional. Ambiente lindo, acolhedor, divertido e o resultado ficou incrível! Super recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nataly Pacheco",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Na Mosart Studio já sou cliente a mais de 10 anos, super recomendo, sempre sou bem atendida e os procedimentos de primeira qualidade!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rubia Truppel",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Profissionais muito bem qualificados, fiz um moreno iluminado e gostei muito (ficou do jeito que eu queria). Além de qualificados, atendimento impecável e ambiente muito agradável e com equipamentos modernos (como hidratação com ozônio).\nO profissional também já te indica os produtos que devem ser utilizados no seu tipo de cabelo, para que possamos cuidar e garantir mais durabilidade do resultado do salão.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Paula Amorim",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Adorei. O profissional fez o que poderia ser feito, me explicou pq eu não poderia fazer o que eu desejava. Fez teste para que fosse respeitada a estrutura do meu cabelo, no final chegou a um resultado melhor do que eu tinha pensado e do que eu esperava.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Frutuoso",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Salão incrível 🩷 atendimento Excepcional, fiz mechas com o Gusttavo e simplesmente o resultado foi perfeito 😍 loiro lindo e saudável bem do jeito que desejava!!!! Profissional maravilhoso.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amanda Borges",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Studio maravilhoso!  Profissionais super qualificados. Fiz mechas e corte e ficaram perfeito.  Atendimento top desde a recepção até a finalização do serviço.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ariane Ohogusiku França",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O local é ótimo, todos muito queridos, atendimento sempre prestativo e a energia é muito boa. O Alan é maravilhoso, sempre atencioso e detalhista. Desde a coloração até a finalização é destaque!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daner dos Reis",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Lugar agradável, mesmo com a agenda cheia o pessoal sempre dá um jeito de atender sem que isso atrapalhe outros clientes. Atendimento muito bom, fazendo você se sentir a vontade e não como sendo apenas mais um cliente do dia. Entendem tudo de cortes e estilos, deixam o cliente escolher conforme o gosto, mas dão sugestões muito válidas, extremamente profissionais. Recomendo e volto sempre!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Suellen Machado Goulart",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Tem profissionais incríveis inclusive quem me atendeu foi o maravilhoso Alan Eckert que tem um trabalho excepcional indico de olhos fechados. Muito obrigada pelo excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patriz Schweitzer",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Super recomendo, atendimento de qualidade excelência nos serviços prestados! Cheguei com meus cabelos super santificados, Moises conseguiu recuperar e hoje estou super satisfeita com os cuidados e acompanhamento que realizo no Mosart Hair.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Miguel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Eu sou ruim com as  palavras, mas só tenho a acrescentar toda minha gratidão ao trabalho impecável que fizeram no meu cabelo... Amei o resultado, super recomendo e não troco por nada...1",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Eduarda Meinchein",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Estou hoje aqui no Studio Mosart fazendo tratamento com o Gustavo e sob os cuidados da maravilhosa Mariana, atendimento incrível 😍.\nRecomendo muito eles ✨",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "adriana coelho",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Só elogios, ambiente elegante, boa localização, profissional que me atendeu dispensa comentários, simplesmente BEST.. o melhor ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vanessa Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O atendimento é inexplicável!\nAmbiente descontraído, ao chegar no Mosart Hair você se sente em casa com o tratamento ofertado pelos profissionais!\nDedicação, excelência e profissionalismo são características chaves neste Studio.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sandra Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Amei fiz uma progressiva pela primeira vez no Studio Mozart, super indico,  pessoas iluminadas, alto astral, ambiente maravilhoso, só tenho agradecer vcs meninos, estão de parabéns.😘",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cintia Graff",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Lugar incrível! Atendimento com profissionais de alta qualidade,  com uma equipe atenciosa, além de serem alegres e com ótima energia. Super indico.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Regina Pavan",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento   desde o contato pelo WhatsApp ate o pessoalmente   e o resultado eficou incrível, fiz mechas,corte, mão, pé e sobrancelha.  Sai uma nova mulher!! Adorei!! Voltarei com certeza!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Allana MB",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Atendimento excelente! O Moisés é muito habilidoso e detalhista! Acho ótimo pq sou cadeirante e ele facilita imensamente o atendimento pra mim, com as opções que preciso! Com certeza recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Júlia Laís Klock Dias",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Experiência maravilhosa! Todos muito atenciosos, oferencendo cafezinho e água e o melhor de tudo: um atendimento de qualidade! Amo!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mirela Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "ÓTIMOOOOOOOS profissionais, ambiente maravilhoso.\nameiii e com toda certeza ganharam uma cliente pra vida. ♥",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Michelly Boeno",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Equipe de profissionais qualificados, eu amo as transformações que o Alan faz, tudo com muito cuidado e respeitando a estrutura dos fios. Super recomendo!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Suelen Scherer",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Adorei,precisei levar meu bebê e fomos muito bem atendidas, equipe maravilhosa super indico.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renata Truppel",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimos profissionais, ambiente muito agradável.\nFiz mechas, complexo vitaminico e cortei, amei o resultado e com certeza voltarei a fazer novamente, profissionais bem qualificados.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "joice bresciani",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Gustavo atendimento maravilhoso, atendimento com hora marcada, procedimento q fiz foi mechas e corte, eu simplesmente amei 🥰",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jecea Da Cruz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Já frequento há anos,e o atendimento continua exemplar.\nO salão é organizado,limpo e os funcionários são sempre muito atenciosos!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Debora Dias Da Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento impecável. Saí de lá transformada e muito satisfeita. O serviço do Moises é excelente!! Indico pra todo mundo!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andressa Camargo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Equipe fantástica, me deixaram super a vontade.  Ambiente acolhedor.  Preços acessíveis e ótimos profissionais experientes. Super recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sad Girl",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Experiência incrível profissionais super qualificados que excelentes no que fazem",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luizi Gonçalves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Fui atendida pela Sandra, excelente profissional, com certeza voltarei",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carolline Gonçalves",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento e serviço maravilhoso! Adoro passar um tempo com eles no Salao além do atendimento o serviço é perfeito. Feito com muito amor e carinho",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rubia Nascimento",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento e profissionais excelentes, o Gustavo e a Thaise arrasaram no meu cabelo, super indico!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriano Prado",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Minha esposa amou o cuidado que recebeu da equipe Studio Mosart Hair, ela ficou mais linda do que já é obrigado a toda a equipe.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yasmim Lopes Bernardino",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Experiência extraordinária não tinha como ser melhor, profissionais excelentes, trabalho impecável!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gisele De Lima",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Amei o atendimento, profissionais excelentes e super qualificados! Atendimento impecável em tudo. Super recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elyza Bastos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Local maravilhoso.\nFiz complexo de vitaminas, pensa na maravilha que ficou cabelo.\nMinha filha fez hidratação,  ficou excelente.\nAmamos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandro Bonetti Virisismo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento e qualidade elevada em qualquer serviço. Sou cliente a mais de 10 anos e não troco.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosangela Lippert",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento, profissionais queridos, empáticos. Ótima qualidade!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aline Pandolpho",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento e resultado impecável! Sempre saio revigorada e com a auto estima elevadíssima! Super indico!!",
+   "resposta_dono": "Muito obrigado pelo carinho e confiança sempre… 🥰 …"
+  },
+  {
+   "autor": "Giseli Neckel",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Ótimos profissionais,energia incrível ,espaço acolhedor.\nTudoooo de bommmm\nNão troco por nada",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Paula Lorenci Gonçalves",
+   "nota": 5,
+   "data": "Editado 9 meses atrás",
+   "texto": "Amo o ambiente do salão, faço unha com a Su e cabelo com a Thais. Maravilhosas super recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tatiane Alves de Oliveira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top meu cabelo ficou perfeito. Atendimento impecável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabio De Moraes Cardoso",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Excelência em atendimento, profissionais de ótima qualidade, além do ambiente super agradável, super recomendo...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gessica Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente profissional muito carismáticos trabalho perfeito e o resultado muito melhor do que esperado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudinha Machado",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente. Cabeleireiro super competente, profissional , educado. Ambiente super agradável.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maristela Ferreira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor lugar , atendimento  nota mil ,sem contar o alto astral do salão  ,amo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pousada Villa del More Villa Del More",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Lugar maravilhoso , profissionais competentes ! Feliz pelo resultado",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Keila Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento, profissionais top, ambiente alto astral.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ildemar Ferreira De Oliveira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Já sou cliente a 5 anos acho que isso já subtitui qualquer elogio que eu possa fazer.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sergio Luiz Guiraldelli",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Local ótimo\nAmbiente agradável\nPessoal atencioso",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kelly Sarah",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Fui super atendida, e sai com o resultado que eu desejava",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eli Sandra Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Foi muito bom recebida com carinho por todos adorei",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Petra Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Salão muito bom. As pessoas que trabalham no salão são super queridas e atenciosas.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Bruschi",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Maravilhoso, ambiente lindo e ótimos profissionais! Super alto astral!!!\n✨💃🏼💅",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eliane Terres Dias",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ambiente gostoso e alegre..profissionais queridos e atenciosos...super endico",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ketlin fernandes",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Adoro o Moisés ele quem faz minha sobrancelha sempre maravilhoso",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fyamma Benfica",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento! Serviço muito bom! Super recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Regina Guinoza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo atendimento,  profissionais de muita competência, e simpática. Super recomendo....",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mr. Kauan",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento 5 estrelas, eu amo estar no salão.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rita Cassel",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Local muito agradável limpo e de alto astral...profissionais nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivete Barden",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Profissional incríveis.\nEquipe maravilhosa sempre✨\nNota 1000",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gisele Prim",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento maravilhoso, os rapazes do studio são uns amores, vale a pena conferir.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leticia Porto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Realizei procedimento de morena iluminada e adorei! Ficou como pedi.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Henrique Gobbo",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo ambiente, ótimos profissionais e ficou ótimo meu cabelo platinado, valeuuu",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elaine Adriana",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo profissional 💞 ótimo resultado... Amei minhas mechas 🤩🤩💖",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marina Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Adorei o resultado das mechas, time 5 estrelas!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luana Meyer",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Este é local com promocionais maravilhosos.. Só tenho elogio em tudo q faço sempre..",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mirian Roecker",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Parabéns um ótimo ambiente. Manicure Munik muito profissional .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Silva",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Maravilhoso, ótimos profissionais. Preço junto e ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sirlei Vieira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Super atendimento ,recepção, os profissionais, top das galáxias.......",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gui Ferreira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Salão com excelente atendimento e profissionais especializados a atender o seu público",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciano",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento muito bom, todos bem atenciosos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daiane Moreira",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Ótimo lugar\nÓtimos profissionais",
+   "resposta_dono": "Muito obrigada Dani ✨ ficamos muito felizes em saber que gostou do nosso espaço e do atendimento da nossa equipe 💕 será um prazer receber você aqui  …"
+  },
+  {
+   "autor": "Beto Muraro",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Os caras são os melhores da área. Profissionais com muita técnica.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "janaina pereira dos santos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente ótimos profissionais, ótimas pessoas, super recomendo 😍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Raquel Torales da costa",
+   "nota": 4,
+   "data": "3 anos atrás",
+   "texto": "super recomendo os rapazes sao muito bom no que fazem👏😁",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alex Miranda",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Aí sim profissional de qualidade indico a todos 😎👊",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Celso Carlos Campos",
+   "nota": 3,
+   "data": "7 anos atrás",
+   "texto": "Não conheço o lugar então não posso dizer nem que é bom nem ruim",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andressa Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento maravilhoso, e muito prifissionalismo. Parabéns!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thayane Eufrazio Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimos profissionais e atendimento impecável!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivanei Soares",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "Lugar top atendimento espetacular trabalho deles ótimo 😍😍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mariana Rezende",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "AMEIIII a expericia,excelentes profissionais!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Heloisa Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento impecável!\nMelhor Atendimento e cuidado com as clientes.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Angelita Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento top!Profissionais maravilhosos!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daccord Representações",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Amei meu cabelo, ficou lindo e perfeito...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelly Castro",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento maravilhoso, amei , voltarei outras vezes",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adilson Neres",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "Muito bom.. super bem atendido..",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Talita Yurley",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento excelente e caprichoso.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Beatriz Osório",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "profissionais ótimos e muito atenciosos!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Munik De Boemia",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento, profissionais de primeira.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daiara Sales",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento maravilhoso.  Ótimos profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sergio Dos Passos",
+   "nota": 4,
+   "data": "Editado 8 anos atrás",
+   "texto": "Bom lugar para ser dar um jeito no visual .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andréa Vicente",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Profissionais muito atenciosos e competentes.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andreia Carvalho",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Adoro ooo / meninos nota 10 .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcio Donisete Guanabara",
+   "nota": 3,
+   "data": "7 anos atrás",
+   "texto": "Tem qualidadewno serviço e atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "celimara Ferreira Bechtloff",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Profissionais muito bem qualificados",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno The Freak",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "Mto bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rejane Duarte",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joice Matos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Gosto muito, bom atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paula Santos",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Recomendo pra todo mundo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adelair Rodrigues",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo atendimento e proficional maravilhoso",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patricia Moura",
+   "nota": 5,
+   "data": "Editado 8 anos atrás",
+   "texto": "Ótimo profissional , parabéns",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gislaine Padilha",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo,super atencioso 👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandro Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo salão, recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Silvia Guimaraes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natalia Pacheco",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom o  atendimento ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "elisa Osorio",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marilene Gesser",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Gostei bastante..",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "RosiCleia Pereira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Top 1000",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cleuza Santine Da Cruz",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimos profissionais 🤩🤩👏👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniela Stahelin",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodolfo Campos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Profissionais de excelência!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jerusa Furlani",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Dentro das minhas expectativas",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andréia Motter Mana",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Super recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciana Maria dos Santos Pires",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "atendimento maravilhoso",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Expert Madeirarte Floripa",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rubens Rosa Nunes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito divertido.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aleissa Maciel",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "Bem agradável",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Regiane Soares",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Top 😍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "aldaney cristina andrade",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Histórias com July Ventura",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Sempre maravilhoso!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elenice Prado",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "pessoal maravilhoso!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "andreza Santos",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo lugar",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alex Oliveira Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jair Fu ck",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Otima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eliane Machado",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Muito amei",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ari S",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yohannah Fagundes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Divânio Junior",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Souza",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Atendimento maravilhoso!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Borba",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Candido Regilda",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor Oliveira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paula Sade",
+   "nota": 1,
+   "data": "2 dias atrás",
+   "texto": "Paguei 1200 e sai assim do salão: com o cabelo manchado, todo quebrado ralo e quando reclamei recebi uma resposta debochada. Se você quer ter danos severos ao seu cabelo e ser obrigado a resolver judicialmente então fica minha indicação para a experiência mais humilhante e horrível que um salão pode proporcionar.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Gesser",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cléia regina roza de campos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cintia Strassburg",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Terezinha rosa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosana Goulart",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Deborah Assis",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ursula Cristina Morsch Morsch",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael da Silva Zimermann",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josiane Pereira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Suuhs",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amanda Fernandes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pricila Regina",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Moreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Clélia Kruschinski Müller",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jadna Vieira",
+   "nota": 5,
+   "data": "um dia atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aureo",
+   "nota": 5,
+   "data": "Editado 2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Loch Sperfeld",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "leandro figueredo",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kalliny Abreu",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "HELENA FREDDI Leal",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Agustina Rial",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roberta Mioto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Karla Dayane Correa Freitas",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriele Ribeiro Laurindo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mikaele Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carina Gibikoski",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "beatriz Martins",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Araujo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Wollinger",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aneri Moraes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aline Simões",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mariana Farias",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kaira Kamilla",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciara Leivas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Suzana T. Scherer",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Talita Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "juca forster",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Metaltech Estruturas metálicas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nadir Alves",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josiane Pereira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "cristiane souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelina Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alex Eckert",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "José Carlos Paes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "joao vitor silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Eduardo Machado",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natália Fortunato",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Luiza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lorena Savedra",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "CRISTINA ESPÍNDOLA",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "maria eduarda Vieira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "nadir pfleger",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luana Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudia R P Casagrande",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcus Vinícius Souza Vieira (Vini)",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vera Regina Schwarzrock",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandra Peron Mariano",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Glarde Alencar",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "mariane voges",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Buzanello",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Miria Campos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Larissa Garcia Cardoso",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Valdete Luz Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Matos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciana Fidelis",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Gosmann",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosangela Pereira Baungratz",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Hinselmann",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jadina Vieira Figuerdo",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Karla Lohn",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bianca Marcelino",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Chris Santtos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruna Moro",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Samara Reis",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tatiane Knaul Anacleto",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Helian De Marco",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Marcos Faveri",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Silvano",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Veridiana Ramos (Very)",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Izolete Huntemann Back",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Carolina",
+   "nota": 3,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wanderson Vieira Oficial",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucimar Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriano Santos da silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Ferreira Fagundes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "TOM Monteiro",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kelly Borges Da Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Ghilardi",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paloma Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson Silva Bueno",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alef Domingues",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sarah Lagos",
+   "nota": 3,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Fernando",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Junior Gelsleuster",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivam Bastos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Julys Rocha",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Israel Souza",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "giselle gerusa",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "yaya.videos Nascimento",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alison Loeshner",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cintia Junqueira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Ramon",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Debora Passo Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "mila souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jeferson Palmiro",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sandra Julia Neckel",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André Antunes",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Taynara M. Dias",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Glaucia Almeida",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Graziela Conceicao",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ceja Sao Jose",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Willian Schneider Dos Santos",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ruth Queiroz",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "liliane godoes",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sandra Tavares",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "MARIA HELENA DIEM REIS",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "rosane vieira",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliana Martendal Pfleger",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eledir Heinz Martinhago",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kaio Oliveira",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciane Vieira",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandre Mateus dos Passos",
+   "nota": 5,
+   "data": "Editado 8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jaison Cândido da Silva",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "LIDIANE Lidi",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joicy Bordinhão da Silveira",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elisa Maria Wagner Righetto",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinícius Alexandre Lara",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Giulia De Souza",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Grasi Rodrigues",
+   "nota": 5,
+   "data": "9 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Ferreira",
+   "nota": 5,
+   "data": "9 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alisson Almeida",
+   "nota": 5,
+   "data": "9 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

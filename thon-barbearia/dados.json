@@ -1,0 +1,104 @@
+{
+ "slug": "thon-barbearia",
+ "nome": "Thon barbearia",
+ "categoria": "barbearia",
+ "endereco": "R. João Luiz Duarte, 1160 - Bom Viver, Biguaçu - SC, 88160-638",
+ "bairro": "Bom Viver",
+ "cidade": "Biguaçu",
+ "telefone": "048984495117",
+ "whatsapp": "5548984495117",
+ "nota": 5,
+ "num_avaliacoes": 11,
+ "maps_url": "https://www.google.com/maps/place/Thon+barbearia/data=!4m7!3m6!1s0x95274b0b9ed176ef:0x4b812f6959be7b35!8m2!3d-27.5338156!4d-48.6401688!16s%2Fg%2F11p3h5_2k4!19sChIJ73bRngtLJ5URNXu-WWkvgUs?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 08:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "Geyson Tavares Simas (Geyson)",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Atendimento top, trabalho de primeira, super atencioso",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "evandro victorino",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Melhor corte degradê da cidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria José Candido",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Meu filho de 4 anos adora cortar o cabelo com o Thon",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandre Guedes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Bitencourt",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Velasquez",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor viviani",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wesley Cruz B",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Carlos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thamara Ross Moreira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Helinton Fronza Filho",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

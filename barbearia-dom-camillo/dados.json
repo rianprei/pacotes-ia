@@ -1,0 +1,921 @@
+{
+ "slug": "barbearia-dom-camillo",
+ "nome": "Barbearia Dom Camillo",
+ "categoria": "barbearia",
+ "endereco": "Rua Luiz Fagundes, 1213 - Picadas do Sul, São José - SC, 88106-000",
+ "bairro": "Picadas do Sul",
+ "cidade": "São José",
+ "telefone": "048996390522",
+ "whatsapp": "5548996390522",
+ "nota": 5,
+ "num_avaliacoes": 125,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Dom+Camillo/data=!4m7!3m6!1s0x952737d4e61041e3:0xd6b444e29a9b24e0!8m2!3d-27.6064238!4d-48.6377182!16s%2Fg%2F11rcrhyjns!19sChIJ40EQ5tQ3J5UR4CSbmuJEtNY?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [
+  "sites.appbarber.com.br"
+ ],
+ "horarios": [
+  "segunda-feira: 09:00–20:00",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 08:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SKNve2YvitgqXqKUj1e7Q_dqTKNj5buVNV5Yeq0VCt4pLGpBFk9WYsLqpXAi0nLWzrY3EZKhHydXFUWU6MRSrJ951WI8JPIaGOsuOoB_mQPwPeOPudgS_s1AVNDhgZ4Vax3URxeNZ1O4zb=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q5eQ3NBzVzT6yBFe2EWRjr5bIpoBEvFQLhCSgooZ2mAUr6qZVnMD1KnQrjpGFpiFx04_WwrUu9me9D5QOn8URlbsNcbBx3NxFoqL5hQO5cPpnws6A8kE4bBEmQIONbuVpqvabr1ej2vuqR=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rjcfc6qEnPiSkztwxAbhGIZPl2Tgd7pXNdjcQe1kVEY_r84kbjd2qc9BionXZUxgmdY6E45Lj6LUwApnZpwUL2xBeGI3Zhi7OK3-mvvqCa1JybY3fo76DHbqvNkWetDMLFJPMVskHjhSEp=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TCPd0XK9zklkTxKBtvLh2mrBxh-Uy13PNDC0FiSpo-KJjby-U57zxUa9tR5ZLtwpgeazB2PGFErpMsGUQDCyWs1gsKpDbu9B7OtAQLQHWF_sJClIkXEp30hMH5PKDkLi0pAPV8SDucXv8=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Matheus Lima",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Bom corte, atendimento agendado no horário certinho.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando C.",
+   "nota": 2,
+   "data": "2 anos atrás",
+   "texto": "Fazem um bom fade nas laterais/parte de trás, mas não são bons ou cuidadosos com a tesoura na parte de cima.\nTenho cabelo liso e fizeram um corte que fez ele crescer crespo, todo torto e volumoso. Literalmente o pior corte que já tive e nada conforme o solicitado.\nFamiliares e amigos fizeram comentários negativos me ridicularizando por conta do corte por mais de um mês.\nParece que ali trabalham \"a toque de caixa\", fazem o corte com pressa e não se atentam a vários detalhes. Corte não parece adequado ao formato do rosto, não fazem conforme o solicitado, não perguntam o que está achando durante, não são \"delicados\" enquanto cortam, não explicam ou dão sugestões de corte, não tem interesse pelo cliente, etc.\nDe certa forma também foi bom, que consegui tirar várias fotos e tenho usado para mostrar para todos os outros barbeiros o que não quero que façam.\nO local em si é bonito e organizado, mas das barbearias de São José e Palhoça, foi definitivamente a que menos gostei.\nExistem outras barbearias com atendimento mais personalizado, que cortam conforme o solicitado (ou melhor) e pelo mesmo valor (ou menos).\nNão recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André Vinicius",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente! Capricho absurdo na barba. Eu que tenho pele sensível sempre saio com alguns cortezinhos no pescoço,  dessa vez saí impecável.  Parabéns pelo profissionalismo e capricho. Super recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Acelere Digital",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "A melhor da região! Se tá em dúvida de onde cortar o cabelo, pode confiar na Barbearia Coelho. Melhores profissionais, atendimento de qualidade e ambiente top! Recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alexandre Schmitz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Sem dúvida a melhor barbearia da região, corto meu cabelo a 3 anos lá, atendimento excelente!! Sou cliente fiel.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renata Stahelin Schutz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Moramos próximo, porém foi a primeira vez que usamos os serviços deles. Gostamos bastante do ambiente, do atendimento e do profissional que nos atendeu. Indico esse local.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maicon Sangaletti",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente barbearia, atendimento top e profissionais qualificados, sem contar com a cerveja sempre trincando, estão de parabéns.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduarda Nunees",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "maravilhoso, única barbearia que corta meu cabelo como gosto, Luis é um ótimo barbeiro!!! Local extremamente limpo, voa fml",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Filipe Matos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento, local super agradável, mandam muito bem no corte e tem preços ótimos. Recomendadíssimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniela De jesus",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento excelente ❤️\nMeninos muito queridos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dutra_08",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ramon sem dúvida o melhor barbeiro, nunca errou uma régua, atendimento é excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "BernardoSalvador Gameplayer",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbearia do bairro cortei com Luan melhor que tem cortando cabelo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Antonio",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento sensacional, e o corte na régua como sempre. Luis manda muito bem!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Giorgio Poletto",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "A melhor barbearia que já fui! Preço justo e mandam muito!! Recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicius Fagundes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Sou cliente há 4 anos, então não há muito o que dizer. Serviço de extrema qualidade, preço justo. Melhor de São José.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucimar Guedes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Juliano Guedes corta muito bem .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Denis Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Os caras são muitos bons. Atendimento excelente. Ainda tem aquela gelada pra quem fica aguardando o atendimento, 👏🏼🐰",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alecsander Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Experiência sensacional. Horário agendado e atendido de acordo, bebida gelada e excelente resenha. Passa jogos de futebol na TV",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Raquel Souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente, um atendimento e profissionais sem igual, ambiente muito agradável... Super recomendo 😍😍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelino Jose guedes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente barbearia o Juliano fez um corte de cabelo muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Pedro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Corto há dois anos com o Ramon 🔥🔥 melhor barbearia da região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Allec Marcio",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbeiro ramom representa mto no corte, to muito satisfeito, ganhou um cliente fiel!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mateus Prates",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Corte top e atendimento diferenciado. Agendamento pelo app tbm, muito fácil em agendar os horários.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patryck Fernandes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Os melhores!! Hoje cortei com o Luan e gostei muito!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Beirão da Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento diferenciado, super atencioso, preço justo, melhor da região em cortes com degrade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wagner Belmiro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Cabeleireiro Juliano corta super bem, um dos melhores que conheço. Super indico\nBarbearia Coelho",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nícolas Rufino",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento! O melhor corte da grande Floripa. Recomendo!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Reichert",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor barbearia da região, ótimo atendimento e excelência no trabalho..\n👏👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luan Tenfen",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Serviço TOP! Os melhores barbeiros da região, com certeza! 👏🏽👏🏽👏🏽",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabi Gevaerd",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O barbeiro Juliano é muito talentoso, faz um ótimo trabalho.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Julio Flores",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A melhor barbearia do mundo, recomendo demais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "leonardooo witt",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbearia de picadas do sul, créditos barbeiro Ramon",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alison dos Santos Fortunato",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento top e produtos de extrema Qualidade.\nParabéns pelo belo atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kayky Carvalho Matos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Barbearia show! Atendimento excelente e o corte naquela qualidade 🤌🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Dávila",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Me deixando bonito toda vez que venho aqui!\nRamon salvando!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nathan Luiz Camargo de Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Um ótimo ambiente!\nProfissionais só de qualidade!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natália Lira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "única barbearia de floripa e região que confio, são tops",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gui",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "atendimento muito bom, sabem oque fazem e um pouco mais 👍🏿🤝🏿",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lara Saidy",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "ótimo atendimento, barbearia coelho está de parabéns",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "nicos hot dog",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor barbearia da região!! Atendimento top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Werickis Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Altas barbearia, juliano Guedes o melhor da baixada.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "oluap",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar bonito,melhor barbeiro de lá é o João",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Ozol",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento, preço justo e serviço de qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Flavio Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top rapaziada corta muito ,Juliano o mago",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nicolas Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia 01 da região, excelente atendimento e preço justo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "José Neto",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente barbearia com ótimos profissionais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "maicon martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente ótimo atendimento bons profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Allan Ribeiro",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Os meninos são Top...pra cima deles..",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "MC KAMARGO Kamargo",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Ótimo atendimento, Coelho é um guri show! Vlw",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosangela de Oliveira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "ÓTIMOS PROFISSIONAIS 👍RECOMENDO O LUGAR.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Vicente",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O melhor degrade navalhado da região.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patrik Macedo",
+   "nota": 4,
+   "data": "2 anos atrás",
+   "texto": "Bons profissionais e otimo preco.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Emerson da Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "A melhor barbearia da região!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "gordao de paris",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo,os profissionais atendem perfeitamente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Grupo RCC",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bom o atendimento e o corte",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Enrico Fraga",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento, excelente profissionalismo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dutra Luiz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ús minino são bom 👏🏾👏🏾👏🏾",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Machado",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Melhor barbearia de São José.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Bonetti",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento, recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor barbearia Sul Brasil 👏👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eder bily",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Rapaziada gente boa\nRamon, Luiz",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "GuilhermeFpolis (Sincmaster)",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top, excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Correa kestering",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor barbearia",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Layon Moreira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento incrível e ágil",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Murilo Paim",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top demais! Parabéns",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "léo correa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Juliano eh top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "THIIAGO_FK",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "🥇🥇",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Steinbach",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Serviço de qualidade,",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Chagas (Chagas)",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "A melhor da região!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nadinhoo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Brabo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Angelo Botelho",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Atendimento top!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Candomil",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "A melhor!!! 🔥🔥🔥",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Borba",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo lugar",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Iran Oliveira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Barbearia top!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ruan Vinicius",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cleiton Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "A MELHOR BARBEARIA 👏🏻👏🏻🙅🏻‍♂️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André Dal molin",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joao Victor",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Henrique",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jhon Soares",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Israel Oliveira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Fonseca",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Nienchotter",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos André de Souza Coelho Souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Vieira correa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eliseu",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Stefany Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Araujo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caio Dimas",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adriano dos Passos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Benta Bif de Farias",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iago Dutra Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Rufino",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Rodrigues de oliveira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jvs Sosa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juncks 153",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "william raimundo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "marcos alves",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renata Souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor Pacheco",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Erick",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thomas Nunes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bom Daí",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kayky Carvalho Matos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nycollas Cordeiro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "crisley schweitzer",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mateus Loch",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando de Sousa Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gui Ferraz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sthefany Souza",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jacques Assessoria Contábil",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudenilson Gomes Espindola",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mateus Rangel",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alan Oliveira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Floripa1985",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renata Vieira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arthur Da Rocha Ferreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Frank Pérez Rodríguez",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "divisao forro",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Soares",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Júlia",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patrick Kamers",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jhonathan Rafael",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Will Fps-#13",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

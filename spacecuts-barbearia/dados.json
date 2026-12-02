@@ -1,0 +1,1189 @@
+{
+ "slug": "spacecuts-barbearia",
+ "nome": "SpaceCuts Barbearia",
+ "categoria": "barbearia",
+ "endereco": "R. Recanto dos Santos, 71 - Pedra Branca, Palhoça - SC, 88132-218",
+ "bairro": "Pedra Branca",
+ "cidade": "Palhoça",
+ "telefone": "048991342733",
+ "whatsapp": "5548991342733",
+ "nota": 5,
+ "num_avaliacoes": 159,
+ "maps_url": "https://www.google.com/maps/place/SpaceCuts+Barbearia/data=!4m7!3m6!1s0x952735f5bc2c8541:0x6002e917a56ac8af!8m2!3d-27.6352784!4d-48.688747!16s%2Fg%2F11x8_5ml5q!19sChIJQYUsvPU1J5URr8hqpRfpAmA?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 10:00–21:00",
+  "terça-feira: 10:00–21:00",
+  "quarta-feira: 10:00–21:00",
+  "quinta-feira: 10:00–21:00",
+  "sexta-feira: 10:00–21:00",
+  "sábado: 09:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RnOJz-YgLaXmSZWXUB-tUg--fw8q8UhcBGgo5X-JG7KLuLMVKNJGJVFHWUtPL9Y2YhThoJQSinz0ERnVX7GrwRXoXeNVmdRQrQofAxt-DCfVKF7D7jrqoCFALg8K_D47rizi7CLcT8-Ggv=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q1hcoWUVTddS6yIKCNiHXKeQy765Lj10JUx4SB4MbQ8dnWib96B0RJ0EtztwEmdP1DOzirl8tk0ujsyL-aXmYq4uxFfcBEYQaVa8V5qWageTIS2UBPdQwbIxZ3AhtNblBN_woK7X5NwNLw=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SosD1524yR-UX_QhKFFZUarEFT7wudpSdMcei8wvWffMPzYC9cOHxAjCuYfkX25-1cZwOXvsb7D5ffFs8kJpDGowU9VaaWn3HWzM0cCQWebJTPTX5--6pAukejyXvAH8mxnoEWbC3EZjWj=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RoLc3CcBXwyNILz1ahH67spJprJfCg2XY58SwjjZAcvIdWpmRaEbFhv5vA0OZVT0dy1fVn1TozFUyYEEM3wtlfae_yUiILg21aln6NBeTuMGsI1p_7vYO6SdPaz_DMGHXuTeqQeZvPWloE=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QAaKikkx7ajvyuWRSgO64fXJoe0l97f-ptfEx02dYopUuv73fRkab9SfSr-MMjW2kagRtw2Bpba0gTS2TUDJLlYvxUtKcTNhpoo2PPUdD0Cw8J5vK2KnSA5BnADktmlvIP8QyzVGPDc99o=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SdFmiyKshhwmwdfqU5tTLBUMh4i4yM7jfYFHjOp2BiNmXZufK1r2NaMRtKV2kseGcCOynOZpRCk7R34yHd16suqYjNKrGWv-TTJH-cxz5zrXjd3gbs24WMcTrM6hShmQR_hua5MnLG8lek=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TibMLoxFCUfbK3Zx-PLuNw2FY7yzwwnos0tTKsAraz1To9EpwhVCrISKyAv5iKqASUK9aYh5B3TR1oi4K591Adj1lHAfMwFp6gJchFiXITKSUM-AG8ybP4aDXNhQpsG_uSTENGTGOwZKRJ=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RVdcxe7gjZn7Ajo8mvX2ChpH98uSoXSMGmXV2KXmO1N6BYYoUxl4bjTwAaDOK_Zn7_jphVPI104oFLt6y1ar0RnHJjTSj7kg_mzEHULII0adKNs-I2BlNm_0kXJBI4iUch5153TYnyuIOf=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sdw49h1jmUAwUBm10OuuanOu6KdAJEmvQcsoFrV-VsMZNGTEg0EH9qyLjy0ynfbWsr2yln1FB-wA1oAz042sU3i527-BvU-jMwgCXCk9HkgSKNacGIvgI9AH6uqil8UFVHQYtB_LG0AAYB=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SHv-HEoAQu-F0SuWbUyG3sXW_24jrwVP6eBRsybJWngFwZPjalUSaIbOdOo0Q6EiDyqaSgbM4L3awyaef1e6_oA_5GUAMyCSU5H3kajVNlxZD3Zi3ugeB9nfZnyszkCYSu6IU6EOgESnc=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sh2hzV46JR-023d9BovnStQjjrKVPh1MNoC06ubAYDjxDMCywG7X9xELf-5GqPqKOI2YxIcxIjCvAHWrGiZsrZh0UY8Amyfx1-BZc4CboDZ3MBBg5SpcrPehtXXMIcrGWjDBRuZuSdrdI=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6GlmDvAzS4ijZcWrtqM7QXiuRvdyaUlkfhHiUewUd6crUzhKjjpclA82AD6rJmwiJhasv0gjz4JtL2wTx9Z_cxc45dTjG79CrFFHDVehsF_hF7qAyxFdT0uZudBDFBdqEJATAKg2moLuT=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Dhiovana Carvalho",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Uma barbearia diferenciada, meu marido gosta muitooo, nós moramos na serra e nos organizamos  pra vim na palhoça para ele ser atendido pelo Amorim. Eu gosto de vim com ele, gosto do ambiente, acho interessante a forma como eles combinam autenticidade e excelência. Indico muito esse lugar.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Hernani Costa",
+   "nota": 5,
+   "data": "Editado 5 meses atrás",
+   "texto": "Equipe sensacional! Os barbeiros são muito habilidosos, recepcionista muito gente fina e o café excelente!",
+   "resposta_dono": "Muitíssimo obrigado por essa avaliação! Nossa maior satisfação é saber que além de um serviço de corte e barba bem feitos, entregamos um ótimo cafezinho. Ahahahaha Conte sempre conosco! 😊🤝🏻 …"
+  },
+  {
+   "autor": "Hernani Costa",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Melhor barbearia da Grande Florianópolis!\nEquipe fera! Cerveja gelada e ambiente muito massa!",
+   "resposta_dono": "Que avaliação massa! Nosso objetivo é unir profissionais dedicados e um ambiente diferenciado (com cerveja geladinha de preferência). Seja sempre muito bem vindo. 🚀😊 …"
+  },
+  {
+   "autor": "Airton Kuhn",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Melhor barbearia! Atendimento excelente e ambiente muito organizado! Todos estão de parabéns",
+   "resposta_dono": "Muito obrigado pela avaliação e pelo carinho. 😊 Agradecemos pela confiança. 🤝🏻🚀 …"
+  },
+  {
+   "autor": "Filipe Machado",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Sem dúvidas, a melhor barbearia da Grande Florianópolis! Atendimento impecável. O Juninho é um profissional diferenciado, extremamente competente e detalhista, resultado sempre acima das expectativas. Recomendo de olhos fechados!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriela Soares",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Tenho um filho autista de 11 anos, nível 2 de suporte, com sensibilidades ao toque, mas ele sempre foi tão acolhido pelos profissionais, que temos horário fixo todas as quartas, e ele sempre fica com seu cabelinho impecável. As mães atípicas, indico demais essa barbearia que tem nosso coracao ❤️",
+   "resposta_dono": "Muito obrigado por compartilhar uma mensagem tão especial. Ficamos profundamente felizes em saber que seu filho se sente acolhido e confortável conosco. Para nós, cada cliente é único, e poder proporcionar um momento tranquilo, respeitoso e de confiança faz parte da experiência que queremos construir todos os dias. Agradecemos imensamente pela confiança da sua família e por nos permitir fazer parte da rotina de vocês. Esse carinho tem um valor enorme para toda a equipe da Space Cuts. Será sempre um prazer receber vocês e cuidar do cabelinho dele com todo o carinho e atenção que ele merece. 💈❤️"
+  },
+  {
+   "autor": "Thiago Santos",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Eu confio no trabalho deles, faço cabelo e barba com o Amorim, já fazem alguns anos e eu não troco por nada. Atualmente moro na Serra, mas mesmo assim não deixo de ir fazer meu atendimento todo mês.\nAtendimento excelente, ambiente agradável, e um ótimo trabalho.\n\nSuper indico o trabalho deles.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pablo Jaques",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Super recomendo, barbearia com ótimos profissionais e ambiente diferenciado com um café top.",
+   "resposta_dono": "Ficamos felizes em saber que você gostou da experiência, do atendimento da nossa equipe e do ambiente da barbearia. Nosso cafezinho faz a diferença ahahaha  Esperemos recebê-lo novamente em breve. 🚀😊 …"
+  },
+  {
+   "autor": "Renato da Rosa",
+   "nota": 5,
+   "data": "Editado 5 meses atrás",
+   "texto": "Demorei um tempo para encontrar uma barbearia que eu curtisse o corte de cabelo e barba, barbeiro Amorim excelente, atendimento fora da curva!",
+   "resposta_dono": "Esse feedback foi maravilhoso, Renato! Ficamos extremamente felizes em saber que aqui você se sentiu seguro quanto ao serviço. Agradecemos demais pela confiança. Seja sempre muito bem vindo. 😊👊🏻🤝🏻 …"
+  },
+  {
+   "autor": "william",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Excelente atendimento, ambiente agradável e corte impecável. Gabriel sempre muito atencioso. Recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Lima",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelente atendimento e ambiente muito agradável. Os caras são profissionais, capricham no corte e fazem a gente se sentir à vontade. Dá pra ver o cuidado com cada cliente. Recomendo de olhos fechados!",
+   "resposta_dono": "Obrigado por compartilhar sua experiência! Ficamos felizes em saber que você percebe o cuidado em cada detalhe, desde o atendimento até a entrega final. Nosso objetivo é que cada cliente se sinta á vontade e tenha uma experiência diferenciada em nosso espaço. 🚀🤝🏻😊 …"
+  },
+  {
+   "autor": "Daiana Schuck",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Acompanhei meu noivo na barbearia. Lugar estiloso, recepcionista nota dez. Atendimento especializado. Ambiente muito confortável.\nTrabalho do atendente excelente, a barba ficou excelente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mauro A. Barreto",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelente atendimento, ambiente bacana e muito profissionalismo. O corte e a barba ficaram ótimos. Gabriel excelente barbeiro.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Schmidt Consultor imobiliário",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Atendimento excepcional! Cliente a 5 anos e não troco. Todos os barbeiros tem um nível excelente de trabalho! Gurizada é boa mesmo!",
+   "resposta_dono": "Obrigado pela avaliação, mas principalmente pela confiança ao longo desses 5 anos! Ficamos felizes em saber que você valoriza o nosso atendimento e o trabalho de toda equipe. Sabemos que estamos no caminho certo! Será sempre jm prazer receber você. 🤝🏻🚀😊 …"
+  },
+  {
+   "autor": "Flavio Pereira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Foi minha primeira vez em uma barbearia! Experiência muito legal. Ambiente muito receptivo. Atendimento nota dez.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mayron Machado",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Trabalho impecável! O Juninho manda muito bem, corte perfeito, atendimento excelente e muito capricho. Recomendo demais!",
+   "resposta_dono": "Obrigado pela avaliação e pelo reconhecimento! Ficamos muito felizes em saber que você gosta do trabalho do Juninho. Será sempre uma satisfação te receber. 😊🤝🏻🚀 …"
+  },
+  {
+   "autor": "Tayslan Oliveira",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Excelente atendimento com aquele cafezinho já de entrada, corte de cabelo excepcional.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Hoff Martins",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Melhor barbearia da região! Já corto há 13 anos com o Amorim, atendimento impecável.\n\nRecomendo fortemente",
+   "resposta_dono": "Muito obrigada pela sua avaliação e, principalmente, por esses 13 anos de confiança! É uma honra fazer parte da sua história e saber que mesmo depois de tanto tempo, o atendimento do Amorim continua atendendo às suas expectativa. Será sempre um prazer te receber. Até a próxima 🤝🏻🚀😊 …"
+  },
+  {
+   "autor": "Matheus Corso",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Barbearia nota 10! Ambiente ótimo e profissionais muito capacitados e atenciosos. Tenho o plano mensal e vale muito a pena… Recomendo!",
+   "resposta_dono": "Ficamos felizes em saber que você gosta do nosso ambiente, atendimento e que nosso plano mensal tem feito a diferença na sua experiência! Nosso objetivo é sempre oferecer qualidade. Seja sempre muito bem vindo. 😊🚀🤝🏻 …"
+  },
+  {
+   "autor": "Oliver Bier Cervejas Especiais",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Um ótimo ambiente, com uma equipe de profissionais de excelência, já sou cliente a muito tempo. Indico com certeza",
+   "resposta_dono": "É uma honra ter você como nosso cliente, Oliver! Agradecemos pela confiança e pela recomendação. Isso nos motiva a continuar oferecendo sempre o melhor. Conte sempre com a nossa equipe! 🤝🏻🚀 …"
+  },
+  {
+   "autor": "Artus Andermann",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Local excelente, muito confortável, música ambiente muito relaxante. Quantos aos profissionais, atuam com excelência, se notando isso nos cuidados com os detalhes. Fortemente recomendo para quem procura um local que se preocupa com o corte e a aparência do cliente!",
+   "resposta_dono": "Que alegria receber um depoimento tão especial como o seu! 🖤\nFicamos imensamente felizes em saber que se sentiu confortável e bem acolhido em nosso espaço. Cada detalhe é pensado com muito carinho para proporcionar exatamente essa experiência — relaxante, cuidadosa e cheia de estilo.\n\nMuito obrigado por confiar em nosso trabalho e por suas palavras tão generosas. Será sempre um prazer recebê-lo por aqui! ✂️✨\n\nCom gratidão,\nSpaceCuts Barbearia"
+  },
+  {
+   "autor": "Paulo Maizena",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Melhor barbearia de Palhoça, corto com o Juninho a mais de 7 anos. E falando do lugar também é muito top.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "cristyan fernandes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótima barbearia,  ambiente aconchegante e otimos profissionais! Sou atendido pelo barbeiro Amorim, que é um profissional muito atencioso e dedicado.",
+   "resposta_dono": "Muito obrigado por essa avaliação tão legal e positiva, Cristyan. É gratificante saber que o cliente saiu daqui totalmente satisfeito com nosso atendimento e serviço! Volte sempre e seja sempre muito bem vindo. 🤝🏻😊👊🏻 …"
+  },
+  {
+   "autor": "Rafael Martins da Conceição",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Frequento a barbearia há cerca de um ano, mas já sou atendido pelos profissionais há mais de cinco anos e isso por si só já diz muito sobre a confiança e a qualidade do trabalho deles.\n\nO ambiente é sempre organizado, confortável e acolhedor. O sistema de agendamento funciona muito bem, respeitando horários e facilitando a rotina. Outro ponto que sempre observo é o cuidado com os materiais e a higiene, que são impecáveis, transmitindo segurança em cada atendimento.\n\nAlém da técnica excelente, o grande diferencial está na atenção aos detalhes e no respeito com cada cliente. É um lugar onde você percebe profissionalismo de verdade, desde a recepção até o resultado final.\n\nRecomendo sem dúvidas!",
+   "resposta_dono": "É satisfatório ler retornos como esse seu! 🚀 Ter você conosco há tanto tempo é motivo de alegria para toda equipe. A confiança é um pilar que levamos muito a sério todos os dias. É sempre um prazer receber você aqui. 😊 …"
+  },
+  {
+   "autor": "Eduardo Moenster Moreira",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Barbearia top demais! 🔥\nAmbiente muito agradável, bem organizado e com aquele clima gente boa. Os barbeiros são muito profissionais e capricham muito no corte e na barba. Dá pra ver que fazem tudo com atenção aos detalhes.\nO atendimento também é excelente, sempre educados e fazem a gente se sentir à vontade. Sem falar que o resultado final fica sempre do jeito que a gente pede (às vezes até melhor 😄).",
+   "resposta_dono": "Valeu demais pelo feedback! Ficamos felizes em saber que você curtiu o ambiente, o atendimento e, claro, o resultado final. A gente trabalha com muito cuidado em cada detalhe para entregar sempre o melhor. Será sempre uma grande satisfação te receber por aqui. 🚀😊🤝🏻 …"
+  },
+  {
+   "autor": "Alice Oliveira Lopes",
+   "nota": 5,
+   "data": "Editado 3 meses atrás",
+   "texto": "Maravilhosa, ótimo atendimento.\nMenino chamado Gabriel me atendeu muito bem, superou minhas expectativas.",
+   "resposta_dono": "Ficamos felizes em saber que você teve uma boa experiência com o Gabriel, já vamos compartilhar o elogio com ele, que certamente ficará muito feliz! Agradecemos pela confiança. 😊🤝🏻🚀 …"
+  },
+  {
+   "autor": "Bernardo Souza de Matos",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Qualidade nos serviços, produtos e atendimento de primeira. Além de terem planos com os melhores custo-benefício para o cliente. 👏👏👏",
+   "resposta_dono": "Obrigado pela avaliação e pelo reconhecimento, Bernardo! Nosso objetivo é sempre oferecer uma experiência completa, unindo excelência, conforto e opções que tragam valor para nossos clientes. Esperamos continuar superando suas expectativas. 😊🚀🤝🏻 …"
+  },
+  {
+   "autor": "Marcelo Colissi Habowski",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Space Cuts é sem dúvidas a Barbearia destaque de toda a Grande Florianópolis, de alto gabarito, acima da média e eu posso provar:\n\nSou cliente do Amorim desde 01/08/2022, quase 4 anos que somente ele corta o meu cabelo, mais ninguém - e se depender de mim, ninguém nunca mais vai cortar além dele.\n\nMas se isso não foi o suficiente pra ti…\nVou contar um pouco do porquê dessa fidelidade, que não tem haver com parentesco, nem ciclo social…\nPor mais de 5 anos eu tive meu cabelo comprido como podem ver na foto, e tudo isso por apenas uma razão: não havia encontrado um barbeiro que conseguisse deixar meu cabelo sem arrepiar após o corte curto - pensem num cabelo liso, fino e revoltado, agora multipliquem por 10 - esse é meu cabelo. E por esse motivo eu não cortava mais curto, pois tinha sempre que passar gel pra não parecer o menino maluquinho.\nMas chegou uma fase que eu não podia mais manter esse visual, pois não colaborava com a minha imagem pessoal e profissional. Sem falar na minha namorada - atual noiva - que já estava me cobrando à um tempo para eu cortar ele curto.\nAté que um dia tomei coragem, pesquisei e encontrei o Amorim, que demonstrava uma técnica e expertise incrível com meu tipo de cabelo e com visagismo. No mesmo dia agendei - ele ainda não havia fundado a Space Cuts, era em outra barbearia que ele atuava.\nConfesso pra vocês que mesmo sabendo da sua expertise, eu me tremia na cadeira com medo de voltar ao terror do cabelo arrepiando.\nMas não foi nada disso que aconteceu, ele foi ajeitando o visual, alinhando com o que eu precisava para ter uma imagem profissional à altura do meu ramo que atuo - pois havia fundado a @colissel.br que atua no sul do Brasil como o Melhor caminho para quem pensa em construir ou reformar.\nE os cabelos arrepiados? Nem sei o que é isso, hoje consigo deixar meu cabelo arrumado até mesmo sem pomada.\n\nMas não para por aí não…\nA energia da Equipe Space Cuts, o ambiente, as trocas…\nIr na Space pro Marcelo virou sinônimo de terapia, é sobre aprender sobre novas culturas, geopolítica, falar sobre negócios, falar de evolução pessoal… um ambiente que te puxa pra cima, com profissionais que te elevam quando percebem tua tristeza, que te ensinam quando percebem que você precisa aprender algo. Uma família!\n\nE sobre o Amorim… bom, esse aí sou suspeito a falar! kk\nNão é sobre pagar pau, é sobre exaltar o profissionalismo quando deve ser exaltado.\nUm ser humano incrível, que acabou virando um brother pra mim… que tenho a honra de há mais de 3 anos estar acompanhando sua dedicação, evolução, conquistas, peleias e atualizações profissionais.\n\nMas deixo minha observação: não te apega em querer cortar com o Amorim não, porque se tem uma coisa que posso afirmar é que: a régua da Space Cuts é acima da média de qualquer barbearia da grande Floripa! O Amorim, o Juninho, o Gabriel…\nÉ tudo farinha do mesmo saco! Kk\nProfissionais de alto gabarito que vão te escutar e te ajudar a alcançar teus objetivos, seja na imagem profissional, pessoal ou diante dos seus obstáculos para cuidar do cabelo e barba no dia a dia.",
+   "resposta_dono": "Cara...que honra ler tudo isso! Histórias como a tua resumem exatamente o porquê a Space Cuts existe: para lembrar aos clientes que aqui não é só sobre corte e barba, mas também sobre imagem, confiança, evolução pessoal, um ambiente que só te puxa para cima, e o mais importante de tudo, sobre amizade. Ver sua trajetória, a coragem de mudar, tua confiança no trabalho principalmente do Amorim e sentir que a barbearia virou um espaço de troca, aprendizado e até terapia pra ti...ISSO NÃO TEM PREÇO! Obrigada por valorizar também todos os outros profissionais. Como tu mesmo disse: aqui a régua é alta, e seguimos todos o mesmo propósito. A casa é tua. Sempre! Seguimos juntos. 🚀"
+  },
+  {
+   "autor": "Guilherme Chamon",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Excelente profissionais. Ótimo local para quem quer um bom corte de cabelo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Geraldo Campos - Sapienza",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "A Space Cuts é uma excelente barbearia. Um ótimo atendimento, um ambiente top e excelentes profissionais.",
+   "resposta_dono": "Nosso compromisso é sempre oferecer um atendimento de qualidade, um ambiente acolhedor com profissionais que realmente se dedicam em cada detalhe. Agradecemos muito pela confiança. 🚀🤝🏻😊 Adoramos bater um papo e tomar cafezinho toda semana contigo.  …"
+  },
+  {
+   "autor": "Pedro Vambommel",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Corte perfeito, estabelecimento ótimo! Funcionários muito gentis, bom preço super recomendo.",
+   "resposta_dono": "Saber que você gosta do corte, do nosso atendimento e do nosso ambiente é muito gratificante! Agradecemos demais pela confiança e pela recomendação. Até breve. 😊🚀🤝🏻 …"
+  },
+  {
+   "autor": "New Consig",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Frequento a barbearia há cerca de 3 anos e o atendimento continua impecável! A equipe é super profissional, atenciosa e realmente escuta o que o cliente quer. O ambiente é organizado, limpo e muito agradável. Sempre saio exatamente com o corte que imaginei — dá pra ver que eles se preocupam com cada detalhe. Virei cliente fiel e recomendo",
+   "resposta_dono": "Ficamos felizes em saber que você se sente ouvido e que sempre sai exatamente como imaginou. Essa é a nossa maior missão! Obrigado pela confiança, fidelidade e recomendação. É sempre um prazer receber você aqui. 🤝🏻😊🚀 …"
+  },
+  {
+   "autor": "Giovanne",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Atendimento excelente do início ao fim.\nDurante todo o atendimento houve diálogo claro, troca de ideias e explicações objetivas sobre cada etapa do processo, permitindo ajustes alinhados às expectativas.\nConsiderando que tenho eventos e reuniões profissionais hoje e amanhã, o cuidado e a atenção foram fundamentais para que eu estivesse devidamente apresentável e dentro do padrão exigido para atender meus clientes.\nComo responsável pela operação da Colissel Arquitetura e Engenharia, valorizo profissionais que compreendem a importância do processo, da imagem e da qualidade do resultado final.\nRecomendo com total confiança.",
+   "resposta_dono": "Agradecemos imensamente pelo feedback e pela confiança em nosso trabalho!\nFicamos muito felizes em saber que o atendimento, o cuidado em cada etapa e o resultado final atenderam às suas expectativas, especialmente em um momento com compromissos profissionais importantes.\nÉ muito gratificante receber esse reconhecimento. E vamos continuar trabalhando para que nos compromissos da Colissel você esteja sempre no padrão Space. Conte sempre conosco! ✨"
+  },
+  {
+   "autor": "Fábio André Meneghini",
+   "nota": 5,
+   "data": "Editado 3 meses atrás",
+   "texto": "Pessoal é sensacional. Ambiente muito bacana, atendimento excelente, aquele cafezinho e o serviço de primeira. Recomendo sempre!!!",
+   "resposta_dono": "Que avaliação incrível! Ficamos felizes em saber que você gosta do nosso ambiente, atendimento e nosso cafezinho que tá sempre fresquinho. Ahahahaha É um prazer te receber! Muito obrigado pela recomendação e pela confiança de sempre.🚀🤝🏻😊 …"
+  },
+  {
+   "autor": "M.P agência",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Melhor Barbearia em palhoça, faço barba e cabelo + selagem. Recomendo muito 🙏",
+   "resposta_dono": "É uma enorme satisfação saber que você percebe a qualidade nos serviços e que nossa equipe tem cuidado em cada atendimento. Agradecemos pela preferência! 🤝🏻🚀😊 …"
+  },
+  {
+   "autor": "henrique farias",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Melhor barbeiro de Palhoça, gurizada muito gente boa!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Wolff",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Barbeiros excelentes sou cliente a muito tempo e recomendo!",
+   "resposta_dono": "Obrigada pela confiança e pela fidelidade ao longo de todos esses anos! Agradecemos pela recomendação e seguimos comprometidos em oferecer sempre o melhor. Seja sempre muito bem vindo! 🚀🤝🏻😊 …"
+  },
+  {
+   "autor": "Leandro Bittencourt Cândido",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "O ambiente é muito bacana e o atendimento é impecável. Sou atendido semanalmente pelo barbeiro Gabriel, e ele manda bem demais. Recomendo muito!",
+   "resposta_dono": "Que alegria receber essa avaliação! Ficamos felizes em saber que você gosta do nosso ambiente e que o atendimento tem sido impecável. O Gabriel é realmente um profissional incrível! Agradecemos pela confiança semanal e recomendação. Será sempre um prazer te receber. 🤝🏻🚀😊 …"
+  },
+  {
+   "autor": "Felipe Assunção",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Atendimento tranquilo, corte bem feito e sem pressa.\nJuninho entende o que você pede e entrega um ótimo resultado.\nBarbearia organizada e ambiente agradável. Recomendo.",
+   "resposta_dono": "Obrigada pelo comentário positivo, Felipe! Nossos profissionais sempre se preocupam em entender o que o cliente deseja. Seja sempre muito bem vindo!"
+  },
+  {
+   "autor": "Victor Vasconcellos Paschoal",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Melhor barbearia da Palhoça! Corte perfeito, rapaziada top e ambiente 10. O pacote vale muito a pena, e o preço é justo. Aprovado!",
+   "resposta_dono": "Valeu demais por esse feedback, Victor! Que bom que curte nosso serviço e ambiente. Nossos planos são maravilhosos mesmo. Ahahahah Seja sempre muito bem vindo. 😊🤝🏻 …"
+  },
+  {
+   "autor": "Andrey M. Patrício",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ambiente sensacional e profissionalismo são as palavras perfeitas para definir a Space!",
+   "resposta_dono": "Receber um comentário assim é motivo de grande satisfação para toda equipe! Saber que você define a Space pelo ambiente e profissionalismo, só nos mostra que estamos no caminho certo! Agradecemos pela confiança e esperamos continuar proporcionando uma excelente experiência sempre. Até a próxima 🤝🏻🚀😊 …"
+  },
+  {
+   "autor": "Gabriel Mendes Angnes",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Serviço de primeira, pessoal muito carismático, ambiente bem aconchegante e receptivo! Corto com o Gabriel, cara atencioso, simpático e carismático, além de um ótimo barbeiro!",
+   "resposta_dono": "Adoramos sua avaliação, Gabriel! Saber que além da entrega de um bom serviço, conseguimos cativar o cliente é uma enorme satisfação para toda equipe. Seja sempre bem vindo!"
+  },
+  {
+   "autor": "Adson Leal",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Excelente estrutura com ótimos barbeiros.\n\nEstacionamento amplo.\n\nSempre sou muito bem atendido pelo Amorim. Recomendo muito o trabalho deles!",
+   "resposta_dono": "Obrigado por essa avaliação! É um prazer saber que nossa estrutura é nossos barbeiros atendem às expectativas. Esperamos te ver novamente em breve. 😊🤝🏻🚀 …"
+  },
+  {
+   "autor": "Adolfo Derner",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Espaço agradável, facilidade pra agendar e muito capricho do Amorim.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Guimarães",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Realmente nunca tinha recebido um tratamento e um atendimento como vocês!! Melhor corte e barba que já fiz!!! Depois que comecei a fazer a barba aqui, nunca mais tive vontade de retirar a mesma e, melhor ainda, ca vez mais ganho identidade e personalidade depois que comecei a fazer e cuidar da barba com esses caras!!! Sensacional!!!!",
+   "resposta_dono": "Uau, Leonardo! Que depoimento incrível! 🙌\nÉ uma honra saber que conseguimos proporcionar uma experiência tão marcante pra você. Cuidar do seu estilo, da sua barba e ver essa transformação acontecer com tanta identidade é exatamente o que nos motiva todos os dias.\n\nMuito obrigado por confiar no nosso trabalho — pode ter certeza que os cuidados continuam cada vez mais especiais a cada visita! ✂️🧔🔥\n\nCom gratidão,\nEquipe Space Cuts"
+  },
+  {
+   "autor": "Emerson Rodrigues",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "A SpaceCuts é excelente! O espaço é bem organizado, que conta com estacionamento, e o atendimento de toda a equipe é sempre muito bom.\n\nDestaque para o Junior, que além de ser um ótimo profissional, é um grande amigo!",
+   "resposta_dono": "Ficamos extremamente felizes com sua avaliação, Emerson! Tudo aqui foi feito pensando na comodidade do cliente! Conte sempre conosco e com nosso serviço. 🤝🏻😊 …"
+  },
+  {
+   "autor": "renan moraes",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Atendimento diferenciado e ambiente totalmente profissional, recomendo!!!",
+   "resposta_dono": "Trabalhamos todos os dias para proporcionar uma experiência completa aos nossos clientes. Agradecemos pela confiança. 🤝🏻🚀😊 …"
+  },
+  {
+   "autor": "Gustavo Faccenda",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "A melhor barbearia com os melhores profissionais. Agendamento facilitado e atendimento nota 10. Não troco essa turma por nada.",
+   "resposta_dono": "Esse comentário deixa toda a equipe com a sensação de dever cumprido! Obrigado por esse comentário. Seja sempre muito vem vindo! 😊❤️ …"
+  },
+  {
+   "autor": "Augusto_Beltrame Braga",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Excelente ambiente! Indico muito mesmo💪",
+   "resposta_dono": "Que maravilha que gostou, Augusto. Esperamos te receber novamente em breve. 😊🚀🤝🏻 …"
+  },
+  {
+   "autor": "Giovani Smolski",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento, ambiente maravilhoso, trabalho impecável em barba, cabelo e sobrancelha!\nProfissionais super qualificados!\nNota 10!",
+   "resposta_dono": "Muito obrigado pelo reconhecimento, Giovani! Nossa maior satisfação é saber que o cliente saiu daqui satisfeito com nosso ambiente e serviço. Nossos clientes também são nota 10! Seja sempre muito bem vindo. 👊🏻😊🤝🏻 …"
+  },
+  {
+   "autor": "Samuel Junior",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Muito educados e respeitosos, o corte é mto bom fora q o plano mensal esta ne um valor ótimo.",
+   "resposta_dono": "Ficamos felizes demais com seu feedback, Samuel. A nossa maior satisfação é entregar para os clientes um bom atendimento, serviço de qualquer e preços incríveis ahahaha Seja sempre muito bem vindo. 😊🚀 …"
+  },
+  {
+   "autor": "Thiago Kraus",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Muito bom atendimento, ótimos profissionais!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vinicius D.N.R",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excelente, ambiente descontraído e aconchegante, todos muito atenciosos com ênfase no Profissional Júnior que cortou meu cabelo. Parabéns a todos.",
+   "resposta_dono": "Muito obrigado por seu comentário positivo, Vinicius. É satisfatório saber que nosso atendimento, profissionais e serviços fizeram a diferença para você. Seja sempre muito bem vindo! 😊🤝🏻 …"
+  },
+  {
+   "autor": "Techmach Manutenção e locação",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento impecável, profissionais excelentes. Sempre sou muito bem recebido, recomendo!",
+   "resposta_dono": "Que satisfação ler isso! 😊 Ficamos muito felizes em saber que você é sempre bem recebido e reconhece nossos profissionais. Agradecemos demais pela recomendação e confiança. 🚀🤝🏻 …"
+  },
+  {
+   "autor": "Modzeieski",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ótima barbearia, ótimo atendimento, 200% 💪🏻",
+   "resposta_dono": "Esse 200% nos motiva a continuar entregando qualidade, cuidado e uma experiência diferenciada para cada cliente, sempre! Agradecemos demais pela avaliação. 😊🚀🤝🏻 …"
+  },
+  {
+   "autor": "Jorge Jorge",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelentes profissionais, sem falar do ambiente.\nDesde que conheci o serviço do estabelecimento, não me vejo mais cortando em outro lugar!\n\nRecomendo muito.",
+   "resposta_dono": "Jorge, que depoimento incrível! 🙌\nSaber que você confia tanto no nosso trabalho a ponto de não se imaginar cortando em outro lugar é, pra gente, a maior recompensa. Cada detalhe do ambiente e cada atendimento são pensados com carinho e dedicação — e ter o seu reconhecimento é motivo de muito orgulho! ✂️🔥\n\nMuito obrigado pela confiança e por nos recomendar com tanto entusiasmo.\nCom gratidão,\nEquipe Space Cuts 💈"
+  },
+  {
+   "autor": "Veronica S",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Júnior,  um profissional querido e atencioso como sempre, com uma competência em seu trabalho extraordinário.\n\nAtendimento de excelência.",
+   "resposta_dono": "Ficamos muito felizes com sua avaliação! 😊 O Júnior é realmente um profissional incrível. Obrigado pelo carinho e pela confiança. 🚀🤝🏻 …"
+  },
+  {
+   "autor": "Sandro da Silva Santos Filho",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Atendimento de qualidade, especialmente com o Juninho. Corte sempre bem feito. Recomendo!",
+   "resposta_dono": "Obrigado por esse comentário. 😊 Aqui o que importa para a equipe é que o cliente saia satisfeito com o atendimento e serviço feito. Seja sempre muito bem vindo!  …"
+  },
+  {
+   "autor": "Maykon Martins",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Ambiente agradável, atendimento personalizado desde o agendamento até a execução. Time super qualificado.",
+   "resposta_dono": "Ficamos extremamente felizes com essa avaliação! Nossa intenção é realmente oferecer uma experiência completa de satisfação ao cliente, do agendamento ao serviço final. Seja sempre muito bem vindo. 😊 …"
+  },
+  {
+   "autor": "Zé Peduti",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Barbearia sensacional! Clima amigável, pessoal muito gente boa e serviço de qualidade. Recomendo!!",
+   "resposta_dono": "Muito obrigado pelo feedback! 🤝🏻 Ficamos felizes demais em saber que você curtiu o clima e o nosso trabalho. A casa é sempre sua, sempre! 🚀😊 …"
+  },
+  {
+   "autor": "Pedro Maciel",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Local top demais, profissionais educados e serviços diferenciados. Recomendo!",
+   "resposta_dono": "Ficamos felizes em saber que de forma geral, atendemos as suas expectativas. 🚀😊 Seja sempre muito bem vindo ao nosso espaço!  …"
+  },
+  {
+   "autor": "Guilherme Bittencourt",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ambiente agradável e organizado, funciona através de agendamento, ótimos profissionais recomendo.",
+   "resposta_dono": "Ficamos felizes com essa avaliação, Guilherme! Nós sempre trabalhamos para entregar aos clientes um ambiente acolhedor, facilidade nos agendamentos e qualidade no serviço. Seja sempre muito bem vindo. 😊🚀🤝🏻 …"
+  },
+  {
+   "autor": "Gabriel Souza",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "São excelentes no que fazem, a melhor barbearia de Palhoça, ambiente climatizado e excelente atendimento!",
+   "resposta_dono": "Muito obrigado por esse comentário, Gabriel. Tudo aqui foi feito com muito carinho e pensado no cliente. Conte sempre conosco. 😊🤝🏻 …"
+  },
+  {
+   "autor": "Tafimaq. Elétrica, Automação e Manutenção",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento de primeira , ambiente top ,  profissionais atenciosos , e o plano mensal muito bom.",
+   "resposta_dono": "Que avaliação maravilhosa! Aqui a nossa maior satisfação é sempre trazer o melhor para nossos clientes, seja em serviço, atendimento ou nossos valores mensais  maravilhosos ahahaha 🚀🤝🏻 …"
+  },
+  {
+   "autor": "Renato Salvador",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Muito bom. Excelente experiência!",
+   "resposta_dono": "Muito bom saber que entregamos uma ótima experiência para você. Esperamos recebê-los novamente em breve. 🚀😊 …"
+  },
+  {
+   "autor": "Vitor Augusto",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Corte muito bom, Juninho mestre.",
+   "resposta_dono": "Ficamos felizes em saber que você gosta do corte e do atendimento do Juninho. Já vamos mostrar seu elogio para ele. Ahahaha Agradecemos pela confiança e esperamos recebê-lo novamente em breve, Vitor. 😊🚀 …"
+  },
+  {
+   "autor": "Mariana Marcelino",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Já conheço os profissionais há alguns anos, e posso garantir que em serviço e atendimento eles são incomparáveis. Recomendo!",
+   "resposta_dono": "Que avaliação legal, Mariana! Seja sempre muito bem vinda.🤝🏻😊 …"
+  },
+  {
+   "autor": "Emanoel Gutiha",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Ótimo atendimento e corte!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Venturi",
+   "nota": 5,
+   "data": "Editado 3 meses atrás",
+   "texto": "Ótimos profissionais, Junininho, Amorim, Mariana e Gabriel 👏",
+   "resposta_dono": "Ficamos felizes com sua avaliação, Lucas. É muito importante saber que nossos clientes são bem atendidos da recepção até a finalização do serviço! Seja sempre muito bem vindo. 😊 …"
+  },
+  {
+   "autor": "Leonardo Bortolini",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissionais espetaculares, ambiente descontraído. Sempre muito bem recebido e com o atendimento impecável.",
+   "resposta_dono": "Ficamos felizes em ler esse feedback. Nossa prioridade é sempre que o cliente saia satisfeito com o ambiente e serviço. Nosso público também é espetacular. 😉 Seja sempre muito bem vindo. 😊🤝🏻 …"
+  },
+  {
+   "autor": "Pedro Pereira",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Melhor barbearia da região!",
+   "resposta_dono": "Nos considerar a melhor barbearia da região é um baita reconhecimento! Agradecemos pela confiança de sempre. 😊🚀🤝🏻 …"
+  },
+  {
+   "autor": "Luciano Quirino",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Excelente atendimento, ambiente climatizado, pessoal super profissional e divertido.",
+   "resposta_dono": "Obrigado por essa avaliação, Luciano! Aqui a gente trabalha, mas também se diverte. Ahahaha Seja sempre bem vindo. 🤝🏻🚀😊 …"
+  },
+  {
+   "autor": "Miguel Wolff",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "A minha experiência foi ótima",
+   "resposta_dono": "Agradecemos demais sua avaliação! 😊🤝🏻🚀 …"
+  },
+  {
+   "autor": "Guilherme Mosselim",
+   "nota": 5,
+   "data": "Editado 4 meses atrás",
+   "texto": "A melhor da região!",
+   "resposta_dono": "Obrigado pela avaliação positiva, Guilherme! Seja sempre muito bem vindo. 😊👊🏻 …"
+  },
+  {
+   "autor": "felipe paulino porto",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Turma profissional e carismática. Atendimento top. Virei cliente fiel!!!",
+   "resposta_dono": "É muito gratificante ler um comentário assim! A satisfação da nossa equipe é essa: entregar um bom serviço e atendimento. Seja sempre muito bem vindo ao nosso espaço 😊 …"
+  },
+  {
+   "autor": "Vitor Tisott",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excepcional! Galera gente boa e corte sempre excelente.",
+   "resposta_dono": "Muito obrigado pelo feedback, Vitor! 🙌\nFicamos muito felizes em saber que você curte nosso atendimento e confia nos nossos cortes. A galera aqui se dedica de verdade pra entregar sempre o melhor — tanto no cuidado quanto na vibe! ✂️🔥\n\nTe esperamos na próxima!\nEquipe Space Cuts"
+  },
+  {
+   "autor": "Giordano Marcon Graeff",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento top, barbearia com ótima estrutura e os barbeiros são gente boa!",
+   "resposta_dono": "Giordano, que feedback massa! 🙌\nFicamos felizes demais em saber que você curtiu a estrutura, o atendimento e a vibe da nossa equipe. Aqui na Space Cuts, a gente se dedica de verdade pra que cada cliente se sinta em casa e saia com o visual afiado! ✂️🔥\n\nValeu pela confiança e por fazer parte da nossa história!\nAbraço da equipe Space Cuts 💈"
+  },
+  {
+   "autor": "Leandro Gonçalves",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Atendimento com excelência, indico o melhor lugar !!!!",
+   "resposta_dono": "Agradecemos pela confiança e esperamos receber você novamente em breve. 😊🚀🤝🏻 …"
+  },
+  {
+   "autor": "Mari",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento, rápido porém cuidadoso nos mínimos detalhes. Excelentes profissionais!",
+   "resposta_dono": "Obrigado pela confiança e pelo comentário positivo! É muito satisfatório saber que nosso serviço e atendimento fizeram a diferença para você. Seja sempre muito bem vindo ao nosso espaço. 🤝🏻😊 …"
+  },
+  {
+   "autor": "Gui Raulino",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissionais de primeira, atendimento excelente e local muito bonito e aconchegante.",
+   "resposta_dono": "Que alegria ler sua avaliação, Gui. Nossa maior satisfação é que o cliente saia daqui totalmente satisfeito. Seja sempre muito bem vindo. 🤝🏻😊 …"
+  },
+  {
+   "autor": "Diego Design",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento impecável, perfeito tudo. Profissionais maravilhosos",
+   "resposta_dono": "Muito obrigado pelo comentário, Diego! Ter bons profissionais é o que nos move, e saber que você sentiu esse cuidado no atendimento é gratificante demais! Seja sempre muito bem vindo. 🤝🏻😊 …"
+  },
+  {
+   "autor": "Vítor Farias Ferreira Vitor",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento profissional de alta qualidade.",
+   "resposta_dono": "Muito obrigado pelo reconhecimento, Vitor! 🙌\nBuscamos sempre oferecer um atendimento de alta qualidade, com profissionalismo e atenção em cada detalhe. É uma alegria saber que isso chega até você! ✂️🔥\n\nConte sempre com a gente.\nEquipe Space Cuts"
+  },
+  {
+   "autor": "Rafael Kautzmann",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Serviço de qualidade e atendimento nota 10. Sempre atentos ao que o cliente deseja!",
+   "resposta_dono": "Muito obrigado por essa avaliação, Rafael. Ficamos felizes em saber que nosso serviço e atendimento responderam a sua expectativa. Tenha certeza que deixar o cliente satisfeito é nossa maior meta. 😊🤝🏻 …"
+  },
+  {
+   "autor": "Carlos Eduardo Martins",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Espero e atendimento excelentes!",
+   "resposta_dono": "Nosso compromisso é sempre oferecer um serviço de excelência! Agradecemos pela confiança. 🚀🤝🏻😊 …"
+  },
+  {
+   "autor": "Fernando Feurbak",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento e profissionais de primeira, vale a pena conferir!",
+   "resposta_dono": "Olá Fernando, obrigado por sua avaliação, ficamos extremamente gratos pela sua avaliação e aguardamos você em breve.\n\nObrigado pelo carinho e confiança."
+  },
+  {
+   "autor": "Carlos Lofi",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Super profissionais, simpáticos, amplo estacionamento, ambiente climatizado.",
+   "resposta_dono": "Agradecemos pela preferência e pelo feedback! Trabalhamos para oferecer sempre o melhor atendimento e conforto. 🤝🏻😊 …"
+  },
+  {
+   "autor": "mb eletronicos",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "top demais vou voltar sempre",
+   "resposta_dono": "Ficamos felizes em te receber, e estamos já esperando seu retorno. Seja sempre muito bem vindo. 🚀🤝🏻😊 …"
+  },
+  {
+   "autor": "Otávio Wessler Schutz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Juninho é um excelente profissional.\nLocal muito confortável e organizado!\nRecomendo muito",
+   "resposta_dono": "Ficamos extremamente felizes com os elogios! Com toda certeza fazer o cliente sair daqui achando o atendimento excelente e o ambiente aconchegante, é a nossa maior satisfação! Seja sempre muito bem vindo, Otávio. 😊🤝🏻 …"
+  },
+  {
+   "autor": "ozemar schmitz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento top e ótimos profissionais",
+   "resposta_dono": "Muito obrigado pelo elogio, Ozemar! 🙌\nFicamos felizes em saber que você curtiu o atendimento e reconheceu o trabalho da nossa equipe. Cada cliente é especial pra gente, e buscamos sempre oferecer o melhor em cada detalhe. ✂️🔥\n\nSerá sempre um prazer te receber!\nEquipe Space Cuts"
+  },
+  {
+   "autor": "daner vicenzi",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento e cortes nota 10! Recomendo muito!",
+   "resposta_dono": "Obrigado pela avaliação, amigo! Nosso intuito é sempre entregar o melhor. Seja sempre muito bem vindo. 🚀😊 …"
+  },
+  {
+   "autor": "Diogo Gadelha",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo ambiente e profissionais experientes, recomendo!!",
+   "resposta_dono": "Muito obrigado pela confiança, Diogo! Nossa equipe agradece muito. Seja sempre bem vindo. 😊🤝🏻 …"
+  },
+  {
+   "autor": "Matheus dos Santos",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Ótimo ambiente e profissionais excepcionais!",
+   "resposta_dono": "Muito obrigado por esse feedback. Ficamos felizes em saber que nosso ambiente e profissionais atendem suas expectativas. 🚀🤝🏻 …"
+  },
+  {
+   "autor": "Leandro Roberto De Souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Gostei muito do atendimento\nÓtimos profissionais e a arecpicionista recepcionista  muito gentil",
+   "resposta_dono": "Ficamos extremamente felizes em receber elogios assim. Trabalhamos com bastante empenho para que a experiência do cliente seja boa desde a recepção até a entrega final do serviço. Seja sempre muito bem vindo, Leandro. 🤝🏻😊 …"
+  },
+  {
+   "autor": "Luís Irineu Wirth Wirth",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Ótimo serviço, excelente local e bom atendimento!",
+   "resposta_dono": "Muito obrigado pelo seu feedback! 😊 Esperamos você novamente em breve! 🤝🏻🚀 …"
+  },
+  {
+   "autor": "Kauã Dal Rovere Tristão",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento sensacional, ótima qualidade de entrega e profissionalismo.",
+   "resposta_dono": "Agradecemos demais por essa avaliação, Kauã. É isso que queremos sempre entregar aos nossos clientes, o melhor! Seja sempre muito bem vindo. 😊🚀 …"
+  },
+  {
+   "autor": "Enrico Gomes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "AQUELE ATENDIMENTO ESPECIAL DE SEMPRE DESSA BARBEARIA TOP 💈\nAGRADECER EM ESPECIAL O AMORIM.",
+   "resposta_dono": "Enrico, que mensagem incrível! 🙌\nÉ sempre uma alegria te receber por aqui — e saber que o atendimento continua sendo especial em cada visita só reforça que estamos no caminho certo. O Amorim vai ficar muito feliz com esse reconhecimento! Ele, assim como toda a equipe, se dedica de coração pra entregar uma experiência top do início ao fim. 💈🔥\n\nMuito obrigado pela confiança e pelo carinho de sempre!\nCom gratidão,\nEquipe Space Cuts"
+  },
+  {
+   "autor": "Eduardo Boquetti junior",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Muito bom",
+   "resposta_dono": "Ficamos felizes por essa avaliação positiva, Eduardo. Seja sempre muito bem vindo. 😊🚀 …"
+  },
+  {
+   "autor": "Adenilson rodrigues boeira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento com excelentes profissionais. Recomendo 100%",
+   "resposta_dono": "Muito obrigado pela confiança e pelas palavras, Adenilson! 🙌\nÉ sempre gratificante saber que nosso atendimento e a dedicação da equipe estão fazendo a diferença. Pode contar com a gente sempre que precisar! ✂️🔥\n\nGrande abraço,\nEquipe Space Cuts"
+  },
+  {
+   "autor": "Guilherme Mosselim",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Serviços e atendimento de primeira!",
+   "resposta_dono": "🤝🏻🚀😊 …"
+  },
+  {
+   "autor": "JOAQUIM RIOS",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Lugar ótimo, espero voltar mais vezes",
+   "resposta_dono": "Obrigado pela avaliação! Esperamos te receber em breve novamente. 😊🤝🏻🚀 …"
+  },
+  {
+   "autor": "Thiago Oliveira",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ótimo atendimento, recomendo!",
+   "resposta_dono": "Avaliações 5 estrelas sempre nos deixam muito felizes. 😊🚀🤝🏻 …"
+  },
+  {
+   "autor": "Pedro henrique Possebon dias",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "atendimento excelente, indico!!!!",
+   "resposta_dono": "Muito obrigado pela avaliação e recomendação. Seja sempre muito bem vindo. 🤝🏻🚀😊 …"
+  },
+  {
+   "autor": "mario luiz pereira da rosa",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "juninho, ótimo profissional",
+   "resposta_dono": "Muito obrigado por essa avaliação super positiva. Seja sempre muito bem vindo. 🤝🏻🚀 …"
+  },
+  {
+   "autor": "Francisco Spessatto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente nota 10, atendimento excelente. Recomendo",
+   "resposta_dono": "Ficamos felizes com sua avaliação! Para nós é muito importante que o cliente saia satisfeito com o atendimento e com nosso ambiente. Seja sempre muito bem vindo!"
+  },
+  {
+   "autor": "Célio Edson Alves Neto",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Profissionais competentes e bom atendimento!",
+   "resposta_dono": "É muito bom saber que estamos entregando exatamente o que propomos e queremos! Obrigado por essa avaliação e seja sempre muito bem vindo. 🚀😊🤝🏻 …"
+  },
+  {
+   "autor": "Guilherme Dotti",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Disparadamente a melhor da Palhoça! Ótimos profissionais.",
+   "resposta_dono": "Ficamos bem felizes com esse feedback, Guilherme. 😊 Nós temos os melhores clientes!  …"
+  },
+  {
+   "autor": "Diego Felipe da Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento e cuidado . Preço justo.",
+   "resposta_dono": "Muito obrigado pelo feedback, Diego! 🙌\nFicamos felizes em saber que você valorizou nosso atendimento, o cuidado com cada detalhe e também o nosso compromisso em oferecer um preço justo. Aqui na Space Cuts, a sua experiência sempre vem em primeiro lugar! ✂️🔥\n\nSerá um prazer te receber novamente.\nAbraço da equipe Space Cuts 💈"
+  },
+  {
+   "autor": "Luis Felipe Rodrigues",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "A melhor do pais. Quem é juarez hahaha",
+   "resposta_dono": "Ahahahaha é desse tipo de comentário que gostamos! Obrigado por essa avaliação maravilhosa, Luís. Seja sempre muito bem vindo. 🤝🏻😊 …"
+  },
+  {
+   "autor": "Fellipe Belli",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento, dedicação, ambiente, qualidade sem igual",
+   "resposta_dono": "É maravilhoso saber que estamos entregando tudo isso! Nossa maior satisfação é deixar o cliente satisfeito. 😊 Seja sempre muito bem vindo ao nosso espaço. 🚀🤝🏻 …"
+  },
+  {
+   "autor": "Edson Vieira Martins",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Qualidade nos serviços prestados.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Richard Silva",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Sempre um ótimo atendimento.",
+   "resposta_dono": "Agradecemos por sua avaliação positiva. Nossa meta é sempre que o cliente saia satisfeito! 😊🤝🏻🚀 …"
+  },
+  {
+   "autor": "vanessa mauricio",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "O melhor atendimento 👏❤️",
+   "resposta_dono": "Esse reconhecimento nos motiva a continuar oferecendo sempre o melhor. 😊🚀🤝🏻 …"
+  },
+  {
+   "autor": "Bruno Garbinatto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excepcional e ambiente ótimo, recomendo a todos",
+   "resposta_dono": "Bruno, muito obrigado pelas palavras! 🙌\nÉ gratificante saber que nosso atendimento e o ambiente fizeram a diferença pra você. Criamos cada detalhe com muito cuidado pra que todos se sintam bem-vindos e saiam satisfeitos. Saber que você recomenda a Space Cuts nos enche de orgulho! ✂️🔥\n\nSerá sempre um prazer te receber!\nCom carinho,\nEquipe Space Cuts"
+  },
+  {
+   "autor": "Bruno Zuccari",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Atendimento e corte de excelência!",
+   "resposta_dono": "A equipe fica extremamente feliz em saber que o serviço e atendimento que estão sendo entregues, possui um padrão de excelência. 😊🤝🏻 Seja sempre muito bem vindo!  …"
+  },
+  {
+   "autor": "Luan Kenzo Shimosato",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbearia da Grande Florianópolis",
+   "resposta_dono": "Que honra, Luan! 🙌\nReceber um elogio assim nos enche de orgulho e gratidão. Trabalhamos todos os dias com muito empenho pra oferecer o melhor em cada detalhe — e saber que você nos considera a melhor da Grande Florianópolis é simplesmente sensacional! ✂️🔥\n\nMuito obrigado pela confiança de sempre.\nCom carinho,\nEquipe Space Cuts"
+  },
+  {
+   "autor": "Gabriel broering nobre",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Serviço de extrema qualidade ,sou cliente fiel",
+   "resposta_dono": "Gabriel, que satisfação ler seu depoimento! 🙌\nSaber que você confia no nosso trabalho e se considera um cliente fiel é o tipo de reconhecimento que nos motiva todos os dias. Trabalhamos com dedicação e muito carinho pra entregar sempre um serviço à altura — e ter você com a gente nessa caminhada é simplesmente incrível! ✂️🔥\n\nMuito obrigado por estar conosco.\nCom respeito e gratidão,\nEquipe Space Cuts"
+  },
+  {
+   "autor": "Rogerio Silveira",
+   "nota": 5,
+   "data": "Editado 4 meses atrás",
+   "texto": "Ótimo atendimento!",
+   "resposta_dono": "Agradecemos pela avaliação e esperamos te receber novamente em breve. 🚀😊 …"
+  },
+  {
+   "autor": "Carlos Teixeira",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "O atendimento é excelente! :)",
+   "resposta_dono": "Obrigado por sua avaliação positiva, Carlos. Seja sempre muito bem vindo! 😊🙌 …"
+  },
+  {
+   "autor": "Matheus F",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "atendimento excelente! recomendo",
+   "resposta_dono": "Ficamos felizes por essa avaliação! Obrigadoooo. 🚀🤝🏻 …"
+  },
+  {
+   "autor": "guilherme alchieri",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Os guri são top!!",
+   "resposta_dono": "Muito obrigado, Guilherme! 😄\nFicamos muito felizes com seu elogio. Aqui, os guris realmente se dedicam para oferecer sempre o melhor atendimento e cuidado. Será um prazer te receber novamente! ✂️🔥\n\nAbraço de toda a equipe Spacecuts."
+  },
+  {
+   "autor": "Nelson Neto",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente e serviços impecáveis",
+   "resposta_dono": "Muito obrigado por sua avaliação, Nelson. Ficamos felizes em saber que saiu daqui satisfeito! Seja sempre muito bem vindo. 👊🏻😊 …"
+  },
+  {
+   "autor": "Isabella Cassio",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento top!! 🫶",
+   "resposta_dono": "Muito obrigada por essa avaliação. 😊 …"
+  },
+  {
+   "autor": "Janderson Matias",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Excelente atend",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yan Neves",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente!!",
+   "resposta_dono": "Obrigada por essa avaliação! 😊🤝🏻 Nossos clientes também são excelentes. 😉 …"
+  },
+  {
+   "autor": "Devyd Maia de Mattoa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento Incrível.",
+   "resposta_dono": "Muito obrigado, Devyd! 🙌\nFicamos muito felizes em saber que você curtiu o atendimento. A gente faz tudo com dedicação pra garantir uma experiência incrível do começo ao fim! ✂️🔥\n\nTe esperamos na próxima!\nEquipe Space Cuts"
+  },
+  {
+   "autor": "Bruna Veloso",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Excelente atendimento!",
+   "resposta_dono": "Muito obrigado por sua avaliação! Ficamos felizes em saber que você teve uma excelente experiência conosco. Esperamos recebê-los em breve. 🚀😊🤝🏻 …"
+  },
+  {
+   "autor": "Flávio Fernandes Simão",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento.",
+   "resposta_dono": "Muito obrigada por essa avaliação positiva! Seja sempre muito bem vindo. 😊🤝🏻 …"
+  },
+  {
+   "autor": "Johnatan",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Serviço de excelência",
+   "resposta_dono": "Muito obrigado por nos avaliar! Ficamos felizes em saber que saiu daqui totalmente satisfeito. Seja bem vindo sempre! 😊🤝🏻 …"
+  },
+  {
+   "autor": "Lino Golin",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente atendimento !!",
+   "resposta_dono": "Obrigada por sua avaliação, Lino. Ficamos felizes em saber sua opinião sobre nosso atendimento. Seja sempre muito bem vindo ao nosso espaço. 👊🏻😉 …"
+  },
+  {
+   "autor": "Jeferson da Silva Hahn",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": "Obrigado pela avaliação positiva. Seja sempre muito bem vindo ao nosso espaço! 🤝🏻😊 …"
+  },
+  {
+   "autor": "Guilherme Biesek",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela preferência Guilherme  💈🔥\n\nEquipe Space Cuts\n …"
+  },
+  {
+   "autor": "Guilherme Kreich",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jorginho",
+   "nota": 5,
+   "data": "Editado 4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua avaliação positiva. 🤝🏻😊 Seja sempre muito bem vindo!  …"
+  },
+  {
+   "autor": "Felipe Ghizi Rebellatto",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "davi botega",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "Avaliação 5 estrelas é sempre maravilhoso. 😊🤝🏻🚀 …"
+  },
+  {
+   "autor": "Paulo Paixão",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos demais por essa avaliação positiva. 🤝🏻🚀 Seja sempre muito bem vindo, Paulo. 😊 …"
+  },
+  {
+   "autor": "Bernardo Farias",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por essa avaliação 5 estrelas. Seja sempre muito bem vindo ao nosso espaço. 🚀😊 …"
+  },
+  {
+   "autor": "Francisco Jose Machado Junior",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por essa avaliação positiva. Seja sempre muito bem vindo . 🚀😊 …"
+  },
+  {
+   "autor": "Daniel W Luchtenberg",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por essa avaliação, Daniel. Seja sempre muito bem vindo ao nosso espaço. 😊🚀 …"
+  },
+  {
+   "autor": "danieliahn",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos demais pela avaliação positiva. 🚀🤝🏻 …"
+  },
+  {
+   "autor": "Igor Menezes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por essa avaliação positiva, Igor. Seja sempre muito bem vindo ao nosso espaço. 😊 …"
+  },
+  {
+   "autor": "Jucian Decezare",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Ficamos felizes com sua avaliação, Jucian. Seja sempre muito bem vindo. 😊🤝🏻 …"
+  },
+  {
+   "autor": "Felipe Ferreira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Ficamos muito felizes com sua avaliação positiva, Felipe! Volte sempre e seja muito bem vindo. 😊🤝🏻 …"
+  },
+  {
+   "autor": "Andrew Gonçalves",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arthur Rez",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "FRANCISCO FACCHINI",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela avaliação positiva. 😊🚀 Seja sempre muito bem vindo!  …"
+  },
+  {
+   "autor": "Debora Guerra Debora",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela avaliação. 😊🤝🏻 …"
+  },
+  {
+   "autor": "marcelo murilo martins",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela avaliação positiva, Marcelo. Seja sempre muito bem vindo ao nosso espaço. 🤝🏻🚀 …"
+  },
+  {
+   "autor": "Marinho da silva",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos demais pela avaliação. 😊 Seja sempre muito bem vindo. Te aguardamos novamente em breve. 🤝🏻🚀 …"
+  },
+  {
+   "autor": "Jandir Crul",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Ficamos felizes por sua avaliação! Seja sempre muito bem vindo. 😊🚀🤝🏻 …"
+  },
+  {
+   "autor": "Cristiano",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos por essa avaliação positiva. 😊🚀 Seja sempre muito bem vindo ao nosso espaço!  …"
+  },
+  {
+   "autor": "Vinícius Cardoso Corrêa",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela avaliação! Seja sempre muito bem vindo ao nosso espaço. 😊🚀 …"
+  },
+  {
+   "autor": "sync",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado essa avaliação, Yohan. 🤝🏻🚀 Seja sempre muito bem vindo ao nosso espaço!  …"
+  },
+  {
+   "autor": "Renê",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Ficamos felizes por essa avaliação! Obrigadooo 🤝🏻🚀 …"
+  },
+  {
+   "autor": "Otavio Bittar",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Ficamos felizes com 5 estrelas. Muito obrigado por escolher e confiar em nossa empresa. 😊 …"
+  },
+  {
+   "autor": "Guilherme Rohling Lembeck",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos por sua avaliação positiva, Guilherme. 🤝🏻😊 …"
+  },
+  {
+   "autor": "Leonardo Andrade",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por essa avaliação positiva, Leonardo! Seja sempre muito bem vindo ao nosso espaço!"
+  },
+  {
+   "autor": "João guilherme Cardoso",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos por sua avaliação positiva, Guilherme. Seja sempre muito bem vindo ao nosso espaço. 😊 …"
+  },
+  {
+   "autor": "Leonardo Molin de Andrade",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado pela avaliação positiva, Leonardo! Seja sempre muito bem vindo. 😊🤝🏻 …"
+  }
+ ]
+}

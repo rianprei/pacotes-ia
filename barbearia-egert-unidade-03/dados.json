@@ -1,0 +1,368 @@
+{
+ "slug": "barbearia-egert-unidade-03",
+ "nome": "Barbearia Egert - Unidade 03",
+ "categoria": "barbearia",
+ "endereco": "R. Antônio Scherer - Kobrasol, São José - SC, 88102-090",
+ "bairro": "Kobrasol",
+ "cidade": "São José",
+ "telefone": "048999699220",
+ "whatsapp": "5548999699220",
+ "nota": 5,
+ "num_avaliacoes": 48,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Egert+-+Unidade+03/data=!4m7!3m6!1s0x952737d840787e35:0xd29fd377524a5a5b!8m2!3d-27.5960079!4d-48.6148031!16s%2Fg%2F11z9c87tcm!19sChIJNX54QNg3J5URW1pKUnfTn9I?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–20:00",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 08:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZOvcgmdXK_8i6jJ_-Chk_EZ3bodTUZ4AiDrmz3HGPNFoaoTiDQC0qfkimKOcy1cLeSyf5VEtaI5so_iFelDIVEFWSz8FOwVnawmwjZw8vrUJ-ror28aEtIEPJApTGPll7WGkx7WMauDZF=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Cesarlina",
+   "nota": 5,
+   "data": "Editado 4 meses atrás",
+   "texto": "Recomendo a barbearia a todos, excelente atendimento, estrutura top, funcionários de ótima qualidade, e sem falar nos planos e serviços, muito top, vale muito apena, parabéns ao proprietário pela excelência com o cliente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Madruga Pinheiro",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Muito bom o atendimento, qualidade do serviço e o local muito limpo.\n\nRecomendo o Alejandro, muito atencioso.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ray Cirqueira",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Conheci a barbearia pelo Google, estava pesquisando, encontrei ela fui fazer o teste. Supriu minhas expectativas! Ambiente muito agradável e limpo, barbeiros super atento aos detalhes, inclusive o Tonny, que eu sempre corto com ele, rapaz muito atento aos detalhes, sempre dando ideias e trazendo algo novo para o cliente. Super recomendo! Atendimento dele é excelente, um ótimo profissional.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Erik Gabriel",
+   "nota": 5,
+   "data": "6 dias atrás",
+   "texto": "Barbearia top mt bem organizado os funcionários mt educados",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Junior Scheffel",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ótimo atendimento e serviço de qualidade. Ambiente muito agradável, equipe atenciosa e sempre caprichando no resultado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Plinio Henrique",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Barbearia muito boa! Preço, qualidade, agilidade e barbeiros muito competentes!\n\nSempre fui muito bem atendido por todos, mas deixo a minha recomendação ao barbeiro Dayron e ao Thony.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Narlon Renato Cr",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótima barbearia com uma excelente\nrecepção tive um ótimo atendimento pelo barbeiro Tony com uma ótima qualidade nos cortes",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wilker Barbosa",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Atendimento ótimo e organizado, profissionais de qualidade, Alejandro por mais que seja cubano corte sempre com excelência (brincadeiras a parte kkkkkkk) barbearia de qualidade nova unidade com estrutura muito boa, bem iluminada e super bem localizada. Quase 2 anos com a parceria deles 🤝🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joel Paixao",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Barbearia muito boa, um ótimo atendimento,\nO barbeiro Dayron fez um ótimo trabalho 👏🏽👏🏽",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Eduardo Matias Rezende",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Espaço muito bom, bastante confortável. Atendem com horário marcado. Eventualmente conseguem encaixar por ordem de chegada. Trabalham também com plano de corte e barba. Sou cliente a 1 ano na outra unidade, extremamente satisfeito. Alejandro é fera.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ivo nunes de melo melo",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelente atendimento, ambiente aconchegante, profissionais de qualidade\nSuper indico",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edson Azevedo",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Ótima experiência, corte ficou dahora demais, barbeiro Dayron é o melhor",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joao Batista Andrejewski",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ambiente excelente, atendimento nota 10 pois são sempre a atentos as novidades de mercado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Janette Aguieiras",
+   "nota": 5,
+   "data": "Editado 2 meses atrás",
+   "texto": "Recomendo muito essa barbearia. Ótimo atendimento com o Dayron, excelente profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Uillian Marian",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Barbearia nota 1000! Você é bem atendido desde o início até a data do agendamento. Eu tenho um plano e é muito bom, faço meu corte 1 vez por seman, estou sempre com o corte em dia! Recomendo muito.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Antonio Freitas",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelente... Ambiente super confortável e atendimento com o cliente muito bom no app também.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Rodrigues",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Bom atendimento e bom corte com o Alejandro! Top!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eliton Queiroz",
+   "nota": 5,
+   "data": "Editado 2 meses atrás",
+   "texto": "Antendimento com horário marcado\nServiço de qualidade\nProfissionais bem atenciosos e detalhistas",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor Isoppo",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Bons profissionais e espaço bem localizado! 👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Antonio",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Barbearia top , Tony barbeiro atencioso e corta super bem",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vagner Eich",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelente barbearia, ótimo ambiente e profissionais de qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felicia Carvalho De Souza",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Alexandro foi perfeito ! Meu filho saiu lindo.  Muito obrigada",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ronaldo Lopez martin",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "eu corte meu cabelo com Dayron fico top de mais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "karen fogaça",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Excelente atendimento, a melhor barbearia de São José 🏆✨",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Klismann faustino pereira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento espetacular , profissionais totalmente capacitados",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alex Lima",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Os melhores barbeiros da região!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Henrique",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Barbearia de excelência\nProfissional tony 👏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Almeida",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Classe A, a melhor do Kobrasol! Sou cliente assíduo a mais de ano!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Henrique Rossin Minusculi",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ótimo atendimento, espaço muito agradável",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Israel locks",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Ótimo atendimento Alejandro",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Pedro Klaes Medeiros",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "otimo atendimento, serviço é estabelecimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "edson amandio",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Melhor barbearia não tem",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Atendimento excelente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Octávio Toral",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Dayron é um profissional excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "leozzindo7",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Igor Silva",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Serviço de excelência!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "WX Trades",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Atendimento excelente.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Souza",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "Melhor de ac",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Cardoso",
+   "nota": 5,
+   "data": "Editado 3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Teixeira",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pepo Pinto",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claiton Mangoni",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patrick Fernandes Coelho",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Soares",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luís da Rosa",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Dzobanski",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Filippi Manoel",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "MZINXL FF",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

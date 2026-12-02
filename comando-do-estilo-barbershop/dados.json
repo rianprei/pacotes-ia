@@ -1,0 +1,793 @@
+{
+ "slug": "comando-do-estilo-barbershop",
+ "nome": "COMANDO DO ESTILO BARBERSHOP",
+ "categoria": "barbearia",
+ "endereco": "R. Santa Clara, 673 - Areias, São José - SC, 88113-200",
+ "bairro": "Areias",
+ "cidade": "São José",
+ "telefone": "048991778797",
+ "whatsapp": "5548991778797",
+ "nota": 5,
+ "num_avaliacoes": 102,
+ "maps_url": "https://www.google.com/maps/place/COMANDO+DO+ESTILO+BARBERSHOP/data=!4m7!3m6!1s0x952749e737a6a917:0x1ef5af5117fbb118!8m2!3d-27.5582262!4d-48.6225341!16s%2Fg%2F11lt2f0zwf!19sChIJF6mmN-dJJ5URGLH7F1Gv9R4?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [
+  "Outros horários",
+  "bit.ly"
+ ],
+ "horarios": [
+  "segunda-feira: sem informação no Google",
+  "terça-feira: sem informação no Google",
+  "quarta-feira: sem informação no Google",
+  "quinta-feira: sem informação no Google",
+  "sexta-feira: sem informação no Google",
+  "sábado: sem informação no Google",
+  "domingo: sem informação no Google"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QpmJDdmhz8qNxCgXxVVHbrI_rCRUIQO2RMbuUE-59j5QxWEYEssodQ-O-N-WkpC4_HmSY3U2uw2nTIcMCMeohE15gZKnpdQ9CW12Q_OnxTs9pggnxdRYcmoG_BVljS4YtgzDoy=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qxj2VX2iYnPZLLbRMjDZ_fWe7_dc6j4FdbAd6eI5-2h8RCCqlY_nm3IzhDPodakXi3EZTPvI1KU9frtP7jE9XNPbBtw92OcNiBMO6s31rj6sMuB_mGGjHHQsAJzpbAr2M4KKV-WfdogFk=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QXSkmHmu6JxR5oylzT3XyBa9FmHQiq2TKcE6lXL7egPfelJDLtp8nD4AyweiRbmyxhzlh7Syu6fyurW39MHHy3NH3HR4MvRhgaYWtkdQkXoStr_L7lyFLH84ZdDZqJLymjsDDWzg=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QOnG2jdbFQEQ19jYu6ele9xHgsLAHZX13tg9YqhNvWFHQlXM7h96VJP7s3PYytxlJryswve65ncESJlGbIrUPAWCjlBwJShL_VgVlJ791mhjgwLW17cPeNw0vkH6fNKcmfB4Oflw=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3oanBQ5mxJ4JPXOCt-5k53yVzCKkVCmP8bOOEVdiSNvur_-OP0qcyGOwe1L6oJwMF1w6W-xLsZbsvj-7fMF5mYEZj3j3iJfHIP2GfwWe_XUmSIZuj8pdsrON0dkXcxV_n51lgxg=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R6Oi4KjTrQBaJCJP354g93MPntxiN7NtOHC8_ActKqj24XKxaAj7acYeTFXr4iA6bHyUNMrZB2mWNaJwuyVGJxznu9GUaAKNekxIxcxno-n0uElhmNOJzZKWTr97eA74ehATmRlw=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXlVrEV86e_m1RHBNlq3FfQuOd0jkVmw6bZaeMVvmaribEmuTQ9P-9FzK_M_hta2a5xFwzsHV_IbOHitBHnuupTeHMV8UEvA-L4aAfauqgUQ_pE5V7N6m7vy5cLL814j70vPXHXlXD-Apz=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QSxH0FRgXF9xE5WX83wOP0PeUBwzjPALev0l0uMLUkth0GgXK_zAx7TW51QQ5GxOgxgx5anB9w8p0ywZlTcPwxgMGcRJx1mvh2uLVaj0ivgesL965pt39Wj1183DGdR98L6WM=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SzesexhxSo10-HMNpy0DzBwixq8AQRz8e8TsENlxJqTVG3KhpTL3U8XOCXSkefg5WBRsWpm9erFkKcZ2j0x8MahYP2Q4Al70tLXl074XJh6GT3N5wesjX9pY2vVLYM6lSbw_J6gw=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QdX86QXCf0Qa4EtmQvc_zgW3l4dMS5ewPKdzKqWHvHMe3awVpKmPG8B_BwBDy-Ckkf-1evdk5BYM1zbCziHesvxTDzopFFCX-Aq-52Gls0tNSkaRzS2UxXduPzIAIa0pbT4fH9=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S6wSVvcgY4LjnO9M_HMlQK0m-L-5wfi6YQCAg-XlhdTDCjFLY-mTr-sGK3wv7HB_gRu87dImUCHrPcj1d5V5pQqPJMLgqE2xXHK8Uwr5BiruGW7-m7jJaP48bdJhpgixIomWvb=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RIlkWjGFIvyS0wbK6-yaUL00hhp3tYrAQplGtlse7zx3JeixrVjjoOzLoUh0Eep5m3t_JMKe4y1xy-YMlDW5gkkw76UdzVe31cfdMu-R3aHM88-fENRLWAoZdFRszvM-FJv6AQRA=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Júlia Ghisi Rubi",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Corto meu cabelo a 6 anos com o barbeiro Marquinhos, um profissional excelente e dedicado, como uma mulher lésbica sempre me senti muito respeitada e acolhida no ambiente da barbearia, recomento sem dúvidas a qualquer pessoa LGBTQIAPN+ a Comando do Estilo Barbeshop.",
+   "resposta_dono": "Agradecemos sua confiança e nossos trabalhos e profissionais."
+  },
+  {
+   "autor": "Adriano Teixeira",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "A sete anos sempre com atendimento de primeira já nos tornamos grandes amigos\nBarbearia top !",
+   "resposta_dono": "Agradeço Amigo,  sempre um prazer atender pessoas de bom gosto como você."
+  },
+  {
+   "autor": "Fernando Tholl Nascimento",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente profissional!!!\n\nJá corto o cabelo com o Torres a muitos anos, desde quando ele trabalhava como funcionário em outros estabecimentos.\n\nAgora com ponto próprio e o atendimento de qualidade de sempre, continuo como cliente fixo da barbearia.\n\nRecomendo a todos",
+   "resposta_dono": "A Torres Barbershop agradece a sua avaliação satisfatória obrigado"
+  },
+  {
+   "autor": "Gregory Chagas",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbearia com atendimento excepcional, qualidade top no corte de barba e cabelo. Após o primeiro corte já virei cliente mensalista. Fácil acesso, estacionamento na frente. Recomendo!",
+   "resposta_dono": "Agradecemos por escolher e confiar em nossa barbearia."
+  },
+  {
+   "autor": "KJuliano !",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor atendimento que já recebi, bom papo e muito além, tem know how, trabalham muito bem, perfeccionistas, trabalho sério que separa os homens dos meninos. Satisfação total com o resultado!",
+   "resposta_dono": "Agradecemos por escolher nossa Barbearia e confiar em nossos profissionais."
+  },
+  {
+   "autor": "diego cabral silveira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Marquinhos melhor barbeiro, precisei cortar meu cabelo em casa ele de bom coração  veio e me atendeu  super bem....  O cara é  top. Melhor atendimento recomendo....",
+   "resposta_dono": "A Torres barbershop agradece a sua visita e avaliação."
+  },
+  {
+   "autor": "A. Ferreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento de primeira com serviço de qualidade. Não é a toa que somente o Marquinhos corta meu cabelo a muito tempo. Ele é fera!Recomendo! 💇‍♂️💈",
+   "resposta_dono": "Agradeçemos sua avaliação."
+  },
+  {
+   "autor": "Emerson Hoffmann",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento, profissionais atenciosos, educados e competentes no que fazem. Saio sempre com cabelo e barba impecáveis.",
+   "resposta_dono": "Gratidão por sua avaliação, conta conosco sempre."
+  },
+  {
+   "autor": "Nandinho Gonçalves",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente  profissional  e barbearia  top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Paulo Melhado Gomes Tavares",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "O Marquinhos é um cara excelente, muito família e que atende super bem! Tem uma habilidade fera no corte, degradê fica show de bola! Recomendo muito!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Theo Pasquinelli",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento sensacional, preocupação em acertar o corte e fazer do jeito que o cliente precisa e preço acessível.",
+   "resposta_dono": "Agradecemos por escolher nossa Barbearia e confiar em nossos profissionais."
+  },
+  {
+   "autor": "Diego Nogueira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Experiência incrível, estava meio em dúvida onde iria cortar o meu cabelo, e o Marquinhos me atendeu super de bem....",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcio Alexandre Junior",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Marquinho é um excelente profissional! Ótimo atendimento e muita experiência no corte de cabelo. Com certeza é um dos melhores da região.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Viver é tão bom!!! Viva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Corto o cabelo aí sempre, e sempre fui bem atendido e o resultado é sempre o melhor a cada atendimento. Exelentes profissionais!!!",
+   "resposta_dono": "Agradeçemos a sua avaliação, volte sempre."
+  },
+  {
+   "autor": "Hernán Duilio Duete",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente super comfortavel, atendimento nota 10 e o corte excelente",
+   "resposta_dono": "Obrigado por escolher nossa barbearia e confiar em nossos profissionais."
+  },
+  {
+   "autor": "Fabio Virtuoso",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor barbeiro da região muito capricho, cortes excelentes, sem contar com a recepção show de bola vlw Marquinhos o melhor.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Verenice Zemiani",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento, preço dentro do esperado\nCorte masculino perfeito e o Marcos super atencioso prestativo e comunicativo ⭐⭐⭐⭐⭐👏👏",
+   "resposta_dono": "Agradeçemos sua avaliação Verenice."
+  },
+  {
+   "autor": "Emerson Freitas",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Top demais, entrei feio e sair curado da feiura kkkkk muito boa a  barbearia e os serviços de qualidade",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Nogueira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Um excelente profissional e um lugar que você relaxa enquanto os serviços são feitos. Indico a todos",
+   "resposta_dono": "A Torres barbershop agradece a sua visita avaliação satisfatória"
+  },
+  {
+   "autor": "Vinicius Lima",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente atendimento, com certeza irei retornar mais vezes e convidar meus conhecidos também.",
+   "resposta_dono": "Agradecemos a confiança e a preferência."
+  },
+  {
+   "autor": "pedro henrique",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor barbeiro da cidade, show de bola, falou e fez o cliente mais bonito...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Caio Eduardo de Espindola",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Corto com eles desde sempre, ótimo profissional e cara muito gente boa, recomendo!",
+   "resposta_dono": "A Torres Barbershop agradece a sua visita e avaliação satisfatória obrigado."
+  },
+  {
+   "autor": "kainan da Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento diferenciado e de confiança, sempre saio satisfeito, super recomendo a barbearia!",
+   "resposta_dono": "Agradeçemos sua avaliação."
+  },
+  {
+   "autor": "Marcio M araujo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito top o atendimento, jogar conversa fora,  tomar um café top de mais o ambiente é bem agradável",
+   "resposta_dono": "Gratidão por escolher a nossa Barbearia"
+  },
+  {
+   "autor": "Santos Machado Roberto",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito ótimo o atendimento e super educado o barbeiro Alex👍👍",
+   "resposta_dono": "Agradeçemos por sua escolha e confiança."
+  },
+  {
+   "autor": "Jefferson Pires de Moraes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor atendimento de São José/SC, profissionalismo em todos os sentidos, educação e preço justo.",
+   "resposta_dono": "Agradecemos a confiança e a preferência."
+  },
+  {
+   "autor": "Patricia Alves",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O melhor barbeiro que conheço, sempre inovando com excelência em trabalho e atendimento",
+   "resposta_dono": "A Torres barbershop agradece a sua visita avaliação satisfatória"
+  },
+  {
+   "autor": "Fabricio Luiz Vogt",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimos profissionais, sou cliente fiel a anos, não troco por nada",
+   "resposta_dono": "Gratidão por escolher nossa Barbearia e confiar em nossos Profissionais."
+  },
+  {
+   "autor": "Robson Santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente profissional,\nTrabalho impecável\nBons preços\nCom certeza recomendo",
+   "resposta_dono": "Agradeçemos a sua avaliação e suas recomendações, volte sempre."
+  },
+  {
+   "autor": "Marcos Jordão",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento e máximo cuidado durante o corte. Aprovo e recomendo!",
+   "resposta_dono": "A Torres barbershop agradece a sua visita e avaliação satisfatória"
+  },
+  {
+   "autor": "CESAR A SIMOES",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Profissional competente e experiente. Preço justo para um serviço qualificado. Recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Breno Lucas",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ótimo estabelecimento com um excelente serviço e experiência.",
+   "resposta_dono": "Agradecemos, por sua  confiança em nossa Barbearia."
+  },
+  {
+   "autor": "Samuel P. de Souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O mas completo em cortes de cabelo e barba da região, grande profissional!",
+   "resposta_dono": "Agradeçemos sua avaliação."
+  },
+  {
+   "autor": "Isabela Gonçalves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento, e um ótimo trabalho fiz luzes ficou show",
+   "resposta_dono": "Agradecemos por escolher nossa Barbearia e confiar em nossos profissionais."
+  },
+  {
+   "autor": "Brunno Goulart",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente barbearia. Atendimento sempre impecável do Marquinhos.  Recomendo a todos!!!!",
+   "resposta_dono": "Agradeçemos sua avaliação Bruno."
+  },
+  {
+   "autor": "Sophia Alves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Recomendo a todos a barbearia é top d+",
+   "resposta_dono": "Agradecemos por escolher nossa Barbearia e confiar em nossos profissionais."
+  },
+  {
+   "autor": "Norton Grimes Junior",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Barbearia aconchegante,  atendimento e profissional nota 10,Tanto no corte quanto na barba.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "santy canecca",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Pico top, o Marcos é um ótimo profissional, ótimo atendimento e bem rápido no serviço.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "david Lyma",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Super recomendo, ótimos profissionais lugar incrível",
+   "resposta_dono": "Agradecemos por escolher nossa Barbearia e confiar em nossos profissionais, feliz Natal e próspero Ano novo."
+  },
+  {
+   "autor": "Stephane Nogueira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento de ótima qualidade,profissional sensacional,amamos.",
+   "resposta_dono": "Agradecemos a confiança e a preferência."
+  },
+  {
+   "autor": "Rafael Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Corte de cabelo feito na régua, profissional completo e talentoso, recomendo a todos!",
+   "resposta_dono": "Agradeçemos sua avaliação."
+  },
+  {
+   "autor": "ArthurzikaJp 006",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Um ótimo profissional, corta bem dms!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edgar Travieso",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Tudo certo excelente Atenção 100% recomendado🤙",
+   "resposta_dono": "Agradecemos a sua confiança!"
+  },
+  {
+   "autor": "Rick Turbos",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Muito bom, gente boa demais e paciente sempre.",
+   "resposta_dono": "Agradeçemos sua avaliação."
+  },
+  {
+   "autor": "QRA:Lamerinha Vídeos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O homem e brabo nós cortes muito bom excelente lugar",
+   "resposta_dono": "Agradeçemos a sua avaliação. Você é importante para nós."
+  },
+  {
+   "autor": "Evandro Cardoso",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor corte da região!!! Top!!! Alex é pura simpatia e profissionalismo!!",
+   "resposta_dono": "Agradecemos por escolher nossa Barbearia e confiar em nossos profissionais."
+  },
+  {
+   "autor": "Alex Moura",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "O Melhor de São José, grande profissional e amigo!!! 🤘🏻🤘🏻",
+   "resposta_dono": "A Torres Barbershop agradece a sua visita e avaliação satisfatória obrigado"
+  },
+  {
+   "autor": "Arthur Ouriques",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente profissional e espaço de trabalho muito bom",
+   "resposta_dono": "Agradecemos a confiança e a preferência."
+  },
+  {
+   "autor": "Vladimir Rodriguez Naranjo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito bom atendimento, vim de Cuba e gostei",
+   "resposta_dono": "Agradecemos a sua confiança!"
+  },
+  {
+   "autor": "marcelo morivaldo dos santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelentes profissionais!\nSuper recomendo!!!",
+   "resposta_dono": "Gratidão por sua avaliação, conta conosco sempre."
+  },
+  {
+   "autor": "Jonathan Souza De Oliveira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo profissional, corta muito.",
+   "resposta_dono": "Agradeçemos sua avaliação."
+  },
+  {
+   "autor": "Laura Jaqueline Padovani",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimos profissionais, ambiente acolhedor.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "fabiocspm",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Sou cliente a tempo, não troco mais.",
+   "resposta_dono": "Agradeçemos a sua avaliação volte sempre"
+  },
+  {
+   "autor": "Jhonathan Gonçalves",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Sem Duvidas o mais Top.\nOtimo serviço e atendimento",
+   "resposta_dono": "A Marquinhos Torres Barbershop agradece sua avaliação e esperamos sua visita em breve em nosso estabelecimento."
+  },
+  {
+   "autor": "Thainá Pedroso",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Top de mais serviço de qualidade super\nRecomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Silva Napoleão",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbearia de qualidade e de atenção no detalhe.",
+   "resposta_dono": "Agradecemos por escolher nossa Barbearia, e confiar em nossos profissionais."
+  },
+  {
+   "autor": "adriano salla",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento com muito profissionalismo e qualidade.",
+   "resposta_dono": "Agradeçemos sua avaliação."
+  },
+  {
+   "autor": "Marcelo Frazão",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "O melhor de São José, recomendo muito!!!",
+   "resposta_dono": "Agradeço pela confiança."
+  },
+  {
+   "autor": "Daniel Isac",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbeiros muito bem conceituado!",
+   "resposta_dono": "Agradecemos a confiança e a preferência."
+  },
+  {
+   "autor": "Thiago Alex",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Excepcional atendimento!!! Sem mais.",
+   "resposta_dono": "Agradeçemos sua avaliação."
+  },
+  {
+   "autor": "Olavio Estevo Machado Da Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento excelente muito atencioso...",
+   "resposta_dono": "Agradecemos por escolher nossa barbearia e confiar em nossos profissionais."
+  },
+  {
+   "autor": "Cleber Walter",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O melhor de São José. Grande profissional.",
+   "resposta_dono": "Agradeçemos sua avaliação."
+  },
+  {
+   "autor": "Samuel A.P.N",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Muito bom, excelente atendimento.",
+   "resposta_dono": "Agradecemos a confiança e a preferência."
+  },
+  {
+   "autor": "Rychard Rosa Rigeleo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente barbearia",
+   "resposta_dono": "Agradecemos por escolher nossa Barbearia e confiar em nossos profissionais."
+  },
+  {
+   "autor": "will xelly",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor barbeiro de Florianópolis",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Trindade",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Amei ❤️❤️",
+   "resposta_dono": "Agradecemos a confiança e a preferência."
+  },
+  {
+   "autor": "Rodrigo Coelho",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito top\nRecomendo",
+   "resposta_dono": "Agradecemos a confiança e a preferência."
+  },
+  {
+   "autor": "Cristian Massolla da Cruz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito Bom!!",
+   "resposta_dono": "Nós agradecemos pela confiança em nosso trabalho."
+  },
+  {
+   "autor": "Brayan Coelho",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Otimo recomendo",
+   "resposta_dono": "Agradecemos a confiança e a preferência."
+  },
+  {
+   "autor": "Girlelson Oliveira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo",
+   "resposta_dono": "Agradeço pela confiança."
+  },
+  {
+   "autor": "Carlos Borges",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Barbearia top 💈🤜🤛🤙",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jonath Dias",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O melhor da região!",
+   "resposta_dono": "Agradeçemos sua avaliação."
+  },
+  {
+   "autor": "Altamiro Souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento.",
+   "resposta_dono": "Agradeçemos a sua avaliação volte sempre."
+  },
+  {
+   "autor": "Reydel Dj Hurtado",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "De qualidade 🤙",
+   "resposta_dono": "Agradeçemos sua avaliação."
+  },
+  {
+   "autor": "Luigi Rodrigues (Marioverde84)",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandro Talaska",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yuri Araujo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wagner Reuel Vasconcelos Barroso",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos por escolher nossa Barbearia e confiar em nossos profissionais. Feliz Natal e um próspero Ano Novo."
+  },
+  {
+   "autor": "William steinck oliveira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos por escolher nossa barbearia e confiar nossos profissionais"
+  },
+  {
+   "autor": "Geovanna Torres",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Regis",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Fraga",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradeçemos a sua avaliação."
+  },
+  {
+   "autor": "fabiano rodrigues",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "A Torres barbershop agradece a sua visita avaliação"
+  },
+  {
+   "autor": "Augusto Pereir",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradeçemos sua avaliação"
+  },
+  {
+   "autor": "Filipe Amorim",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "A Torres barbershop agradece a sua visita avaliação"
+  },
+  {
+   "autor": "joao pedro dutra",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos pela sua avaliação e confiança em nossa barbearia."
+  },
+  {
+   "autor": "Wenderson Soares Costa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos a sua confiança em nosso serviço."
+  },
+  {
+   "autor": "fabio luz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Manoel",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daiane Muniz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Barboza Lopes",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela a sua avaliação."
+  },
+  {
+   "autor": "Daniel Queiroz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "William Souza",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Agradeçemos, por sua avaliação e sua confiança."
+  },
+  {
+   "autor": "Andreia Burlin",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos a confiança e a preferência."
+  },
+  {
+   "autor": "Bacuri 017",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos a confiança e a preferência."
+  },
+  {
+   "autor": "Simone Daura",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Gratidão por escolher nossa Barbershop"
+  },
+  {
+   "autor": "Vittor Tocaia",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradecemos por escolher nossa barbearia e confiar em nossos profissionais"
+  },
+  {
+   "autor": "Geane Torres",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mateus Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradeçemos a sua avaliação que a sua experiência conosco seja sempre para melhor. Obrigado."
+  },
+  {
+   "autor": "Diego Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Agradeçemos a sua avaliação volte sempre."
+  },
+  {
+   "autor": "Luismar Morale",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "A Torres Barbershop agradece por sua visita e avaliação satisfatória"
+  }
+ ]
+}

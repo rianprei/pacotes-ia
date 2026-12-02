@@ -1,0 +1,83 @@
+{
+ "slug": "barbearia-du-guimaraes",
+ "nome": "Barbearia Dú Guimaraes",
+ "categoria": "barbearia",
+ "endereco": "R. Homero de Miranda Gomes, 3310 - Bom Viver, Biguaçu - SC, 88160-000",
+ "bairro": "Bom Viver",
+ "cidade": "Biguaçu",
+ "telefone": "048984864025",
+ "whatsapp": "5548984864025",
+ "nota": 5,
+ "num_avaliacoes": 8,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+D%C3%BA+Guimaraes/data=!4m7!3m6!1s0x9527495640544487:0x71a0b286a05d9851!8m2!3d-27.531911!4d-48.637491!16s%2Fg%2F11g6hyrwvs!19sChIJh0RUQFZJJ5URUZhdoIayoHE?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 09:00–19:00",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 09:00–19:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "Luiz Carlos Teixeira Jr",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Corto meu cabelo com o Dú faz muito tempo, atendimento excelente e foi um dos poucos barbeiros que acertou meu corte de cabelo 👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "murilo mafra",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Super Recomendo. Melhor barbearia de Biguaçu!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "filipi guimaraes",
+   "nota": 5,
+   "data": "9 anos atrás",
+   "texto": "Barbeiro top, técnicas usadas de Barbeiro antigo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jean Moreira",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Altos corte trampo da hora",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roni peterson Peterson",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Antonioloi0l Conrado",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top!!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Willian Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Regiane Lima",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

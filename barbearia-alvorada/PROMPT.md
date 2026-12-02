@@ -64,5 +64,5 @@ Você vai criar UM arquivo `index.html` completo (HTML + CSS + JS dentro do mesm
 2. Cristiane M. · 5 anos atrás · ★★★★★
    "Profissional super atencioso, local higienizado e atendendo todas as normas de segurança para o combate e enfrentamento a COVID 19.
    Indico e com certeza voltarei."
-3. Monique 0. · 5 anos atrás · ★★★★★
+3. Monique L. · 5 anos atrás · ★★★★★
    "Trabalho excelente, barbeiro muito competente e detalhista, corto desde o início lá em 2016 e não troco, o melhor barbeiro de Biguaçu."

@@ -1,0 +1,333 @@
+{
+ "slug": "daniel-s0517-barbearia-classica",
+ "nome": "Daniel's0517 Barbearia Clássica",
+ "categoria": "barbearia",
+ "endereco": "R. José Leonidio Viêira, 262 - Passa Vinte, Palhoça - SC, 88133-150",
+ "bairro": "Passa Vinte",
+ "cidade": "Palhoça",
+ "telefone": "048996137457",
+ "whatsapp": "5548996137457",
+ "nota": 4.8,
+ "num_avaliacoes": 43,
+ "maps_url": "https://www.google.com/maps/place/Daniel%27s0517+Barbearia+Cl%C3%A1ssica/data=!4m7!3m6!1s0x9527359862ca0d25:0x3a124294af9986e3!8m2!3d-27.6340178!4d-48.6711547!16s%2Fg%2F11j13484fh!19sChIJJQ3KYpg1J5UR44aZr5RCEjo?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 10:00–20:00",
+  "terça-feira: 10:00–20:00",
+  "quarta-feira: 10:00–20:00",
+  "quinta-feira: 10:00–20:00",
+  "sexta-feira: 10:00–20:00",
+  "sábado: 10:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SwM5BTUtZcAXYiUR2Si44l7EMtY0N8CnpNtBUV7z98TLjmK4-mS3fk7LmD-WxPOYijEWOhdsHjyLDgx0IrMi1ovEZUOIIn3-r5qIzX9NVwryCXskTKrIAzAo3gecXZta4cFQhb5yVLAeUW=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Lucas Araujo",
+   "nota": 1,
+   "data": "Editado 3 anos atrás",
+   "texto": "Fiquei surpreso com a falta de educação,não recomendo esse lugar nem para meus inimigos.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wanderson Michael",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "A mais top! Só os brabo Tmj sempre e recomendo serviço Excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patrick Fernandes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ambiente agradável, boa conversa. Ótimos proficionais!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "O s",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top encosta que é sucesso, tem ate cafezinho galera naquela vibe boa💪",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabio Barth",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Como sempre o atendimento sempre top sem comentários prós broders",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gilto Vieira Da Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "A melhor experiência quer já tive ao buscar por uma barbearia, os melhores profissionais em barbearia clássica, eu não corro em outro lugar a Daniel's barber shop a melhor do passa vinte e toda grande Florianópolis, esquece quem conhece sabe.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Miro Ferraz",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "Lugar muito acolhedor e tem um profissional muito bom no que faz.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nathan Rodrigues",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar ótimo pra quem procura o melhor atendimento e o melhor corte de cabelo, além de tudo tem o melhor café da palhoça.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "nereu fonseca",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Local aconchegante e com ótimos profissionais. Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Da Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Barbearia top, rapaziada gente boa recomendo galera.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "WhatsVenda IA",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "U homi éo eduard mãos de tesoura 😂\nTem o talento, recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Raul Veneno (Ras Veneno)",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O melhor da região!!! Todo sucesso Man!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Douglas, amigo parceiro além de tudo excelente profissional.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Samuel Cardoso Mota",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "O mano Douglas corta certin, o cliente satisfeito só vaiiii",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Professor Daniel selister Arias Junior Arias",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Baita profissional, ótimo atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Landskron Pereira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento, Ótimos profissionais!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Empresa Bitcoins",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "a melhor da Região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "gustavo sabio",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento é corte excepcionais! Recomendo!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "pedro machado",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor barbearia da Palhoça. Atendimento 5 estrelas .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "RENATA BRZUSKA",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thays Rutiene",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atedimento top!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Picini",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento e serviço excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "WP Autocenter instalações especiais",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Top o atendimento!!!! Preço justo!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Erick Ramos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Barbearia show\nAmbiente top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "joao espíndola",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Top atendimento!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliano Felsky",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente trabalho.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Carlos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento de excelência!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ReDFaLLs Dungeon Gamers",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Cara é brabo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Acacio da Silva",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Melhor barbearia!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Benjamin Ortiz Abreu",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "The best barber in Palhoça.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ALLEX SOARES",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "O mais brabo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jailson Deivid",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Boa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Denilson Arias",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josias Telles",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Michelly da Costa Lima",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo amaral de araujo",
+   "nota": 1,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "omar Lobo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maik Viana",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mateus Gaio Teixeira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edson Dutra",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Telen Costa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Oliveira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

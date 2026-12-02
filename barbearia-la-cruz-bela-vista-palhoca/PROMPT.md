@@ -104,5 +104,5 @@ Você vai criar UM arquivo `index.html` completo (HTML + CSS + JS dentro do mesm
    "Corte muito bonito profissionais experientes e brm capacitados, e tem bolachinha"
 16. Flavio R. · 2 anos atrás · ★★★★★
    "As instalações da barbearia são ótimas. O atendimento e os profissionais são excelentes. Recomendo !!"
-17. Marcosestevao 4. · 3 anos atrás · ★★★★★
+17. Marcosestevao · 3 anos atrás · ★★★★★
    "Barbearia top de mais .... super reconendo atendimento perfeito e corte melhor ainda"

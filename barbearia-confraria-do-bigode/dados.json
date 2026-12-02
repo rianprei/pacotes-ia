@@ -1,0 +1,132 @@
+{
+ "slug": "barbearia-confraria-do-bigode",
+ "nome": "Barbearia Confraria Do Bigode",
+ "categoria": "barbearia",
+ "endereco": "R. Viviane da Silva, 82 - Morro da Bina, Biguaçu - SC, 88160-483",
+ "bairro": "Morro da Bina",
+ "cidade": "Biguaçu",
+ "telefone": "048991513336",
+ "whatsapp": "5548991513336",
+ "nota": 4.9,
+ "num_avaliacoes": 15,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Confraria+Do+Bigode/data=!4m7!3m6!1s0x95274c3c5fa6f85b:0xd0de006288edde1d!8m2!3d-27.5183225!4d-48.6351521!16s%2Fg%2F11hb3356l_!19sChIJW_imXzxMJ5URHd7tiGIA3tA?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 10:00–19:00",
+  "quarta-feira: 10:00–19:00",
+  "quinta-feira: 10:00–19:00",
+  "sexta-feira: 10:00–19:00",
+  "sábado: 10:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "Adriele Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Lugar maravilhoso\nProfissionais super capacitadas 👌",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ema Aimi",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Excelente atendimento, excelentes profissionais. Vá conferir.....",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patricia Fortes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Local aconchegante, estiloso e profissionais altamente qualificados!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arlindo AZEVEDO JUNIOR",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "Atendimento ótimo e ambiente d+",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kleber Peres Binho",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "O melhor q ja frequentei",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "deonir da cruz",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Barbearia top ... ambiente top atendimento maravilhoso...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roberto Cesar Pedrini",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Show de bola",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marlon Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "luanzito",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Marques",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vanderlei Jr",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renata Flores",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rhana Rosa",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renato Schmitz",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iuri Segala",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

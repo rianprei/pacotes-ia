@@ -1,0 +1,628 @@
+{
+ "slug": "wolf-cabeleireiros",
+ "nome": "Wolf Cabeleireiros",
+ "categoria": "salao",
+ "endereco": "Av. Brasil, 309 - Bela Vista, São José - SC, 88110-501",
+ "bairro": "Bela Vista",
+ "cidade": "São José",
+ "telefone": "048984397539",
+ "whatsapp": "5548984397539",
+ "nota": 4.8,
+ "num_avaliacoes": 84,
+ "maps_url": "https://www.google.com/maps/place/Wolf+Cabeleireiros/data=!4m7!3m6!1s0x16c6ac3cc698a51:0x4142bb7d060ee7d7!8m2!3d-27.5699278!4d-48.6164193!16s%2Fg%2F11b70c89kr!19sChIJUYppzMNqbAER1-cOBn27QkE?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 08:00–20:00",
+  "terça-feira: 08:00–20:00",
+  "quarta-feira: 08:00–20:00",
+  "quinta-feira: 08:00–20:00",
+  "sexta-feira: 08:00–20:00",
+  "sábado: 08:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RMAfut3vmbdFMSog3CKjA83AlAb7CZIB1YX_TPrMH9CYOqFnVJ8IkoQbIeLJXq_2CrkImCguqsINQWpQkxkv4_mT2mqZQ503Ehp0XxEIFhzw4-7muCqW8kJXc1Sjj0ZB3M0F4I=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R47DdIZaUtZS-OCEO4pzrpn6qTV45_HmY9t37V4ljRcPi7ELErqUXJ7vMcudTfxefzcBiPTgDmrEBdxOkpgQLIKGldaWelWOsTfX1Bs2Ypr_kau_8rkNwxnLssDD2NjLWeTNDu=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q-OJiZ5LFgqw2eVtOCXG6Z2zj9VpnNxP9hu6VnuTjKDS52r6ecIQ9BlTMJMI1ivVGaOwHjqJ5eLp0AanbMKJr91ot3SUrhxkjgZe38gZHJvYfCj55AxsWOq709hZ1OXBP5MsDm=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Gustavo Bastos",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Melhor barbearia do Bela Vista e região!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juan Grateron",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento ótimo! O Kevin é maravilhoso no que ele faz",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Junior",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Sou cliente a 25 anos  sou suspeito a falar alguma coisa ...... posso dizer que estou 25 anos muito satisfeito com a qualidade do atendimento  e com os melhores profissionais do ramo.... na sinto em casa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Krisley Cruz Wagner",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento ótimo. Frequento desde o meu primeiro corte de cabelo! Rss :) recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André Alves da Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Pessoal super competente, profissionais mesmo. Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosemarie Werner Lucca",
+   "nota": 4,
+   "data": "4 anos atrás",
+   "texto": "Atendimento   no horário marcado, agilidade no corte e bons preços.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Laucinei Pereira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "O Kevin é um excelente cabeleireiro, atencioso e muito profissional. Obrigada",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sib Piazza",
+   "nota": 5,
+   "data": "10 anos atrás",
+   "texto": "Cliente há quase 20 anos e não troco por outro.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Pereira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo lugar pra se cortar o cabelo e o atendimento e top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Blosfeld",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissional de primeira. Rápido no corte e preço justo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vitor_BrGamez",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Kevin, corta muito já a anos corto cabelo com ele 👏🏻👏🏻👏🏻👏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aparelho Novo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Show\nMinha esposa adora o atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Julio",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo corte e atendimento nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maurice A. E. Jeths",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Pontual, competente e rápido. Gostei 👍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aldo Garcia",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento. Profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andréa Espíndola",
+   "nota": 5,
+   "data": "9 anos atrás",
+   "texto": "O único que acerta no cabelo do meu filho!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Osmarina Costa",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Não cheguei entrar  achei familiar",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Medeiros",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "Rapidez, qualidade e preço justo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabiola Madeira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor cabeleireiro que conheço",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Olavo O",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Janaina Garcia",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Os caras são feras",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Victor Modesto",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "O trabalho do Kevin é excelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Volnei Wolf",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Profissionais top, recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anselmo Neto",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Melhor lugar para se cortar o cabelo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "marcia arthur",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bom atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gleyton Rocha",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Luis Da Silva Silvs",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Vitor Galdino",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento top.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "CARLOS VINICIUS ROGGE",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelência e qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "josé carlos Lucca",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "samir camargo",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "O Melhor!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Souza'",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Ótimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cadence MeMeS",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "otima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rosemar Oliveira",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "Maravilhoso",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "jean caetano",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "rodrigo cardoso",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Deia Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pius Wolf",
+   "nota": 5,
+   "data": "Editado um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Homero Damiani",
+   "nota": 1,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Canal do flopi",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus G.F.",
+   "nota": 4,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vítor Dias Javornik",
+   "nota": 3,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thais Da Cunha",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Willian",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "rodrigo martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thaís Moreira da Cunha Salles",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pius Wolf",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nilza Guimarães",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luiz Eduardo Cardoso",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Albuquerque",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Lino",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliano Lazzarotti",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "William Pietro",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Fonseca",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Corrida hoje Vitoria amanha",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Schvartz",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Atualizações Tour 360",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Augusto de Souza",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "rodrigo cristaldo",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Martin Mohr",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fellipe Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Galdino",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Willian A. Topaczewski",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andre Silveira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Sander da Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Liz Nicoletti",
+   "nota": 1,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Adao",
+   "nota": 3,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "kleyton alves da silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luã Neves",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ramon Day",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo N Piccolo",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kauan Gonçalves",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kauê Berto",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dalva Regina Ouriques",
+   "nota": 3,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ycaro Eduardo",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Tambani",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patrick Porto",
+   "nota": 4,
+   "data": "Editado 7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ricardo Luiz Camargo Prado",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gian Carlos Arcenio",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "GuilhermeR Leandro",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Gabriel da Silva",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Neferet Aya",
+   "nota": 4,
+   "data": "9 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gélson Wolf",
+   "nota": 5,
+   "data": "9 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bianca Joge",
+   "nota": 5,
+   "data": "11 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

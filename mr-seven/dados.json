@@ -1,0 +1,449 @@
+{
+ "slug": "mr-seven",
+ "nome": "Mr seven",
+ "categoria": "barbearia",
+ "endereco": "Rua : 13 de maio, 22 - Brejaru, Palhoça - SC, 88133-650",
+ "bairro": "Brejaru",
+ "cidade": "Palhoça",
+ "telefone": "048991082313",
+ "whatsapp": "5548991082313",
+ "nota": 4.8,
+ "num_avaliacoes": 53,
+ "maps_url": "https://www.google.com/maps/place/Mr+seven/data=!4m7!3m6!1s0x95273bea3bc9c009:0x561be5c7c41a6f35!8m2!3d-27.6179429!4d-48.6677809!16s%2Fg%2F11h8c0thnm!19sChIJCcDJO-o7J5URNW8axMflG1Y?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [
+  "Outros horários"
+ ],
+ "horarios": [
+  "segunda-feira: sem informação no Google",
+  "terça-feira: sem informação no Google",
+  "quarta-feira: sem informação no Google",
+  "quinta-feira: sem informação no Google",
+  "sexta-feira: sem informação no Google",
+  "sábado: sem informação no Google",
+  "domingo: sem informação no Google"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T8ZmeT38U6HIm2pOVh1quy_WXRzSr8Fu5c329PaIqb9on6Rm24m1B-uoRsSle3ntTuUPrmvDLYoDCE3dmEmJTZnptTRg7cWyObuPcYmaAhYqXMpMBiHcPKNgbYbtGh580Z94CB-XcL7Ace=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TGvDjJDMtmmCvq4m32hAXJ5baOla7p3sw_vFE5PMeEJnLxEYjW0jIwDoxpwOiKwWw6Al7UXn00My2luhtxPmDUlI5xV8BtetU5YqI3r92NdYp50kWEgs5vYCsVNgNT38UdBHzgDRPIAALN=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9STTh7M4Bia0j5mOdxMJaJGMIVPunO65EA1Y8NpHu9XDiqecKlcGi5kDzoG2tF-herpIVnUE3tCLxjqcLjEUhP1Y1dfAJsCmvVaQtg5OeG9KMlm9xFbMSbIm9WfE0BIRyT42VXg3c8q5Pwy=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QLw4vs6dCDptWOuLYHPnm-tF36bw6YKWzvVlAFh93oRbPxhHNoHW1q8dsZVcwyw8ltKyMeqvvS4LqqEDL33_aMqLpCdwneXi0kDyE-xmPvsAHqOp5CJuCKrf_q9hsZodkLk_1yZvrmJhw=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tn4AYJKQVn5yREr1nrG1H7B09-7ryys6_jIL6Bo6bqablt3U9ADx-ro6o6kD5LQdsy5zYIrkIMFYbOf-5LFvh7I2D7wFAOf3lZZpSW9PSWjM5SMzV229WLwrfQRSIa2IR1xxwziuI3-z-F=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SlIN8LaU_fVTxbyc7kmEbFCNP_F7eXsB9kKCFeo4dtKj3oog1wZNJDoYYh2TUdmU2vo-QLHp_qwCsD-26GMsMYNPrwzWrvpPBNu3uwBkKh95amQVg3BgudP2BoZ_iovHS5FTh-CRNq1tgY=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R8E_Os5eHdHSn-TgwfJcDaLMPi5YhOuQ-_0KPG1AWRLWApi-hoQK07Wg3ET3oBfBALMB8sn1XnChSJAlEwmGOKucSrhGnFN5n_r1L80z3TK1AiifoMeFETYlGnLviVkb7sKr5jyJoYhFIm=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RGMHvRKIfw7ckRRurLiVHNVvUSeeBUySBdP0-HWxcwZpILrnBIVWP-AXnDLHmftmUhHhKnFeKhMqPEtVum4Evptc2CJMMDhKehvxOgmA9J9qyhS4IRnC6iIGNuOaTFT_4TlfhHlC3_oyU=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TH7ycY7kG0QtHslNslMglZJ7ns9c8kY7HDN-Jy0ZDKFwe31j_8MRYx45fk5pews-lMZwMOmOpHNGQTbe779id24SHwaw9KqeSyOdH484B1q3JyahZv8vwTYCRVeWDtvF160p_8bwGRtXQH=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZtL3eTY8PwjFxXmRUGCiqgeD-qq1jCfLm3vZqivpP0LNHMcFpdDfEsSxOJrngdHVLRogzxwAM8hhRur5TnKy0Ds4QzzZN-4Vh5sKT0dytz3t9L2YG1IenzN_9eeP6uXR_edzHAchFzgN-=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q6MP-zFuFX2zig71-22uCJqe9bY71sRgc0Tge0rJ-KWBQhKHRVmXqlUNsc0Ai7GYcUboWhYmdKpr5s__ooANKJwlIf_u5KcUr-k-uqjOfKjRu8-RpVdWjZA5PIegpivW7CnWpq=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TDDsG6JFJv20bbHPT9dZDTInzKkyO5_L-KOYOMFmEc5vru7HqMdixHgXxAaCxJygjESuG40DyPX8w9EjVcYGkvbQGXa3hFfkGR2DQPT4F7NC5wFUzjwmuxg_H3x5IkqILc-ZL_QiQ1J1c=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Gabriel Moraes",
+   "nota": 1,
+   "data": "2 anos atrás",
+   "texto": "Sinceramente não sei como um cara desses tem uma avaliação tão boa no Google!!\nSem paciência nenhuma com criança, jogava água no rosto do meu filho e talco. O tempo todo falando q se ele não ficasse quieto ia ligar a máquina. Não finalizou o cabelo e ainda me cobrou o valor mais alto. Vou deixar a foto aqui da falta de profissionalismo!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Telma Mirtes Soares de Almeida",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente profissional Josiel, amei meu corte de cabelo",
+   "resposta_dono": "🙏🏻 gratidão querida amiga Telma …"
+  },
+  {
+   "autor": "Everson Oliveira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Mil gral pow fico feliz pelo mano ter aumeijado seu obijetivo! E em relação aos cortes e si corte monstro um mais tope q o outro parabéns meu irmão que Deus lhe ilumine sempre",
+   "resposta_dono": "🙏🏻 gratidão …"
+  },
+  {
+   "autor": "Mayara Pinheiro",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Obrigado ficou muito bom o corte curti muito. Obrigado pelo carinho que vc teve com meu filho. Que deus te abençoe muito",
+   "resposta_dono": "🙏🏻 gratidão igualmente que Deus abençoe vc e sua família ... …"
+  },
+  {
+   "autor": "Jian Ferreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bem atendido, rapidez e talento no corte para ser mais exato os cara tem o don",
+   "resposta_dono": "🙏🏻 gratidão jian …"
+  },
+  {
+   "autor": "Davi Ângelo",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Muito bom o corte, fiquei impressionado e muito barato pelo corte, melhor corte que já fiz, recomendo",
+   "resposta_dono": "🙏🏻 gratidão …"
+  },
+  {
+   "autor": "Leo Ferreira Tattoo",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Obrigado pelo trabalho!! O corte ficou muito toop...",
+   "resposta_dono": "💈🙏🏻 gratidão meu amigo , eu que agradeço o amigo 🙏🏻✂️ …"
+  },
+  {
+   "autor": "Douglas Creonte dos Passos Creonte",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Um ótimo barbeiro e q deus te ajude mais e mais meu mano tamo junto e até a procima",
+   "resposta_dono": "💈✂️🙏🏻 gratidão meu amigo 🙌🏻 igualmente q Deus te abençoe mais e mais ... tmj ate a procima …"
+  },
+  {
+   "autor": "luiz claudio",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito  bom Muito bem atendido lugar ótimo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mel",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento incrível e corte bem feito!!",
+   "resposta_dono": "🙏🏻 Gratidão …"
+  },
+  {
+   "autor": "Josiane Fernandes",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Lugar agradável , ambiente climatizado super recomendo❤️😍 top , top",
+   "resposta_dono": "🙏🏻 gratidão …"
+  },
+  {
+   "autor": "Gabriel correa R.Gonçalves",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Trabalho excelente e ótimo atendimento .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Wemerson Rodriques",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Chato fml  tmj só  progresso  pros mano",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabio Junior Colcinski De Gois",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Uma maravilha ótimo atendimento e um bom serviço 🙌🙏",
+   "resposta_dono": "🙏🏻 obrigado e que Deus abençoe vc e sua fml  …"
+  },
+  {
+   "autor": "Kauã playng13",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Muito boa é silêncio e tem até tv",
+   "resposta_dono": "🙏🏻 gratidão tmj …"
+  },
+  {
+   "autor": "talita modesto",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Otima\n\nAmbiente mega agradável,\n\nÓtimo atendimento",
+   "resposta_dono": "🙏🏻🤝🏼 Gratidão amiga …"
+  },
+  {
+   "autor": "Everton Pacheco",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito boa a estadia",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Heitzmann",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "o barbeiro + fera de toda florianópolis!",
+   "resposta_dono": "🙏🏻 muita gratidão …"
+  },
+  {
+   "autor": "Everton Nunes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissionais competentes e extremamente atenciosos",
+   "resposta_dono": "🙏🏻 gratidao e que Deus abençoe sua vida e sua fml e conta com a gente sempre que precisar estamos de portas abertas pra atendê-lo meu amigo forte abraço …"
+  },
+  {
+   "autor": "Otavio Domingues",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Otimo atendimento",
+   "resposta_dono": "Obrigado Otávio e que Deus abençoe sua vida"
+  },
+  {
+   "autor": "cleiton arrojado",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente profissional",
+   "resposta_dono": "Boa noite Cleiton , tudo bem ? Muito obrigado e que Deus abençoe vc e sua fml"
+  },
+  {
+   "autor": "Matheus Schweitzer",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Super recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Dirlenogeovani Carvalhoaraujo",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "Boa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel De Lima Quaresemin",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "dinho play",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 muito obrigado Dinho …"
+  },
+  {
+   "autor": "Gstavo Grah Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 obrigado Gstavo e um bom domingo que Deus abençoe vc e sua fml tmj …"
+  },
+  {
+   "autor": "Caio Martins",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 gratidao Caio , e que Deus abençoe sua vida e sua fml e estaremos sempre com as portas aberta pra atendê-lo se precisa bom é isso um abraço amigo e fica com Deus na benção …"
+  },
+  {
+   "autor": "Mano Diou",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 gratidão meu amigo …"
+  },
+  {
+   "autor": "Izileni Krüger",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelinho O Brabooo",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 gratidao …"
+  },
+  {
+   "autor": "Carlos Cezar de souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Luiz de Azevedo",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alan Batista",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 gratidão amigo …"
+  },
+  {
+   "autor": "Patricia Bussolo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Victor",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Daniel e que Deus abençoe sua vida"
+  },
+  {
+   "autor": "Ferreira Repasses",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bernardo Avancini",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniel Hildebrando",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eloi Lopes Junior",
+   "nota": 4,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Larissa Amandio",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 Obrigado Larissa …"
+  },
+  {
+   "autor": "Adriano dos Santos",
+   "nota": 2,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua avaliação que Deus abençoe"
+  },
+  {
+   "autor": "Marina Marcon Salzano",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 gratidão …"
+  },
+  {
+   "autor": "Nicolas Machado",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 gratidão meu amigo …"
+  },
+  {
+   "autor": "marli farias",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 gratidão …"
+  },
+  {
+   "autor": "Claudete Correa De Jesus",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 gratidão …"
+  },
+  {
+   "autor": "fernando eger",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 gratidão …"
+  },
+  {
+   "autor": "Kelwin Martins",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻🤝🏼 gratidão …"
+  },
+  {
+   "autor": "Guilherme Bruno",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻🤝🏼 Gratidão ... …"
+  },
+  {
+   "autor": "Vanderlei Gaustino",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻  Gratidão amigo , e um feliz Ano Novo ... …"
+  },
+  {
+   "autor": "Pedro Aquiles",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏🏻 Gratidão amigo , Feliz Ano Novo.. …"
+  },
+  {
+   "autor": "Isabella Passeggio",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Passeggio",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Valdir correa.",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "🙏 Muito obrigado ... …"
+  }
+ ]
+}

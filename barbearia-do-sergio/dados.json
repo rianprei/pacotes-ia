@@ -1,0 +1,734 @@
+{
+ "slug": "barbearia-do-sergio",
+ "nome": "Barbearia do Sérgio",
+ "categoria": "barbearia",
+ "endereco": "R. Papa João Paulo I, 456 - Fundos, Biguaçu - SC, 88161-450",
+ "bairro": "Fundos",
+ "cidade": "Biguaçu",
+ "telefone": "048984956496",
+ "whatsapp": "5548984956496",
+ "nota": 4.9,
+ "num_avaliacoes": 94,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+do+S%C3%A9rgio/data=!4m7!3m6!1s0x95274d06cfc5b33d:0x225f6b265a151c2!8m2!3d-27.5195568!4d-48.6552559!16s%2Fg%2F11g044zxhc!19sChIJPbPFzwZNJ5URwlGhZbL2JQI?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–19:30",
+  "quarta-feira: 09:00–19:30",
+  "quinta-feira: 09:00–19:30",
+  "sexta-feira: 09:00–19:30",
+  "sábado: 09:00–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SB1y_RSZzrGAm8iWErZMJrV1XMeq8N268zmno5OJZ-XpBFh0TsFhCieKDkoHImTTZDPb2ysnE2_jeFtlLG8EPulcM3q_8mcyOwjM5gKkmmbEydp5bSB7mkh2-kndKP3rKPqjeN4w=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SpVLNnNewbByR4GxcwyNiZdw9b4fzm4fjOAhplGyTTXqtoS3jsPAawJKFtEFtEN-ASSEcSAttrZY3KhiDUZrrdzM8rxkdnPnYa_x70bt5OmXwFvy6YpdAjDrFPibpmA5GuNzPT=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QIP-RFKZjmjRXhtevmCTLNYAr-VejbNjDoPEuYqZ810WgTNo3AT7Y39axDvvkMEnZ76bURyFODJ65i85kBpGsoRo8tJKSfjq_uXXRAlUURbN2XZSML_Yl7jAYYWdsiuDfwON4bSw=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RFCHXDY0T9RUo-yyfV3tS428Ad0Mzv-X0dZ8nDmEllCFcrxrke72unF9jyfsqWl-3W2Hq1LGrtnMerlfGsNQqjS06CDFXHFsKcgP5ySk3hTf7gCf4vQnGPfvsH2gu_RS_IQAPQ=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TKRSLrM_KuIhszRU9pnXSa9Ytk1gWTwbuGHCm7lsoFx7IYSNfA3EwA4nfhTYI5TQZagMSoInCCdbZ7seIhHEBrFVio5rahLsEqZYKGFHNavE1dYCGXDgtkojdpeGAba8ay-DISFg=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qmc--n2bfspJ-ZoWqma5FIzUBizJXjrQTYOubgsgdRH64xUQGjRJKIA1GVErzYb_uVFbb0usb905IpPYiMjlvxSyhqDgbfEKTQYwzCUmVVYRPr_b38RHcKiCQK8vXPzZh1KDI=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QMrIaXz9Qx2qX8DrGeCvsGr1IkA2DY6ckr5AcLUEs9xeVzjUKp3ROrdRJ40FPrfkLCFQIojYirFNptACS-PxhSN0u6Kj2RwD0xb87hWRiRFTGCJdS_WoSrohWHoPdVdzUkRgqGcA=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R9k9PmFg6dew567mInhlHqRGJiZAKxUeGjabSIUxNNIuCv4Ptl78ffzQ2VEl5uOBk0XArdmLZiafcPewFUf57c8Lwq-OheF6g0feQPrgwxdXrQVc0Elzu9LM8Ca6BvUJiqdwRlFA=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QS0QJzhCgM3l8jrClYoyjO60RkwwJ-4wgF0EGs0m6YF-viKp7SYzkfb3_PYTwaUXbiiarvjpR4QrJBxAO3GVmq9xcgiViVzhk8manvY0UqSfkHyc7SfgNw5XI7j1qZuFu-W_CclQ=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tecfb68ckHL-8uSK4N9SCqLehVeK_e1tssDRLMXKJzovI0bw6OYGSVm1GntqgrllU6OjF2oGpLIMYQUH5l86_Je6Hsti-8JJvPMOFT2GoFPgBxHegC5Kira7KMrZPNNQ-X63Nb=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ST7FHwq8mT1wqInwA8Xpv18yOR7EabtBAjCsnqRl1VLjjyvaQkbdS9m9mGecbeNaxQHbVAIM-Z9fJjhiKY5qzACrmsYUUXG0WhAnaFG3DNNSv3kF50CAU8QLVp89mTxYZ_TeiNdA=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TZw9B9xBdbQfd74tJU5-Ky6qe0ErkJLhMuOlBt5ZGX3BA7h4SKysaZotWg9Z61Dz-TU5BZAWuiJ_0u-SX_waNS5eJE-nC0RLPEkTJeHqzvLBB0rGoxfZIRmHRSxFgDk00-Xg=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Janete Rosa",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Prisional da melhor qualidade,  ambiente agradável, serviço e atendimento de primeira!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago",
+   "nota": 5,
+   "data": "4 dias atrás",
+   "texto": "Cliente fiel  a mais de 15 anos super recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ernesto Matos",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Além de um ótimo profissional um grande amigo 😄",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "RM REDES",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Melhor barbeiro, sem dúvida",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "João Fernando Silva de Souza",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Excelente atendimento e serviço impecável. O Sérgio é uma pessoa muito gentil, além de ser um excelente profissional, atendendo perfeitamente às necessidades do cliente. Além do local ser muito bem localizado e agradável. Os preços são muito acessíveis e o custo benefício é excelente. Recomendo com certeza!",
+   "resposta_dono": "Obrigado meu amigo e por sua confiança e carinho 👍😉 …"
+  },
+  {
+   "autor": "Daniel Carvalho",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Depois da reforma, ganhou muito espaço, tornou-se um ambiente familiar, me sinto em casa, vale muito agendar uma hora pra dar aquela geral na aparência, barbeiro é profissional e tem o dom de me deixar mais lindo",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Eduardo Luiz Quint Quint",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Muito boa, atendimento ótimo,sem palavras barbearia do Sérgio nota 10... aconselho a irem lá pois é ótimo....",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Anielle Flora",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "O excelente Barbeiro! Meu filho é cliente dele a muitos anos. Ambiente super aconchegante e climatizado.",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Tiago som",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissional Qualificado e ambiente muito agradável , por isso que sou cliente fiel a mais de 10 anos .",
+   "resposta_dono": "Obrigado irmão por sua confiança"
+  },
+  {
+   "autor": "Fabricio Pereira",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Willen Severino",
+   "nota": 5,
+   "data": "Editado uma semana atrás",
+   "texto": "Excelente profissional  recomendo atencioso paciente com crianças ambiente aconchegante  muito top",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "João Henrique",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento e um excelente profissional, já frequento a 15 anos.",
+   "resposta_dono": "Obrigado irmão por sua confiança 🤝👍😁 …"
+  },
+  {
+   "autor": "Josiel muniz de souza",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Lugar com boas pessoas e você se sente a vontade 😁.... Além de corte de cabelo com qualidade..",
+   "resposta_dono": "Obrigado por sua confiança 😍👍 …"
+  },
+  {
+   "autor": "Adlei Pereira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Espetáculo de atendimento. Muita simpatia e respeito. Lugar muito aconchegante. Parabéns Sérgio.",
+   "resposta_dono": "Obrigado  seja sempre bem vindo"
+  },
+  {
+   "autor": "Gabriel Possamai",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Bom atendimento, ambiente climatizado e muito organizado 👍🏻👏🏼",
+   "resposta_dono": "Obrigado e tenha um ótimo dia"
+  },
+  {
+   "autor": "Anderson Tomaz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento\nE o cara manja de corta.",
+   "resposta_dono": "Obrigado irmão por sua confiança"
+  },
+  {
+   "autor": "Manoel Cunha",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Barbearia tradicionai e organizada com excelente custo benefício.",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Allan dos Santos de Espindola Santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo ambiente e com Ótimo profissional.",
+   "resposta_dono": "Obrigado por sua confiança e carinho 👍😉 …"
+  },
+  {
+   "autor": "Angelo Gonsalves",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Me sinto em casa , atendimento top , vale apena",
+   "resposta_dono": "Obrigado irmão por confiança"
+  },
+  {
+   "autor": "Junior balcazar",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Otimo atendimento profissionais incríveis 🙏",
+   "resposta_dono": "Obrigado e tenha um ótimo dia"
+  },
+  {
+   "autor": "Viniciusjoao Rosa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente barbeiro,ótimo profissional..",
+   "resposta_dono": "Obrigado e tenha um ótimo dia"
+  },
+  {
+   "autor": "Lorrana Martins",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Melhor barbearia e atendimento top!",
+   "resposta_dono": "Obrigado só agradeço por a confiança"
+  },
+  {
+   "autor": "Bruno Sant'Anna",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Além de considerar um ótimo profissional conquistei um amigo",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Arthur Cunha",
+   "nota": 4,
+   "data": "3 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": "Obrigado tenha um ótimo dia"
+  },
+  {
+   "autor": "Carlin Filho",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Baita lugar super indico",
+   "resposta_dono": "Obrigado e tenha um ótimo dia"
+  },
+  {
+   "autor": "Diego Souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Como sempre um ótimo atendimento!",
+   "resposta_dono": "Obrigado e tenha um ótimo dia"
+  },
+  {
+   "autor": "Tiago Ferreira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Melhor barbeiro e barbearia de Biguaçu...",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Evy",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Muito Bom o atendimento.",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Luiz Ricardo Souza",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Top como sempre ótimo atendimento",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Natanael MB",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Excelente profissional.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Paulo",
+   "nota": 5,
+   "data": "Editado uma semana atrás",
+   "texto": "Atendimento diferenciado, recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ederson Antunes Walter",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Melhor barbearia de Biguaçu!",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Silvana Souza Cunha",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Excelente trabalho e ambiente",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "elias cunha",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "atendimento top recomendo",
+   "resposta_dono": "Obrigado  por sua confiança"
+  },
+  {
+   "autor": "Leandro Cunha",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Excelentes Serviços.",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Janilton Pucci",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento ótimo",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Lyandro SC",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Anderson Carlos Rita",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito  Top",
+   "resposta_dono": "Obrigado meu irmão pra a confiança"
+  },
+  {
+   "autor": "Alberto Pedrine",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Adriana Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "proficional de qualidade",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "RUBERVAL SANTOS",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Recomedo proficional",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Victor",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Barbearia top. ......",
+   "resposta_dono": "Muito obrigado"
+  },
+  {
+   "autor": "Maicon Cunha",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "Top",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Diego Pacheco",
+   "nota": 5,
+   "data": "5 dias atrás",
+   "texto": "Excelente, sempre bem atendido, super recomendo!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Arthur2002BR",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Principal",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Young black",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leandro Machado",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Tailer Rosário",
+   "nota": 1,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado e tenha um ótimo dia"
+  },
+  {
+   "autor": "saulo Correia",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Josafa Fernandes",
+   "nota": 5,
+   "data": "5 dias atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Krauss",
+   "nota": 5,
+   "data": "5 dias atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Ramos (Professor)",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Felipe Santin",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Miguel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josué Alves",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado e tenha um ótimo dia"
+  },
+  {
+   "autor": "ricardo elias",
+   "nota": 4,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado e tenha um ótimo dia"
+  },
+  {
+   "autor": "Livia de Castro Gomes",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança 👍😁 …"
+  },
+  {
+   "autor": "Mateus Araujo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado e tenha um ótimo dia"
+  },
+  {
+   "autor": "Piera Mocelin",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado e tenha um ótimo dia"
+  },
+  {
+   "autor": "Franco Santos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Douglas Cordeiro",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua preocupação Obrigado"
+  },
+  {
+   "autor": "Edu Oliveira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua preocupação 😊👍 …"
+  },
+  {
+   "autor": "Kevin Kons",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado irmão por sua confiança"
+  },
+  {
+   "autor": "Cidinho Turibio",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado irmão por sua confiança"
+  },
+  {
+   "autor": "FLASH CÓPIAS JOÃO",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado irmão por sua confiança"
+  },
+  {
+   "autor": "Pedro Vinicius de Oliveira",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Felipe De Oliveira Costa",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado irmão por sua confiança"
+  },
+  {
+   "autor": "Douglas Wilvert",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Ítalo Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado irmão por sua confiança"
+  },
+  {
+   "autor": "Daniela Lopes Garcia da Rocha",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Matheus souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "mascarello10 mascarello",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Alexsandro Jorge Amaral",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Tefi Cunha",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "😍🤝 …"
+  },
+  {
+   "autor": "Rafael Serafim",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado irmão por sua confiança"
+  },
+  {
+   "autor": "Evellin & Enzo",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Vitor R Duarte (Vhetor)",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "vinicius almeida",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Jean Souza",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Josue Rozar",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Eduardo Amaral",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Daniele Savionek",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Geovani Zoccoli",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Claudio de Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Karina",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança."
+  },
+  {
+   "autor": "Anderson Gomes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Darlene Farias",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado irmão  por sua confiança"
+  },
+  {
+   "autor": "Estheffani Jean",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança"
+  },
+  {
+   "autor": "Gustavo Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "jociany dalmo albanaes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Luiz Fernando Cordeiro",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Leandro SOUZA",
+   "nota": 4,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Jose Carlos",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança"
+  },
+  {
+   "autor": "Raul Martins",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado por sua confiança."
+  }
+ ]
+}

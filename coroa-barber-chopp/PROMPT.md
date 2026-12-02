@@ -61,7 +61,7 @@ Você vai criar UM arquivo `index.html` completo (HTML + CSS + JS dentro do mesm
 ### AVALIAÇÕES PARA O SITE (17 elegíveis: nota 5, texto de 80 a 400 caracteres, ordem do Google)
 1. Eliano D. · 5 meses atrás · ★★★★★
    "Melhor lugar, fez minha barba certinha com qualidade discutimos produtos me orientou  no que usar sem contar o carinho e o ambiente maravilhoso"
-2. Anny L. · 2 semanas atrás · ★★★★★
+2. Anny G. · 2 semanas atrás · ★★★★★
    "Ambiente maravilhoso, atendimento excelente, e o serviço tipo, barbeiro George 👏"
 3. Rafael A. · 2 semanas atrás · ★★★★★
    "Atendimento excelente, ambiente bem limpo e organizado, equipamento novinho e café de primeira. Ganharam um freguês com certeza. Cortei e fiz a barba com o Lucas, cara super gente fina"

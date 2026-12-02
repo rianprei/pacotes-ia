@@ -1,0 +1,129 @@
+{
+ "slug": "leonstyle-barber",
+ "nome": "LeonStyle Barber",
+ "categoria": "barbearia",
+ "endereco": "R. Nossa Sra. Aparecida, 817 - Jardim Eldorado, Palhoça - SC, 88133-400",
+ "bairro": "Jardim Eldorado",
+ "cidade": "Palhoça",
+ "telefone": "048996774903",
+ "whatsapp": "5548996774903",
+ "nota": 4.8,
+ "num_avaliacoes": 13,
+ "maps_url": "https://www.google.com/maps/place/LeonStyle+Barber/data=!4m7!3m6!1s0x95273506346031b1:0x2e34445a56ca6bb5!8m2!3d-27.6235416!4d-48.6632685!16s%2Fg%2F11trymkshr!19sChIJsTFgNAY1J5URtWvKVlpENC4?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [
+  "Outros horários"
+ ],
+ "horarios": [
+  "segunda-feira: sem informação no Google",
+  "terça-feira: sem informação no Google",
+  "quarta-feira: sem informação no Google",
+  "quinta-feira: sem informação no Google",
+  "sexta-feira: sem informação no Google",
+  "sábado: sem informação no Google",
+  "domingo: sem informação no Google"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TW9kLdIv4Z64jxd4fre4NZqZZmXuROoFKyuz2snbWoZY_hXeL8mLUeyS0qWCmd3qqPlhpmnRg_udPKzG73uNKePbeTBgf4nK7LjP2uHS83m4Amtt_QYUIP_-PjYt_67OPxjNjv=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q1MAc-4V0N0CKAcj_EJ-qQN6ZRJBqcbwJBV49wDirOxJVT-fRV60VW5u0EFvke9QCz041aCLh_A9mjS5X6pS2cnewpcpz-2Gx9PSAK5OX2OLtF1gBFJ-DGQcM-SyV1Oo0Wk9Ki=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Fabricio dos Santos",
+   "nota": 2,
+   "data": "3 semanas atrás",
+   "texto": "Fui pela primeira vez nessa barbearia e infelizmente não tive uma experiência boa. O lugar é bem simples, um pouco bagunçado e com algumas coisas um pouco sujas.\n\nCheguei faltando uns 15 minutos pra fechar, mas ainda estava aberto. Pedi um degradê começando do zero e pra baixar um pouco o cabelo em cima. Só que o barbeiro nem perguntou quanto eu queria tirar, simplesmente saiu cortando. Acabou cortando demais, meu cabelo ficou todo arrepiado e a franja ficou torta.\n\nPaguei R$ 30 pelo corte. Sei que é um valor acessível, mas esperava um pouco mais de cuidado. Infelizmente não gostei do resultado.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iván Acosta",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "com o melhor serviço 10/10",
+   "resposta_dono": "muito obrigado pelo seu comentário"
+  },
+  {
+   "autor": "Yoffer matheus",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Barbeiro e muito bom",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Galadito",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yosuel Bouzo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daimmy linda",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Lugar excelente, o barbeiro até te oferece cerveja 😎😂😂",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Hernández Torres",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente atendimento de um ótimo profissional",
+   "resposta_dono": "León style barbearia agradece seu comentário obrigado"
+  },
+  {
+   "autor": "Laira Osiris Rodriguez Garcia",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "maykol Hernandez Rodriguez",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juceildo Sanros da Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivan Larez",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "maria",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "O melhor 👍🏻",
+   "resposta_dono": "Obrigado"
+  },
+  {
+   "autor": "Luis Angel Labori Gamez",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

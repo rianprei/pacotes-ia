@@ -1,0 +1,512 @@
+{
+ "slug": "alice-veiga-espaco-da-beleza",
+ "nome": "Alice Veiga Espaço Da Beleza",
+ "categoria": "salao",
+ "endereco": "Rua Papa João XXIII, 75, R. Papa João XXIII, 440 - Campinas, São José - SC, 88101-340",
+ "bairro": "Campinas",
+ "cidade": "São José",
+ "telefone": "048984660469",
+ "whatsapp": "5548984660469",
+ "nota": 4.8,
+ "num_avaliacoes": 68,
+ "maps_url": "https://www.google.com/maps/place/Alice+Veiga+Espa%C3%A7o+Da+Beleza/data=!4m7!3m6!1s0x952749d8f5ed914f:0x1b7d4dca1988509!8m2!3d-27.5921518!4d-48.6113987!16s%2Fg%2F11b7qb6d5l!19sChIJT5Ht9dhJJ5URCYWYodzUtwE?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 09:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q7R8EAo8oVLS60xGkGkTfWi2UDgdGL7m6xLssjLGMxbB2AfK7lltYDsfKrhIrK_cfAPRXAOWv-uvnrxoh9wDdsYHKLtZX4bR9Lt3ISBiDbwi7Cpg1gVXiIFQBksxy5zf5un7nw0A=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QaYxGR8KPq3ohRkKuUrq6mN1nNjZOm4R3N7yqHj-dc8_1h_qrCog8QVd6aR_xxSxxMNhAs4KbTQnNAfH6-DWSQ2QPO_xYKeS-h2JQyLWXdzuPrtiHUQaht3njV5Vtty5ejj3e6yw=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "claudia borges",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Frequento o salão da Alice Veiga a 3 anos  e posso dizer que adoro o trabalho dela, minha manicure 😍, o meu cabelo feito com carinho por um profissional ótimo, e sem falar da minhas sobrancelha feita pela própria Alice😍😍… profissionais de qualidade!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "adriana duarte",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Adoro esse Espaço, sempre fui muito bem atendida, profissionais muito simpáticos, capacitados, a gente se sente em casa e ainda sai linda de lá. Super indico! Nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Glaciela Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Foi indicação da minha colega de trabalho. Cortei meu cabelo cacheado com a cabeleireira Maria e gostei muito. Todos simpáticos e atenciosos. Salão bonito e bem equipado. Vou voltar!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eliane Silva",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Amo esse espaço .equipe profissional maravilhosa",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Lucia Sato Kobayashi",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Mãos d fada da profissional Maria com um corte perfeito para os meus cabelos. Ambiente tranquilo e preço acessivel",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cassia Souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Não tive a oportunidade de fazer nada ainda por causa do recesso de ano novo. Mas assim que os atendimentos voltaram irei agendar.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "DEISE MONQUELATE ARNDT",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Lugar incrível!\nProfissionais altamente qualificados!\nAmbiente agradável e acolhedor !\nSuper recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leticia Marca Alves",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Adorei o corte com a Maria! Ela faz com muita tranquilidade, voltarei!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Silvia Elena",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Amo esse salão. Equipe maravilhosa! Ótimos preços e ótimo atendimento. Super recomendo 😸",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Angela Coelho",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Super recomendo... Sou cliente a mais de 5 anos... adoro!!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristiane Do Nascimento Klingelfus",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Profissionais competentes e atenciosos.  Produtos de qualidade  e resultados excelentes.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edna Nunes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento, profissionais  excelentes, super recomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gilberto",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "Profissionais competêntes, lugar arejado e agradável, atendentes cordiais, preço justo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jéssica M",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Gosto do atendimento e do ambiente.\nAcho o preço dos serviços bem acessível",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "valquiria andrade",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Amei, Alice e uma linda profissional, admirável, força, responsabilidade e dedicação no que faz💯🔝👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sandra Maria Da Silveira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Salão muito bom,cortei meu cabelo adorei.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabiana Castilho",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Fui atendida pela Maria ... excelente profissional",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nadia Becker",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Manicure rápida e cuidadosa! Gostei muito! Ambiente tranquilo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nancy Palma",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Amei o atendimento!!!E, melhor!! As segundas feiras aberto👏👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria A. Araújo",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Experiência top, profissionais nota 1000.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Camila Camargo Gesse",
+   "nota": 5,
+   "data": "9 anos atrás",
+   "texto": "Bom atendimento e ótima qualidade no trabalho.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Laura Carfran",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Manicure Eli maravilhosa sempre 🙏❤",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gislaine Gonczorowski",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente! Profissionais maravilhosas!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marilei Inês Jahnel",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Valéria da Rosa Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimos profissionais.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jéssica Coelho",
+   "nota": 5,
+   "data": "9 anos atrás",
+   "texto": "Top😍😍",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Helena Marcia Farias da Costa",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Muito bom!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marilda Nunes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Otima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isa Luz",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Muito grato",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "TANIA SANTIAGO FERREIRA",
+   "nota": 2,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Fraga",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josué Garcia",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Renata Domingues",
+   "nota": 4,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jaqueline Klava",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cindy Martel",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joice Caroline",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aida Martins",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "aline veiga",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Barboza Lopes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "angela barcelos",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cinthia Machado",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elizandra",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carol Meurer",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Karina Florenço",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natiele Machado",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "elisandra santos dos santos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernanda Martins",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "David Muniz",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Liliane Santana",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristiane Silva Cris Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sabrina Ferreira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Noeli Lourenço",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "MARIA SUELENA PEREIRA DE QUADROS",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maristela Preis",
+   "nota": 5,
+   "data": "Editado 7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isadora Silva",
+   "nota": 3,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andressa Bonotto",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luana Najara",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivan",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "maria graça",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Amanda Oliveira Bedin",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jacqueline Machado",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Patrícia Gubiani",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maria Elfrida Ribeiro dos Santos",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudinha Lemos",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "diana fabila furlanetto",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Josieli de Oliveira Collin",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rossana Vallim",
+   "nota": 4,
+   "data": "8 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Schwengber",
+   "nota": 4,
+   "data": "9 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

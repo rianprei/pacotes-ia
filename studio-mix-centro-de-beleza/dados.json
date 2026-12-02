@@ -1,0 +1,902 @@
+{
+ "slug": "studio-mix-centro-de-beleza",
+ "nome": "Studio Mix Centro de Beleza",
+ "categoria": "salao",
+ "endereco": "R. Jardim Recreio, 790 - Areias, São José - SC, 88113-630",
+ "bairro": "Areias",
+ "cidade": "São José",
+ "telefone": "048988557800",
+ "whatsapp": "5548988557800",
+ "nota": 4.8,
+ "num_avaliacoes": 118,
+ "maps_url": "https://www.google.com/maps/place/Studio+Mix+Centro+de+Beleza/data=!4m7!3m6!1s0x9527494866bd3657:0x23d6b854a1acb41f!8m2!3d-27.5535964!4d-48.6238072!16s%2Fg%2F11gsmvxc_j!19sChIJVza9ZkhJJ5URH7SsoVS41iM?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: Fechado",
+  "terça-feira: 09:00–19:00",
+  "quarta-feira: 09:00–19:00",
+  "quinta-feira: 09:00–19:00",
+  "sexta-feira: 09:00–19:00",
+  "sábado: 09:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R04BjIYOw-O0zP9YjCA4Mx0SyaNzqKDscM2ZRzej9jlAGhwWtgNLvoVpW1xsSAJtaHw01Dvw4DEzkfT2S4HDZ0IisAx7EJnq542dcET55f5GgcauLeslgLGP9R_-b0yXRrJBSr=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TMHTO-OxOPsqWqlTEJYmHHjI41xEwfau9LpSwthGLLU69WTkvwyuRtLA-roQqPvc_iwEfY-qX58eIW9dYN5zOpeXR-BsRZW9L_9v8HcQEPufGHE_HpG-lwFsr2WRnWMFauRkTh=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RKhL-cP2q9u1ofgd06cAQtHL7iYD8oTvE84kEHVzp2SV2P9sU3TTPGjUlDHv1kP8gjRzhuGa4AlSwFLO_5lQjBQmYyZ3_J_0-grEA3oWwDkob5EHXRZG4R1vrP-aLcVML9m4H5=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SbDcZSFLxijl3CZSDJCHi0CecOr_cdbx94eMJTUwTX3iDnGZnhQshrKbFSvrgYxLQY0z5-w9oDkFHRCIjEzy413TK2FUA8TI7WCNpLOIsJumluouQIg9QIwtCsmE2T95jdqVca=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tj4gDRtlgP3sHd-hJtN7d6y3tD9ZbEAkDvPTSWQHGkz6-c6uA2eN8tQA6LT7C4VPXq5cVk5pHvLTt8_KHOHjkdOrdqLimGff1ql-4Lf1aZst3HDk0Jpgx5bC22bAUmT7xGVQXDPQ=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q57WQ6HBuy_ZFBL4sFrJX3iM2d9yRE3TQr6wbH1m5ZnEFqGFMuq6O91gblmS5I67-yJ1I3E2KBvQwsdSXCHL1owoHfXg9_Ikw8F3j3TuEwm416yI2GUoA_f8Dn5Ws2Z3p13R4=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S0AGCivqayPoG-B8XYMsTxj55-Jn6sec0wY8Y_VTAZrHm-gq2EyxSjBiqqQKtr_LvjqLJgy78sl4sXaDQWBv5EStl4WpeDHQ97dYxselW8rLFjSYEM_J_-NvgbnUJciWgUfFmn=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RQyx_ZCYQaHQIXq-_L7OGBXZ6JRf96gUT6As5l1ElGjyC1mucpwxAdqxaVKYMLudTKVQnQRWRdUQMXVysew87svvjKeywHe8ycsJMoG_EL5sFopeGVTKQL8j8nh5fUYnq6CVKLYA=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3qsnRjwPXqU5c9VBFVYu30YIhEqYO-49zNDScPQ75kwcJ1DI4yCH5ap6yBw3pd5ruZC6QqxHg2gP2a0bH7cgEe_ozsxEw-R846hQ75mMzUTlIvOM9NvYpxhIPQCh9PmdUgWjv=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SLouFadceCgSMMATQt3OyjGsjZRv_BjcbM-StrotSn8_mM2eeBLDZw_ZI74uCXzwzuNdjjMnum5k4uuoYP3ew4zXhm2VUY9hGtoqEZD7P0UDUZ91xHnk0bE3seGmKE4SPIpAxI=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R2vVuhiLTCTrnedTlXvdIwJh9XlkGwLXsnqwCnyVhnFz8_tawjNGihPSrrXn4nnLHb8kM2YWG1f23lw7lgdsh-LrVUf8Bni9oa5DLKCmD0NHZc0tMJgJD54YXDeWXybD-pV5mD=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPeNzeHML0ST0WD7w7sX5_taUT9djKL3YSvWtlmFEvutnO8klTWNcDR8_tIXrPVEsrxT_vgXYkVobY-b4E1LFVMd9NjnA_7nLVzAGrp8sn9Nm1baqYXtFzy6-4Yc3aPvZcuk8=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Mari Paz",
+   "nota": 1,
+   "data": "6 meses atrás",
+   "texto": "Experiência foi péssima, machucaram meu dedo ao limpar o canto da minha unha ,resultou em um dedo inflamado ,também muita falta de comunicação na hora de falarem os valores. (Unhas tradicionais)",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ketlly Karolyne",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Thiago e Maria ótimos profissionais, atendimento de excelência e cuidado com o cliente…\nRecomendo de olhos fechados!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Estela Amelco",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Frequento o Studio Mix há quase três anos. Inicialmente, realizava hidratação e corte para cabelo crespo, e hoje faço progressiva e corte. Não há como reclamar do atendimento dos profissionais do salão, pois tudo é impecável. Todos são extremamente atenciosos e gentis. Uma sugestão: ao sair do salão, esteja preparado para ser questionado no mercado, na farmácia ou no trabalho sobre onde fez seu cabelo. Ele fica tão perfeito que todos querem saber a indicação!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "vipnocode",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "Excelente local, ótimo atendimento.  Recomendo de olhos fechados.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Juliana Motta",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Sou cliente há bastante tempo e sempre fui muito bem atendida. Desejo muito sucesso para vocês! O salão é excelente, e as manicures são maravilhosas.\nGosto de ser atendida pela Maria também ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Regiane Sampaio",
+   "nota": 1,
+   "data": "2 anos atrás",
+   "texto": "Tive uma péssima experiência. Queria uma maquiagem e penteado social simples, mais em conta, falei que era pro meu casamento, algo simples em um restaurante. Eles no início iriam fazer até porq eu já era cliente, mas depois, fizeram até reunião pra decidi meu caso e decidiram que tinha que ser o pacote mais caro de noiva pois eu era noiva. A atendente chegou a me dizer que não era para eu ter dito quer noiva. E pra piorar, queria levar uma amiga fotógrafa pra fazer umas fotos, e cobraram $200 só pra ela entrar. Eu acho que se estamos pagando por um serviço e se não temos condições de pagar algo mais caro, então não temos direito a uma maquiagem só porq sou noiva? Falta de respeito com o cliente que procura por um serviço mais em conta.\nFui no salão do lado, me atenderam com muito carinho, paguei maquiagem e cabelo social e deu tudo certo.",
+   "resposta_dono": "Bom dia Regiane \nSou a proprietária e lembro exatamente do dia que você foi pessoalmente no nosso salão conversar conosco a respeito. \nE sim nosso protocolo é esse. \nO valor de noiva é diferenciado do valor social. Cobramos entrada pra fotógrafo também. Quem é da área sabe o quando existe diferença de tempo e energia na execução do serviço quando se trata de Noiva. Temos bastante experiência no mercado com noivas, nos  especializamos para atender noiva, somos especialistas e isso conta também. \nTudo que você falou é verdade, mas é a sua verdade. Como estou aqui expondo a minha verdade . Mas  existe uma coisa aqui que não foi citada, os profissionais te receberam com muita educação e respeito. Ninguém lhe tratou de maneira indiferente. Somente não fizemos o valor que você queria. \nLamento pela sua péssima experiência , que se tornou péssima por nós não fazermos da maneira que você queria."
+  },
+  {
+   "autor": "Mari Medeiros",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Conheci o salão da Maria Dutra em 2011 qdo estava transacionando do preto para o loiro . Ela foi a única que dxou meu cabelo totalmente loiro do jeito que queria. Hoje estou saindo da progressiva para meus cachinhos naturais, e mais uma vez estou fazendo o processo com ela.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Giovanna Silvy",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Já estive no local algumas vezes para fazer botox e sempre fui bem atendida pela recepção, e pelo Thiago que realiza o procedimento. Muito bom!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fatima Dutra",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Fiquei surpresa com a recepção e atendimento dos profissionais, tudo perfeito, esse salão é alto padrão.\nAmei tudooo e com certeza voltarei outras vezes.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Manuela Candido Moreira",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Nunca vi um atendimento tão humanizado! Excelência em todos os sentidos! Parabéns por tudo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Laay Leone",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento da profissional Rita, amei o resultado do meu cabelo, super indico. Com certeza voltarei mais vezes!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ludmilla Ludlud",
+   "nota": 1,
+   "data": "um ano atrás",
+   "texto": "Pior coisa que eu fiz foi ter ido nesse salão deixaram meu cabelo horrível não ficou do jeito que eu queria paguei super caro não recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sara Corrêa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bom o atendimento, recomendo. Pedi que a moça cortasse apenas as pontas do meu cabelo e foi exatamente o que ela fez, diferente de alguns salões que você pede e mesmo assim retiram um grande pedaço. Fora os mimos para as clientes como espumante e cafezinho. ✨🍸",
+   "resposta_dono": "Gratidão pela confiança 🙏\nTrabalhamos todos os dias para isso, tornar a experiência dos nossos clientes única. Deus abençoe! Gratidão 🙏\nMaria❤️ …"
+  },
+  {
+   "autor": "Lohrane Salutto Forte",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Maravilhoso. Atendimento excelente em todos os momentos. Avaliam e explicam tudo que pode ser feito no seu cabelo de acordo com o resultado que procuramos e ainda tem os mimos ... Gente ... Perfeito. Preço justo. Adorei. Obrigada Maria me senti super bem cuidada e mimada no espaço de vocês.",
+   "resposta_dono": "Nos que agradecemos a confiança e oportunidade de poder lhe atender. Deus lhe abençoe! Gratidão!\nBeijocas Maria❤️"
+  },
+  {
+   "autor": "Juliana Renz",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento maravilhoso! Ambiente acolhedor, com profissionais gentis e atenciosas. Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mayara Svicente",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento e pontualidade. Todos muito simpáticos e com entrega excepcional do trabalho. Podem confiar!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Regiane Mnm",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "O espaço é lindo e o atendimento excelente! Faço unhas e corto os cabelos também, adoro todos os serviços.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "ingrid Grosk",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente lugar para cuidar dos cabelos. Faço as minhas mechas a anos com a Juli e sempre saio muito satisfeita. O atendimento é nota 10 e os profissionais são de confiança. Super recomendo!!",
+   "resposta_dono": "Obrigada pelo carinho ❤️\nVerdade, a Jhuly arrasa\nGratidão pela confiança. Bjs Maria"
+  },
+  {
+   "autor": "Laura A. Silveira",
+   "nota": 4,
+   "data": "4 anos atrás",
+   "texto": "Achei o lugar extremamente confortável e acolhedor. Os produtos são ótimos também. Porém, o corte não ficou do jeito que queria. Mostrei para a cabeleireira uma referência e ela fez diferente. Estou um pouco decepcionada.",
+   "resposta_dono": "Muito obrigada pelo seu Feedback. Lamento  termos lhe frustrado. Espero no futuro que tenhamos a oportunidade de lhe surpreender no corte. Talvez com outro profissional. Gratidão"
+  },
+  {
+   "autor": "Elisa de Souza",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "_Não gostava de frequentar salão de beleza. Mas desde a primeira vez que entrei no Mix, há quase 8 anos atrás, fui conquistada. Me sinto muito diva. Pois vocês tem o melhor atendimento. O mais top de todos. E o domínio do que estão fazendo._ *Amo ser cliente Studio Mix*✨💕",
+   "resposta_dono": "Sou grata a Deus por poder estar todos esses anos lhe atendendo Elisa. Além de cliente já virou amiga pessoal. Beijos Maria❤️"
+  },
+  {
+   "autor": "Thays de Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Sempre muito bem recebida, são atenciosos e entregam tudo com carinho e qualidade. ❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "A Turma da Tati (Recreação)",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "NOTA 1.000🌈 Atendimento  ⭐⭐⭐⭐⭐\nProfissionais super simpáticos e atenciosos.\n\nServiços prestados são de alta qualidade.\n\nAmbiente seguro, super limpo e elegante me sinto plena.",
+   "resposta_dono": "Obrigada Tati querida ❤️"
+  },
+  {
+   "autor": "Cristiane Medianeira Ávila Dias",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "O atendimento no salão de beleza é excelente. Os profissionais são  competentes,  educados e gentis.  Parabéns!!! 👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lisi Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Rita profissional muito atenciosa e ouvinte! Fez corte maravilhoso usando todas referências que dei! Adorei!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Bruno Araújo",
+   "nota": 5,
+   "data": "8 anos atrás",
+   "texto": "Ótimo local, confortável, pessoal atende bem e são muito atenciosos. O corte de cabelo é show e o preço é muito bom pelo serviço oferecido. Vale muito a pena, recomendo.",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Ana Carolina Dutra",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Maravilhosa, atendimento perfeito, profissional muito atencioso e a recepção excelente😻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristiane de Oliveira Coelho",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente acolhedor,colaboradoras simpáticas e competentes.sou cliente há 6 anos e super indico o Studio mix😉😉",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Géssica Godinho",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Uma ótima experiência! Fiz mechas no salão e ficaram lindas. Atendimento vip. Obrigada!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nathalia Leão",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Amo! Profissionais excelentes, ambiente acolhedor, elegante e divertido. Vale cada centavo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andrieli Bischoff",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Frequento o salão e gosto muito. São muito simpáticas e o atendimento é excelente. Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "SUELI MINGHINI",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ambiente limpo, muito bem decorado. Atendentes, recepção, manicures e cabeleireiras fazem ótimo serviço. Atendimento diferenciado: água, café, coquetel . recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mislaine Ingre",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Espaço maravilhoso,  excelente atendimento, produtos de alta qualidade e preço acessível.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rose Tania",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Muito bem recepcionada! Profissional Jhuly super competente e prestativa!\nAtendimento nota 10🔝👏👏\nSUPER INDICO 🌻🌻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Claudia Michele Leão",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Lugar aconchegante, super atenciosos os profissionais, trabalho maravilhoso! Super recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lily Martinelli",
+   "nota": 3,
+   "data": "um ano atrás",
+   "texto": "Pessoal simpático, mas não fiquei satisfeita com o corte.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Graciela Guerra",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento ambiente muito agradável ótimos profissionais recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Rita Chaves Corrêa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Onde faço meu cabelo há uns 5 anos e não troco por nada.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yasmim Roberta Andrade",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Gostei muito do resultado e também o atendimento é ótimo...\nSimplesmente amei❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Graziela Alessandra",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Salão maravilhoso.atendimento humanizado ,preços acessíveis .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Olga Catarina Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Super recomendo!!! Ambiente maravilhoso proficionais excelente",
+   "resposta_dono": "Gratidão ☺️"
+  },
+  {
+   "autor": "Micheli Mikelli",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Maravilhoso ótimo profissionais atendimento excelente 🤗💗",
+   "resposta_dono": "Gratidão 🙏 …"
+  },
+  {
+   "autor": "Viviani Botaro",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento dos profissionais extraordinário super recomendo são maravilhosos 🤩",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Carla Ferreira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento, ambiente tranquilo e organização nota 10.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mayara Gorges",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Excelente espaço, me sinto plena e lindaaa no salão. ♡",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "fabiana cidade",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Super recomendo! Profissional de qualidade, atendimento VIP🥰🥰",
+   "resposta_dono": "Obrigada pelo carinho ❤️"
+  },
+  {
+   "autor": "Lucimara Fernandes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Amei conhecer as meninas, são bem acolhedoras 💕",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Aline Natal",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Atendimento excelente, produtos de primeira e qualidade excepcional!!",
+   "resposta_dono": "Gratidão 🙏 …"
+  },
+  {
+   "autor": "Núbia Ferraz Saldanha",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Amo esse lugar, equipe maravilhosa e dedicada.",
+   "resposta_dono": "Obrigada Nubia❤️"
+  },
+  {
+   "autor": "Danieli Borga",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Atendimento maravilhoso, sempre com profissionais capacitadas!!!",
+   "resposta_dono": "Obrigada Dani"
+  },
+  {
+   "autor": "Elaine Cardoso",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Ótimas profissionais, atendimento nota 10.",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Claudia Pereira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Atendimento nota 10. Sucesso 🥂",
+   "resposta_dono": "❤️"
+  },
+  {
+   "autor": "Elisângela Hoffmann",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Adorei a plástica dos pés,  a Kim arrasa.",
+   "resposta_dono": "A Kim é maravilhosa. Obrigada pelo Feedback ❤️"
+  },
+  {
+   "autor": "Áurea",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissionais que atendem muito bem.",
+   "resposta_dono": "Gratidão 🙏 …"
+  },
+  {
+   "autor": "pricila da silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo atendimento\nFuncionários nota 10",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Ada Pri Hoffmann",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Amo o serviço, atendimento, local... 🤍",
+   "resposta_dono": "Obrigada ☺️"
+  },
+  {
+   "autor": "Emeline Bortolotto",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "Lugar aconchegante, exelente atendimento 😌😎",
+   "resposta_dono": "Gratidão 🙏 …"
+  },
+  {
+   "autor": "clara arruda",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ambiente agradável e muito profissional",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Rhawane Ranskoski",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Todas as experiências que tive foram maravilhosas",
+   "resposta_dono": "Muito obrigada ☺️"
+  },
+  {
+   "autor": "Ereni Galliani",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Salão top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "francielli dalpra",
+   "nota": 4,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento e ambiente top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André Ventura",
+   "nota": 5,
+   "data": "Editado 3 anos atrás",
+   "texto": "Excelente atendimento e profissionais!!!!",
+   "resposta_dono": "Gratidão 🙏  …"
+  },
+  {
+   "autor": "Bryan Silveira",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": "Obrigada!"
+  },
+  {
+   "autor": "Noéli Maria Gesser Gelsleitchter",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Karolina sens Mergen",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bom o atendimento.",
+   "resposta_dono": "Grata"
+  },
+  {
+   "autor": "Clemir Barros",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Lugar e pessoas maravilhosas!",
+   "resposta_dono": "Obrigada ☺️"
+  },
+  {
+   "autor": "Josiane Nunes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Eles capricham no atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marise",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Maravilhoso atendimento e serviços",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gladis SILVA",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Amei muito",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nadielma Oliveira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Profissionalismo e otimo atendimento.",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Vitória Silva",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "bem top",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Mg Tenébrios",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente atendimento",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Naldo Helmer",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Bom",
+   "resposta_dono": "😊 …"
+  },
+  {
+   "autor": "Joice Flores",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Melhor\nAtendimento ❣️",
+   "resposta_dono": "Obrigada ☺️"
+  },
+  {
+   "autor": "Rosalia Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Maravilhoso",
+   "resposta_dono": "Obrigada ❤️"
+  },
+  {
+   "autor": "Laura Caline Teixeira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Andrade Machado",
+   "nota": 5,
+   "data": "Editado 6 anos atrás",
+   "texto": "",
+   "resposta_dono": "♥️"
+  },
+  {
+   "autor": "saionara scf",
+   "nota": 4,
+   "data": "6 anos atrás",
+   "texto": "Isto",
+   "resposta_dono": "Obrigada. Vamos batalhar para conquistar o seu 5 ⭐️"
+  },
+  {
+   "autor": "Bruna Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tâmara Soares",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Val Freitas",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Yanê Beatriz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Djenifer Machado",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "❤️"
+  },
+  {
+   "autor": "Samuel Eijy Barbosa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leninha Andrade",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme de Avila",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Viviane Cristina Silva de Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiane Ramos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "betti kniss",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Patricia parucker fernandes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada Patricia"
+  },
+  {
+   "autor": "Aline Costa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pamella Nakashima",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Cleia Moreira Ramires",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Valéria Botelho",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luciane Neves",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gildete Oficial",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Natalia G",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada"
+  },
+  {
+   "autor": "Francine Felisberto",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": "❤️"
+  },
+  {
+   "autor": "marlene kons",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "Gratidão"
+  },
+  {
+   "autor": "Silvana Sarmento Silvana SARMENTO",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "❤️"
+  },
+  {
+   "autor": "Francine Luz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "❤️"
+  },
+  {
+   "autor": "Gildenes Seibert",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": "❤️"
+  },
+  {
+   "autor": "Alessandra Gonçalves",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Daniela Lopes Garcia da Rocha",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Karine Moreira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristina Ramos",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "EMILIA PEREIRA",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Simone Simon Meneghini",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Rita Cassia Godinho",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Edineia Conrad",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Regiane",
+   "nota": 4,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Marcio Dutra",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Nathalie Haefliger",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Keyla Dias",
+   "nota": 3,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada pelo retorno. Vamos batalhar para conquistar seu 5 ⭐️\nGratidão 🙏. Bjs Maria …"
+  },
+  {
+   "autor": "Zecaattitude@hotmail.com Borba",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Thiérre Gonçalves",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Nair Benjamina Kuhn Marques",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada"
+  },
+  {
+   "autor": "Edson Lopes dos Santos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙏 …"
+  },
+  {
+   "autor": "Jhuly Mello",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada"
+  }
+ ]
+}

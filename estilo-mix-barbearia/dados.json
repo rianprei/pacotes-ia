@@ -1,0 +1,921 @@
+{
+ "slug": "estilo-mix-barbearia",
+ "nome": "Estilo mix barbearia",
+ "categoria": "barbearia",
+ "endereco": "R. Princesa Isabel, 101 - Forquilhinhas, São José - SC, 88106-730",
+ "bairro": "Forquilhinhas",
+ "cidade": "São José",
+ "telefone": "048988798770",
+ "whatsapp": "5548988798770",
+ "nota": 4.9,
+ "num_avaliacoes": 125,
+ "maps_url": "https://www.google.com/maps/place/Estilo+mix+barbearia/data=!4m7!3m6!1s0x95274bd7dad8485d:0x646c5978ab18bc31!8m2!3d-27.5995883!4d-48.6431367!16s%2Fg%2F11y1qx15h7!19sChIJXUjY2tdLJ5URMbwYq3hZbGQ?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [
+  "wa.me"
+ ],
+ "horarios": [
+  "segunda-feira: 09:30–19:30",
+  "terça-feira: 09:30–19:30",
+  "quarta-feira: 09:30–19:30",
+  "quinta-feira: 09:30–19:30",
+  "sexta-feira: 09:30–19:30",
+  "sábado: 09:30–18:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SfiW2LrMMuRuHJsohqdmEPxD21rSKzKQ16CwqdE-lA0xOWL6Ln3mFl_FmuPsokPaoIOyewdJffr0IipZKPIlQFwOQUy1SKWRXSKjwJ3T2aTtiZWfELe9t0I5JCAe0dS3khxz8t=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TMcPVN0u4FKm8a_4U2EXrIhQn8-wL7ovlxbNzCEblfAWcE6JzOtaMnu-INlZt3Wl5hg2NwQNfFpv3wef57QxeWvLfCVXHqG_6BAnqnOn8RS8qItTrrZeLOU-mACZwvX3rG6lKdpTXJzcDu=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RipzC6PEc7UUBYeTpN9zOMQLMBPboPAh05h0_l6RH_dI6uOBWzZ1wdQOvXJ_10UtL682oJ6aKjOPQ3-yBhyRBA1uP5BYAtSGZUk4JlhiH1ufV9FQjiU-RLG0nnimgc5dMGbKudAw=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWNzLTg3TtEtribR1J7QXoiH0wCOzfXVApkKWcl9beUVQJ-OCdQxetVRvKXGu6h4MrfasdoXPR-0Uu5Pvaq2bDk8IOYLrJDN6wecR3eLp8_O4tzrzCx03XTOho6SQSUWR4bVbh1g=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Nathan Vieira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Ótimo atendimento , todos os profissionais são qualificados , atenciosos e comprometidos com o cliente .\nAlém do preço justo , o atendimento com hora marcada é um diferencial.\nEstão sempre inovando e apresentando as melhores opções para o cliente.",
+   "resposta_dono": "Top Nathan obgd estamos sempre em busca de melhorias para melhor te servir ✅🙏🔝 …"
+  },
+  {
+   "autor": "William Costa",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente, muito bom, Indico com certeza, eles tem uma assinatura que facilita demais pra gente que tem horário corrido, top de verdade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sara Mercês",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Atendimento excelente, profissionais dominam bem as técnicas, estrutura bem aconchegante e a recepção maravilhosa que essa barbearia oferece a seus clientes !!! Super indico 😍😍😍😍✨✨✨\nÉ uma satisfação ser cliente de vcs ❤️",
+   "resposta_dono": "Muito obrigado e espero que volte sempre obgda 🙏🙌🙊 \n …"
+  },
+  {
+   "autor": "Gabriel Vitor",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento e corte excelentes, nota 10 em todos os quesitos😅🥳\n\nRecomendo muito!",
+   "resposta_dono": "Obrigada Gabriel volte sempre 🙏 estamos sempre buscando melhorar pra sempre VC ter um bom atendimento, e ambiente ✅🙏🔝 …"
+  },
+  {
+   "autor": "Michael Costa",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Já sou cliente a mais de um ano o trabalho deles são de muita qualidade e o ambiente bem confortável nota 10/10",
+   "resposta_dono": "Top obrigada ☺️ cliente fiel ✅👏 …"
+  },
+  {
+   "autor": "Tiago Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Já conheço o trabalho do meu barbeiro aqui a quase 4 anos , e super indico pois aqui tem responsabilidade em entregar o  melhor serviço,   quando vier cortar não reclame do tempo, pois você e outros clientes estão comprando o tempo e trabalho desse excelente especialista",
+   "resposta_dono": "Obrigada pela confiança ♥️💯😃👏 …"
+  },
+  {
+   "autor": "Alvaro Freitas",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Sao 3 profissionais excelentes , nível top\n\nO atendimentos e a educação são os melhores ...recomendo demas",
+   "resposta_dono": "Obg 🤠  …"
+  },
+  {
+   "autor": "Calebe",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Os cara é bão, atendimento é 10 e os barbeiros são top de linha. Nada a reclamar",
+   "resposta_dono": "🙏✅🔝 obgd estamos sempre buscando melhorar pra melhor te servir ✅ sempre  …"
+  },
+  {
+   "autor": "Suélen Andrade",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Super recomendo atendimento top! Meu filho adorou o corte! 👏👏👏",
+   "resposta_dono": "Muinto obrigada buscando sempre melhor para melhor atender 🌼 …"
+  },
+  {
+   "autor": "izequiel carraro",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento é excelente e o plano de fidelidade é uma ótima opção com preço justo!",
+   "resposta_dono": "Obgd Ezequiel cliente fiel ✅✅✅"
+  },
+  {
+   "autor": "Jojo Nunes",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Top.\nÓtimo atendimento e qualidade no corte",
+   "resposta_dono": "Obrigada JoJo volte sempre 🙏🔝✅ …"
+  },
+  {
+   "autor": "Gustavo Ferreira",
+   "nota": 2,
+   "data": "um ano atrás",
+   "texto": "Já cortei com eles duas vezes.\nO corte é ótimo, profissional realmente sabe oque faz.\nMas infelizmente a barbearia foi feita para amigos.\nFui hoje em um dia de chuva, local estava totalmente fechado sem nenhuma ventilação nem mesmo ar condicionado.\nTambém não havia lugares para sentar pois todos ocupado POR PESSOAS QUE JÁ HAVIAM CORTADO O CABELO E NÃO QUERIAM IR EMBORA.\nNem se quer um boa noite deram pra  nós.",
+   "resposta_dono": "OK Gustavo agradeço o seu fidbeck, vou estar alinhado a equipe Para melhor lhe atender, peço desculpas pelo encomodo espero que possa lhe atender com melhor qualidade de serviço e atendimento 🙌🙌🙌 …"
+  },
+  {
+   "autor": "Augusto Máximo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento impecável na Barbearia Estilo Mix, em São José - SC! Profissionais super qualificados, ambiente limpo, confortável e com ótimo custo-benefício. A barbearia tem estilo, pontualidade e um atendimento diferenciado que realmente se destaca na região. Recomendo para quem busca uma barbearia de confiança em São José com serviços de qualidade. Com certeza virei cliente fiel!",
+   "resposta_dono": "Obrigada 😊😸 …"
+  },
+  {
+   "autor": "Cris Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Higno é um profissional sensacional, está sempre buscando se aprimorar e oferecer um atendimento especializado, único na região. Ele não somente consegue captar o desejo do cliente como executa os cortes, aparas e tratamentos com maestria. Recomendo!",
+   "resposta_dono": "Muinto obrigado e volte sempre ❤️🙌 …"
+  },
+  {
+   "autor": "Cl9udio Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "A melhor de todas a barbearias de Forquilinhas. Atendimento Top! Indicado para qualquer tipo de cabelo. Pq os caras são foras curva. Sabem trabalhar com muita eficiência, stilo, e deixa os clientes satisfeitos com a o atendimento.\nEntão, não tem outra opção.\nVenha logo deixar seu cabelo na régua na Stilo mix barbearia.",
+   "resposta_dono": "Obrigada 😃😃 ficamos muinto feliz  …"
+  },
+  {
+   "autor": "Thiago Moreira da Silva",
+   "nota": 5,
+   "data": "Editado 11 meses atrás",
+   "texto": "Excelente, profissional no que faz! Super recomendo.",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Welington Gabriel",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Cara top, atendimento de qualidade e muito profissional. Sempre fui muito bem atendido. Recomendo muito. ✨",
+   "resposta_dono": "Muito obrigada amigo 😊😘 …"
+  },
+  {
+   "autor": "Lucimar Lu",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Primeira vez ,na barbearia  mix,guris um amor de simpatia,educados,corte maravilhoso levei meus dois guris um é  autista eles teve maior carinho recomendo. Parabéns",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "Fernando Lopes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento com muita atenção , muito bom atendimento, indico a todos pra cortar . Obs primeira vez que corto cabelo mais já quero volta novamente.",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "Everton De Abreu",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Aki e top vc e bem.recebido e bem cuidado sai im novo homen kkkk top os guri ali muito bom vai sem medo que ali é proficional na parada abração pra eles e o guri da  Estilo Mix Barbearia 🫡😉🤙👍",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Marcos Borges",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Primeira vez na barbearia gostei muito, super bem educados simpáticos e os cortes são muito bons, estão de parabéns 🤝🏻",
+   "resposta_dono": "Muito obrigada amigo 😊 …"
+  },
+  {
+   "autor": "Abner Silva ff",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Gostei régua máxima",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Allan Conceição",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento\nCordialidade\nCorte maneiro e, durante o mesmo, o cliente é questionado sobre suas preferências.",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "rogerio vieira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo lugar sem contar o respeito. E local 100% bem tranquilo.",
+   "resposta_dono": "Obrigada 😊😃 …"
+  },
+  {
+   "autor": "Emanuel Leal",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima barbearia, sou novo na cidade e me identifiquei muito com os caras, se bobear a melhor barbearia do bairro de forquilhinhas",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Calebe Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima barbearia, corte muito bem feito, o melhor lugar daqui de SC. Corte bonito pro meu evento ❤️",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Jeferson Moreira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente profissional fui bem atendido corta o cabelo muito bem com uma ótima equipe .",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Vinícius Freitas",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Legal bom corte",
+   "resposta_dono": "Obrigado 🙏 …"
+  },
+  {
+   "autor": "crislanny Maria",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Foi ótimo amei meu corte de cabelo,são muito gentil.",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Aryel Gonçalves",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Nota mil. Excelente barbearia com ótimos profissionais 👏👏👏 atendimento de qualidade e ambiente agradável",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Leandro Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Pra mim a melhor de forquilinhas obrigado meus amigos pelo atendimento top sempre Deus abençoe.",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Byanca Morais",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Super indico. Galera gente boa, bom atendimento. Tá de parabéns.",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "RAFAEL Tavares",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top .corte excelente\nAtendimento de qualidade 👏🏽",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "bernardi farias",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelentes profissionais",
+   "resposta_dono": "🙏🔝🔝✅ …"
+  },
+  {
+   "autor": "Gabriel Alves Da Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Brabo de mais, cada corte é uma lendária que ele manda",
+   "resposta_dono": "Obrigada 😊😃 …"
+  },
+  {
+   "autor": "Luis Perez",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Excelente atendimento 👍🏼",
+   "resposta_dono": "Obrigada Luís volte sempre🙏🔝✅ …"
+  },
+  {
+   "autor": "MARCELO VARGAS",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Os Magos do cortes e outras, Excelente atendimento, sai da barbearia na régua.",
+   "resposta_dono": "Muito obrigada meu parceiro ❤️🙏 …"
+  },
+  {
+   "autor": "Derickdavi18 Dk",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima barbearia, recomendo muito, ótimos cortes, ótimos barbeiros nota 10!",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Breno Pantoja",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O melhor da Forquilhinhas! Ótimo atendimento, ambiente agradável e profissionais altamente qualificados.",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Lucas Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito top,barbeiro muito profissional. Recomendo",
+   "resposta_dono": "Muinto obrigado e volte sempre ❤️🙌 …"
+  },
+  {
+   "autor": "Mauro Bruschi",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito atenciosos, ótimos profissionais, nota 1000!!!",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Elisandro Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Vem no melhor barbeiro da região 🙏🏽🥇\nEstilo mix 🥇",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "Cristina Silva",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Exelente",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "vickson pires",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente, ótimo profissional..",
+   "resposta_dono": "Obrigada pela preferência volte sempre. ☺️🙌🙌 …"
+  },
+  {
+   "autor": "Maurício João erdmam",
+   "nota": 5,
+   "data": "Editado 3 meses atrás",
+   "texto": "Ótimos profissionais recomendo",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Everton Nunes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbearia de São José, pode ir certo que é sucesso!!!!",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "Ramiro Santos",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Volto sempre 👏👏👏👏👏👏🚀",
+   "resposta_dono": "Show obrigado Ramiro estamos sempre buscando melhorar pra melhor te servir ✅🙏🔝 …"
+  },
+  {
+   "autor": "Cleo Ribeiro",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Muito bom 🥰",
+   "resposta_dono": "Muinto obrigado Cléo por sua preferência. estamos sempre pensando em melhorar sempre para lhe atender sempre evoluindo 🙏✅ …"
+  },
+  {
+   "autor": "PREDO",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Bom dms, os barbeiros são gente boa dms",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Anyel Vargas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barberia top corte excelente!!",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Bruno Rodrigues",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor atendimento,  super detalhista.",
+   "resposta_dono": "Muinto obrigado e volte sempre ❤️🙌 …"
+  },
+  {
+   "autor": "Joao Victor",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top, altos atendimento!",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "Bruno Nascimento",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top demais pode ir sem erro",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Bruno Martins",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito  top bom atendimento  ótimo  trabalho",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Ágatha Pereira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor corte da região 😎",
+   "resposta_dono": "Muito obrigada amigo 😊🙏 …"
+  },
+  {
+   "autor": "Jackson Pereira da Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Serviço top demais!",
+   "resposta_dono": "Obrigada 😊😃 …"
+  },
+  {
+   "autor": "Diego Santos",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Barbearia top! A melhor da região 👏🏽👏🏽👏🏽👏🏽",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Palhaço Lopes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo mtt bom os cortes",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "Demison Patric",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima barbearia, mas top de forquilhanhas",
+   "resposta_dono": "Muinto obrigadaaa ❤️🙌 …"
+  },
+  {
+   "autor": "Marcelo Natt",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Bons profissionais e ótimo atendimento",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "paulo lima",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento e trabalho excelente.",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Jeovane !!!",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "muito bem atendido.",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "vitor machado",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Atendimento excelente, recomendo.",
+   "resposta_dono": "Obrigada 🙌❤️ …"
+  },
+  {
+   "autor": "Gustavo Souza",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Serviço excelente,  atendimento diferenciado",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "Danilo Milton",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo trabalho",
+   "resposta_dono": "💈🙌 …"
+  },
+  {
+   "autor": "Summer Secry",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Sabem muito, cortam d+🔥🔥🔥🔥",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Matheus Costa",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Exlente trabalho gostei indico",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "João Paulo Carneiro (Jp)",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento e ótimo trabalho 📏💈",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Larice Mercedes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Bom atendimento, gostei muito",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Wanderson Castro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Os cara são TOP\n👏👏",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Lucas Horatz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "muito bom!! recomendo",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "ROBERTO GABRIEL",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Nota 10",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Gustavo henrique Fernandes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Bom Dms o corte",
+   "resposta_dono": "Obrigada 🙌❤️ …"
+  },
+  {
+   "autor": "felipe placido aguiar",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Muito bom",
+   "resposta_dono": "Muinto obrigadaaa ❤️🙌 …"
+  },
+  {
+   "autor": "adalto Pereira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Too... super indico",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Claudinei Moraes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo proficonal",
+   "resposta_dono": "Muinto obrigadaaa ❤️🙌 …"
+  },
+  {
+   "autor": "Alexandre Campanha",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Otimo atendimento excelente",
+   "resposta_dono": "Obrigada 😸 …"
+  },
+  {
+   "autor": "Matheus Viana",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente",
+   "resposta_dono": "Muinto obrigado e volte sempre ❤️🙌 …"
+  },
+  {
+   "autor": "Tiago Mota",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": "Obrigada 😃 …"
+  },
+  {
+   "autor": "José Marcos Cruz Lima",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top top",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Rafael do nascimento Silva Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Trabalha incrível!!",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "Igor Mota",
+   "nota": 5,
+   "data": "Editado 4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 😸 …"
+  },
+  {
+   "autor": "Luis Phelipy",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "Elison Lemos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 😃😊 …"
+  },
+  {
+   "autor": "ana carolina",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "excelentes!!",
+   "resposta_dono": "Obrigada 🙌❤️ …"
+  },
+  {
+   "autor": "Americo Moraes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Top",
+   "resposta_dono": "Muinto obrigadaaa ❤️🙌 …"
+  },
+  {
+   "autor": "VyTor MarTinns",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento...",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Mateo Alejandro Mat",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Corte excelente, altamente recomendado. Nota 10!",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Nahu Rxz",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Só qualidade 🫴💈",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Caio Abreu",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muinto obrigado e volte sempre ❤️🙌 …"
+  },
+  {
+   "autor": "Tauana Mota gonzaga",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 😸☺️ …"
+  },
+  {
+   "autor": "Felipe Longuen",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada"
+  },
+  {
+   "autor": "Aclecio Vieira",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada"
+  },
+  {
+   "autor": "diemerson santos (Dih)",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "Anderson de lima",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Marcos Medeiros",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Mateus Silva",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sebastian Pedroza",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "Show, obrigado Sebastian🙏✅ …"
+  },
+  {
+   "autor": "Felipe Oliveira",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada por sua preferência Felipe 🔝🙏✅ …"
+  },
+  {
+   "autor": "Yannier Pastrano",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🤠 …"
+  },
+  {
+   "autor": "Alan Cristian",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙏 …"
+  },
+  {
+   "autor": "Ruan Mello",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙏 …"
+  },
+  {
+   "autor": "Dann Almeida",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "🙌💈 …"
+  },
+  {
+   "autor": "Rafael 2",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 😊☺️ …"
+  },
+  {
+   "autor": "Iraci Mello",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 😊😊 …"
+  },
+  {
+   "autor": "Talita Soares",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muinto obrigado e volte sempre ❤️🙌 …"
+  },
+  {
+   "autor": "Sandro Lima",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada"
+  },
+  {
+   "autor": "Kaio Moura",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "WG Som",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙌🙏 …"
+  },
+  {
+   "autor": "Marcos Gomes",
+   "nota": 4,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙌❤️ …"
+  },
+  {
+   "autor": "Marcos Dias",
+   "nota": 2,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada 🙌❤️ …"
+  },
+  {
+   "autor": "Flaviano Nunes",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "DuDuzinho'h Marlly",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Fernando Silva",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Thiago Andre Rodrigues",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Ilan Garcia",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muinto obrigadaaa ❤️🙌 …"
+  },
+  {
+   "autor": "Gustavo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muinto obrigadaaa ❤️🙌 …"
+  },
+  {
+   "autor": "Gabriel Quincoses",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Freak Tsuk",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Isaque Junior",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Marcos Henrique",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "marcelo dkDERICK O BEN10",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "marlon flores",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Braian Brito",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigada ❤️🙏 …"
+  },
+  {
+   "autor": "Francisco de Jesus Shaulim",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigada ❤️"
+  }
+ ]
+}

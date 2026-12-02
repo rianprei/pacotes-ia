@@ -1,0 +1,2304 @@
+{
+ "slug": "teixeira-barbearia",
+ "nome": "Teixeira Barbearia",
+ "categoria": "barbearia",
+ "endereco": "Teixeira barbearia - R. Koesa, N° 430 - Sl 03 - Kobrasol, São José - SC, 88102-310",
+ "bairro": "Kobrasol",
+ "cidade": "São José",
+ "telefone": "048999505167",
+ "whatsapp": "5548999505167",
+ "nota": 5,
+ "num_avaliacoes": 318,
+ "maps_url": "https://www.google.com/maps/place/Teixeira+Barbearia/data=!4m7!3m6!1s0x9527493b8f2afcbf:0x7813d505890355a4!8m2!3d-27.5899866!4d-48.6130011!16s%2Fg%2F11h84j7gg2!19sChIJv_wqjztJJ5URpFUDiQXVE3g?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [
+  "trinks.com"
+ ],
+ "horarios": [
+  "segunda-feira: 09:00–20:00",
+  "terça-feira: 09:00–20:00",
+  "quarta-feira: 09:00–20:00",
+  "quinta-feira: 09:00–20:00",
+  "sexta-feira: 09:00–20:00",
+  "sábado: 08:00–14:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T_fcxtALxyRT6jBN5JXH_UnqsVwPB7PhLLunlMFFAI7CwyiZJsFMk3w9CaVEPocHorPDY4Uh4xKXVu3mKeWNNejQgPJonnSpFstoEjvBrral61mIROIzHPHGX2zddjAydfufZ0mnsxIAGu=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S4xA-rk2gmwErppt2kk31XqwhcC5vFhqfadgNisrZPzxhf1RTfRRhncSqjOJ3kx8vS907Zvx3iu5eFEFhBopFaWZPK4AbnajQ1Tt-C6cHVKoSzsvzHDq2Gh5SEZzPw2N9bKOVTl_dvIomp=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Solr9SlwADVE2jmSQ_EDh1mcwmcLbbxmNCMySGP3Bms0b9kyYNd5481V-tdUosN7nRIRRbKLWeGLPRsduoyNZ0gwrFBE9N-12iHPNksbcWL3GLbgT3tOsCD6fH4gV8GAr0PPlwo8Uhh7U=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SMpVtcyXIKaAB7eqqMmJO7AypeQxgxkDIlVY5B3CkKcppKmFTi29nwIK8a-NiMOamyWizZKkO0NFuzksYnCX5S8OrafBaUrobt2nkLxO0YIXhN_izzaNuSBBSZoUPNdAkFeeyFv0926oah=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RBGA8vebfhi_ST9ahOz_hY4FwCdLv22q8JN6zNFmXf-pxUu7sjPiaQiV8N5f6eilvSznqWZKXcmXOl9OY_pPWKmSJO69Mq1ihxKf7yvbG88_5ZTp5D6RZkUP-0_gLm0Inc9gV_NsNfUWjv=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SF8gioeyEzosUHik66IXKD2Jnm0M6Euh0lcPTgZDr9E8k67la37EF7IBqKBgarPfDwU4Qtl6uWkF-_XTY_Yh0XIquGbk2PHOVn697pGVdpANJmJutf4FP4eDjcZajy_q6ykt7z_Bykrha4=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qy0A97RKbpiVnjevEa87OWJtA2mPKXA1_uQm7cDreJRPIzr9b7ywWfP9ITLXXTo0FxnoJNrmEBb8Ii4YzMbxoPlrlJF9EyBQ-I1eyT5cf2IH7tAA4ETm8mN4ORZNNkc5CdcFwm4u6KpVb4=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q98fG7YJm0FcnT2FVBoYXTjzuqJkyL-ZMSCAit6P1B7VyXHolBrcQ7HiuNTOQ5v5BjMnj_ye0fyDQL3Z05hN8RlMxV0z0TERgcCeK-lhJ83IkXbdNcZSf1cC1Hub0xJxEYnYNNw-WQ8M6f=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R3PRwOesAeQXSYR3tmKn57O_Wk9qozLycwNIqvJTAJipYo4u75jeznlCg2NNaO7aWPO1ZXFVyCkUfQKnktJimKDE_2HzQXwXxS8dJixH1r6XYQaQF8Rt8ujQttd7NbkmZRjwP2cyNtiIaN=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SsJXm3VFs4SCyQkc8Ni-6ni6anc8rJRvMXDZ7Z1TwX-XTPgMzNP9k_KId0YvLE206gbL7J2vLHdZ32yDSLj5qVyuC21bjYfJCQCcaeDpLJ48zTU8IfFJnYysAxrLYxaG7AA5XWY6HbF3c=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RFlXiwQP1Kf6voODuxIZ_yNaDs651xpZdT06iiQlVTvm5XPqlbT-tuagKQeq2Z0QnQ93GOvoMlGisS2WDQsV9zQExjdY5D-xo58f-tEgDlVHxpsF9E13-nRitmAA0Z0e23XvSBcEonor2t=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tlh5mHmAu30WU17VVpmgP_DRja3Z39knlaNjQGUciVa2uzRBhI2Hl2rBf1FfOqxQOxJR1Gay0ZZ4IGSMEKAA0E5WirKGBAnc_AnIH8xf_BmiVH0cnPL-HQfwlovpV2zT8GwA5VkbV2lIbF=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Dilma Koerich",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "⭐⭐⭐⭐⭐\n\nSimplesmente uma das melhores barbearias que existem! Conheço o Jean há 7 anos e, durante todo esse tempo, além de construirmos uma grande amizade, pude acompanhar de perto o profissionalismo, a dedicação e o talento que ele tem no que faz. É um profissional diferenciado, que realmente entende do assunto, presta atenção em cada detalhe e faz questão de entregar sempre o melhor resultado.\n\nO estabelecimento também merece todos os elogios! Ambiente excelente, muito bem organizado, confortável, atendimento de primeira e uma experiência que vai muito além de simplesmente cortar o cabelo. Dá para perceber o cuidado, a dedicação e a qualidade em cada detalhe, desde a recepção até o resultado final.\n\nÉ muito bom ver um profissional tão competente fazendo o que gosta em um lugar que acompanha esse mesmo padrão de excelência. Recomendo de olhos fechados para quem procura qualidade, profissionalismo e um atendimento diferenciado. Parabéns ao Jean e a toda a equipe pelo excelente trabalho! Sucesso sempre, vocês merecem! 👏🏼🔥",
+   "resposta_dono": "Nossa nós falta palavras para agradecer enorme carinho! \nMuito obrigado pela preferência. 🙏🏼🥹 …"
+  },
+  {
+   "autor": "Jorge Luiz Becker Júnior",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Excelente profissional! Corto o cabelo com o Jean faz muitos anos e o padrão é sempre o mesmo: atendimento top, corte muito preciso e eficiência total. Quem procura um barbeiro de confiança, pode ir sem medo. 5 estrelas!",
+   "resposta_dono": "Obrigado Jorge 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Charles Zander (TZ PRIME IMÓVEIS)",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento espetacular, resenha nota 10 além do corte da barba ser muito profissional!\nParabéns a toda equipe da Teixeira Barenatia e meu barbeio Jeff 🫡",
+   "resposta_dono": "Obrigado Charles \nÉ sempre um prazer sua presença em nossa Barbearia! Tmj 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Daniel",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Barbearia nota 10!💈✂️ Atendimento top demais! 👏🔥\nMuito profissionalismo, pontualidade e um ambiente muito organizado e agradável. Recomendo. ⭐⭐⭐⭐⭐",
+   "resposta_dono": "Valeu Daniel! Muito obrigado pela preferência 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Edu Orviedo",
+   "nota": 5,
+   "data": "uma semana atrás",
+   "texto": "Muito boa!!!!\nMelhor da região, atendimento top e o corte é melhor de todos",
+   "resposta_dono": "Valeu Edu 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Edson José do Nascimento",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo ambiente!  Com som de qualidade.Bom atendimento. Profissionais de qualidade. Trabalham com agendamento de horário! Mas tem pronto atendimento também! Enquanto espera, sugerem o café novinho, ou uma cerveja servida a menos de 4,0 graus! Vale a pena conferir! Local de fácil acesso, com estacionamento. Vai deixar passar! Acredito que não! Bora lá!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lineu Rocha",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "SENSACIONAL A EXPERIÊNCIA QUE TENHO ALI. Atendimento, resultado no serviço. Super recomendo",
+   "resposta_dono": "Obrigado Lineu, sempre um prazer atender você !"
+  },
+  {
+   "autor": "Thiago Reis",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "O mano manda muito bemm, super atencioso e prestativo, que Deus abençoe sempre 🙏🙏🚀🚀",
+   "resposta_dono": "Valeu Thiago, muito obrigado! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Alexandre Pickler",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente, só corto o cabelo com eles há anos.\nRecomendo",
+   "resposta_dono": "Muito obrigado pela preferência Alexandre. 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Xandao Souza",
+   "nota": 5,
+   "data": "4 semanas atrás",
+   "texto": "O Jef é muito profissional e o atendimento VIP… Já virei cliente 🙌🙌",
+   "resposta_dono": "Valeu, Xandão!"
+  },
+  {
+   "autor": "caue dds",
+   "nota": 5,
+   "data": "4 semanas atrás",
+   "texto": "Ambiente muito bom, Jean e Jeferson otimos profissionais",
+   "resposta_dono": "Valeu Cauê 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Altamiro Pires",
+   "nota": 5,
+   "data": "Editado um mês atrás",
+   "texto": "O atendimento é de excelente qualidade, o serviço é muito bom, uma extensão de sua casa , lugar de respeito e profissionais de alta categoria!!!",
+   "resposta_dono": "Obrigado Altamiro 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Ricardo Medeiros",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Atendimento maravilhoso, profissional qualificado!! Melhor barbearia\nCerveja geladinha",
+   "resposta_dono": "Valeu Ricardo 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Victor Hugo Rodrigues",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Meu corte é sempre com o Jean (dono da barbearia) e o cara é fera, possui experiência de anos.",
+   "resposta_dono": "Valeu, muito obrigado! \n☺️"
+  },
+  {
+   "autor": "Royquener Reuter",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Sou cliente a muitos anos... sempre sou muito bem recebido, o ambiente é tranquilo e o atendimento faz você se sentir à vontade; além disso, a qualidade do serviço é excelente. A Fran me atende com muito capricho e atenção aos detalhes, então pra mim já virou meu lugar fixo e recomendo sem pensar duas vezes.",
+   "resposta_dono": "Valeu Royquener… sua preferência é uma exclusividade que temos muita satisfação em ter! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Rodrigo Luiz Duarte",
+   "nota": 5,
+   "data": "Editado 4 semanas atrás",
+   "texto": "Atendimento excelente, profissionais atenciosos, educados e ambiente agradável. E o mais importante, o serviço é impecável.\nRecomendo.",
+   "resposta_dono": "Muito obrigado pela preferência Rodrigo, valeu!"
+  },
+  {
+   "autor": "Thiago de Andrade Corretor de seguros",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Sempre um excelente atendimento, com qualidade e profissionalismo.",
+   "resposta_dono": "Valeu meu amigo 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Rafa Moreno",
+   "nota": 5,
+   "data": "Editado um mês atrás",
+   "texto": "Aqui o tratamento é de primeira. Trabalho e atendimento maravilhosos.💪🏾",
+   "resposta_dono": "Obrigado Rafael 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Arthur Borges de Castro",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Atendimento de qualidade e serviço de excelência. Do agendamento ao resultado final, experiência única! A Fran é demais e trabalha bem demais, expert no que faz e mostra esse resultado nos cortes, além de ser muito gente boa! Não penso duas vezes em indicar a Barbearia Teixeira! Tamo junto! 🤘",
+   "resposta_dono": "Valeuuuuu, muito obrigado ☺️ \nSim! \nA Fran é a Golden Barber Girl 🤩 …"
+  },
+  {
+   "autor": "Luis Weiss",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "O melhor barbeiro que ja fui. Lugar limpo e organizo.",
+   "resposta_dono": "Valeu Luis 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Joao Carlos mariano",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Sou cliente da Barbearia Teixeira há mais de 7 anos, e só tenho elogios! Sempre faço minha barba com eles e também levo meu filho Lorenzo, de 10 anos, para cortar o cabelo. Desde o primeiro atendimento, fomos muito bem recebidos por toda a equipe — sempre com atenção, profissionalismo e um clima super acolhedor. É aquele tipo de lugar que a gente confia e indica de olhos fechados. Recomendo muito!",
+   "resposta_dono": "Muito obrigado João! 🙏🏼🧔🏻‍♂️\nSempre procuramos melhorar!  …"
+  },
+  {
+   "autor": "Leônidas Cardoso",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Excelente experiência, música agradável e ótimo atendimento",
+   "resposta_dono": "👏🏼👏🏼👏🏼🧔🏻‍♂️ Obrigado!  …"
+  },
+  {
+   "autor": "Felipe Proença",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Show de bola\nAtendimento perfeito\nTodos de parabens",
+   "resposta_dono": "Obrigado Proença 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Rudy Coelho",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "Jeferson corta muito bem, atendimento top",
+   "resposta_dono": "Valeu Rudy 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Beto Berns",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Sou cliente da Barbearia tem aproximadamente dois anos. Sempre fui muito bem atendido, pelo Jeff, pela Fran e em especial ao Jean. Todos excelentes profissionais, trabalham com carisma e atentos aos anseios do cliente para deixar o cabelo e a barba mais próximo do que desejamos.",
+   "resposta_dono": "Muito obrigado pela sua preferência e satisfação! \nTrabalhamos para sempre proporcionar a melhor experiência. 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Rodrigo Silva Porto",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Excelente lugar... Profissionais de qualidade, serviço diferenciado e ambiente confortável. Frequento a Teixeira Barbearia desde que nasci e recomendo 😉👍👊",
+   "resposta_dono": "Nosso amigo Porto… \nÉ um prazer inenarrável a sua presença na Teixeira Barbearia, valeu muito obrigado!"
+  },
+  {
+   "autor": "Antonio Luiz Nunes Teixeira",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Super indico. Essa questão da estética, o visual, a aparência é algo bem pessoal e não é fácil encontrar profissionais adequados aos mais variados perfis individuais. Por isso mesmo fico muito a vontade em indicar a Teixeira Barbearia pois e contarei ali profissionais realmente envolvidos em atender a contento a busca dos clientes.\nParabéns pela dedicação e profissionalismo!",
+   "resposta_dono": "Muito obrigado seu Antonio valeu pela confiança 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Eric",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Quero deixar meu agradecimento à Teixeira Barbearia pelo excelente atendimento de sempre. Um agradecimento especial ao Jean, que manda muito bem no corte e sempre entrega um trabalho impecável. Profissionalismo, atenção e qualidade que fazem toda a diferença. Recomendo demais!",
+   "resposta_dono": "Muito obrigado Eric!!! \nNão é só uma questão de atendimento é uma questão de prazer no que fazemos entregamos aos nossos clientes amigos! \nValeu pela avaliação você é um carinha excepcional 👏🏼👏🏼👏🏼🧔🏻‍♂️"
+  },
+  {
+   "autor": "Brendho Oliveira",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "muito bom, recomendo! Barbeiro Jeferson",
+   "resposta_dono": "Valeu Brendho, muito obrigado!"
+  },
+  {
+   "autor": "João Queiroz",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "A Fran é sensacional, os melhores cortes que eu já tive foi ela que fez. O ambiente é muito bom, todos os barbeiros dão receptivos e alegres.",
+   "resposta_dono": "Valeu João 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Francisco Santos Araujo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "A Barbearia Teixeira é simplesmente impecável em todos os aspectos!\n\nAmbiente: o espaço é espetacularmente aconchegante e funcional, com uma atmosfera que transmite conforto e estilo. A música ambiente é de muito bom gosto, deixando a experiência ainda mais agradável.\n\nAtendimento: excelente em todos os sentidos. Os profissionais são altamente capacitados, atenciosos e extremamente detalhistas, sempre preocupados em entregar o melhor resultado. Dá para perceber o cuidado em cada atendimento.\n\nLocalização: perfeita! A barbearia está em um ponto privilegiado no Kobrasol, de fácil acesso e próxima a tudo.\n\nAgendamento: muito prático e moderno. O sistema de marcação via aplicativo funciona super bem e facilita bastante o dia a dia.\n\nNo geral, é uma experiência completa que une qualidade, conforto e praticidade. Super recomendo!",
+   "resposta_dono": "Nossa ficamos muito satisfeitos em transmitir essa sensação a todos nossos clientes! \nMuito obrigado ☺️"
+  },
+  {
+   "autor": "Consulta setimo",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "O lugar é muito bom, som ambiente!! Realmente são grandes profissionais. O Jeferson corta muito bem. Parabéns. Deus abençoe. Sem contar o louvor de fundo.",
+   "resposta_dono": "Top, muito obrigado pela sua confiança e avaliação 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Lucas Lee",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Jeff corta muito",
+   "resposta_dono": "Valeu Lucas, Jeff é o mestre das tesouras hehehe 🧙‍♂️ …"
+  },
+  {
+   "autor": "Ronaldo Guizardi",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Atendimento excelente, profissionais atenciosos, ambiente super agradável e transmite uma ótima energia. Serviço de altíssima qualidade. O trabalho da Fran é impecável. Recomendo!",
+   "resposta_dono": "Obrigado Ronaldo\nRealmente a Fran é nossa Golden Barber Girl 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "luiz.",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Otimo atendimento, todos os profissionais são educados e otimos cortando, local bonito e bem cuidado, realmente ums otima experiência",
+   "resposta_dono": "Valeu Luiz muito obrigado 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Eduardo Gonçalves de Oliveira",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Ótimo atendimento, gostei do corte!!",
+   "resposta_dono": "Valeu Eduardo, muito obrigado 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Mirian Ventura",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Amo o atendimento são profissionais maravilhosos, meu filho meu marido são clientes a um tempo desde o início o que me chamou mais atenção tratam todos clientes igualmente e o trabalho top .",
+   "resposta_dono": "Muito obrigado 😊  …"
+  },
+  {
+   "autor": "George Alexandre Schultz",
+   "nota": 5,
+   "data": "Editado 4 anos atrás",
+   "texto": "Pensa nuns Brothers gente boa! Excelente profissionais, bem localizado,  cerveja bem gelada e ambiente muito TOP!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Miranda",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente o local, inclusive com um louvor ambiente que fez toda a diferença. Parabéns a todos os trabalhadores no local em especial ao Jeferson, grande profissional na área. 👏🏼👏🏼",
+   "resposta_dono": "Obrigado Tiago!!!\n A música toca conforme o gosto do cliente 🙏🏼☺️ …"
+  },
+  {
+   "autor": "Nicolas Amaral",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Corto desde 2022 no mesmo lugar, Fran além de uma barbeira consegue ser uma amiga. Atendimento vip, muito rápido e deixa o visual lindo. ❤️",
+   "resposta_dono": "Obrigado Nicolas… 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Alexandre Leal",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Melhor barbearia de Florianópolis e São José. Excelente atendimento e profissionais muito experientes! E os melhores equipamentos e produtos do mercado!\nJean, Você é nota 1.000!",
+   "resposta_dono": "Muito Obrigado, Alexandre por compartilhar! \nÉ uma satisfação gigantesca proporcionar boas experiências! 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "André Luiz Silva",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Melhor lugar que cortei desde que cheguei em SC.\nO Jeferson é um profissional acima da média e muito gente boa. Recomendo demais!!!",
+   "resposta_dono": "Obrigado André!!! 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Alisson Tomaz",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Atendimento e profissionais excelentes. Recomendo",
+   "resposta_dono": "Muito obrigado Alisson 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Matheus Carbonari",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelente barbearia! Atendimento impecável, corte de cabelo de altíssima qualidade e ambiente muito acolhedor. Ótimos profissionais Fran, Jean e Jeferson. Recomendo a todos!",
+   "resposta_dono": "Valeu Matheus, muito obrigado pela sua confiança… nosso missão é proporcionar a melhor experiência para todos os nossos clientes!"
+  },
+  {
+   "autor": "Mauricio Gois",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Serviço excelente. Parabéns a toda a equipe desde organização com horários e capricho na execução e atendimento.",
+   "resposta_dono": "Essa avaliação vale milhões 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Marcio batalha",
+   "nota": 5,
+   "data": "4 semanas atrás",
+   "texto": "Excelente atendimento e ambiente top",
+   "resposta_dono": "Obrigado Marcio 🙋🏻‍♂️ …"
+  },
+  {
+   "autor": "Fabiano Nascimento",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Barbearia de qualidade, ambiente agradável e de excelente música.\nA Fran é ótima .. pode confiar no corte dela.\nJean que é o proprietário é muito gente boa.\nRecomendo 100%",
+   "resposta_dono": "Valeu Fabiano obrigado pela sua preferência👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Leonardo Bussolo Correia",
+   "nota": 5,
+   "data": "Editado 7 meses atrás",
+   "texto": "Melhor barbearia do Kobrasol! Menção honrosa ao barbeiro Jeferson! Excelente atendimento! Toda equipe e estrutura são excepcionais!",
+   "resposta_dono": "Que responsa a nossa 🙏🏼🧔🏻‍♂️ \nObrigado Leonardo!  …"
+  },
+  {
+   "autor": "Rafael Paladino",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "Atendimento sempre excelente!!",
+   "resposta_dono": "Obrigado meu amigo 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Fabio Silva",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Atendimento nota 10, ambiente climatizado, profissionais extremamente capacitados, em especial o atendimento da Franciele ( fran)",
+   "resposta_dono": "Muito obrigado Fabio \nA Fran é Sensacional ☺️"
+  },
+  {
+   "autor": "Andrei Longen",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Ótima experiência, do atendimento ao corte. Ambiente bem agradável, com som e climatizado. Valores justos. Levei uma pomada modeladora seca como extra.",
+   "resposta_dono": "Valeu Andrei, obrigado! 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Dione Dias Yachtlife",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Baita trabalho top e ambiente 1000",
+   "resposta_dono": "Obrigado Dione 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "PALOMA PRINCE",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Quero agradecer a Fran e o Jeferson pela empatia e profissionalismo.\nAmbos excelentes no atendimento.",
+   "resposta_dono": "Obrigado Paloma 🫶🏻🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "gabriel oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Sou cliente há quase 3 anos, semanalmente. O trabalho da Fran é impecável, do Jean também. O que mais curto é o acabamento final dos cortes, e a calma durante o atendimento. E dependendo do dia toca uma somzera lá. Abcc",
+   "resposta_dono": "Valeu Gabriel… agradecemos sempre sua presença e confiança no nosso trabalho. Muito Obrigado!\nEia eiiia eia é a rave do Teixeeeira ✌🏻🧔🏻‍♂️.      😅 …"
+  },
+  {
+   "autor": "Maicon Rodrigues Cristiano",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Todos na barbearia são sensacionais. O ambiente é excelente, acolhedor, e o atendimento é sempre profissional, com muita qualidade. O Jean, em especial, se destaca: é um profissional de excelência, realmente fora da curva.",
+   "resposta_dono": "Muito obrigado Maicon, agradecemos a suas palavras e a sua preferência pelo nosso estabelecimento é sempre um prazer recebê-lo!"
+  },
+  {
+   "autor": "ANDERSON BASTOS",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Ótimo serviço atenção e tempo",
+   "resposta_dono": "Obrigado Anderson! 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Fabiano Milian",
+   "nota": 5,
+   "data": "Editado 4 meses atrás",
+   "texto": "Bem localizado, ambiente bacana e profissionais top, 10.",
+   "resposta_dono": "Muito obrigado Fabiano!"
+  },
+  {
+   "autor": "Hericles Souza",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "A melhor barbearia da região, ótimos serviços, preços justos e equipe toppp, em especial minha barbeira Fran excelente profissional, só indico.",
+   "resposta_dono": "Muito obrigado Hericles \nAgradecemos pela sua preferência"
+  },
+  {
+   "autor": "Yuleandri Hernandez",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "O serviço sempre de 100pontos o pessoal bem preparado. Levei minha avó para cortar o cabelo e foi bem atendida pela Fran, TMB meu namorado já cortou várias vezes o cabelo e barba aí com diferentes pessoas e sempre fica mais gato. 💯 Pontos super recomendados",
+   "resposta_dono": "Ficamos muito felizes com a sua avaliação! Nosso compromisso é oferecer sempre um serviço de qualidade e ver você satisfeito nos motiva ainda mais. Até a próxima visita!"
+  },
+  {
+   "autor": "Ezequiel de Carvalho",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbearia incrível, ambiente organizado, clima agradável, o barbeiro Jefferson foi incrível em seu trabalho, apresentou muita técnica e aperfeiçoamento em degrades e cores na tesoura. A melhor barbearia de São José e região",
+   "resposta_dono": "👏🏻👏🏻👏🏻🧔🏻‍♂️ obrigado!  …"
+  },
+  {
+   "autor": "Eduardo Evangelista Vargas",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente experiência! Gostei muito do meu corte de cabelo e da barba. Ambiente agradável! O Teixeira é simpático e cordial. Cubas para lavar o cabelo integradas ao balcão em frente à cadeira. Não é preciso levantar da cadeira para lavar o cabelo. Recomendo fortemente!",
+   "resposta_dono": "Que ótimo saber que teve uma experiência tão positiva! Obrigado por compartilhar sua opinião. Estamos sempre prontos para atender você da melhor maneira possível. Volte sempre!"
+  },
+  {
+   "autor": "ARLM",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Os barbeiros são super gente boa, o corte é ótimo eles fazem do jeitinho q vc quer",
+   "resposta_dono": "Valeu muito obrigado!"
+  },
+  {
+   "autor": "LYNDON JOHNSON ROCHA LEITE",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ambiente acolhedor/ profissionais excelentes e competentes/ otima localizacao para estacionar/ super indico ♡♡♡♡",
+   "resposta_dono": "Muito obrigado Lyndon \nAgradecemos sua preferência 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "André Loch dos Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor atendimento da região, preço justo, profissionais super qualificados e atentos ao cliente.",
+   "resposta_dono": "Obrigado pela confiança! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Rodger Junkes",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Melhor barbearia que já fui. Atendimento sensacional… preço justo e ambiente ótimo.\nRecomendo a todos.",
+   "resposta_dono": "Obrigado Rodger 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Fernando Borges",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Melhor barbearia da cidade, vai por mim! O ambiente sempre ótimo e descontraído e os profissionais excelentes.",
+   "resposta_dono": "Muito obrigado Fernando agradecemos a sua preferência!"
+  },
+  {
+   "autor": "marcelo barreto gonçalves",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Profissionais altamente qualificados, ambiente limpo e animado, recomendo com empenho este lugar.",
+   "resposta_dono": "Grande Marcelo, muito obrigado por sua preferência! 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Guilherme Sarasa",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Atendimento excelente, corte sempre muito bem feito. Recomendo!",
+   "resposta_dono": "Valeu Guilherme muito obrigado 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Rodrigo De Boni Petrocchi",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente muito agradável. Sou cliente fiel a anos.\nSaio do centro de Florianópolis ser atendido em Campinas.",
+   "resposta_dono": "Obrigado pela confiança! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Kaian Petter",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Barbearia bem aconchegante e moderna, com profissionais bem qualificados para fazer o trabalho, pessoal educado e comunicativo com os clientes, super recomendo",
+   "resposta_dono": "Muito obrigado Kaian \nAgradecemos sua preferência 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Ligia Marinho",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "O atendimento é ótimo e os profissionais são muito atenciosos.♥️♥️♥️",
+   "resposta_dono": "Muito obrigado pela confiança! \nNós quem agradecemos 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "robson martins ribeiro",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Excelentes  profissionais e lugar limpo e descontraído...\nSuper recomendo...",
+   "resposta_dono": "Valeu Robson \nObrigado 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "LUCAS BILDHAUER",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Barbearia nota 10! Atendimento muito bom e o corte fica perfeito.",
+   "resposta_dono": "Obrigado Lucas! 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Morgana Müller",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ótimos profissionais ambiente agradável música boa e atendimento qualificado!",
+   "resposta_dono": "Muito obrigado 🫶🏻🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Emerson Cardoso",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Melhor barbearia da região... A equipe muito boa e atendimento otimo. RECOMENDO",
+   "resposta_dono": "Obrigado Emerson 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Everton Alves",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Super indico.\nExcelentes profissionais e ótimo ambiente",
+   "resposta_dono": "Valeu Everton muito obrigado!"
+  },
+  {
+   "autor": "Alexander Marcelino",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Sabe quando você acaba se mudando pra longe do profissional que atendia bem, e fica sem saber onde ir por ter medo de não ficar bom? Então, pode ir pra Teixeira sem medo caras e garotas. O atendimento é bem bacana, super friendly, assim como o ambiente todo e a música. A Franciele fez meu cabelo e barba e saí extremamente satisfeito com o resultado e com o tratamento. Indico e voltarei sempre.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rogerio Alves",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelente atendimento, profissional experiente. Ótimo ambiente.",
+   "resposta_dono": "Obrigado Rogério 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Fernando Vedana",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Bom atendimento. Excelentes profissionais.\nParabéns 👏",
+   "resposta_dono": "Obrigado Fernando!"
+  },
+  {
+   "autor": "Alex Dizzi",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Eu tenho caso de amor com a Teixeira, pois há 8 anos que moro em Florianópolis e não tinha vivido uma experiência tão bacana!\nO ambiente é espetacular, os barbeiros esbanjam talento. Aquela cerveja gelada fecha tudo com chave de ouro! Posso ser suspeito pra falar mais resultado está na foto. Aquele cabelo perfeito na régua existe aqui na Teixeira!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Elnatã Cruz",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "7 meses em São José, buscando um barbeiro de qualidade que atenda as mudança mensais que faço no meu corte 😅\nFui muito bem recebido, o ambiente agradavel, assim como o barbeiro preparado e rapido.\nO primeiro corte foi uma experiência e tanto, com certeza já se tornou minha referencia.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fabio Pirath",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Profissionais excepcionais, ambiente acolhedor e serviço toppp!!!!!",
+   "resposta_dono": "Muito obrigado Fabio 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Roberto Silva",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "A melhor barbearia da cidade.",
+   "resposta_dono": "Valeu Roberto meu amigão ✌🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Claudia Cruz",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelente ambiente, profissionais impecáveis em especial a Fran.",
+   "resposta_dono": "Muito obrigado ficamos felizes! \nRealmente a Fran é nossa Barber Girl Gold 🤩 …"
+  },
+  {
+   "autor": "Vinicius Klippel",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Fran faz um trabalho impecável! Todos educados e atenciosos!",
+   "resposta_dono": "Obrigado ☺️"
+  },
+  {
+   "autor": "robson marcuzzo",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótima experiência! Fiz a sessão de cone hindu com o barbeiro Jean Carlos, pois estava com o ouvido obstruído e o resultado veio no dia seguinte. Recomendo a barbearia!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luan Macedo de Oliveira",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Ambiente agradável, preço justo e muita qualidade!",
+   "resposta_dono": "Valeu Luan 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Duane Martinez",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo ambiente, ótimo profissional, me atendeu antes do horário marcado, foi muito simpático e corta muito bem ! Super recomendo a Barbearia Teixeira 😌✌🏼",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafa Comim",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente serviço e atendimento. Ótimo corte de cabelo tanto com máquina quanto com tesoura. Ambiente limpo e organizado. Boa disponibilidade de horários e profissionais com preço justo. Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pedro Henrique Capolla",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento, profissionais capacitados, realmente cuidam dos clientes, ambiente aconchegante e familiar.",
+   "resposta_dono": "Que satisfação receber sua avaliação! Nosso objetivo é sempre proporcionar uma experiência incrível. Será um prazer recebê-lo novamente!"
+  },
+  {
+   "autor": "Silva Gomes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito atenciosos e organizados, ambiente muito bom e com ótimos profissionais",
+   "resposta_dono": "Muito obrigado, agradecemos sua preferência! 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Guilherme araujo de souza",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Excelente atendimento ….",
+   "resposta_dono": "Muito obrigado Guilherme 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Bruno Schlickmann",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente tranquilo e atendimento perfeito. Barbeiro Jean Carlos muito bom e detalhista, corte perfeito. Gostei muito, ganhou um cliente.",
+   "resposta_dono": "Obrigado 🧔🏻‍♂️👍🏼 \nTmj meu amigo!  …"
+  },
+  {
+   "autor": "POSTOS VIVIANE",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "O pessoal são bem atenciosos eu super recomendo",
+   "resposta_dono": "Muito obrigado pela preferência!"
+  },
+  {
+   "autor": "Jose Amilto Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Já sou cliente do Kesley de longa data, nele eu confio! Sua barbearia é ótima, lugar super bacana, não dá vontade de sair de lá, o ambiente é muito confortavel e aconchegante, e a equipe de profissionais é fera, sem falar do atendimento que é com certeza diferenciado. Eu recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "aecio bousfield",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Melhor barbearia da região 🙏🙏🙏🙏",
+   "resposta_dono": "Obrigado pela preferência meu amigo! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "juca juca",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Local muito agradável! Profissionais de ótima qualidade! Certamente é um momento de relaxamento do cliente, uma terapia. Um salve especial ao Profissional Jean!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Adamo Dias",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Já sou cliente do Kesley, meu barbeiro e cabelereiro top, muito antes dele abrir sua barbearia. Seu atendimento é sempre impecável e o trabalho extremamente profissional! Desejo vida longa e muito sucesso à Barbearia Teixeira!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isaac A. S. Junior",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Barbeira Fran manda bem demais. Muito caprichosa e sabe muito.",
+   "resposta_dono": "Muito obrigado ☺️"
+  },
+  {
+   "autor": "Gleydson Correa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Profissionais excelentes, Quer deixar na régua, padrão fifa é com eles mesmo. O melhor atendimento de SC, Sem dúvidas.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lincohn Rosa",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Daora! Ambiente moderno, profissionais experts e ótimo atendimento! Sempre atendendo as expectativas. Eu recomendo 💈😉",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Alves",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "lugar perfeito e barbeiros super profissionais e gentis!!! jean foi quem cortou meu cabelo hoje e ficou toppp!!!! recomendo super.",
+   "resposta_dono": "Muito obrigado pela sua avaliação! Cada cliente satisfeito é nossa maior recompensa. Estamos sempre buscando superar suas expectativas. Até a próxima!"
+  },
+  {
+   "autor": "L A.",
+   "nota": 5,
+   "data": "Editado 10 meses atrás",
+   "texto": "Jean é o cara, melhor barbearia! Atendimento 1000, profissionalismo, qualidade e cerveja gelada. Quando conheci eu morava perto. Hoje moro longe e faço questão de me deslocar até lá para ter um serviço de qualidade e confiança. Recomendo!",
+   "resposta_dono": "Aiii sim!!! Obrigado 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Roberto Krüger",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Serviço de primeira! Profissionais excelentes! De quebra, se vc precisar dar um up no ânimo, é só passar lá que a risada é garantida! Haha",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Weuller Carvalho",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Os melhores de São José, atendimento diferenciado 👏🏻🔥🚀",
+   "resposta_dono": "Obrigado Weuller 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Luan Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Barbearia de ponta. Atendimento único e fácil agendamento através do aplicativo Trinks. Excelentes profissionais, bom papo e cerveja gelada.",
+   "resposta_dono": "Muito Obrigado Luan \nÉ sempre um prazer inenarrável te receber em nossa casa! \nSempre uma troca de ideias ótima. \nTmj 👊🏻🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "alexandre ribas",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Local excelente, super profissional, recomendo, atendimento e qualidade  nota 10...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Zimmermann",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Trabalho excelente! Ambiente agradável, serviço de primeira, sem contar que ainda tem café e cerveja de brinde!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cristiano Sousa",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Serviço top  , com um excelente atendimento recomendo......",
+   "resposta_dono": "Muito obrigado pela sua preferência Cristiano! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Karin Tatiana",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ótimo atendimento. Pontualidade, cordialidade e profissionalismo.",
+   "resposta_dono": "Muito obrigado Karin agradecemos sua preferência!"
+  },
+  {
+   "autor": "Alexandre Matos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Como eu corto meu cabelo somente com tesoura ( quem me conhece sabe que meu pai foi referência em corte masculino na Ilha), recomendo o Cris, habilidoso com a tesoura e atencioso,virou meu barbeiro.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Kainan Weber",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Excelente lugar, bom atendimento e bom serviço",
+   "resposta_dono": "Valeu Kainan, muito obrigado!"
+  },
+  {
+   "autor": "Navarro Brisolara",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Local moderno, equipe competente, sem as frescuras dessas barbearias de hoje...para quem quer ter um atendimento premium, preço ótimo e cordialidade, a melhor da cidade!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Ramos",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": "Obrigado Rafael! 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": ".Acassio Frota",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente atendimento e estrutura!\nRecomendo muito, ótimos preços e serviços",
+   "resposta_dono": "Estamos aqui para melhor lhe atender e deixar seu visual no melhor momento, volte sempre! 🧔🏻‍♂️👊🏻 …"
+  },
+  {
+   "autor": "P&G - Hugo Görtz",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Pontuais e super atenciosos. Parabéns !",
+   "resposta_dono": "Valeu seu Hugo muito obrigado!"
+  },
+  {
+   "autor": "Rui Martins",
+   "nota": 5,
+   "data": "Editado 5 anos atrás",
+   "texto": "Fui novamente, atendimento nota 10, super higiênico e a cerveja trincando, podem conferir. O Dono Jean, super solícito. Mais que indico.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Pacheco",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Profissionalismo nota 10. Sabem atender bem.",
+   "resposta_dono": "Muito obrigado Marcelo!"
+  },
+  {
+   "autor": "igor Oliveira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Satisfação garantida! Lugar bacana, ótimo atendimento, preço honesto, serviço de primeira. e com estacionamento. Super recomendo...",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iosef stuart",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Ambiente top com profissionais de qualidade.",
+   "resposta_dono": "Valeu Iosef ✌🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Marcos Silva",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelente atendimento, ambiente agradável, top",
+   "resposta_dono": "Muito obrigado Marcos\nAgradecemos pela confiança"
+  },
+  {
+   "autor": "Bianca Donini",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelentes profissionais, sempre muito bem atendida!",
+   "resposta_dono": "Muito obrigado pela preferência Bianca 👏🏻👏🏻👏🏻🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "joao Moyses Jorge filho",
+   "nota": 4,
+   "data": "4 anos atrás",
+   "texto": "Excelente local para a refeição de sábado, o buffet muito bem calibrado aos gostos exigentes, o valor dentro dentro da normalidade do que é cobrado.",
+   "resposta_dono": "Olá, por gentileza somos uma Barbearia não um restaurante!"
+  },
+  {
+   "autor": "Kassiano Goras Consultor Imobiliário",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Incrível experiência.",
+   "resposta_dono": "Obrigado pela presença Kassiano! 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "José Ricardo De Medeiros filho",
+   "nota": 5,
+   "data": "Editado 8 meses atrás",
+   "texto": "Melhor barbearia de Campinas São José\nJean ótimo profissional",
+   "resposta_dono": "Obrigado meu amigo! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Kelmer Teixeira ! Bowe & Harpoon",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Excelente atendimento. Ótimos profissionais. Cerveja gelada e Whisky cortesia para os fortes. Virei cliente fiel. 👊🏼",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Angelo Luiz",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente experiência! Ambiente agradável  com ótimos profissionais!",
+   "resposta_dono": "Valeu Dr. \n👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Marcelo Nilton Hausmann",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Atendimento muito bom! Parabéns !",
+   "resposta_dono": "Valeu, muito obrigado! 🫶🏻🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Bruno Luiz Crippa",
+   "nota": 5,
+   "data": "Editado 4 semanas atrás",
+   "texto": "Melhor barbearia da região",
+   "resposta_dono": "Valeu Bruno Tmj 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Samuel Ferreira Xavier",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento , profissionais excelentes, recomendo .\nTrabalho muito bem feito 👏🏾",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vânio Schlichting",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor barbearia do Kobrasol, estacionamento amplo e qualidade profissional.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jeferson Castilhos",
+   "nota": 5,
+   "data": "Editado 10 meses atrás",
+   "texto": "Melhor barbeiro, sempre pontual e atencioso.",
+   "resposta_dono": "Muito obrigado Mr Jeferson 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Fabricio Gomes da Silva",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo Lugar, clima agradável, som é show de bola, e os profissionais são de altíssimo nível.\nPreço top.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente barbearia. Ótimo atendimento. Ambiente super aconchegante. Jean é um barbeiro sensacional. Preço justo e serviço de muita qualidade.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Lucas Mota",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Bom trabalho e ótimo atendimento",
+   "resposta_dono": "Obrigado Lucas!"
+  },
+  {
+   "autor": "Rodrigo Fontoura",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Atendimento e serviço de ótima qualidade.",
+   "resposta_dono": "Muito obrigado Rodrigo pela preferência👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Bruno Rudolpho",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Melhor atendimento possível! Profissionais altamente capacitados e atenciosos ao gosto do cliente.\nMelhor barbearia.\nParabéns pelo atendimento! 👏🏻👏🏻👏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Coelho",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Barbeiros 💈 que dominam sua arte 💇 🧔🏻 ‼️A piada que faço sempre que vou lá é: tem barbearias que oferecem café ☕, cerveja 🍻, só não têm barbeiros. Eles são diferentes, têm café ☕, cerveja 🍻 E BARBEIROS 💇 🧔🏻✂️ 💈‼️ Nota 🔟 ‼️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Souza",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Muito bem atendido, profissionais experientes, muito bom o serviço oferecido!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Gustavow",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Barbearia top demais, pessoal super atencioso!",
+   "resposta_dono": "Muito obrigado nós que agradecemos a sua preferência!"
+  },
+  {
+   "autor": "Eduardo Silveira",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Excelente barbearia. Profissionais exemplares.",
+   "resposta_dono": "Obrigado Eduardo 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Ricardo Prisco",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "excelente serviço e atenção aos detalhes. Fiz sucesso quando cheguei em casa.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "David Leyson",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Um ambiente agradável,Serviço de qualidade e atendimento 100% top demais!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "André Cordeiro",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ótimo ambiente, profissionais qualificados! Vale a pena conhecer.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Reinaldo Martinez",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Espaço incrível, profissional extremamente competente. Vou retornar em breve!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Moreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor barbearia são José e Floripa. Atendimento top já ganharam mais um cliente.👏👏👏👏👏",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Nelly Corrêa",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Tratamento excelente, ótimo profissional e ambiente agradável, nota 10",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Coelho",
+   "nota": 5,
+   "data": "Editado 8 meses atrás",
+   "texto": "Excelente serviço, pessoal gente boa, cafezinho e cerveja à disposição ‼️",
+   "resposta_dono": "Valeu Rodrigo 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Rubens Ferreira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Os barbeiros são bons, o preço também é em conta, ambiente é limpo, tem cortesia (café/cerveja), recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cauã Lemos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótima barbearia , lugar limpo bem organizado, atendimento ótimo ao cliente , o melhor lugar pra você cortar o seu cabelo .",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Joao Pedro De Souza Souza",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Atendimento excelente, ótimos profissionais, lugar e tratamento realmente diferenciado no korbrasol.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Geovane Pereira",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "A melhor!! Super recomendo ✌🏽",
+   "resposta_dono": "Valeu meu amigo tamo junto sempre 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Christian da veiga",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ambiente super confortável, recomendo",
+   "resposta_dono": "Obrigado Christian \nTmj 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Wesley Moreira da Costa",
+   "nota": 2,
+   "data": "3 anos atrás",
+   "texto": "Não gostei do ambiente, o pessoal não é carismático mas os cortes são bons",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pietra Rodrigues",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ambiente muito agradável e profissionais de excelência 👏",
+   "resposta_dono": "Que ótimo saber que teve uma experiência tão positiva! Obrigado por compartilhar sua opinião. Estamos sempre prontos para atender você da melhor maneira possível. Volte sempre!"
+  },
+  {
+   "autor": "JB Jr",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Ambiente top! , profissionais super qualificados, produtos de qualidade, recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Pereira Matos",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Agendamento fácil e atendimento impecável",
+   "resposta_dono": "Valeuuu Rafa 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Cezar Bolzan",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelentes profissionais e ótimo local e atendimento!",
+   "resposta_dono": "Sua avaliação nos inspira a continuar buscando a excelência! Obrigado por nos escolher e por compartilhar sua experiência. Até logo!"
+  },
+  {
+   "autor": "Gabriel Nunes",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Atendimento muito bom!",
+   "resposta_dono": "Obrigado Gabriel 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "ADINAN DE CAMPOS",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbearia com os melhores profissionais, ambiente agradável com uma energia maravilhosa!",
+   "resposta_dono": "Sua avaliação nos deixa muito orgulhosos! Obrigado por nos escolher e por compartilhar sua experiência. Estamos ansiosos para sua próxima visita!"
+  },
+  {
+   "autor": "FÁBIO RB",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "O atendimento nota 10, a Barbearia ficou showw, o Kesley é um excelente profissional....",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Alex Gonçalves",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Primeiro corte e barba com excelentes resultados, tudo foi melhor que o esperado.",
+   "resposta_dono": "É incrível receber esse reconhecimento! Obrigado por confiar na Barbearia Teixeira. Estamos aqui para garantir que cada visita seja especial. Até breve!"
+  },
+  {
+   "autor": "Gilberto Masetto",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Melhor do Kobrasol",
+   "resposta_dono": "Obrigado Beto \nTmj 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Alexandre Carlos Bohm",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Excelente atendimento, ótimos profissionais e preço justo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leonardo Oliveira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótima experiência de serviços como corte e barba",
+   "resposta_dono": "Obrigado Léo 👏🏻👏🏻🧔🏻‍♂️Tmj  …"
+  },
+  {
+   "autor": "Ronaldo Rosa Guerreiro",
+   "nota": 5,
+   "data": "Editado 7 meses atrás",
+   "texto": "Melhor barbearia da região!",
+   "resposta_dono": "🙏🏼🧔🏻‍♂️ Obrigado!!! …"
+  },
+  {
+   "autor": "augusto",
+   "nota": 5,
+   "data": "Editado 3 semanas atrás",
+   "texto": "os melhores da cidade",
+   "resposta_dono": "Obrigado Augusto 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Douglas Lima",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Excelente atendimento, ótimo sistema de agendamento. Tudo on LINE.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ademilson Carlos chagas",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito bom local bem bom eles são ótimos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Franciely Mello",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Foi ótima top.",
+   "resposta_dono": "Muito obrigado!"
+  },
+  {
+   "autor": "Marcos Mello",
+   "nota": 5,
+   "data": "Editado 7 meses atrás",
+   "texto": "Excelente atendimento.",
+   "resposta_dono": "Obrigado Marcos!"
+  },
+  {
+   "autor": "Nícolas Teixeira Cabral",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "O atendimento é muito bom e a cerveja cortesia é gelada!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thallys Freitas",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Experiência top das galáxias!! Ambiente climatizado, limpo. Corte top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gener Luz",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Ótimo profissional.",
+   "resposta_dono": "Obrigado 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "RRheuther",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente atendimento e qualidade. Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maicon Secchi",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito bom , cristofer excelente profissional !",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Maxibella Móveis para Salão",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Atendimento com Excelência, Parabens a toda equipe.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Iuri de Souza",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "Jean é o mestre da tesoura",
+   "resposta_dono": "Pô… valeu Iuri, tmj 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Fernando Lima",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente serviço, melhor barbaearia da região.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "felipe vieira",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Ótimo atendimento!",
+   "resposta_dono": "Muito obrigado Felipe! 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Diego Macedo",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Melhor barbearia da região !",
+   "resposta_dono": "Valeu Diego 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Geovana Sousa",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ótimo atendimento e corte maravilhoso",
+   "resposta_dono": "Obrigado pela confiança 🫶🏻🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Carlos Sell",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento vale apena conferir..",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcos Silva",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Recomendo top !!",
+   "resposta_dono": "Obrigado 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "André Borges Braga",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Ótimo atendimento, serviço impecável",
+   "resposta_dono": "Sua avaliação nos deixa muito orgulhosos! Obrigado por nos escolher e por compartilhar sua experiência. Estamos ansiosos para sua próxima visita!"
+  },
+  {
+   "autor": "Marcelinho Felleti",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Barbearia que eu corto toda semana. Nao troco por nada !!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Douglas Lima",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Profissionais experientes. Atendimento de primeira",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "HERMANN WILLIAM L. M. FREIRE",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelente local e profissionais",
+   "resposta_dono": "Obrigado pela preferência 🧔🏻‍♂️👍🏻 …"
+  },
+  {
+   "autor": "Minoru Togo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Muito bom. Excelente trabalho",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sergio Almeida",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Top , pra mim a melhor da região, recomendo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "adao santos",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Excelente atendimento, preço justo",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "matheus soares",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Melhor Barbearia da região. Time top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jean Amaral",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Ótimo ambiente e ótimos profissionais",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Michael Soares",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "Barbearia top e bem localizada!",
+   "resposta_dono": "Valeu Michael muito obrigado 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Néri Teixeira",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "Barbearia top com atendimento de qualidade e cerveja gelada 👏🏻👏🏻👏🏻👏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rogers Rogerio Farias",
+   "nota": 5,
+   "data": "Editado 7 meses atrás",
+   "texto": "É como estar em casa!!!!!",
+   "resposta_dono": "Rogers é muito bom saber que os nossos clientes e amigos sintam-se à vontade!\nMuito obrigado 👊🏼🧔🏻‍♂️  …"
+  },
+  {
+   "autor": "Icaro Picolli",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Ótimo atendimento!",
+   "resposta_dono": "Muito obrigado Icaro!"
+  },
+  {
+   "autor": "Kelly Ribeiro",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo atendimento  e ambiente agradável",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Anderson M.",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Barbearia top. Melhor barbeiro é o Jean Chapecó",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Henrique Tadeu Zanetta",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Recomendo!!",
+   "resposta_dono": "🫵🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Bruno Fernandes",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "Otimo atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rodrigo Lopes",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento recomendo!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gabriel Freire",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Excelente!!!",
+   "resposta_dono": "Muito obrigado Dr. Gabriel 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Wilian Mohr",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Ótimo atendimento!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diones pereira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Fazem o corte com muito capricho",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Pickler",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Melhor barbearia de São José",
+   "resposta_dono": "👏🏼👏🏼👏🏼🧔🏻‍♂️ puxa s@co 😂😅 …"
+  },
+  {
+   "autor": "Arthur Pasetti",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Os melhores!",
+   "resposta_dono": "Obrigado pela confiança 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Luiz Koerich",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Melhor barbearia do BRASIL!!!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Santos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Ótimo serviço e atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Roberto Teixeira",
+   "nota": 5,
+   "data": "Editado 8 meses atrás",
+   "texto": "otima",
+   "resposta_dono": "Valeu Roberto! \nObrigado 🙏🏼  …"
+  },
+  {
+   "autor": "Guilherme Biazzi",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "Excelente experiência.",
+   "resposta_dono": "Obrigado Guilherme! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "miguel arcanjo da silva filho",
+   "nota": 5,
+   "data": "Editado 6 meses atrás",
+   "texto": "O melhor da região..",
+   "resposta_dono": "Muito obrigado Miguelito 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "patrick damian",
+   "nota": 5,
+   "data": "Editado 9 meses atrás",
+   "texto": "Muito bom",
+   "resposta_dono": "Obrigado Patrick 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Luiz Fabiano Pereira",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "Adora a barbeira Fran!",
+   "resposta_dono": "Show de bola, ela é Fera! 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Bryan Ferreira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "O mestre dos Barbers💪🏻❤️",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thomaz Soares",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Ótimo atendimento",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "RCCA Transportes",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "Top!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Pr. Lucas Carminatti",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Melhor Barbearia da Região",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Paulo Mazarem",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "Principal",
+   "resposta_dono": "Valeu Paulo 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "HOME DESIGN",
+   "nota": 5,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙏🏼  …"
+  },
+  {
+   "autor": "Dudu Pires",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Eduardo 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Angelo Carvalho",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Angelo! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "fabiano lhemann szczepaniak",
+   "nota": 5,
+   "data": "Editado 7 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Tiago",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Tiago 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "João Carlos Leão Correia",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado João !"
+  },
+  {
+   "autor": "Suellen Lapa",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Felipe Silveira",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Felipe 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "George Aguiar",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado George\nÉ sempre um prazer recebê-lo em nosso estabelecimento!"
+  },
+  {
+   "autor": "Lv ck",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Valeu meu amigo muito obrigado!"
+  },
+  {
+   "autor": "Jonathan Taborda",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Jonathan\nAgradecemos sua preferência!"
+  },
+  {
+   "autor": "Hugo M. Görtz",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado seu Hugo\nÉ sempre um prazer ter a sua presença no nosso estabelecimento"
+  },
+  {
+   "autor": "Marileila Barbosa",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado!"
+  },
+  {
+   "autor": "Edson Sá Rocha Jr",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "👏🏻👏🏻👏🏻🧔🏻‍♂️ Obrigado! …"
+  },
+  {
+   "autor": "Norton Brum",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Franciele de Avila",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Andre Laurentino",
+   "nota": 5,
+   "data": "Editado 8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado André, pela confiança de sempre !👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "jefinho soares",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "joao rafael antunes",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Denis Moratta",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo dos Santos",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "William Dal Mago",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado William 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Kazum4",
+   "nota": 5,
+   "data": "2 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Diogo Martins",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Diogo!"
+  },
+  {
+   "autor": "Gislaine Galdino",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado! 🙏🏼  …"
+  },
+  {
+   "autor": "Luan Torquato",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Luan 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Emanuel Santos",
+   "nota": 5,
+   "data": "3 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Emanuel"
+  },
+  {
+   "autor": "vitor luz",
+   "nota": 5,
+   "data": "4 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Vitor! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Gustavo Cruz",
+   "nota": 5,
+   "data": "4 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Valeu, Gustavo 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "DLK 83",
+   "nota": 5,
+   "data": "Editado 4 semanas atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙏🏼  …"
+  },
+  {
+   "autor": "Guilherme Azeredo",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Guilherme! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Henrique Tadeu Zanetta",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado, Zanetta! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Luiz Gustavo koerich dias",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Luiz 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Tadeu Lins",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Tadeu! 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Daniel Cazi",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Daniel! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Victor Hugo Monteiro",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Victor! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Novo di novo brechó infantil",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado!!!"
+  },
+  {
+   "autor": "victor peres",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Victor 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Michel Mauricio",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Michel 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Renan Cruz",
+   "nota": 5,
+   "data": "um mês atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Renan 🙏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Pedro",
+   "nota": 5,
+   "data": "6 meses atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Pedro \nObrigado"
+  },
+  {
+   "autor": "Camilo Alfonzo",
+   "nota": 5,
+   "data": "Editado 7 meses atrás",
+   "texto": "",
+   "resposta_dono": "Valeu 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "marcelo ribeiro santos",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Marcelo 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Igor Martins",
+   "nota": 5,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Igor!!"
+  },
+  {
+   "autor": "Luiz Antonio Costa",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Luiz 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Stephany Souza",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙏🏼☺️ …"
+  },
+  {
+   "autor": "Sérgio Willrich",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Sérgio 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Luan Iury",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙏🏼 🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Marquinho Souza",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "fabi briggs",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Leonel Silnei Rodrigues da Silva",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "João Victor Virgilio",
+   "nota": 5,
+   "data": "9 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado João 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Guilherme Cardoso",
+   "nota": 4,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Guilherme, esperamos que na próxima vez… possamos surpreender e melhorar a sua experiência recebendo \n5 ⭐️ … Mais"
+  },
+  {
+   "autor": "Sandro Maurício",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Sandro 🧔🏻‍♂️👍🏼 …"
+  },
+  {
+   "autor": "Rafael Sens",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Rafael ☺️"
+  },
+  {
+   "autor": "Fernando Alvan",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Fernando✌🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Monica Souza",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigadooooo!"
+  },
+  {
+   "autor": "Marcus Vinícius Hausmann",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Marcus 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "daniel roberto de melo",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Daniel muito obrigado 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Marcio Pickler",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado pela confiança Marcio 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Lucas Aguiar",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado Lucas 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Eliel Souza Luz junior",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado Eliel"
+  },
+  {
+   "autor": "Thomas Ferreira",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Valeu meu amigo muito obrigado! 👊🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "paulo deboni",
+   "nota": 3,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Olá Paulo, gostaríamos muito de um feedback para que possamos melhorar!"
+  },
+  {
+   "autor": "Samira Freitas",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "👏🏻👏🏻👏🏻🧔🏻‍♂️ Obrigado! …"
+  },
+  {
+   "autor": "Edvaldo Edvaldo",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito Obrigado!"
+  },
+  {
+   "autor": "Lucas Avila",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Muito obrigado 🧔🏻‍♂️👍🏻 …"
+  },
+  {
+   "autor": "Wellington Da Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 🙏🏼  …"
+  },
+  {
+   "autor": "Diorge Pinheiro",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Valeu Diorge 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "João H. Faller Moura",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": "Obrigado 👏🏼👏🏼👏🏼🧔🏻‍♂️ …"
+  },
+  {
+   "autor": "Luciano Valerio Junior",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edson Maran",
+   "nota": 5,
+   "data": "Editado 2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Guilherme",
+   "nota": 5,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "alberto klaesener",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Niari Lima",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Carlos Eduardo J. N. Da Silva",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fiama Pereira",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Christopher Senna",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Toledo",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jurandir De Andrade Junior",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Andrade",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Capeletti",
+   "nota": 5,
+   "data": "3 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Rafael Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diego Alexandre",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Gustavo Machado (Guga)",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Igor Cervelin",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Mauro Silva",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Robson de Carvalho",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Flavia All",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Matheus Oliveira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcelo Correa",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ariel Silva",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Luan Balbinotti De Oliveira",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Cortes do tube",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Guilherme Coutinho",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Eduardo Roberto",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Marcio Luiz",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Laura Oliveira",
+   "nota": 5,
+   "data": "6 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Diogo Junckes",
+   "nota": 5,
+   "data": "7 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}

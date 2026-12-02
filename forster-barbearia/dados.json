@@ -1,0 +1,230 @@
+{
+ "slug": "forster-barbearia",
+ "nome": "Forster barbearia",
+ "categoria": "barbearia",
+ "endereco": "R. Ver. Arthur Manoel Mariano, 1118 - Forquilhinhas, São José - SC, 88106-500",
+ "bairro": "Forquilhinhas",
+ "cidade": "São José",
+ "telefone": "048988282981",
+ "whatsapp": "5548988282981",
+ "nota": 4.8,
+ "num_avaliacoes": 22,
+ "maps_url": "https://www.google.com/maps/place/Forster+barbearia/data=!4m7!3m6!1s0x95274b88f51012c1:0x31a90a332de77de0!8m2!3d-27.5991566!4d-48.641892!16s%2Fg%2F11yr_1_3pz!19sChIJwRIQ9YhLJ5UR4H3nLTMKqTE?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 08:00–19:00",
+  "terça-feira: 08:00–19:00",
+  "quarta-feira: 08:00–19:00",
+  "quinta-feira: 08:00–19:00",
+  "sexta-feira: 08:00–19:00",
+  "sábado: 08:00–17:00",
+  "domingo: Fechado"
+ ],
+ "fotos": [
+  {
+   "arquivo": "fotos/01.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RQhDA2x1QVwquU92JrMAfKuuuvr8nuCdhWRelrgmbd0mloEXSzJW0olSzZJYpXvArBiZUMFK64KDMZsLAfrOc2Qikdgvj4nkrL4Dyn-1EgI3s8phS_KyBpYqK-Q9l7GHdxZsyS0im1l_A=w1600"
+  },
+  {
+   "arquivo": "fotos/02.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QP75zne5l42_rFBA23a7JMWWNagh7fh1pvrleuprV1-W1sNp8uztMl_SDHFF1adgdQL34XfJsoX1WqyMetvwRTjO1J6YZ7v8ABfUamRn7cMuugAEVv2kGP2RizTDY-HVnfAJ3tjgmNnimv=w1600"
+  },
+  {
+   "arquivo": "fotos/03.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QImmTJDo2fuSg9-b3heyv8PogpyJKkPeQb24WFW7Opw9QYjuQQ-JwEV_RB4mIQRqQAJekuUzbliS79x3Cc9h331U9ASXpGVQgYK6vxxMXEO4ECB3ERpERRQxJ1mV7WflKghEiipQ62n5HD=w1600"
+  },
+  {
+   "arquivo": "fotos/04.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sph9BCxv-DQL5Euc-RG8VwThUM3f3xBDfHDdLv2B02-0N8OG8Gbdvf3tik4RqhdYHBENgN61UgbtvngYhvfHhXh54UPITkMrvRQ1I1F9n2adhKmmVnuaxrLRL6FOegaSHxeQTkAiOMNzuO=w1600"
+  },
+  {
+   "arquivo": "fotos/05.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TfL88Xq7ew1dFUB_F_Jy_KTlpQQlBVR75loecdi258IOJFts0HWhMjoFWLDpmvb_ak53ZzDTa17GFEaxdBMKIExk8Vm1VTxMcALnPpKgJr5JafwtIUjyofP-KejsJK7Nx-4tkeHjvXyz_K=w1600"
+  },
+  {
+   "arquivo": "fotos/06.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tgcv9Kjz8yV34-ql1xJDAA1ZYjjb_gDsim3JajwjaDPEHy8Z_yR6gALHHr8yTezumThWc7XxLzGQi0csblfTdlUqTFnbR-Pg4118QPuIIq3-Je97PEFZ_fcKNbLypfzqA7J2WE8siVOqc=w1600"
+  },
+  {
+   "arquivo": "fotos/07.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S5tJMSSuk5VxGk-HkK5mfc9s5W4WZOCsri368CyBgWgH3ryrsz2LXzl-X65Kn_TnDwFad2LptuNqJ29FmJhYtPFU1SY386ivI5UQZHjp2oXXCi1sxQj7m46r-ZIH_M8vHNfXFBaogMjlI7=w1600"
+  },
+  {
+   "arquivo": "fotos/08.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R79laKZDSuqp97tHttq40Wp6U5qp_Nnfe63daMuqmcISpwqJ16YvurcXTSAGPXL6xnS3y8sFCcDu8BGFqM7pGQuqoo_r-9J0VkG8g2FhE7lyQrWDiEb70wZw0QERTkRPwnFvDpAGLI4uk=w1600"
+  },
+  {
+   "arquivo": "fotos/09.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDxW0Ay-ehYrPFEM9sTGLqrEolqcNqBgQJA8jk6VLoh01QexpGDDN0rDoVk6V4BFhYsEBpUaq3VOG32jdrsmV0KheHcARRBVKy9HHWXXIos19pkdHb2e1FVBS2BIa5kq90IBNO1XE8-Vni=w1600"
+  },
+  {
+   "arquivo": "fotos/10.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SHoLoC_6BpBJUlfy4cw4ZoYYjkLoaHLr-xKhkCFeuQGXcm0FV1G9-QDfAMhrf5E_sugZftcdkAv_7qW0ho6aCQnwvLspRwMEIHoYKPhx1QlNRwtEA6wmOGgSpghcFaZdX2s800d-Zt1uM=w1600"
+  },
+  {
+   "arquivo": "fotos/11.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QCTMnVVLc8vl44B5y0va4INY7q3IwcYWsqmOVUTISVWHLVdmYE_kWdDKFjFbhyd6k2QiumuVoZiIdpR3cUyinm24UF1cJruH8muCMwJtBUzhB_q6l4ar8xNcv_cmKV5bOXwKIL4_teUotr=w1600"
+  },
+  {
+   "arquivo": "fotos/12.jpg",
+   "url_publica": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RALaKgGdg751rtNk7zj5OgQzOu2m0DUeED__wJEHYojEpwK2N-WPdxvUxQKz3RwAkAeh-JjQFpAb2uqodt1TGPtZ7x99_UxatLUz3tjCAh1JLoaAxHbPUh0qETnIff1oqOjuM06e8mZfxX=w1600"
+  }
+ ],
+ "avaliacoes_todas": [
+  {
+   "autor": "Victor Daniel De paula",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Hj foi minha primeira vez na barbearia e, sério, o Lucas é muito gente fina! O corte ficou toppp e ainda rolou aquela coquinha gelada kkkkk. Com certeza vou voltar! 👏",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Letícia Calixto",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Super indico e o preço é justo,barbearia topp",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "lana kiosan moras",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Super recomendo preço justo!",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "João Matias Nunes",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Excelente atendimento,ótimo trabalho...",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Luis Fernando chikoski Chikoski",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Sempre sou muito bem atendido.um ótimo profissional só corto com ele desde o início",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Sara Horst",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ótimo Profissional e preço justo\nVoltarei e super indico 👏🏻👏🏻👏🏻",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "andrey rogerio abreu",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Tudo certo. Muito bom....",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Isabelli Forster",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "Profissional top",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Miguelgosta De homens",
+   "nota": 5,
+   "data": "10 meses atrás",
+   "texto": "Fiz luzes e corte e ficou muito bom",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "sidnei da rosa",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Brabão da Forquilhinha👊🏻👊🏻👊🏻\nO cara é Top 👏🏻👏🏻👏🏻👏🏻",
+   "resposta_dono": "Forster barbearia,rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Victor Kegler",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Ótimo corte",
+   "resposta_dono": "Forster barbearia,rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Edio Forster",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "Top",
+   "resposta_dono": "Forster barbearia,rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Guilherme Flores ramos",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Andrielli",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Waltero Oliveira",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Emerson Claudio Jacques",
+   "nota": 5,
+   "data": "2 meses atrás",
+   "texto": "",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Elier Martinez",
+   "nota": 1,
+   "data": "8 meses atrás",
+   "texto": "",
+   "resposta_dono": "Forster barbearia da rua vereador Arthur Manoel Mariano 1118.Não sei se esse feedback foi para a empresa certa pois cortamos cabelo e estética masculina e não com saúde. Não lembro de ter atendido o senhor em nem um momento, mais se nos der a oportunidade de saber aonde foi que erramos para a nossa melhora agradeço se pudesse nos falar, abraço meu querido 🤙🏼Agradecemos seu feedback volte sempre 😉"
+  },
+  {
+   "autor": "Diogo Goulart",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Forster barbearia,rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Maurício Acacio araujo",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Forster barbearia,rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Airton Lima",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Forster barbearia,rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Bruno Botelho",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Forster barbearia,rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  },
+  {
+   "autor": "Felipe",
+   "nota": 5,
+   "data": "11 meses atrás",
+   "texto": "",
+   "resposta_dono": "Forster barbearia,rua vereador Arthur Manoel Mariano 1118.Agradecemos seu feedback volte sempre 😉 …"
+  }
+ ]
+}

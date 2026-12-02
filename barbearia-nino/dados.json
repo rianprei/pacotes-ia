@@ -1,0 +1,153 @@
+{
+ "slug": "barbearia-nino",
+ "nome": "Barbearia Nino",
+ "categoria": "barbearia",
+ "endereco": "R. Avanir Maria Freiberger, 123 - Centro, Biguaçu - SC, 88160-000",
+ "bairro": "Centro",
+ "cidade": "Biguaçu",
+ "telefone": "048996032877",
+ "whatsapp": "5548996032877",
+ "nota": 4.7,
+ "num_avaliacoes": 18,
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Nino/data=!4m7!3m6!1s0x95274db98a31292d:0x12d8aec60374d7b8!8m2!3d-27.4956187!4d-48.6542856!16s%2Fg%2F11q2yh_pbj!19sChIJLSkxirlNJ5URuNd0A8au2BI?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "instagram": "",
+ "servicos": [],
+ "horarios": [
+  "segunda-feira: 07:30–11:30, 13:00–18:30",
+  "terça-feira: 07:30–11:30, 13:00–18:30",
+  "quarta-feira: 07:30–11:30, 13:00–18:30",
+  "quinta-feira: 07:30–11:30, 13:00–18:30",
+  "sexta-feira: 07:30–11:30, 13:00–18:30",
+  "sábado: 07:00–11:30",
+  "domingo: Fechado"
+ ],
+ "fotos": [],
+ "avaliacoes_todas": [
+  {
+   "autor": "Otávio Luiz Teixeira",
+   "nota": 5,
+   "data": "4 meses atrás",
+   "texto": "Excelente atendimento e serviço.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "William Sperandio",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Muito top, profissionais experientes e excelentes, preço justo e indico e recomendo a todos",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Reginaldo Carneiro",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Profissionais excelentes e competentes. Sempre acertam no que o cliente quer, além do preço justo! Indico de olhos fechados!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Sergio Santos",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Primeiramente, ótimos profissionais. não deixaram para onde foram, descobri no Google porém faltou o contato.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Thiago Silva Personal Trainer -Just Gym",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Com certeza a melhor de Biguaçu. Ótimo atendimento, ótima localização e profissionais com maestria no trabalho. Super indico.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ivan Vieira",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Excelentes profissionais! Serviço de qualidade e com preço justo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Fernando Kiechle",
+   "nota": 5,
+   "data": "3 meses atrás",
+   "texto": "Barbearia raiz !!\nRecomendo.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Graziela Nunes",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Super indico, atende bem todas as idades.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ana Carolina Flôr Vieira Vermohlem",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "A melhor de Biguaçu! Serviço de qualidade!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "KATIA VIEIRA",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "Ambiente aconchegante e ótimo atendimento.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Vlademir Rosa",
+   "nota": 5,
+   "data": "7 meses atrás",
+   "texto": "Top",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Isair Sell",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "Experiência, agilidade e bom preço.",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Tiago Henrique",
+   "nota": 5,
+   "data": "5 anos atrás",
+   "texto": "Recomendo!",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edison Gandolfo da Costa",
+   "nota": 3,
+   "data": "5 meses atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Ciro Fernando Vaz da Silva",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Leo Ricardo Martins Martins",
+   "nota": 5,
+   "data": "um ano atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Jonatan Silva",
+   "nota": 2,
+   "data": "2 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  },
+  {
+   "autor": "Edriane Pereira",
+   "nota": 5,
+   "data": "4 anos atrás",
+   "texto": "",
+   "resposta_dono": ""
+  }
+ ]
+}
